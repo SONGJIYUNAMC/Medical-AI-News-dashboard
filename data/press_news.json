@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T12:22:40.115802+09:00",
+  "generated_at": "2026-11-29T07:31:15.714820+09:00",
   "window_hours": 24,
-  "count": 14,
-  "filtered_out": 922,
+  "count": 10,
+  "filtered_out": 723,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -12,15 +12,42 @@
     "경향신문",
     "한국일보"
   ],
-  "errors": [
-    {
-      "query": "동아일보 RSS total.xml",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
-    }
-  ],
+  "errors": [],
   "items": [
     {
-      "title": "정은경 복지장관, ‘AI 시험 부정 대책’ 첫 적용된 보건의료국시 현장 점검",
+      "title": "박준형, AI 부정행위에 \"배움 없이 의사되면 사기꾼\" 일침",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWG5xUV9Sa0RJOTVjYWtIdzMyMndpcnk3WTlsRk85eGI2cl80d3Y4MGctb1pabDhJWDBrcThPUDNJc3BXRVVsWTRVU1hLUWwwM0k3YmFkcmw4dHJ4NVNmVGJYT3dvbDJ2VkhfemZn0gFzQVVfeXFMUGJIWUI1Q0hkbFhCV0tWOGRDYWZMU2doUVdySGJWMDFzbHJPTTRMWmRMYUd1SU1adm9iT0E5Uk1qSEJObzRqNlVTSk43RVYtWS04VlcxQ2tvMlQyMjRRWjAwR0VsQW0zWE1sLXh2STZxVld1Yw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yWG5xUV9Sa0RJOTVjYWtIdzMyMndpcnk3WTlsRk85eGI2cl80d3Y4MGctb1pabDhJWDBrcThPUDNJc3BXRVVsWTRVU1hLUWwwM0k3YmFkcmw4dHJ4NVNmVGJYT3dvbDJ2VkhfemZn0gFzQVVfeXFMUGJIWUI1Q0hkbFhCV0tWOGRDYWZMU2doUVdySGJWMDFzbHJPTTRMWmRMYUd1SU1adm9iT0E5Uk1qSEJObzRqNlVTSk43RVYtWS04VlcxQ2tvMlQyMjRRWjAwR0VsQW0zWE1sLXh2STZxVld1Yw?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-28T16:04:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "의사",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "보건의료인 국가시험도 ‘AI 부정행위’ 비상… 전파탐지기·전신 가리개 도입",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/11/28/RRGK5DQSPNAC5EPO74XEAMDQ7Y/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/11/28/RRGK5DQSPNAC5EPO74XEAMDQ7Y/",
+      "summary": "",
+      "pubDate": "2026-11-28T13:23:53+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의료",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "정은경, ‘AI 부정행위 대책’ 첫 적용 보건의료 국가시험 현장 점검",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kSGdxZF9iVTdESW1UNFdQMVZ5clZsTHpMelRYdE52c0NDeWZXd0M4amlPd2JaMjduTjBhTWVMR1M4V2thVVg3N2s2cWhEZC1HZEFSaFhiSHQ0ZVpvZGEzZEd0MUl2UQ?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kSGdxZF9iVTdESW1UNFdQMVZ5clZsTHpMelRYdE52c0NDeWZXd0M4amlPd2JaMjduTjBhTWVMR1M4V2thVVg3N2s2cWhEZC1HZEFSaFhiSHQ0ZVpvZGEzZEd0MUl2UQ?oc=5",
       "summary": "",
@@ -52,52 +79,79 @@
       "score": 5
     },
     {
-      "title": "“의사 연봉 3억 시대 끝난다” 의대 교수, 아들에 시키는 공부",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bEZFQ0h6bEZ5TlByN3NJakJmN29NMUVqUUVUY0lMZEpRZ2lzaDBQbWlMR0N3UlJDT0tSRTFubGZ3c19CVS1VeFJJRl9tcFhpMFRTUnVn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2bEZFQ0h6bEZ5TlByN3NJakJmN29NMUVqUUVUY0lMZEpRZ2lzaDBQbWlMR0N3UlJDT0tSRTFubGZ3c19CVS1VeFJJRl9tcFhpMFRTUnVn?oc=5",
+      "title": "“아 맞다!” 허둥대던 ADHD 소년, 정신과 의사 된 공부법",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aVk05Y3JFWXlBOW52WEVabWRURVAzSHdxVlhpb3dQbkRCQ29jRXFmTkQ2N1ZLVmNjcnR6dWRwaUdYdUgwdlNSb2FLZGQ0OTdHcnBQMjhB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aVk05Y3JFWXlBOW52WEVabWRURVAzSHdxVlhpb3dQbkRCQ29jRXFmTkQ2N1ZLVmNjcnR6dWRwaUdYdUgwdlNSb2FLZGQ0OTdHcnBQMjhB?oc=5",
       "summary": "",
-      "pubDate": "2026-11-28T06:00:00+09:00",
+      "pubDate": "2026-11-29T06:00:00+09:00",
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
       "queries": [
-        "의사",
-        "의대"
+        "의사"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "“집, 섬, 구급차… 환자 있는 곳이 바로 병원!”",
-      "link": "https://www.donga.com/news/It/article/all/20261127/135105400/2",
-      "originallink": "https://www.donga.com/news/It/article/all/20261127/135105400/2",
-      "summary": "몸에 증세가 나타나면 환자 스스로 병원을 찾는다. 응급 상황일 때도 환자가 병원에 도착한 후에야 의사가 상태를 확인하고 검사를 진행한다. 모든 절차 후에 수술과 같은 조치에 들어간다. 병실에는 정해진 시간에만 간호사가 방문해 혈압과 체온 등을 측정한다. 모두 각각 진행해야 한다. 현재 병원 진료 시스템이 이런 식이다. 미래에는 ‘인공지능(AI) 관제탑’이 컨트롤타워 역할을 하면서 병원 안팎 헬스케어 전체를 통합 관리할 것으로 전망된다. AI 관제탑은 응급실, 수술실, 병실, 검사실, 구급차, 환자 집 등 모든 영역을 하나의 네트워크",
-      "pubDate": "2026-11-28T01:40:00+09:00",
+      "title": "이혜정, '♥의사 고민환' 전공 서적 치웠다가 날벼락 \"내 공간이 없어\"('동치미')",
+      "link": "https://biz.chosun.com/entertainment/enter_general/2026/11/29/GA2TSMBSGEYWKMZVMFTDKMTGGI/",
+      "originallink": "https://biz.chosun.com/entertainment/enter_general/2026/11/29/GA2TSMBSGEYWKMZVMFTDKMTGGI/",
+      "summary": "‘속풀이쇼 동치미’ 요리연구가 이혜정이 남편 고민환의 서재에서 책을 조금 치웠다가 불호령을 들었다고 전했다.28일 방영한 MBN ‘속풀이쇼 동치미’(이하 ‘동치미’)에서는 남편의 존재에 대해 아내들이 불편함을 느낀다는 점에 대해 말했다. 이광민 전문의는 \"남편 또한 아내의 눈치를 보기 때문에 그런 것\"이라고 설명했다.이혜정은 “얼마 전에 남편이 학회에 다녀",
+      "pubDate": "2026-11-29T00:20:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "공수 바뀐 미 의회…민주당 하원의장의 의사봉, 공화당 원내대표의 방패",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHZNdG9EeE5zT091X1VCREp1aEtWLW5va2ZXTDFoYnZsajhlTWtraFE4eUtleEtBOGdhZEliQUhtWDJoVE9lZ3lNcjR4OHFoTmV0MU1lWHVzcXNaNDZaTGNLc2had1NLYTE1Z2MwdUFNNkhjOHgzSEZ6U21QSXQ2TVNR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHZNdG9EeE5zT091X1VCREp1aEtWLW5va2ZXTDFoYnZsajhlTWtraFE4eUtleEtBOGdhZEliQUhtWDJoVE9lZ3lNcjR4OHFoTmV0MU1lWHVzcXNaNDZaTGNLc2had1NLYTE1Z2MwdUFNNkhjOHgzSEZ6U21QSXQ2TVNR?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-28T21:56:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "심장 멈춘 6개월 영아…병원 16곳 ‘전화 뺑뺑이’ 끝에 목포서 ‘제주 헬기’ 탔다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d0cwNFAyV0hyV2xoaTZ1RXFyYTFhY2ZLRHVUTFVKRk03N3pVaFVCRFhiSk4zSV9ySm03U3ZuNnI0M3N1TXhMVmNCRS1zbXh1N1F2d1JrTW5KVDVrRENxSXBkYUlHY1pDYWUyb1o5b0Z4dw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE05d0cwNFAyV0hyV2xoaTZ1RXFyYTFhY2ZLRHVUTFVKRk03N3pVaFVCRFhiSk4zSV9ySm03U3ZuNnI0M3N1TXhMVmNCRS1zbXh1N1F2d1JrTW5KVDVrRENxSXBkYUlHY1pDYWUyb1o5b0Z4dw?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-28T21:51:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "인간 수명, 유전자 영향 55%…의학 발전해도 평균 100세는 먼 얘기 [노화설계]",
+      "link": "https://www.donga.com/news/It/article/all/20261127/135097240/2",
+      "originallink": "https://www.donga.com/news/It/article/all/20261127/135097240/2",
+      "summary": "인간의 수명에서 유전적 요인이 차지하는 비중은 얼마나 될까? 올해 초 국제 학술지 ‘사이언스(Science)’에 발표된 연구에서는 사고나 감염병 등 외인성 사망 요인의 영향을 제외하면 수명 차이에 대한 유전적 기여도가 약 55%에 이를 수 있다는 결과가 나왔다. 여기서 유전율 55%는 개인의 수명이 55%는 유전자로, 나머지는 생활습관으로 결정된다는 뜻이 아니다. 연구에 활용된 스웨덴 쌍둥이 집단에서 사고나 감염병 등 외인성 사망 요인의 영향을 보정했을 때, 수명 차이의 약 55%가 유전적 차이로 설명될 수 있다는 의미다.이전 연구",
+      "pubDate": "2026-11-28T15:00:00+09:00",
       "category": "동아일보",
       "press": "동아일보",
       "source": "동아일보",
       "queries": [
-        "병원",
-        "환자"
+        "의학"
       ],
       "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "치대 공부, 그렇게 안 어려워…서울대 교수 \"AI 입학해도 의사 가능\"",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbmF6czlOWEZ6Vjl6UzE5ZnkxWnpTYzVnTkNRb0wtZU84QlpIRVFKQk9IOXRZYlZrMlV0NVgyOEFRTl90MzNGbVlxUUxxckFBWlhV?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbmF6czlOWEZ6Vjl6UzE5ZnkxWnpTYzVnTkNRb0wtZU84QlpIRVFKQk9IOXRZYlZrMlV0NVgyOEFRTl90MzNGbVlxUUxxckFBWlhV?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-27T22:49:14+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "의사",
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
       "title": "이 대통령 “국민 기만 범죄, 기가 막힌다”···성형후기 조작 병원장들 검거에 “경찰 수고 많으셨다”",
@@ -110,126 +164,6 @@
       "source": "경향신문",
       "queries": [
         "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘한의사♥’ 강소라, 여배우 맞아?…내숭 제로 '쿨패치 투혼' 양꼬치 먹방",
-      "link": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/MFSTOZJUMMZTAZBWMEYDOOBVHA/",
-      "originallink": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/MFSTOZJUMMZTAZBWMEYDOOBVHA/",
-      "summary": "배우 강소라가 중국 상해 여행 중 털털한 매력을 드러내 눈길을 끌었다.27일 강소라는 자신의 SNS에 ‘2박 3일의 짧은 상해 여행! 아쉬움을 가득 안고 다음을 기약하며...’라는 글과 함께 여러 장의 사진을 게재했다.공개된 사진에는 상해 여행을 즐기는 강소라의 다양한 모습이 담겼다. 현지에서 여유로운 시간을 보내며 여행을 만끽하는 모습이 시선을 사로잡았다",
-      "pubDate": "2026-11-28T08:41:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "\"아기 초등학교 가면 오빠 60세\"…민혜연, 2세 소식 알리다 주진모♥ 나이 저격 '폭소' ('의사혜연')",
-      "link": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/GE3DKZDDMY2DANDEGI3DAMRXGA/",
-      "originallink": "https://biz.chosun.com/entertainment/enter_general/2026/11/28/GE3DKZDDMY2DANDEGI3DAMRXGA/",
-      "summary": "배우 주진모의 아내 민혜연이 임신 소식을 전하며 남편의 나이를 언급해 웃음을 안겼다.27일 유튜브 채널 '의사 혜연'에는 '(나 빼고) 오열 대잔치였던 눈물의 임밍아웃...| 양가 부모님 임밍아웃 서프라이즈 대성공'이라는 제목의 영상이 게재됐다.공개된 영상에서 민혜연은 주진모와 함께 2세를 기다리는 근황을 전했다. 특히 민혜연은 \"애기 태어나서 초등학교 들",
-      "pubDate": "2026-11-28T07:15:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "손연재 부부, 연세의료원에 30억원 기부",
-      "link": "https://www.chosun.com/national/welfare-medical/2026/11/28/2J5DLL6SBBBK5KUNVUARKXQK74/",
-      "originallink": "https://www.chosun.com/national/welfare-medical/2026/11/28/2J5DLL6SBBBK5KUNVUARKXQK74/",
-      "summary": "",
-      "pubDate": "2026-11-28T00:33:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "“ADHD도 유전되나요?”…사유리 걱정에 의사 답변은? [건강팩트체크]",
-      "link": "https://www.donga.com/news/Culture/article/all/20261127/135103637/2",
-      "originallink": "https://www.donga.com/news/Culture/article/all/20261127/135103637/2",
-      "summary": "사유리가 ADHD 검사에서 가능성이 높다는 소견을 받고 아들 젠의 유전 가능성을 걱정했다. 미국 국립정신건강연구소(NIMH), 미국 질병통제예방센터(CDC), 서울대학교병원 자료에 따르면 ADHD는 어린 시절 시작되는 신경발달장애로 유전적 영향이 크지만, 검사 결과 하나만으로 확진할 수 없으며 전문적인 종합 평가가 필요하다.",
-      "pubDate": "2026-11-27T16:14:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "케이메디허브, 올해 460억원 규모 ‘의료기기 DX·AX’ 수행",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HejBVVTM2NnJCaTBHZHQ0NnRyZjNTLXpxLXk4OU5SWURhVXRJS0F4cFlNcVl0RHFydktRRjEwUTRuSTNqcUsxZVRNSmRUQ3JPS3hFMzlB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HejBVVTM2NnJCaTBHZHQ0NnRyZjNTLXpxLXk4OU5SWURhVXRJS0F4cFlNcVl0RHFydktRRjEwUTRuSTNqcUsxZVRNSmRUQ3JPS3hFMzlB?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-27T15:00:00+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "임플란트 환자 사망, 보험금 편취 의혹… 경찰, 강남 치과 압수수색",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRjJ6dHJYZ0YyTDBVRWtaSFh1NHFXWU1tQ28temhnX084WVN2SFc0TFlpWWtzVDItX09pdmlzQVdPQ3dmS2hFMUxHS1ppRV9qZjdTT0xKWGIxbWlDU2RFZ0VoaXRwYzBRcFVmZHR3?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NRjJ6dHJYZ0YyTDBVRWtaSFh1NHFXWU1tQ28temhnX084WVN2SFc0TFlpWWtzVDItX09pdmlzQVdPQ3dmS2hFMUxHS1ppRV9qZjdTT0xKWGIxbWlDU2RFZ0VoaXRwYzBRcFVmZHR3?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-27T14:09:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "'치매 판정' 의사의 고백 “장미꽃 냄새 못 맡은 게 시작이었다”",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53OFBGYkRKYnY2MWFNQml0RVNSQV9OVXJFRDdwUUVneWYwa0xnS3gyTXVJNDIyYnJSN2c2NGVYNWdYcjlXVkRlLTN5SmhqUDViMnB6ZXJBMFltTHVVN1FQLUl5RjUwd0lwcW82cXVVNVZUZXM?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53OFBGYkRKYnY2MWFNQml0RVNSQV9OVXJFRDdwUUVneWYwa0xnS3gyTXVJNDIyYnJSN2c2NGVYNWdYcjlXVkRlLTN5SmhqUDViMnB6ZXJBMFltTHVVN1FQLUl5RjUwd0lwcW82cXVVNVZUZXM?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-27T14:00:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "임플란트 시술 중 또 숨졌다…‘환자 2명 사망’ 강남 치과 발칵",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tVWY4R2o5dVRRbThGck9zRVhraWYtQnpsQ0x4T21SNXRna0hXOVl6eDQ1MV9rTHVTUElsQ2JzV3VDMHA4N0VrRm5CZ0xQb0o5bFVmVDBB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tVWY4R2o5dVRRbThGck9zRVhraWYtQnpsQ0x4T21SNXRna0hXOVl6eDQ1MV9rTHVTUElsQ2JzV3VDMHA4N0VrRm5CZ0xQb0o5bFVmVDBB?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-27T12:21:17+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "환자"
       ],
       "source_type": "major",
       "score": 4
