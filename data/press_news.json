@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T08:08:47.239311+09:00",
+  "generated_at": "2026-11-30T08:31:03.233511+09:00",
   "window_hours": 24,
-  "count": 30,
-  "filtered_out": 1075,
+  "count": 28,
+  "filtered_out": 1210,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -12,7 +12,16 @@
     "경향신문",
     "한국일보"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "동아일보 RSS total.xml",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "동아일보 RSS science.xml",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
+    }
+  ],
   "items": [
     {
       "title": "[2026 대한민국 하이스트 브랜드] 환자 중심의 시설 정비·의료 서비스 개선",
@@ -188,31 +197,16 @@
       "score": 4
     },
     {
-      "title": "“근감소증 노인에겐 단백질·운동을…건강격차 해법은 일차의료”",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5VlJDSE1nbXJVc0FQTGRCX0NXUkUwVHFlOVlpbmJ4QWhiaWc1WFdLSHZSTHRrRV9XQV9KUldnZzdaMWFhRW15bzVzb182Qng1X1NYUnZTTlFvT2h0N191ZUlJVmJvdw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5VlJDSE1nbXJVc0FQTGRCX0NXUkUwVHFlOVlpbmJ4QWhiaWc1WFdLSHZSTHRrRV9XQV9KUldnZzdaMWFhRW15bzVzb182Qng1X1NYUnZTTlFvT2h0N191ZUlJVmJvdw?oc=5",
+      "title": "서울추모공원-시립병원에도 ‘반값 장례식장’ 추진",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ING9XZFZxeDhOSGdYMnl3QWRJS21xTzhiOG1kbWVuT3p4UWxjcnBUMUMzd3B4Q2RkLVJGWnVHX2lHRDk0Rk4yWTZSYlhfMHhNOVZDeGg1ekhTT1hsYWFuaVhHTG1OdmRkSjFqRktrXzcydVJOeGfSAWZBVV95cUxPVUFBcWF2TlpQSnBvWUtIY2xUa1JRRXdCNGVuY0ZKZmdKOGJ5Q0k1a3hZT3FESEp0RzFNcGxnQ21yNWZmOWxnZVB6T0hxQkR1MzJUanNnSEJETGV4aUJSTUFKQ3Rvd3c?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ING9XZFZxeDhOSGdYMnl3QWRJS21xTzhiOG1kbWVuT3p4UWxjcnBUMUMzd3B4Q2RkLVJGWnVHX2lHRDk0Rk4yWTZSYlhfMHhNOVZDeGg1ekhTT1hsYWFuaVhHTG1OdmRkSjFqRktrXzcydVJOeGfSAWZBVV95cUxPVUFBcWF2TlpQSnBvWUtIY2xUa1JRRXdCNGVuY0ZKZmdKOGJ5Q0k1a3hZT3FESEp0RzFNcGxnQ21yNWZmOWxnZVB6T0hxQkR1MzJUanNnSEJETGV4aUJSTUFKQ3Rvd3c?oc=5",
       "summary": "",
-      "pubDate": "2026-11-30T05:00:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "건강검진 ‘정상’ 1년 뒤 폐암 4기… “진단의사, 3.6억 배상해야”",
-      "link": "https://www.donga.com/news/Society/article/all/20261130/135111637/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261130/135111637/2",
-      "summary": "건강검진에서 폐암을 놓친 내과 의사가 검진을 받은 다른 의사에게 3억 원대 배상금을 물어줘야 한다는 판결이 나왔다. 오진으로 치료 시기를 1년 넘게 놓쳐 의사로 일할 능력을 잃었다는 점을 법원이 인정한 것이다. 부산지법 민사6부(부장판사 이상윤)는 60대 정형외과 전문의가 자신의 건강검진을 맡았던 내과 전문의 김모 씨를 상대로 낸 손해배상 소송에서 원고 일부 승소 판결했다고 29일 밝혔다. 재판부는 김 씨가 원고에게 약 3억5800만 원과 지연이자를 한꺼번에 지급하라고 명령했다. 또 원고가 살아 있는 동안 만 65세가 되는 2029",
       "pubDate": "2026-11-30T04:30:00+09:00",
       "category": "동아일보",
       "press": "동아일보",
       "source": "동아일보",
       "queries": [
-        "의사"
+        "병원"
       ],
       "source_type": "major",
       "score": 4
@@ -226,21 +220,6 @@
       "category": "한국일보",
       "press": "한국일보",
       "source": "한국일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[영상] ‘한끼줍쇼’ 김보성 펀치기계에 골절→녹화중 병원행",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITmYxQnRaeFc5alJWMnhUdG1nVXN1M2xBUEVFNXVFTmVHN2o4a3pkNXFYNWpiaGJwcl9td0ZNWnFLWGU0TXUzb1Q3OFdPN1RGY2VYRQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITmYxQnRaeFc5alJWMnhUdG1nVXN1M2xBUEVFNXVFTmVHN2o4a3pkNXFYNWpiaGJwcl9td0ZNWnFLWGU0TXUzb1Q3OFdPN1RGY2VYRQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-29T21:28:03+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
       "queries": [
         "병원"
       ],
@@ -273,6 +252,21 @@
       "source": "경향신문",
       "queries": [
         "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "의학｜리스트",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BY2VHWE1kS1FZdVJjMkl4dFM2ckxENXJNQWMzeHlqU0VhOEoyUnFMY2JITnRzQ3o0TlQ5R1ZYQ0RSNzZhbnNNQ0RXQ01MQl9EU0lsUDVFUzFNUQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BY2VHWE1kS1FZdVJjMkl4dFM2ckxENXJNQWMzeHlqU0VhOEoyUnFMY2JITnRzQ3o0TlQ5R1ZYQ0RSNzZhbnNNQ0RXQ01MQl9EU0lsUDVFUzFNUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-29T20:01:58+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의학"
       ],
       "source_type": "major",
       "score": 4
@@ -323,6 +317,21 @@
       "score": 4
     },
     {
+      "title": "건강검진서 폐암 놓친 의사…法 “동료 의사에 3억5000만원 배상해야”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZ1B3YmJadW9xWlMwak8wMGkwWDIwNF9TTGdmYWxYR1BYRzdydTRJWWxNZ0RTS3JlQll1ZDZYOEg2T3FKM1ZFSVVUYUdJRmNvcXl2UUdFMmprT09SdGl3anZ2TWNfZ9IBZkFVX3lxTE5XZ1B3YmJadW9xWlMwak8wMGkwWDIwNF9TTGdmYWxYR1BYRzdydTRJWWxNZ0RTS3JlQll1ZDZYOEg2T3FKM1ZFSVVUYUdJRmNvcXl2UUdFMmprT09SdGl3anZ2TWNfZw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZ1B3YmJadW9xWlMwak8wMGkwWDIwNF9TTGdmYWxYR1BYRzdydTRJWWxNZ0RTS3JlQll1ZDZYOEg2T3FKM1ZFSVVUYUdJRmNvcXl2UUdFMmprT09SdGl3anZ2TWNfZ9IBZkFVX3lxTE5XZ1B3YmJadW9xWlMwak8wMGkwWDIwNF9TTGdmYWxYR1BYRzdydTRJWWxNZ0RTS3JlQll1ZDZYOEg2T3FKM1ZFSVVUYUdJRmNvcXl2UUdFMmprT09SdGl3anZ2TWNfZw?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-29T16:46:23+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "건강검진서 폐암 놓친 의사…法 “3억5869만원 배상해야”",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZ0lYeDV1OGdRMkpGQ2t2c0R4by1hSDdreGExbzA4T3E3dlVadXcwS05aZnZhTEFYcG55Ym5NWjNudEVYOFpPbzlsZUs4TUVTTS1iaV9R?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZ0lYeDV1OGdRMkpGQ2t2c0R4by1hSDdreGExbzA4T3E3dlVadXcwS05aZnZhTEFYcG55Ym5NWjNudEVYOFpPbzlsZUs4TUVTTS1iaV9R?oc=5",
@@ -353,21 +362,6 @@
       "score": 4
     },
     {
-      "title": "검강검진서 폐암 놓친 의사…법원 “3억여원 배상하라”",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQkF4VlNnaGxYbmd0d0NrMXdwVGhhY2tsbXZPQ0pjenRYTXhxVkFBR3BOVE82OGxKSmJiekN6WG9MUGNmbC1zenFhRWdNX3A1cnFjZzc1NVhqUDlNZ2RNSF8wbnA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQkF4VlNnaGxYbmd0d0NrMXdwVGhhY2tsbXZPQ0pjenRYTXhxVkFBR3BOVE82OGxKSmJiekN6WG9MUGNmbC1zenFhRWdNX3A1cnFjZzc1NVhqUDlNZ2RNSF8wbnA?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-29T15:31:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "“말기암, 이 근육이 살렸다” 평생 러닝했던 의사의 후회",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80bDE5azdvUVRmMjhGWVJwZjV2NVhyTUVLN1FkVUVJMWhwMGI1dWZPbHQ5b19nRDg5TFlnMjhfRW1xalRnQTZQVlY2LW5BS19vb0lDdGVB?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80bDE5azdvUVRmMjhGWVJwZjV2NVhyTUVLN1FkVUVJMWhwMGI1dWZPbHQ5b19nRDg5TFlnMjhfRW1xalRnQTZQVlY2LW5BS19vb0lDdGVB?oc=5",
@@ -376,21 +370,6 @@
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "박상진 의사 생가, ‘스테이 조성’ 공모로 시끌…후손 “전시·체험공간만”",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WY3RZZ0wwSWFGTlNHX0JMZ3hscVJwV0FIZnBJMVZwSmdtaF9GbXRpQWMxcjIxd002Zzc0TmxsY0ItUDkyMGFFMXpGc3VLMGhHdmRJU1NCTl9OWEliVUg3eDUyX3k?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WY3RZZ0wwSWFGTlNHX0JMZ3hscVJwV0FIZnBJMVZwSmdtaF9GbXRpQWMxcjIxd002Zzc0TmxsY0ItUDkyMGFFMXpGc3VLMGhHdmRJU1NCTl9OWEliVUg3eDUyX3k?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-29T14:03:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
       "queries": [
         "의사"
       ],
