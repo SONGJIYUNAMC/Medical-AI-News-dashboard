@@ -1,17 +1,17 @@
 {
  "month": "2026-11",
- "generated_at": "2026-11-29T11:04:46.285140+09:00",
+ "generated_at": "2026-11-30T07:41:58.654763+09:00",
  "prev_month": "2026-10",
- "collected_days": 29,
+ "collected_days": 30,
  "first_day": "2026-11-01",
- "last_day": "2026-11-29",
- "total": 5797,
+ "last_day": "2026-11-30",
+ "total": 5918,
  "prev_total": 4285,
  "by_region": {
-  "국내": 4311,
-  "해외": 835,
-  "정부": 64,
-  "일간지": 587
+  "국내": 4404,
+  "해외": 843,
+  "정부": 65,
+  "일간지": 606
  },
  "weekly": {
   "2026-W44": {
@@ -39,80 +39,92 @@
    "일간지": 231,
    "해외": 208,
    "정부": 14
+  },
+  "2026-W49": {
+   "국내": 93,
+   "일간지": 19,
+   "해외": 8,
+   "정부": 1
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1186,
+   "count": 1216,
    "prev": 648,
-   "delta": 538
+   "delta": 568
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1065,
+   "count": 1084,
    "prev": 769,
-   "delta": 296
+   "delta": 315
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 700,
+   "count": 713,
    "prev": 411,
-   "delta": 289
+   "delta": 302
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 515,
+   "count": 537,
    "prev": 324,
-   "delta": 191
+   "delta": 213
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 429,
+   "count": 435,
    "prev": 294,
-   "delta": 135
+   "delta": 141
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 398,
+   "count": 401,
    "prev": 300,
-   "delta": 98
+   "delta": 101
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 397,
+   "count": 400,
    "prev": 285,
-   "delta": 112
+   "delta": 115
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 235,
+   "count": 238,
    "prev": 171,
-   "delta": 64
+   "delta": 67
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 115,
+   "count": 117,
    "prev": 74,
-   "delta": 41
+   "delta": 43
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 110,
+   "count": 111,
    "prev": 0,
-   "delta": 110
+   "delta": 111
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 106,
+   "count": 107,
    "prev": 0,
-   "delta": 106
+   "delta": 107
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 93,
+   "count": 94,
    "prev": 0,
-   "delta": 93
+   "delta": 94
+  },
+  {
+   "name": "일간지 · 중앙일보",
+   "count": 94,
+   "prev": 0,
+   "delta": 94
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -121,28 +133,22 @@
    "delta": 30
   },
   {
-   "name": "일간지 · 중앙일보",
-   "count": 86,
-   "prev": 0,
-   "delta": 86
-  },
-  {
    "name": "일간지 · 한겨레",
-   "count": 79,
+   "count": 84,
    "prev": 0,
-   "delta": 79
+   "delta": 84
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 64,
+   "count": 65,
    "prev": 0,
-   "delta": 64
+   "delta": 65
   },
   {
    "name": "일간지 · JTBC",
-   "count": 49,
+   "count": 51,
    "prev": 0,
-   "delta": 49
+   "delta": 51
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -158,9 +164,9 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 11,
+   "count": 12,
    "prev": 12,
-   "delta": -1
+   "delta": 0
   },
   {
    "name": "정부 · 과학기술정보통신부",
@@ -202,67 +208,67 @@
  "keywords": [
   {
    "word": "서울대병원",
-   "count": 204,
+   "count": 207,
    "prev": 143,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 193,
+   "count": 197,
    "prev": 90,
    "status": "급증"
   },
   {
-   "word": "학술대회",
-   "count": 114,
-   "prev": 76,
-   "status": ""
-  },
-  {
    "word": "보건복지부",
-   "count": 113,
+   "count": 118,
    "prev": 76,
    "status": ""
   },
   {
-   "word": "FDA",
-   "count": 110,
-   "prev": 86,
+   "word": "학술대회",
+   "count": 115,
+   "prev": 76,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 109,
+   "count": 112,
    "prev": 78,
    "status": ""
   },
   {
+   "word": "FDA",
+   "count": 112,
+   "prev": 86,
+   "status": ""
+  },
+  {
    "word": "아산병원",
-   "count": 103,
+   "count": 105,
    "prev": 70,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 99,
+   "count": 102,
    "prev": 64,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 97,
+   "count": 100,
    "prev": 37,
    "status": "급증"
   },
   {
    "word": "포럼",
-   "count": 96,
+   "count": 97,
    "prev": 51,
    "status": ""
   },
   {
    "word": "삼성서울병원",
-   "count": 92,
+   "count": 93,
    "prev": 34,
    "status": "급증"
   },
@@ -280,19 +286,19 @@
   },
   {
    "word": "심포지엄",
-   "count": 61,
+   "count": 62,
    "prev": 31,
-   "status": ""
+   "status": "급증"
   },
   {
    "word": "심평원",
-   "count": 54,
+   "count": 56,
    "prev": 30,
    "status": ""
   },
   {
    "word": "구글",
-   "count": 53,
+   "count": 54,
    "prev": 45,
    "status": ""
   },
@@ -310,13 +316,13 @@
   },
   {
    "word": "스마트 병원",
-   "count": 43,
+   "count": 44,
    "prev": 30,
    "status": ""
   },
   {
    "word": "뷰노",
-   "count": 42,
+   "count": 43,
    "prev": 32,
    "status": ""
   }
@@ -546,6 +552,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "AI 시대 보건의료데이터의 윤리적 활용 방안 논의 제9회 국가생명윤리포럼 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492670&act=view",
+   "date": "2026-11-26",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "AI 시대, 의료데이터 더 안전하고 쉽게 활용 「보건의료데이터 활용 가이드라인」 전부개정",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492668&act=view",
