@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T08:31:03.233511+09:00",
+  "generated_at": "2026-11-30T09:09:45.395973+09:00",
   "window_hours": 24,
-  "count": 28,
-  "filtered_out": 1210,
+  "count": 30,
+  "filtered_out": 1274,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -12,16 +12,7 @@
     "경향신문",
     "한국일보"
   ],
-  "errors": [
-    {
-      "query": "동아일보 RSS total.xml",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
-    },
-    {
-      "query": "동아일보 RSS science.xml",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "title": "[2026 대한민국 하이스트 브랜드] 환자 중심의 시설 정비·의료 서비스 개선",
@@ -156,12 +147,42 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5VlJDSE1nbXJVc0FQTGRCX0NXUkUwVHFlOVlpbmJ4QWhiaWc1WFdLSHZSTHRrRV9XQV9KUldnZzdaMWFhRW15bzVzb182Qng1X1NYUnZTTlFvT2h0N191ZUlJVmJvdw?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5VlJDSE1nbXJVc0FQTGRCX0NXUkUwVHFlOVlpbmJ4QWhiaWc1WFdLSHZSTHRrRV9XQV9KUldnZzdaMWFhRW15bzVzb182Qng1X1NYUnZTTlFvT2h0N191ZUlJVmJvdw?oc=5",
       "summary": "",
-      "pubDate": "2026-11-30T07:37:00+09:00",
+      "pubDate": "2026-11-30T09:02:00+09:00",
       "category": "한겨레",
       "press": "한겨레",
       "source": "한겨레",
       "queries": [
         "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "좋아하는 음식 끊지 마세요… 당뇨병 환자의 ‘치팅한끼’ 전략",
+      "link": "https://www.chosun.com/medical/healthchosun/2026/11/30/GJSTGZBZMFSTMZRWMZSTSNZUG4/",
+      "originallink": "https://www.chosun.com/medical/healthchosun/2026/11/30/GJSTGZBZMFSTMZRWMZSTSNZUG4/",
+      "summary": "당뇨병 진단을 받으면 먹는 즐거움부터 포기해야 한다고 생각하기 쉽습니다. 하지만 좋아하는 음식을 평생 참아야 하는 건 아닙니다. 가끔 먹고 싶은 음식을 즐기되, 평소 식단을 꾸준히 관리하는 게 중요합니다. 당뇨병 환자의 건강한 식사법 알아봤습니다. 오늘의 밀당레터 두 줄 요약1. 당뇨병 환자도 좋아하는 음식을 적당량 즐길 수 있습니다.2. 치팅데이 한 끼보",
+      "pubDate": "2026-11-30T09:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "삼성, 북미영상의학회서 응급실용 초음파 기기 ‘EVO X10’ 첫 공개",
+      "link": "https://www.chosun.com/economy/tech_it/2026/11/30/GQ4DANRZGMZWGNTGMZQTKZTCGI/",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/11/30/GQ4DANRZGMZWGNTGMZQTKZTCGI/",
+      "summary": "삼성전자 의료기기사업부와 삼성메디슨은 11월 29일부터 12월 3일(현지시각)까지 미국 시카고에서 열리는 북미영상의학회(RSNA 2026)에서 현장진단용 초음파 기기 ‘EVO X10’을 처음 공개한다. 프리미엄 초음파 기기와 디지털 엑스레이, 이동형 컴퓨터단층촬영(CT) 장비도 함께 전시한다. EVO X10은 응급실과 수술실 등 신속한 검사가 필요한 환경",
+      "pubDate": "2026-11-30T08:35:11+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의학"
       ],
       "source_type": "major",
       "score": 4
@@ -407,6 +428,21 @@
       "score": 4
     },
     {
+      "title": "독감 입원환자 970명, 지난겨울 정점 넘었다…초등생 확산 비상",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zd3FROGJBY0pubWZYZGRHTTZ0Nm4xTElZeWhBeDFfRUxUQVM3STZLSS1IbmF3N3k3N0MtanlqWjdTaXljVVN0cjRSRFg1RTFLNEdwNlNQa1pmb1BlZTlVR09Dd2dvS2ZnUnc3d0luREllT2FyM0HSAWZBVV95cUxNUEFWbDNZbTdUOUxQV2owYXhXMVdXV2xWeVh4aS0yeWIwcUdtTVI0S0o4WHh2Q3daVUtzSHBWbk1YRy1pMDJYRGFHMnRNM243amlnalY3UnRKb2w0OVk3SFZRbkFjVFE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zd3FROGJBY0pubWZYZGRHTTZ0Nm4xTElZeWhBeDFfRUxUQVM3STZLSS1IbmF3N3k3N0MtanlqWjdTaXljVVN0cjRSRFg1RTFLNEdwNlNQa1pmb1BlZTlVR09Dd2dvS2ZnUnc3d0luREllT2FyM0HSAWZBVV95cUxNUEFWbDNZbTdUOUxQV2owYXhXMVdXV2xWeVh4aS0yeWIwcUdtTVI0S0o4WHh2Q3daVUtzSHBWbk1YRy1pMDJYRGFHMnRNM243amlnalY3UnRKb2w0OVk3SFZRbkFjVFE?oc=5",
+      "summary": "",
+      "pubDate": "2026-11-29T11:01:06+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "보건의료인 국가시험서 전자기기 미제출 3건 적발…“시험 무효 처리 예정”",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wYmg4Q0JwVzR6ekhBSHlLdGxqaEhKTGRqREg1OG1iWUNNNVdMMUFhMUNwb1d4bWlhMkNtMVB1bFRMa1hGYmlaRllMWVJLNkhUbjNGRE5Mb2FGLXlQYTdTSWw4Ty1Kdw?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wYmg4Q0JwVzR6ekhBSHlLdGxqaEhKTGRqREg1OG1iWUNNNVdMMUFhMUNwb1d4bWlhMkNtMVB1bFRMa1hGYmlaRllMWVJLNkhUbjNGRE5Mb2FGLXlQYTdTSWw4Ty1Kdw?oc=5",
@@ -432,21 +468,6 @@
       "source": "한국일보",
       "queries": [
         "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "새벽 대치동 아파트 덮친 화재…70대 부모 숨지고 두 아들 병원행",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04WlJ2TEJvZF9JbTNqSlNWNXFEdjRySHhXMFhiWnlSYWluSmtFR05iLWpnVzNibnVQVUNtOUZhODctX2VSbnhXUkRaSXA3ckxUVWRmY2tn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04WlJ2TEJvZF9JbTNqSlNWNXFEdjRySHhXMFhiWnlSYWluSmtFR05iLWpnVzNibnVQVUNtOUZhODctX2VSbnhXUkRaSXA3ckxUVWRmY2tn?oc=5",
-      "summary": "",
-      "pubDate": "2026-11-29T08:57:37+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "병원"
       ],
       "source_type": "major",
       "score": 4
