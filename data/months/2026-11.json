@@ -1,17 +1,17 @@
 {
  "month": "2026-11",
- "generated_at": "2026-11-30T09:09:46.060350+09:00",
+ "generated_at": "2026-11-30T10:19:28.627133+09:00",
  "prev_month": "2026-10",
  "collected_days": 30,
  "first_day": "2026-11-01",
  "last_day": "2026-11-30",
- "total": 5943,
+ "total": 5972,
  "prev_total": 4285,
  "by_region": {
-  "국내": 4421,
+  "국내": 4448,
   "해외": 843,
   "정부": 65,
-  "일간지": 614
+  "일간지": 616
  },
  "weekly": {
   "2026-W44": {
@@ -41,8 +41,8 @@
    "정부": 14
   },
   "2026-W49": {
-   "국내": 110,
-   "일간지": 27,
+   "국내": 137,
+   "일간지": 29,
    "해외": 8,
    "정부": 1
   }
@@ -50,39 +50,39 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1221,
+   "count": 1230,
    "prev": 648,
-   "delta": 573
+   "delta": 582
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1090,
+   "count": 1097,
    "prev": 769,
-   "delta": 321
+   "delta": 328
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 713,
+   "count": 715,
    "prev": 411,
-   "delta": 302
+   "delta": 304
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 541,
+   "count": 545,
    "prev": 324,
-   "delta": 217
+   "delta": 221
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 437,
+   "count": 438,
    "prev": 294,
-   "delta": 143
+   "delta": 144
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 401,
+   "count": 405,
    "prev": 300,
-   "delta": 101
+   "delta": 105
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -110,9 +110,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 109,
+   "count": 110,
    "prev": 0,
-   "delta": 109
+   "delta": 110
   },
   {
    "name": "일간지 · 한국일보",
@@ -146,9 +146,9 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 51,
+   "count": 52,
    "prev": 0,
-   "delta": 51
+   "delta": 52
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -208,13 +208,13 @@
  "keywords": [
   {
    "word": "서울대병원",
-   "count": 207,
+   "count": 208,
    "prev": 143,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 198,
+   "count": 200,
    "prev": 90,
    "status": "급증"
   },
@@ -226,20 +226,20 @@
   },
   {
    "word": "학술대회",
-   "count": 115,
+   "count": 116,
    "prev": 76,
+   "status": ""
+  },
+  {
+   "word": "FDA",
+   "count": 113,
+   "prev": 86,
    "status": ""
   },
   {
    "word": "세브란스",
    "count": 112,
    "prev": 78,
-   "status": ""
-  },
-  {
-   "word": "FDA",
-   "count": 112,
-   "prev": 86,
    "status": ""
   },
   {
@@ -268,13 +268,13 @@
   },
   {
    "word": "삼성서울병원",
-   "count": 93,
+   "count": 94,
    "prev": 34,
    "status": "급증"
   },
   {
    "word": "분당서울대",
-   "count": 80,
+   "count": 81,
    "prev": 65,
    "status": ""
   },
@@ -1645,6 +1645,17 @@
   ],
   "국내 · 학술·연구·행사": [
    {
+    "title": "삼성, 북미영상의학회서 고정밀 AI 기반 영상진단 솔루션 선보여",
+    "link": "https://www.yna.co.kr/view/AKR20261130025400003?input=1195m",
+    "date": "2026-11-30",
+    "category": "학술·연구·행사",
+    "region": "국내",
+    "score": 10,
+    "similar_count": 16,
+    "source": "yna.co.kr",
+    "importance": 45
+   },
+   {
     "title": "웨이센, AI 내시경 임상 연구 성과 발표… 조기위암 침윤 깊이 예측",
     "link": "https://health.chosun.com/site/data/html_dir/2026/11/25/2026112501221.html",
     "date": "2026-11-25",
@@ -1665,17 +1676,6 @@
     "similar_count": 12,
     "source": "magazine.hankyung.com",
     "importance": 37
-   },
-   {
-    "title": "대구대 의료재활학과, 한국재활복지공학회 논문경진대회 최우수·우수상...",
-    "link": "https://www.seoul.co.kr/news/society/education-news/2026/11/04/20261104500352?wlog_tag3=naver",
-    "date": "2026-11-04",
-    "category": "학술·연구·행사",
-    "region": "국내",
-    "score": 12,
-    "similar_count": 7,
-    "source": "seoul.co.kr",
-    "importance": 29
    }
   ],
   "일간지 · 조선일보": [
