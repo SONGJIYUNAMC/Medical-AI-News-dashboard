@@ -1,44 +1,44 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-01T17:35:42.691758+09:00",
+ "generated_at": "2026-12-01T17:59:49.456508+09:00",
  "prev_month": "2026-11",
  "collected_days": 1,
  "first_day": "2026-12-01",
  "last_day": "2026-12-01",
- "total": 418,
+ "total": 427,
  "prev_total": 6006,
  "by_region": {
-  "국내": 306,
-  "해외": 63,
-  "일간지": 44,
+  "국내": 311,
+  "해외": 64,
+  "일간지": 47,
   "정부": 5
  },
  "weekly": {
   "2026-W49": {
-   "국내": 306,
-   "해외": 63,
-   "일간지": 44,
+   "국내": 311,
+   "해외": 64,
+   "일간지": 47,
    "정부": 5
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 89,
+   "count": 91,
    "prev": 1103,
-   "delta": -1014
+   "delta": -1012
   },
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 80,
+   "count": 82,
    "prev": 1237,
-   "delta": -1157
+   "delta": -1155
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 46,
+   "count": 47,
    "prev": 717,
-   "delta": -671
+   "delta": -670
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -66,9 +66,9 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 20,
+   "count": 21,
    "prev": 238,
-   "delta": -218
+   "delta": -217
   },
   {
    "name": "일간지 · 중앙일보",
@@ -83,10 +83,22 @@
    "delta": -107
   },
   {
+   "name": "일간지 · 조선일보",
+   "count": 7,
+   "prev": 111,
+   "delta": -104
+  },
+  {
    "name": "일간지 · 경향신문",
    "count": 7,
    "prev": 68,
    "delta": -61
+  },
+  {
+   "name": "일간지 · 한겨레",
+   "count": 7,
+   "prev": 87,
+   "delta": -80
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -95,22 +107,10 @@
    "delta": -80
   },
   {
-   "name": "일간지 · 한겨레",
-   "count": 6,
-   "prev": 87,
-   "delta": -81
-  },
-  {
    "name": "일간지 · 한국일보",
    "count": 5,
    "prev": 96,
    "delta": -91
-  },
-  {
-   "name": "일간지 · 조선일보",
-   "count": 5,
-   "prev": 111,
-   "delta": -106
   },
   {
    "name": "일간지 · JTBC",
@@ -152,7 +152,7 @@
  "keywords": [
   {
    "word": "서울대병원",
-   "count": 12,
+   "count": 13,
    "prev": 208,
    "status": ""
   },
@@ -199,6 +199,12 @@
    "status": ""
   },
   {
+   "word": "분당서울대",
+   "count": 6,
+   "prev": 81,
+   "status": ""
+  },
+  {
    "word": "루닛",
    "count": 5,
    "prev": 105,
@@ -214,12 +220,6 @@
    "word": "상급종합병원",
    "count": 5,
    "prev": 38,
-   "status": ""
-  },
-  {
-   "word": "분당서울대",
-   "count": 5,
-   "prev": 81,
    "status": ""
   },
   {
@@ -272,6 +272,17 @@
   }
  ],
  "issues_domestic": [
+  {
+   "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
+   "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
+   "date": "2026-12-01",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 7,
+   "similar_count": 26,
+   "source": "donga.com",
+   "importance": 62
+  },
   {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
    "link": "https://www.donga.com/news/Health/article/all/20261201/135122712/1",
@@ -350,6 +361,17 @@
    "importance": 35
   },
   {
+   "title": "케어닥, 30억 규모 스케일업 팁스 선정…AI 기반 통합돌봄 플랫폼 개발",
+   "link": "https://www.donga.com/news/Health/article/all/20261201/135120176/2",
+   "date": "2026-12-01",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 9,
+   "similar_count": 8,
+   "source": "donga.com",
+   "importance": 28
+  },
+  {
    "title": "진료기록 5종 한데 모아 회신서 초안 작성…고대 연구팀 AI 개발",
    "link": "https://www.edaily.co.kr/News/Read?newsId=02332086645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "date": "2026-12-01",
@@ -359,28 +381,6 @@
    "similar_count": 7,
    "source": "edaily.co.kr",
    "importance": 28
-  },
-  {
-   "title": "케어닥, 30억 규모 스케일업 팁스 선정…AI 기반 통합돌봄 플랫폼 개발",
-   "link": "https://www.donga.com/news/Health/article/all/20261201/135120176/2",
-   "date": "2026-12-01",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 9,
-   "similar_count": 7,
-   "source": "donga.com",
-   "importance": 26
-  },
-  {
-   "title": "\"CT 한번에 다질환 분석\"…코어라인, RSNA 참가",
-   "link": "https://www.newsis.com/view/NISX20261130_0003889049",
-   "date": "2026-11-30",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 9,
-   "similar_count": 7,
-   "source": "newsis.com",
-   "importance": 26
   }
  ],
  "issues_global": [
@@ -457,6 +457,17 @@
  ],
  "important_domestic": [
   {
+   "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
+   "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
+   "date": "2026-12-01",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 7,
+   "similar_count": 26,
+   "source": "donga.com",
+   "importance": 62
+  },
+  {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
    "link": "https://www.donga.com/news/Health/article/all/20261201/135122712/1",
    "date": "2026-12-01",
@@ -545,6 +556,17 @@
    "importance": 28
   },
   {
+   "title": "케어닥, 30억 규모 스케일업 팁스 선정…AI 기반 통합돌봄 플랫폼 개발",
+   "link": "https://www.donga.com/news/Health/article/all/20261201/135120176/2",
+   "date": "2026-12-01",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 9,
+   "similar_count": 8,
+   "source": "donga.com",
+   "importance": 28
+  },
+  {
    "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
    "link": "https://www.joongang.co.kr/article/25483567",
    "date": "2026-12-01",
@@ -565,17 +587,6 @@
    "similar_count": 5,
    "source": "newsis.com",
    "importance": 27
-  },
-  {
-   "title": "케어닥, 30억 규모 스케일업 팁스 선정…AI 기반 통합돌봄 플랫폼 개발",
-   "link": "https://www.donga.com/news/Health/article/all/20261201/135120176/2",
-   "date": "2026-12-01",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 9,
-   "similar_count": 7,
-   "source": "donga.com",
-   "importance": 26
   },
   {
    "title": "\"CT 한번에 다질환 분석\"…코어라인, RSNA 참가",
@@ -664,17 +675,6 @@
    "similar_count": 4,
    "source": "view.asiae.co.kr",
    "importance": 20
-  },
-  {
-   "title": "내년 중반 '의료AI 시범 수가·정식 수가' 구체화",
-   "link": "https://dailymedi.com/news/news_view.php?wr_id=943162",
-   "date": "2026-12-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 14,
-   "similar_count": 1,
-   "source": "dailymedi.com",
-   "importance": 19
   }
  ],
  "important_global": [
@@ -756,6 +756,28 @@
    "importance": 3
   },
   {
+   "title": "Strategic Dormancy as a Governance Design Question for Clinical AI",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1lwTFIySkhqd1Eyak9LQm51c3RlY01JSV9penY0YXlSUkVJejA0OHhOOFl5eVB5TkgtSHgtM0gyRkNKbHhDTjNFYlN6cVFTOUhMNjQ1ZXRQa1FjTVFsQXhCT0F5RU1GR2FvRjhMb3pfYlVyQjdDSTR1RmtHTllRN0hiVlkwOHpHS3ZKZDdUREI5QjAtWlJ2RDQtbGlDdXFvNjVUbGUyWk52S3Vx?oc=5",
+   "date": "2026-12-01",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 2,
+   "similar_count": 0,
+   "source": "EIN News",
+   "importance": 2
+  },
+  {
+   "title": "Building one of healthcare’s fastest-growing AI platforms",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnEyOEc0STM3N0h6clgyMzBYRk1acXkzanhaN196QmlQeGZxWDZhZzJfbVN3OW5lby03bkdCaGw0UkhDQUZ2MlA0TmFTc1NtQ1YyNFdDb1ZKQ1E3S1JVM2JMXzVhYXNBbkVZY3V3ejRGTWtkbGs4NjJNMkhiRktUVmp5V0ZMRi1meWRLSmdmMTd6QUEyRTF1VDR1Vjh1dHFPTmdPMkZBd2U0QzE1N3FpMDRmX243WnBjbVJVRkg4Z3k4clZrclNz?oc=5",
+   "date": "2026-12-01",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 2,
+   "similar_count": 0,
+   "source": "The University of Sydney",
+   "importance": 2
+  },
+  {
    "title": "Gulf Hospitals Report AI Gains in Care and Safety",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNOeng2ZmpzdXNEai1nbGZXS3hxVVZnZWxVb0xyLUJqa1JvR3QzdkFGQzJISzdjdWxIcDIyTnFVeWlmYzN0M0Z5UFpOZFRoSFduQ0JYazNyVldGWGp5MkxZOF9tbkNsOTlMaU1jUHZPMDlVMUNjQWNUdUJXV1ozc1prdEtJZUVoMEE?oc=5",
    "date": "2026-12-01",
@@ -820,32 +842,21 @@
    "similar_count": 0,
    "source": "TradingView",
    "importance": 2
-  },
-  {
-   "title": "Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUsza0ZnSUljYWZ0MXZWaUhCRDJZcFQ5VlhNUHFncFFqUzdsYnhleTllYlQycXN4YXlIMU1idkpVZDRaa2ZDN3dzNlFOVFVDaU96NFlzYy00RnJaX1k0cm1QVE4yQkVfODJkRnVuNzREbFVNTzA2bDJjRzFJeFphQnpVZmpSbDE0LWVpNmJKMldHbnZ4N29vZlBBeWlzblNONXpaaEhleDhQbHZ6?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 2,
-   "similar_count": 0,
-   "source": "Bioengineer.org",
-   "importance": 2
-  },
-  {
-   "title": "The weakest link in AI health advice is the patient–AI model conversation",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWM0X1VjUmJ4ZjlIRFhOVnFQak1LQkJCalVYb2V5cjQ1elpPRnlhVkhBdTdYUWFnZmtiU1UtNHc2RHp2Y0R0eVhabktodnhnc3I4ejVPNXIzMkYxbGF0ZndmMzdpc2tTeUhYUmd2RGxYOC1KaVNPWE8yamFQWXdwUjBObW93T0lUMU9rMHl0Smh5SGx6Y0d5aENYQXdWZVBfek9xZWc1cXBmZjFHX0VUZWZSaE9SUnNLNzBzampVR1J6eV9NdmZ4eTMxMEJlZmNUc3p5dFdfaTF0SHRxbkVsNFcxbzhHcm0xMUlUTzItWXkyRzBvNFVEREMwbkpDbjhZelZDeWJ0QmphVWM?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 연구·학술",
-   "region": "해외",
-   "score": 2,
-   "similar_count": 0,
-   "source": "Patient Safety Learning - the hub",
-   "importance": 2
   }
  ],
  "top_by_category": {
   "국내 · 국내 의료 AI 기업": [
+   {
+    "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
+    "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
+    "date": "2026-12-01",
+    "category": "국내 의료 AI 기업",
+    "region": "국내",
+    "score": 7,
+    "similar_count": 26,
+    "source": "donga.com",
+    "importance": 62
+   },
    {
     "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
     "link": "https://www.donga.com/news/Health/article/all/20261201/135122712/1",
@@ -867,17 +878,6 @@
     "similar_count": 22,
     "source": "mt.co.kr",
     "importance": 51
-   },
-   {
-    "title": "전남광주시 AI도시전략위원회 출범…AI 정책 자문",
-    "link": "https://www.yna.co.kr/view/AKR20261130134300054?input=1195m",
-    "date": "2026-11-30",
-    "category": "국내 의료 AI 기업",
-    "region": "국내",
-    "score": 7,
-    "similar_count": 18,
-    "source": "yna.co.kr",
-    "importance": 46
    }
   ],
   "국내 · 국내 정책·규제": [
@@ -1125,6 +1125,41 @@
     "importance": 7
    }
   ],
+  "일간지 · 조선일보": [
+   {
+    "title": "IEEA 몽골국립의대 졸업생 2명, 의사 국시 실기 합격",
+    "link": "https://biz.chosun.com/industry/business_info/2026/12/01/SGKHTY5W5VCO3JV2T65OZXPCU4/",
+    "date": "2026-12-01",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "biz.chosun.com",
+    "importance": 8
+   },
+   {
+    "title": "가업상속공제 대상에 필수의료 병원은 유지",
+    "link": "https://www.chosun.com/national/welfare-medical/2026/12/01/OXVIDX4YSBH7PKC5AGT5OUCTXA/",
+    "date": "2026-12-01",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "chosun.com",
+    "importance": 8
+   },
+   {
+    "title": "'치과의사♥' 전혜빈, 사진만 봐도 손맛이 느껴져 \"남편 식사 차려주는 날\"",
+    "link": "https://biz.chosun.com/entertainment/tv/2026/12/01/HAYWEZLCMJRTAZTCGI4TCMBXMY/",
+    "date": "2026-12-01",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 4,
+    "similar_count": 0,
+    "source": "biz.chosun.com",
+    "importance": 7
+   }
+  ],
   "일간지 · 중앙일보": [
    {
     "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
@@ -1230,41 +1265,6 @@
     "importance": 7
    }
   ],
-  "일간지 · 조선일보": [
-   {
-    "title": "가업상속공제 대상에 필수의료 병원은 유지",
-    "link": "https://www.chosun.com/national/welfare-medical/2026/12/01/OXVIDX4YSBH7PKC5AGT5OUCTXA/",
-    "date": "2026-12-01",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 8
-   },
-   {
-    "title": "중국 한한령 완화 기대에…들썩이는 K미용·의료",
-    "link": "https://www.chosun.com/economy/science/2026/12/01/GNSGENJTGVQTMYRQGIYTIYTCMM/",
-    "date": "2026-12-01",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 7
-   },
-   {
-    "title": "서울 어린이집 걸어서 10분, 초교·병원은 15분 내로",
-    "link": "https://www.chosun.com/national/national_general/2026/12/01/N7SUQKY6DJHHLLTTZ7KORKSI6M/",
-    "date": "2026-12-01",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 7
-   }
-  ],
   "일간지 · 한겨레": [
    {
     "title": "이주 외국인에 ‘바가지 진료비’…복지부는 10년째 방관",
@@ -1278,8 +1278,8 @@
     "importance": 8
    },
    {
-    "title": "[제약바이오 소식] 국산 1호 카티 치료제 오늘부터 건강보험 급여",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfc0VRN085TDdIZl9fSjVsMTNMTm9zLUVIb1FMakVUVGdON1J2SjhKS3ZGN2hXTVp5Qnk2b1ZqNjJBZ3ZuT2ctSlp1Q0RnNnlwYVZmM3V3SkdDR0VXZ0d6U3B3bkhXWVF3?oc=5",
+    "title": "“사는 지역 상관 없이 일관된 암 치료를”...국립-지역암센터, 지역 완결형 암 진료체계 구축 [건강한겨레]",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfT3ZGaHFfX25wTjBkSWlYek5SNktzTXZvbERBaVN5YUpCcFJQeF9DVlF5Q2J4YkpwY2JHYVJid0J2cy03Y2VzSEkzMG5QMVdVY3VvRklQWkpYdkRWdFQ3aFJ2bW1Lbzk2R1BN?oc=5",
     "date": "2026-12-01",
     "category": "한겨레",
     "region": "일간지",
@@ -1289,8 +1289,8 @@
     "importance": 7
    },
    {
-    "title": "동군산병원 방사선사 사망사건 합의 결렬…유족, 병원 앞 농성",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVW05Sm1qUkZESTJsQ3hyaldSWkpRc3ZnMWlWT0EyMTBydUVnVzlabWdwRV93LTZLZU5ydlU2YTEtRl9rQlFzZ2tRandNUGdMWi03TEJkbnVJdVU5RzQxZw?oc=5",
+    "title": "[제약바이오 소식] 국산 1호 카티 치료제 오늘부터 건강보험 급여",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfc0VRN085TDdIZl9fSjVsMTNMTm9zLUVIb1FMakVUVGdON1J2SjhKS3ZGN2hXTVp5Qnk2b1ZqNjJBZ3ZuT2ctSlp1Q0RnNnlwYVZmM3V3SkdDR0VXZ0d6U3B3bkhXWVF3?oc=5",
     "date": "2026-12-01",
     "category": "한겨레",
     "region": "일간지",
