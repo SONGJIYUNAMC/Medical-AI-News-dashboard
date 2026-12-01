@@ -1,15 +1,20 @@
 {
-  "generated_at": "2026-12-02T08:27:43.818543+09:00",
+  "generated_at": "2026-12-02T08:31:39.488528+09:00",
   "window_hours": 48,
-  "count": 75,
-  "filtered_out": 520,
+  "count": 82,
+  "filtered_out": 482,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
     "해외 의료기관 AI 도입·운영",
     "해외 연구·학술"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "health system ambient AI scribe [GB]",
+      "error": "HTTP 429"
+    }
+  ],
   "items": [
     {
       "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity",
@@ -134,6 +139,24 @@
       "score": 3
     },
     {
+      "title": "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnBPRGxYRmFwRjRfUXQtR2lJdW5vX29Deml4b3ZNZkEwSFVjSDN3VGxYRERIWkJpZnVWR2NfVDZfOXdMWEFyWU1LUkdoVWprQUNDSjA2WHNCYW93Mk9oaWd4a2dUTlR0WGVtMmlIN2JoRXVsaTdxZHlNUzdfcE91Uld3U0NLdmxRTGlUYThZYlF0MDM1dTR4My1ORXZvOW5WblhPY05pcnFaZkVKRmFBM1FjWnNLZHozUEFqRTB0b0taYlJOckdFYg?oc=5",
+      "source": "Applied Clinical Trials Online",
+      "source_url": "https://www.appliedclinicaltrialsonline.com",
+      "pubDate": "2026-12-01T01:46:38+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA artificial intelligence guidance medical",
+        "EMA artificial intelligence medicines regulation",
+        "randomized trial AI clinical decision support"
+      ],
+      "sources": [
+        "Applied Clinical Trials Online"
+      ],
+      "preferred": false,
+      "score": 3
+    },
+    {
       "title": "GE HealthCare expands leadership in deep learning solutions to accelerate magnetic resonance imaging technology",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTi05d2hicWQwbkx3R3RYdEpZTFhUbU16aWVUTDA2ZHVzWjlBWnVGbktvSnB6SlZJZzQ1RzFGX2lWMXZMemlISVFLMjBjVmUxZ28zNmJYSkp4c2Jsdl84SVlSYjdJQjdmcVdGdmttQ1g2UjYzd3NjUGNGTDFjRlZUVlNhc2o4WHROR3NIU0puYklQNmNwbGxSU2FLclJNallzU3hZQ2pkSnl4VUNzWENMX003Y1E2RXJpYUE3cFpfVm9BZ0FPNDVGbUM0ek0zeU0yN29SV3F5QlF4dVZBTThKV0lCM21PY0ZXR09PMzFycmc2RWpWYklhUEl5TVlSV2FOS040?oc=5",
       "source": "GE Healthcare",
@@ -147,6 +170,42 @@
       "sources": [
         "GE Healthcare",
         "BioSpace"
+      ],
+      "preferred": false,
+      "score": 3
+    },
+    {
+      "title": "Digital ailments: The risks that AI brings to the healthcare industry",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTBGSDZFQ2pXNTQxQTI0QUxvemtVN3M0U0dDOFdWM0tGRGJQS3l1WFhCZzJ1Wi05TExoZkE3UFlGVklJYm9KOTMzMWEtQi1NTHFrME9Fc1lXQ1JsLUlZSWpBZzkxM0FsNjFHLXUxbVBhOS1oUXlKTUhQYzVNZFZvY3pSOXdCcExQSjRvUzFYNWxwTzJWSmxZOTFLWWg3TUJGbHNn?oc=5",
+      "source": "SC Media",
+      "source_url": "https://www.scworld.com",
+      "pubDate": "2026-11-30T20:00:00+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA AI-enabled medical devices",
+        "FDA artificial intelligence guidance medical",
+        "health system AI governance"
+      ],
+      "sources": [
+        "SC Media"
+      ],
+      "preferred": false,
+      "score": 3
+    },
+    {
+      "title": "AI-Powered Clinical Decision Support Systems Market to Hit USD",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlV3c01uTEo2UnY5OFkxTlNGWTdUUVhEOHZobVQwNFpsS1k4UHJpd2NOYnpIT0g4SFl3LWpEQ3FIajM3R1hzNmVBYWRyZHJ0MkJydUdTU1lyUnBybFRqME5XclZrQ0NXSlVkN3lNSU1qak5CWmtPVFhFTW5JMDlmanRHakFsUGV5dDQ1QjlhcjZLWElVQ1lxUVY1RHlnNjg?oc=5",
+      "source": "openPR.com",
+      "source_url": "https://www.openpr.com",
+      "pubDate": "2026-11-30T15:55:41+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "Mayo Clinic AI",
+        "Cleveland Clinic AI",
+        "hospital generative AI deployment"
+      ],
+      "sources": [
+        "openPR.com"
       ],
       "preferred": false,
       "score": 3
@@ -181,6 +240,40 @@
       ],
       "sources": [
         "DOTmed"
+      ],
+      "preferred": false,
+      "score": 2
+    },
+    {
+      "title": "Why A Rural Hospital’s First AI Project Should Be Simple",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRW81LUhjcXRCVklnUjVncklNcXFFcko3cmF2TDBVU0VkbU5KZ3JQcWRMU2RSbUN3amdIM1E5M1hzNGw0eldGdk9wbXRKWk13STBQeTIzQ3lNVURmV1ctNmRXdERIMlBOcFpEZ0I0aXB1ampNSktTNEUwV29sR25KQkw3N2V4NDdQSFV1RzhQN3JnekRUZnpDbzEyR1ZnRDg?oc=5",
+      "source": "HIT Consultant",
+      "source_url": "https://hitconsultant.net",
+      "pubDate": "2026-12-02T03:03:10+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "CMS artificial intelligence health",
+        "Cleveland Clinic AI"
+      ],
+      "sources": [
+        "HIT Consultant"
+      ],
+      "preferred": false,
+      "score": 2
+    },
+    {
+      "title": "How healthcare can close AI's value gap",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93aERJTUFQYXZiWHEwNlZkS0xSaDhuZWdUUEp4SlUtTEd3NXZpemtrODNSN0xXT2prRGdGWnNqdGJGMUlHa055eTNmaWNZbTVvbEZUcFI4a1V0WmI5UEh6SXVkTHh5QnJuaWNpWXhwS0FtMXJVejZjOA?oc=5",
+      "source": "Infosys",
+      "source_url": "https://www.infosys.com",
+      "pubDate": "2026-12-01T21:16:35+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "hospital generative AI deployment",
+        "health system AI governance"
+      ],
+      "sources": [
+        "Infosys"
       ],
       "preferred": false,
       "score": 2
@@ -237,18 +330,52 @@
       "score": 2
     },
     {
-      "title": "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnBPRGxYRmFwRjRfUXQtR2lJdW5vX29Deml4b3ZNZkEwSFVjSDN3VGxYRERIWkJpZnVWR2NfVDZfOXdMWEFyWU1LUkdoVWprQUNDSjA2WHNCYW93Mk9oaWd4a2dUTlR0WGVtMmlIN2JoRXVsaTdxZHlNUzdfcE91Uld3U0NLdmxRTGlUYThZYlF0MDM1dTR4My1ORXZvOW5WblhPY05pcnFaZkVKRmFBM1FjWnNLZHozUEFqRTB0b0taYlJOckdFYg?oc=5",
-      "source": "Applied Clinical Trials Online",
-      "source_url": "https://www.appliedclinicaltrialsonline.com",
-      "pubDate": "2026-12-01T01:46:38+09:00",
-      "category": "해외 정책·규제 (유럽·영국)",
+      "title": "Strategic Dormancy as a Governance Design Question for Clinical AI",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFoxRWg4VnZHQnR3YnQwSDNCZWlJWnBaUTNTbGtGV2ZDODl0N21pNGpFM1UtQlByem56em41dU1rTm9jQ2wxeS1DQXNuUjE2WGg0Z1F4Z0VpX1I1WXhxVXBpMThIQ1B0UzZVVldCLXFxczE5cUFkVkxITzB0ejFuOGxHQWVKOVAxRlZLbDVUSVFCNXByYU9INDJSTzNuaFNpOVBuUXg5MG1HRUVkR3M2VXN3Zw?oc=5",
+      "source": "EIN Presswire",
+      "source_url": "https://www.einpresswire.com",
+      "pubDate": "2026-12-01T16:55:00+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "EMA artificial intelligence medicines regulation",
-        "randomized trial AI clinical decision support"
+        "health system AI governance"
       ],
       "sources": [
-        "Applied Clinical Trials Online"
+        "EIN Presswire",
+        "EIN News"
+      ],
+      "preferred": false,
+      "score": 2
+    },
+    {
+      "title": "Healthcare's AI Challenge is People and Governance, Not Technology, Survey of 175 Leaders Finds",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQk40NjhEcGJJdGdXMU5ieUd5MjNjbkhudU52NlNmRnowbm8zRFFrMG5DRUFXWHhIZk1LWWJ4cUFlRnppNkU5b2Z1R3ZNcnNMN2Y5alBVcENVWjNYMHp2Wlp1TzJSODIxS1BTZGsxRUlDdjFqbno1RVpDaW5YdUs3TThuTVVwSVVKUjQtb1Q5YU54eWVlMXhhTUc4MkJvRjZQVkpPMzBvY0NPN00xVW5idTU1SjFfcXJLbDBENHQ2ZUM4QWVQejJ0VVhNWHRfT2E2RHJ6MUlwNA?oc=5",
+      "source": "EIN Presswire",
+      "source_url": "https://www.einpresswire.com",
+      "pubDate": "2026-12-01T15:30:00+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "EIN Presswire",
+        "EIN News"
+      ],
+      "preferred": false,
+      "score": 2
+    },
+    {
+      "title": "Gulf Hospitals Report AI Gains in Care and Safety",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNOeng2ZmpzdXNEai1nbGZXS3hxVVZnZWxVb0xyLUJqa1JvR3QzdkFGQzJISzdjdWxIcDIyTnFVeWlmYzN0M0Z5UFpOZFRoSFduQ0JYazNyVldGWGp5MkxZOF9tbkNsOTlMaU1jUHZPMDlVMUNjQWNUdUJXV1ozc1prdEtJZUVoMEE?oc=5",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "pubDate": "2026-12-01T02:39:13+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "Cleveland Clinic AI",
+        "health system AI governance"
+      ],
+      "sources": [
+        "Wisevoter"
       ],
       "preferred": false,
       "score": 2
@@ -266,6 +393,23 @@
       ],
       "sources": [
         "Supply Chain Management Review"
+      ],
+      "preferred": false,
+      "score": 2
+    },
+    {
+      "title": "American College of Radiology to Pilot AI Accreditation Framework",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1BCWmdEUXFNMlc3MG5NNzNhWFcwRzM1b1poN1k3empqcEVjR1Baa3JUSVNJWlhmTnIyNGhCelgtcEg2Mm5YWFIwVVl4MmdRVFJlV2Z1dktMZlFSNHkwaDdNeDdsSEp3WXA3THY5UlcyTnBETkZsdldMeHJCR1IyR093SzR3VnpJTlBnOUR4aXAxMkEtZmZ6d1U5ZXdlUmY0QzBNbmxudGpFbl9LT0JqT0E4WDNPYWdTVUdJTV9QcHVwX2RWdF9GMlNDOWlva0JpaVBmUXBBMElobzBmV1E?oc=5",
+      "source": "HCI Innovation Group",
+      "source_url": "https://www.hcinnovationgroup.com",
+      "pubDate": "2026-12-01T00:29:30+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "Mayo Clinic AI",
+        "health system AI governance"
+      ],
+      "sources": [
+        "HCI Innovation Group"
       ],
       "preferred": false,
       "score": 2
@@ -305,18 +449,18 @@
       "score": 2
     },
     {
-      "title": "Digital ailments: The risks that AI brings to the healthcare industry",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTBGSDZFQ2pXNTQxQTI0QUxvemtVN3M0U0dDOFdWM0tGRGJQS3l1WFhCZzJ1Wi05TExoZkE3UFlGVklJYm9KOTMzMWEtQi1NTHFrME9Fc1lXQ1JsLUlZSWpBZzkxM0FsNjFHLXUxbVBhOS1oUXlKTUhQYzVNZFZvY3pSOXdCcExQSjRvUzFYNWxwTzJWSmxZOTFLWWg3TUJGbHNn?oc=5",
-      "source": "SC Media",
-      "source_url": "https://www.scworld.com",
-      "pubDate": "2026-11-30T20:00:00+09:00",
-      "category": "해외 정책·규제 (미국)",
+      "title": "AI is delivering measurable results in Saudi and UAE hospitals, finds new WHX Tech report",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ2VoSVlCSmlLUmU0OFZDeTR2N2xpWldTY01tdW5RRWRZTDVoMmVmZzY2Nmxrc01EemRjaGlGUzR3YkVhdnVTcTVxR3RrblZBSXVidHVMUmxkNXRweHVLYjItMHMtdEJ0bXJFY3pPS3E5dnpybHBrdmhCYnBpRG15cGRWa1pfSFJLVU9vYVRFTmpVTFRwRU4yMHlJUlJHdk9kQTJjUFJnNHl6TVBQa3pHY1U2QVNuLXhmcGhlczhyS0x5Z3FRdFFndk9YTGhmb3NZRXNDbm55Zk9NTFY4TGotSmlwZmJvVHY0?oc=5",
+      "source": "Democrat and Chronicle",
+      "source_url": "https://www.democratandchronicle.com",
+      "pubDate": "2026-11-30T19:34:06+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "FDA AI-enabled medical devices",
-        "FDA artificial intelligence guidance medical"
+        "Cleveland Clinic AI"
       ],
       "sources": [
-        "SC Media"
+        "Democrat and Chronicle",
+        "The Detroit News"
       ],
       "preferred": false,
       "score": 2
@@ -334,23 +478,6 @@
       ],
       "sources": [
         "Patient Safety Learning - the hub"
-      ],
-      "preferred": false,
-      "score": 2
-    },
-    {
-      "title": "AI-Powered Clinical Decision Support Systems Market to Hit USD",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlV3c01uTEo2UnY5OFkxTlNGWTdUUVhEOHZobVQwNFpsS1k4UHJpd2NOYnpIT0g4SFl3LWpEQ3FIajM3R1hzNmVBYWRyZHJ0MkJydUdTU1lyUnBybFRqME5XclZrQ0NXSlVkN3lNSU1qak5CWmtPVFhFTW5JMDlmanRHakFsUGV5dDQ1QjlhcjZLWElVQ1lxUVY1RHlnNjg?oc=5",
-      "source": "openPR.com",
-      "source_url": "https://www.openpr.com",
-      "pubDate": "2026-11-30T15:55:41+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI",
-        "hospital generative AI deployment"
-      ],
-      "sources": [
-        "openPR.com"
       ],
       "preferred": false,
       "score": 2
@@ -415,22 +542,6 @@
       ],
       "sources": [
         "Healthcare IT Today"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Why A Rural Hospital’s First AI Project Should Be Simple",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRW81LUhjcXRCVklnUjVncklNcXFFcko3cmF2TDBVU0VkbU5KZ3JQcWRMU2RSbUN3amdIM1E5M1hzNGw0eldGdk9wbXRKWk13STBQeTIzQ3lNVURmV1ctNmRXdERIMlBOcFpEZ0I0aXB1ampNSktTNEUwV29sR25KQkw3N2V4NDdQSFV1RzhQN3JnekRUZnpDbzEyR1ZnRDg?oc=5",
-      "source": "HIT Consultant",
-      "source_url": "https://hitconsultant.net",
-      "pubDate": "2026-12-02T03:03:10+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "CMS artificial intelligence health"
-      ],
-      "sources": [
-        "HIT Consultant"
       ],
       "preferred": false,
       "score": 1
@@ -548,22 +659,6 @@
       "score": 1
     },
     {
-      "title": "How healthcare can close AI's value gap",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93aERJTUFQYXZiWHEwNlZkS0xSaDhuZWdUUEp4SlUtTEd3NXZpemtrODNSN0xXT2prRGdGWnNqdGJGMUlHa055eTNmaWNZbTVvbEZUcFI4a1V0WmI5UEh6SXVkTHh5QnJuaWNpWXhwS0FtMXJVejZjOA?oc=5",
-      "source": "Infosys",
-      "source_url": "https://www.infosys.com",
-      "pubDate": "2026-12-01T21:16:35+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "hospital generative AI deployment"
-      ],
-      "sources": [
-        "Infosys"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "Keynote Speaker on AI in Healthcare Futurist Scott Steinberg",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWU2bHpCVnI2M011aVRkTGRQMUZKcGYyb3QzbUlBbGFNYUZLQ3RldzI2Y3ItQUJMYnc0Z1FoY0tmSTJpeFVkdXZPSW13dEc3R3VwREFPYnZJTzlyWTRCRG1SYW1SeVg5TXRLUWE2S3Z3UHp1X256WF80dllkOTlIME1yU0k4UQ?oc=5",
       "source": "https://www.futuristsspeakers.com/",
@@ -676,33 +771,17 @@
       "score": 1
     },
     {
-      "title": "Strategic Dormancy as a Governance Design Question for Clinical AI",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFoxRWg4VnZHQnR3YnQwSDNCZWlJWnBaUTNTbGtGV2ZDODl0N21pNGpFM1UtQlByem56em41dU1rTm9jQ2wxeS1DQXNuUjE2WGg0Z1F4Z0VpX1I1WXhxVXBpMThIQ1B0UzZVVldCLXFxczE5cUFkVkxITzB0ejFuOGxHQWVKOVAxRlZLbDVUSVFCNXByYU9INDJSTzNuaFNpOVBuUXg5MG1HRUVkR3M2VXN3Zw?oc=5",
-      "source": "EIN Presswire",
-      "source_url": "https://www.einpresswire.com",
-      "pubDate": "2026-12-01T16:55:00+09:00",
+      "title": "Building one of healthcare’s fastest-growing AI platforms",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnEyOEc0STM3N0h6clgyMzBYRk1acXkzanhaN196QmlQeGZxWDZhZzJfbVN3OW5lby03bkdCaGw0UkhDQUZ2MlA0TmFTc1NtQ1YyNFdDb1ZKQ1E3S1JVM2JMXzVhYXNBbkVZY3V3ejRGTWtkbGs4NjJNMkhiRktUVmp5V0ZMRi1meWRLSmdmMTd6QUEyRTF1VDR1Vjh1dHFPTmdPMkZBd2U0QzE1N3FpMDRmX243WnBjbVJVRkg4Z3k4clZrclNz?oc=5",
+      "source": "The University of Sydney",
+      "source_url": "https://www.sydney.edu.au",
+      "pubDate": "2026-12-01T15:37:47+09:00",
       "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "health system AI governance"
+        "Cleveland Clinic AI"
       ],
       "sources": [
-        "EIN Presswire"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Healthcare's AI Challenge is People and Governance, Not Technology, Survey of 175 Leaders Finds",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQk40NjhEcGJJdGdXMU5ieUd5MjNjbkhudU52NlNmRnowbm8zRFFrMG5DRUFXWHhIZk1LWWJ4cUFlRnppNkU5b2Z1R3ZNcnNMN2Y5alBVcENVWjNYMHp2Wlp1TzJSODIxS1BTZGsxRUlDdjFqbno1RVpDaW5YdUs3TThuTVVwSVVKUjQtb1Q5YU54eWVlMXhhTUc4MkJvRjZQVkpPMzBvY0NPN00xVW5idTU1SjFfcXJLbDBENHQ2ZUM4QWVQejJ0VVhNWHRfT2E2RHJ6MUlwNA?oc=5",
-      "source": "EIN Presswire",
-      "source_url": "https://www.einpresswire.com",
-      "pubDate": "2026-12-01T15:30:00+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "EIN Presswire"
+        "The University of Sydney"
       ],
       "preferred": false,
       "score": 1
@@ -884,6 +963,38 @@
       "score": 1
     },
     {
+      "title": "WHO says AI use in health care gaining ground across EU",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmcxMF81YTAxMXIzWWU0VWV0NUJlM1dqazdkb2hrUzZQOV95bmx1OVlSbHpseFNOdEQxbTZSSkRnWWZWNkt6QThGNGp3RVQzcXQ0ZHhTdlo5cEJMMGVGbV9uNkNhRGVUSl9lSG8ySDdBb2ZOeXVVcGx0NVZTVWZWRldISERGMUty?oc=5",
+      "source": "DD News",
+      "source_url": "https://ddnews.gov.in",
+      "pubDate": "2026-12-01T03:55:32+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "DD News"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "ICMR’s AI-powered mental healthcare platform wins gold at National e-Governance Awards 2026",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT1djbGQxNHBRYi1ISW1oLVJOYjdLN1BMSXZFWWJxY0sySUFWbnhNU2hDVUV2THJjS3MycjdDRVhCR2VMeWlYN2FiUnF5dkdpTUVNYXdvc1NGalRRdU4tdWZab3prUkhaQXdZcElrYS1udE4wZWIwV2xaTE1Xa0hibEVRLTBaWkRIQTljMW1DSjNUclRxaTMyVU05bi1XQjVEU1ZodnoxX2ZkUGFwZkdqTmZzRFNvbms?oc=5",
+      "source": "DD News",
+      "source_url": "https://ddnews.gov.in",
+      "pubDate": "2026-12-01T03:26:56+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "DD News"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
       "title": "‘L-plate’ style staged authorisations recommended for AI healthcare",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODByVkJPSmpzeUhwQ0ZCNHJORWZCd3lmYURqMktzMnFhRzJQNUlJem04VDA3aWRqZzdJVFRuWWVRTzYtdjg3ZzNJU1ZjQmE3eE8xVzZ1Wm5hTG1oSE13Sk9ZLUNnWkdUaGZ0T3owQWswbDBiNU4wdHk4MkZ3Q0lmdl84SHRQYjJmR1JCUkhoWTFqWlVHU0NtZU1qeWFrQ0ZsMnZn?oc=5",
       "source": "Healthcare Management Magazine",
@@ -916,17 +1027,17 @@
       "score": 1
     },
     {
-      "title": "Gulf Hospitals Report AI Gains in Care and Safety",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNOeng2ZmpzdXNEai1nbGZXS3hxVVZnZWxVb0xyLUJqa1JvR3QzdkFGQzJISzdjdWxIcDIyTnFVeWlmYzN0M0Z5UFpOZFRoSFduQ0JYazNyVldGWGp5MkxZOF9tbkNsOTlMaU1jUHZPMDlVMUNjQWNUdUJXV1ozc1prdEtJZUVoMEE?oc=5",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com",
-      "pubDate": "2026-12-01T02:39:13+09:00",
+      "title": "USPSTF: AI is fast, but is it trustworthy for systematic reviews?",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFlQVHVwNFpqWF9SVnR5SG85SDZSZDJycjY0Mkw3cUFjOGR1VmJqRkpuaWNGRWh5WGJ1OUE1bkUwUjRUT3hlbVdkdHlKcTZ3WmM3OGNhSThwczl6Ym9zVlljS2RpazVMU2lyWnpHeVUxV0lMZTdwUTdSMW9RX3pKal83QnppcnprSmRJQ0VvcV9GbjlQLUVKaGE5Q3RtWmtLQnc?oc=5",
+      "source": "Medical Economics",
+      "source_url": "https://www.medicaleconomics.com",
+      "pubDate": "2026-12-01T02:31:58+09:00",
       "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "Cleveland Clinic AI"
+        "health system AI governance"
       ],
       "sources": [
-        "Wisevoter"
+        "Medical Economics"
       ],
       "preferred": false,
       "score": 1
@@ -996,6 +1107,22 @@
       "score": 1
     },
     {
+      "title": "WISH Panel Calls For Responsible, Equitable AI Integration Into Healthcare Systems",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVB2eHZtSlN1YlUwMEM2ZFlnNm5xeHQwbFFQTndfWkRLTWdLajFaM09jVVg0bjBldzd3clJXcEZMQi1Zbml3REVZNTNhMjVxajBBT05sYmNsOGg3UEtpYk5oZXp2UDZVdFNNcF9IQWV5aXFFMU1sRFFBcXNncTR1WXd1blVuNndQTEhlRi1fMDF1anVjd0NhYWF2VWpQa2U4NUVKakZsUFhGZ2toOHhnYw?oc=5",
+      "source": "MENAFN.com",
+      "source_url": "https://menafn.com",
+      "pubDate": "2026-12-01T01:10:48+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "MENAFN.com"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
       "title": "EU needs faster AI rollout in defense, health: Envoy",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZclBIVzNNRWdEOFJkaEdCWEs5bFVOeEQ4RkRVZnpDYzVPWjljVGt4Yjc1UVRDMEhMWGpCajZkNF84eGhKY3Y0VjJvdklodlNFQ0ZzNWMzZ29JV2hHajR0TEYtbXA2bHpzM1VyWFlFQk9oUjhXNUg4Sg?oc=5",
       "source": "Tech Xplore",
@@ -1007,22 +1134,6 @@
       ],
       "sources": [
         "Tech Xplore"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "American College of Radiology to Pilot AI Accreditation Framework",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1BCWmdEUXFNMlc3MG5NNzNhWFcwRzM1b1poN1k3empqcEVjR1Baa3JUSVNJWlhmTnIyNGhCelgtcEg2Mm5YWFIwVVl4MmdRVFJlV2Z1dktMZlFSNHkwaDdNeDdsSEp3WXA3THY5UlcyTnBETkZsdldMeHJCR1IyR093SzR3VnpJTlBnOUR4aXAxMkEtZmZ6d1U5ZXdlUmY0QzBNbmxudGpFbl9LT0JqT0E4WDNPYWdTVUdJTV9QcHVwX2RWdF9GMlNDOWlva0JpaVBmUXBBMElobzBmV1E?oc=5",
-      "source": "HCI Innovation Group",
-      "source_url": "https://www.hcinnovationgroup.com",
-      "pubDate": "2026-12-01T00:29:30+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "HCI Innovation Group"
       ],
       "preferred": false,
       "score": 1
@@ -1092,6 +1203,22 @@
       "score": 1
     },
     {
+      "title": "Mach7 Demonstrates Flamingo at RSNA 2026: Five New Modules Designed to Help Health Systems Add AI and New Tools Without Starting Over",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmFsQTdGY1NodnUtU1dLakxYZUdKSm9tekQ4UFVvLXowWnpDNlh5bUtnM3JZTU9FQmw5c21yVC12ZUI0OFVSbk9SLUFXU1pqOGp3Vmdhalo4Vlk1aW0yMzFxd0pkWXJUSmZCVFJYQ3gwcy1RbWR0WEN6NXFYa01yNWFPc296RVV6SU54dWdXQWlPamVnc1RMRlMyM25Eb0E?oc=5",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "pubDate": "2026-11-30T21:00:00+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "Yahoo Finance"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
       "title": "Nurses Face Training Gaps and Verification Hurdles Using Generative AI in Hospitals",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUsza0ZnSUljYWZ0MXZWaUhCRDJZcFQ5VlhNUHFncFFqUzdsYnhleTllYlQycXN4YXlIMU1idkpVZDRaa2ZDN3dzNlFOVFVDaU96NFlzYy00RnJaX1k0cm1QVE4yQkVfODJkRnVuNzREbFVNTzA2bDJjRzFJeFphQnpVZmpSbDE0LWVpNmJKMldHbnZ4N29vZlBBeWlzblNONXpaaEhleDhQbHZ6?oc=5",
       "source": "Bioengineer.org",
@@ -1156,22 +1283,6 @@
       "score": 1
     },
     {
-      "title": "AI is delivering measurable results in Saudi and UAE hospitals, finds new WHX Tech report",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZGVsZE1WWUdudDhOYXdoNDZ2emxqOG8yRl9kY3ZfQzcwSnZjbzVfVTNxTTlfVGIxakFBaEZKZlZDcy16emFIRUR6ZFEzMmFQRi1YWngzV1g3NklXQ2drMHRGUVU3c2F1YlR3ZmtzT0sxYXRZalloN1JYR25xZGtoZHI1TGdtRy0zNHVqTzFnLTh2SFdCTXhIbzAyTGwxS1VNbW9hY3BORHRiV0ZEXzE1dElSdjFVNEVpME5HMndQVGZQVnl0ZGwyWDNFaGxGWktpWURiOWprSm4zVUp5?oc=5",
-      "source": "The Detroit News",
-      "source_url": "https://www.detroitnews.com",
-      "pubDate": "2026-11-30T19:37:04+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Cleveland Clinic AI"
-      ],
-      "sources": [
-        "The Detroit News"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "GE HealthCare presents imaging and AI portfolio at RSNA, with several products awaiting US clearance",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbU9taG1VT3JzU0ZxN0xYU2hna0YxTk5HUzAxMVUwMm5pbU13S3QyV3VObURYbzVQMXdkS215d2RoajJTRkItOTBoVXVTSEJGTE1sY0JEMlBuRGRHeFYyRy1jNTVEbVlDN2gyTUxTWXFkRmF3aUFBcWpVMFdFWjVnQmZidHFtQVh2QkI2MTAzNmdKbUtSNmpIRUl4WGpYZ1lXODhJZUY1REo4ZnNWM0VCU1ZPTUZOZHdycnFRMlhFcmJ5VHFZOEI0T1VZWGo?oc=5",
       "source": "CXO Digitalpulse",
@@ -1215,6 +1326,22 @@
       ],
       "sources": [
         "HTN Health Tech News"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Altimetrik Launches Healthcare AI on Google Gemini",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0h4eUt6TVp0NlZQRkk4aFZCRVRrWHN2alRPRGFHdXZ2aXhWZjZwTHdiQVYtVnhrbWJJTWtzUU1DVnlxOG1mbkE5amZzSzN1cmJ2N0ExdlAycldRUmFDdy1tckFqd2t0YWRrbHpvSWtmX3c1YVVhY1Q1RjlITGI5bXBxZw?oc=5",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "pubDate": "2026-11-30T17:24:19+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "Wisevoter"
       ],
       "preferred": false,
       "score": 1
