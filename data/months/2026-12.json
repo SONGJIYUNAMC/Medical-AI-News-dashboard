@@ -1,68 +1,68 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-01T17:59:49.456508+09:00",
+ "generated_at": "2026-12-01T18:59:10.016262+09:00",
  "prev_month": "2026-11",
  "collected_days": 1,
  "first_day": "2026-12-01",
  "last_day": "2026-12-01",
- "total": 427,
+ "total": 441,
  "prev_total": 6006,
  "by_region": {
-  "국내": 311,
-  "해외": 64,
-  "일간지": 47,
+  "국내": 322,
+  "해외": 66,
+  "일간지": 48,
   "정부": 5
  },
  "weekly": {
   "2026-W49": {
-   "국내": 311,
-   "해외": 64,
-   "일간지": 47,
+   "국내": 322,
+   "해외": 66,
+   "일간지": 48,
    "정부": 5
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 91,
+   "count": 93,
    "prev": 1103,
-   "delta": -1012
+   "delta": -1010
   },
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 82,
+   "count": 87,
    "prev": 1237,
-   "delta": -1155
+   "delta": -1150
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 47,
+   "count": 48,
    "prev": 717,
-   "delta": -670
+   "delta": -669
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 43,
+   "count": 44,
    "prev": 551,
-   "delta": -508
+   "delta": -507
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 34,
+   "count": 35,
    "prev": 400,
-   "delta": -366
+   "delta": -365
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 26,
+   "count": 27,
    "prev": 439,
-   "delta": -413
+   "delta": -412
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 22,
+   "count": 23,
    "prev": 407,
-   "delta": -385
+   "delta": -384
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -83,6 +83,18 @@
    "delta": -107
   },
   {
+   "name": "일간지 · 한겨레",
+   "count": 8,
+   "prev": 87,
+   "delta": -79
+  },
+  {
+   "name": "해외 · 해외 정책·규제 (유럽·영국)",
+   "count": 8,
+   "prev": 87,
+   "delta": -79
+  },
+  {
    "name": "일간지 · 조선일보",
    "count": 7,
    "prev": 111,
@@ -93,18 +105,6 @@
    "count": 7,
    "prev": 68,
    "delta": -61
-  },
-  {
-   "name": "일간지 · 한겨레",
-   "count": 7,
-   "prev": 87,
-   "delta": -80
-  },
-  {
-   "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 7,
-   "prev": 87,
-   "delta": -80
   },
   {
    "name": "일간지 · 한국일보",
@@ -152,7 +152,7 @@
  "keywords": [
   {
    "word": "서울대병원",
-   "count": 13,
+   "count": 14,
    "prev": 208,
    "status": ""
   },
@@ -205,6 +205,12 @@
    "status": ""
   },
   {
+   "word": "포럼",
+   "count": 6,
+   "prev": 97,
+   "status": ""
+  },
+  {
    "word": "루닛",
    "count": 5,
    "prev": 105,
@@ -226,12 +232,6 @@
    "word": "세미나",
    "count": 5,
    "prev": 68,
-   "status": ""
-  },
-  {
-   "word": "포럼",
-   "count": 5,
-   "prev": 97,
    "status": ""
   },
   {
@@ -279,9 +279,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 7,
-   "similar_count": 26,
+   "similar_count": 27,
    "source": "donga.com",
-   "importance": 62
+   "importance": 64
   },
   {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
@@ -339,6 +339,17 @@
    "importance": 36
   },
   {
+   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
+   "link": "https://www.news1.kr/bio/healthcare/6371893",
+   "date": "2026-12-01",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 12,
+   "similar_count": 11,
+   "source": "news1.kr",
+   "importance": 37
+  },
+  {
    "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
    "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200328",
    "date": "2026-11-30",
@@ -348,17 +359,6 @@
    "similar_count": 11,
    "source": "doctorsnews.co.kr",
    "importance": 34
-  },
-  {
-   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
-   "link": "https://www.news1.kr/bio/healthcare/6371893",
-   "date": "2026-12-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 12,
-   "similar_count": 10,
-   "source": "news1.kr",
-   "importance": 35
   },
   {
    "title": "케어닥, 30억 규모 스케일업 팁스 선정…AI 기반 통합돌봄 플랫폼 개발",
@@ -372,15 +372,15 @@
    "importance": 28
   },
   {
-   "title": "진료기록 5종 한데 모아 회신서 초안 작성…고대 연구팀 AI 개발",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=02332086645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "title": "시지바이오, 대림성모병원과 유방암 환우·가족 토크콘서트 개최",
+   "link": "https://www.news1.kr/bio/pharmaceutical-bio/6372144",
    "date": "2026-12-01",
-   "category": "학술·연구·행사",
+   "category": "국내 의료 AI 기업",
    "region": "국내",
-   "score": 11,
-   "similar_count": 7,
-   "source": "edaily.co.kr",
-   "importance": 28
+   "score": 6,
+   "similar_count": 8,
+   "source": "news1.kr",
+   "importance": 25
   }
  ],
  "issues_global": [
@@ -394,6 +394,17 @@
    "similar_count": 0,
    "source": "BioSpace, Quantisnow",
    "importance": 4
+  },
+  {
+   "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
+   "date": "2026-12-01",
+   "category": "해외 정책·규제 (유럽·영국)",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "GlobeNewswire, FinanzNachrichten.de",
+   "importance": 3
   }
  ],
  "policy_announcements": [
@@ -463,9 +474,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 7,
-   "similar_count": 26,
+   "similar_count": 27,
    "source": "donga.com",
-   "importance": 62
+   "importance": 64
   },
   {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
@@ -501,6 +512,17 @@
    "importance": 46
   },
   {
+   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
+   "link": "https://www.news1.kr/bio/healthcare/6371893",
+   "date": "2026-12-01",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 12,
+   "similar_count": 11,
+   "source": "news1.kr",
+   "importance": 37
+  },
+  {
    "title": "제이엘케이·인이지 대표 은탑산업훈장…SW 산업 발전 유공자 포상",
    "link": "https://www.newsis.com/view/NISX20261130_0003888317",
    "date": "2026-11-30",
@@ -521,17 +543,6 @@
    "similar_count": 12,
    "source": "newsis.com",
    "importance": 36
-  },
-  {
-   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
-   "link": "https://www.news1.kr/bio/healthcare/6371893",
-   "date": "2026-12-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 12,
-   "similar_count": 10,
-   "source": "news1.kr",
-   "importance": 35
   },
   {
    "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
@@ -600,6 +611,17 @@
    "importance": 26
   },
   {
+   "title": "시지바이오, 대림성모병원과 유방암 환우·가족 토크콘서트 개최",
+   "link": "https://www.news1.kr/bio/pharmaceutical-bio/6372144",
+   "date": "2026-12-01",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 6,
+   "similar_count": 8,
+   "source": "news1.kr",
+   "importance": 25
+  },
+  {
    "title": "고령화·AI 의료 수요 커진다…뷰노·루닛·뉴로핏 무슨 호재 있나",
    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510021",
    "date": "2026-12-01",
@@ -629,17 +651,6 @@
    "region": "국내",
    "score": 8,
    "similar_count": 6,
-   "source": "news1.kr",
-   "importance": 23
-  },
-  {
-   "title": "시지바이오, 대림성모병원과 유방암 환우·가족 토크콘서트 개최",
-   "link": "https://www.news1.kr/bio/pharmaceutical-bio/6372144",
-   "date": "2026-12-01",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 6,
-   "similar_count": 7,
    "source": "news1.kr",
    "importance": 23
   },
@@ -710,6 +721,17 @@
    "similar_count": 0,
    "source": "BioSpace, Quantisnow",
    "importance": 4
+  },
+  {
+   "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
+   "date": "2026-12-01",
+   "category": "해외 정책·규제 (유럽·영국)",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "GlobeNewswire, FinanzNachrichten.de",
+   "importance": 3
   },
   {
    "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
@@ -831,17 +853,6 @@
    "similar_count": 0,
    "source": "eeNews Europe",
    "importance": 2
-  },
-  {
-   "title": "As Physical AI Draws Billions, Lifeward May Be Positioned to Capitalize in Medical Robotics (NASDAQ: LFWD)",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ3lkUGlsazFqMGZHZVNWWjF6N2xucW13QXpHc1RRMlpfWkRUUVdrWXhseHR3VVlWeVZyM0g2dUZSNzBvelBoSG00d01tdUlkUVRQVVo4TFdERUVhV0h0TERkZVNycC1NcHh3MjItVlY0TEI2cy1IdW5RbWplNURVQVFyc0t1aGJhdjNRbjYyU0h3b3E5ekNRdERYdEQ2VjlUVWtiQVZNQ1Z1SnNZU25rNFZ0N1Q4NEJuX2NaRXBhQVpfclZFcFBtWm01Y2laQ2VoandsbUFPeG5RWDF6Si1tZ1Q3UTFDYXdMb051ZEtIdjU0N1RnelI0?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 2,
-   "similar_count": 0,
-   "source": "TradingView",
-   "importance": 2
   }
  ],
  "top_by_category": {
@@ -853,9 +864,9 @@
     "category": "국내 의료 AI 기업",
     "region": "국내",
     "score": 7,
-    "similar_count": 26,
+    "similar_count": 27,
     "source": "donga.com",
-    "importance": 62
+    "importance": 64
    },
    {
     "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
@@ -888,9 +899,9 @@
     "category": "국내 정책·규제",
     "region": "국내",
     "score": 12,
-    "similar_count": 10,
+    "similar_count": 11,
     "source": "news1.kr",
-    "importance": 35
+    "importance": 37
    },
    {
     "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
@@ -1278,8 +1289,8 @@
     "importance": 8
    },
    {
-    "title": "“사는 지역 상관 없이 일관된 암 치료를”...국립-지역암센터, 지역 완결형 암 진료체계 구축 [건강한겨레]",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfT3ZGaHFfX25wTjBkSWlYek5SNktzTXZvbERBaVN5YUpCcFJQeF9DVlF5Q2J4YkpwY2JHYVJid0J2cy03Y2VzSEkzMG5QMVdVY3VvRklQWkpYdkRWdFQ3aFJ2bW1Lbzk2R1BN?oc=5",
+    "title": "‘디지털헬스케어법’ 복지위 법안소위 통과…“의료건강정보 민영화 법안” 비판",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNeXp1TDl2WV9CcGpncUFjYlIwWkxLbDBEQ1NiVnFaTllIdWFhVnJRR1NQNTdmYUtBVkczWnJjdmFBcFA5UTZwOEZHWHY0M0FmN1VVaVNrQ2JpNFU5QW1MelRaT2d3QQ?oc=5",
     "date": "2026-12-01",
     "category": "한겨레",
     "region": "일간지",
@@ -1289,8 +1300,8 @@
     "importance": 7
    },
    {
-    "title": "[제약바이오 소식] 국산 1호 카티 치료제 오늘부터 건강보험 급여",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfc0VRN085TDdIZl9fSjVsMTNMTm9zLUVIb1FMakVUVGdON1J2SjhKS3ZGN2hXTVp5Qnk2b1ZqNjJBZ3ZuT2ctSlp1Q0RnNnlwYVZmM3V3SkdDR0VXZ0d6U3B3bkhXWVF3?oc=5",
+    "title": "“사는 지역 상관 없이 일관된 암 치료를”...국립-지역암센터, 지역 완결형 암 진료체계 구축 [건강한겨레]",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfT3ZGaHFfX25wTjBkSWlYek5SNktzTXZvbERBaVN5YUpCcFJQeF9DVlF5Q2J4YkpwY2JHYVJid0J2cy03Y2VzSEkzMG5QMVdVY3VvRklQWkpYdkRWdFQ3aFJ2bW1Lbzk2R1BN?oc=5",
     "date": "2026-12-01",
     "category": "한겨레",
     "region": "일간지",
@@ -1359,31 +1370,18 @@
     "importance": 3
    }
   ],
-  "해외 · 해외 연구·학술": [
-   {
-    "title": "The weakest link in AI health advice is the patient–AI model conversation",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWM0X1VjUmJ4ZjlIRFhOVnFQak1LQkJCalVYb2V5cjQ1elpPRnlhVkhBdTdYUWFnZmtiU1UtNHc2RHp2Y0R0eVhabktodnhnc3I4ejVPNXIzMkYxbGF0ZndmMzdpc2tTeUhYUmd2RGxYOC1KaVNPWE8yamFQWXdwUjBObW93T0lUMU9rMHl0Smh5SGx6Y0d5aENYQXdWZVBfek9xZWc1cXBmZjFHX0VUZWZSaE9SUnNLNzBzampVR1J6eV9NdmZ4eTMxMEJlZmNUc3p5dFdfaTF0SHRxbkVsNFcxbzhHcm0xMUlUTzItWXkyRzBvNFVEREMwbkpDbjhZelZDeWJ0QmphVWM?oc=5",
-    "date": "2026-11-30",
-    "category": "해외 연구·학술",
-    "region": "해외",
-    "score": 2,
-    "similar_count": 0,
-    "source": "Patient Safety Learning - the hub",
-    "importance": 2
-   },
-   {
-    "title": "Artificial Intelligence Fails to Consistently Outperform Clinicians in Suicide Risk Prediction",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORzdmUDhBYldITGU3LWtWWTBQNF9GSE5rbEkxazI0SnFMem1aeDhqRnU0d1Vqajhvb3EyMER6NnNhalBrendQNUNEVzVBNlNadUlZV0ZBS0N1OTVoUzl4LUlwS2JJMzdaNFNiWUdQa1U2MjdWZTRvSXlVbHlfc1cyWlZmTllHY3g0c3ZRZ2xhZDhqeVh6LTZpZzFkTU5OWGUzUFpSMG80WnM2Nk45eEpZRkx0ZXV5ajJBWXZN?oc=5",
-    "date": "2026-12-01",
-    "category": "해외 연구·학술",
-    "region": "해외",
-    "score": 1,
-    "similar_count": 0,
-    "source": "Bioengineer.org",
-    "importance": 1
-   }
-  ],
   "해외 · 해외 정책·규제 (유럽·영국)": [
+   {
+    "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
+    "date": "2026-12-01",
+    "category": "해외 정책·규제 (유럽·영국)",
+    "region": "해외",
+    "score": 3,
+    "similar_count": 0,
+    "source": "GlobeNewswire, FinanzNachrichten.de",
+    "importance": 3
+   },
    {
     "title": "‘L-plate’ style staged authorisations recommended for AI healthcare",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODByVkJPSmpzeUhwQ0ZCNHJORWZCd3lmYURqMktzMnFhRzJQNUlJem04VDA3aWRqZzdJVFRuWWVRTzYtdjg3ZzNJU1ZjQmE3eE8xVzZ1Wm5hTG1oSE13Sk9ZLUNnWkdUaGZ0T3owQWswbDBiNU4wdHk4MkZ3Q0lmdl84SHRQYjJmR1JCUkhoWTFqWlVHU0NtZU1qeWFrQ0ZsMnZn?oc=5",
@@ -1405,16 +1403,29 @@
     "similar_count": 0,
     "source": "Burges Salmon",
     "importance": 1
+   }
+  ],
+  "해외 · 해외 연구·학술": [
+   {
+    "title": "The weakest link in AI health advice is the patient–AI model conversation",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLWM0X1VjUmJ4ZjlIRFhOVnFQak1LQkJCalVYb2V5cjQ1elpPRnlhVkhBdTdYUWFnZmtiU1UtNHc2RHp2Y0R0eVhabktodnhnc3I4ejVPNXIzMkYxbGF0ZndmMzdpc2tTeUhYUmd2RGxYOC1KaVNPWE8yamFQWXdwUjBObW93T0lUMU9rMHl0Smh5SGx6Y0d5aENYQXdWZVBfek9xZWc1cXBmZjFHX0VUZWZSaE9SUnNLNzBzampVR1J6eV9NdmZ4eTMxMEJlZmNUc3p5dFdfaTF0SHRxbkVsNFcxbzhHcm0xMUlUTzItWXkyRzBvNFVEREMwbkpDbjhZelZDeWJ0QmphVWM?oc=5",
+    "date": "2026-11-30",
+    "category": "해외 연구·학술",
+    "region": "해외",
+    "score": 2,
+    "similar_count": 0,
+    "source": "Patient Safety Learning - the hub",
+    "importance": 2
    },
    {
-    "title": "AI in medical imaging: making standards work for safe and effective deployment",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0JVVnZJWEI3TzJkSVhQbU01djhQa2h4dHdMeVM1UmJSeTVscElVT3ExMGY4QnlQb2hnRW80Q2NlLVdkQzhOb1d4M01ZSXB3aTlDTkFFNnhIaUFXN2NGajBlMnR4UnA5MHdoZnBmcUVIZl9RT2s3S0pBWFh5LVgtSnUteWk0VTNLcmswRUlpZEZxelN6djFKdllIa1FUZ1YybnJtVks3emdkMG5DX0h5SzhnZ0tpT1JiSFZvdHZJZw?oc=5",
+    "title": "Artificial Intelligence Fails to Consistently Outperform Clinicians in Suicide Risk Prediction",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORzdmUDhBYldITGU3LWtWWTBQNF9GSE5rbEkxazI0SnFMem1aeDhqRnU0d1Vqajhvb3EyMER6NnNhalBrendQNUNEVzVBNlNadUlZV0ZBS0N1OTVoUzl4LUlwS2JJMzdaNFNiWUdQa1U2MjdWZTRvSXlVbHlfc1cyWlZmTllHY3g0c3ZRZ2xhZDhqeVh6LTZpZzFkTU5OWGUzUFpSMG80WnM2Nk45eEpZRkx0ZXV5ajJBWXZN?oc=5",
     "date": "2026-12-01",
-    "category": "해외 정책·규제 (유럽·영국)",
+    "category": "해외 연구·학술",
     "region": "해외",
     "score": 1,
     "similar_count": 0,
-    "source": "Open Access Government",
+    "source": "Bioengineer.org",
     "importance": 1
    }
   ]
