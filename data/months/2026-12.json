@@ -1,44 +1,44 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-01T16:45:17.376056+09:00",
+ "generated_at": "2026-12-01T17:35:42.691758+09:00",
  "prev_month": "2026-11",
  "collected_days": 1,
  "first_day": "2026-12-01",
  "last_day": "2026-12-01",
- "total": 401,
+ "total": 418,
  "prev_total": 6006,
  "by_region": {
-  "국내": 297,
-  "일간지": 41,
-  "해외": 58,
+  "국내": 306,
+  "해외": 63,
+  "일간지": 44,
   "정부": 5
  },
  "weekly": {
   "2026-W49": {
-   "국내": 297,
-   "일간지": 41,
-   "해외": 58,
+   "국내": 306,
+   "해외": 63,
+   "일간지": 44,
    "정부": 5
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 87,
+   "count": 89,
    "prev": 1103,
-   "delta": -1016
+   "delta": -1014
   },
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 78,
+   "count": 80,
    "prev": 1237,
-   "delta": -1159
+   "delta": -1157
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 45,
+   "count": 46,
    "prev": 717,
-   "delta": -672
+   "delta": -671
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -48,27 +48,33 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 31,
+   "count": 34,
    "prev": 400,
-   "delta": -369
+   "delta": -366
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 24,
+   "count": 26,
    "prev": 439,
-   "delta": -415
+   "delta": -413
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 20,
+   "count": 22,
    "prev": 407,
-   "delta": -387
+   "delta": -385
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 19,
+   "count": 20,
    "prev": 238,
-   "delta": -219
+   "delta": -218
+  },
+  {
+   "name": "일간지 · 중앙일보",
+   "count": 10,
+   "prev": 96,
+   "delta": -86
   },
   {
    "name": "일간지 · 동아일보",
@@ -77,16 +83,16 @@
    "delta": -107
   },
   {
-   "name": "일간지 · 중앙일보",
-   "count": 8,
-   "prev": 96,
-   "delta": -88
-  },
-  {
    "name": "일간지 · 경향신문",
    "count": 7,
    "prev": 68,
    "delta": -61
+  },
+  {
+   "name": "해외 · 해외 정책·규제 (유럽·영국)",
+   "count": 7,
+   "prev": 87,
+   "delta": -80
   },
   {
    "name": "일간지 · 한겨레",
@@ -95,22 +101,16 @@
    "delta": -81
   },
   {
-   "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 6,
-   "prev": 87,
-   "delta": -81
+   "name": "일간지 · 한국일보",
+   "count": 5,
+   "prev": 96,
+   "delta": -91
   },
   {
    "name": "일간지 · 조선일보",
    "count": 5,
    "prev": 111,
    "delta": -106
-  },
-  {
-   "name": "일간지 · 한국일보",
-   "count": 4,
-   "prev": 96,
-   "delta": -92
   },
   {
    "name": "일간지 · JTBC",
@@ -163,6 +163,12 @@
    "status": ""
   },
   {
+   "word": "학술대회",
+   "count": 9,
+   "prev": 117,
+   "status": ""
+  },
+  {
    "word": "보건복지부",
    "count": 9,
    "prev": 118,
@@ -172,12 +178,6 @@
    "word": "FDA",
    "count": 9,
    "prev": 114,
-   "status": ""
-  },
-  {
-   "word": "학술대회",
-   "count": 8,
-   "prev": 117,
    "status": ""
   },
   {
@@ -241,6 +241,18 @@
    "status": ""
   },
   {
+   "word": "심포지엄",
+   "count": 4,
+   "prev": 63,
+   "status": ""
+  },
+  {
+   "word": "국회",
+   "count": 4,
+   "prev": 100,
+   "status": ""
+  },
+  {
    "word": "AWS",
    "count": 4,
    "prev": 19,
@@ -257,18 +269,6 @@
    "count": 4,
    "prev": 28,
    "status": ""
-  },
-  {
-   "word": "심포지엄",
-   "count": 3,
-   "prev": 63,
-   "status": ""
-  },
-  {
-   "word": "국회",
-   "count": 3,
-   "prev": 100,
-   "status": ""
   }
  ],
  "issues_domestic": [
@@ -279,9 +279,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 6,
-   "similar_count": 23,
+   "similar_count": 26,
    "source": "donga.com",
-   "importance": 55
+   "importance": 61
   },
   {
    "title": "HLB바이오스텝, 자회사 HLB바이오코드 흡수합병 의결… 내년 2월 2일 합...",
@@ -301,9 +301,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 7,
-   "similar_count": 17,
+   "similar_count": 18,
    "source": "yna.co.kr",
-   "importance": 44
+   "importance": 46
   },
   {
    "title": "제이엘케이·인이지 대표 은탑산업훈장…SW 산업 발전 유공자 포상",
@@ -312,9 +312,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 10,
-   "similar_count": 11,
+   "similar_count": 12,
    "source": "newsis.com",
-   "importance": 35
+   "importance": 37
   },
   {
    "title": "\"유럽 확대\"…코어라인, 폴란드 공급 조건 합의",
@@ -323,9 +323,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 9,
-   "similar_count": 11,
+   "similar_count": 12,
    "source": "newsis.com",
-   "importance": 34
+   "importance": 36
   },
   {
    "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
@@ -345,9 +345,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 12,
-   "similar_count": 9,
+   "similar_count": 10,
    "source": "news1.kr",
-   "importance": 33
+   "importance": 35
   },
   {
    "title": "진료기록 5종 한데 모아 회신서 초안 작성…고대 연구팀 AI 개발",
@@ -463,9 +463,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 6,
-   "similar_count": 23,
+   "similar_count": 26,
    "source": "donga.com",
-   "importance": 55
+   "importance": 61
   },
   {
    "title": "HLB바이오스텝, 자회사 HLB바이오코드 흡수합병 의결… 내년 2월 2일 합...",
@@ -485,9 +485,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 7,
-   "similar_count": 17,
+   "similar_count": 18,
    "source": "yna.co.kr",
-   "importance": 44
+   "importance": 46
   },
   {
    "title": "제이엘케이·인이지 대표 은탑산업훈장…SW 산업 발전 유공자 포상",
@@ -496,9 +496,9 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 10,
-   "similar_count": 11,
+   "similar_count": 12,
    "source": "newsis.com",
-   "importance": 35
+   "importance": 37
   },
   {
    "title": "\"유럽 확대\"…코어라인, 폴란드 공급 조건 합의",
@@ -507,9 +507,20 @@
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 9,
-   "similar_count": 11,
+   "similar_count": 12,
    "source": "newsis.com",
-   "importance": 34
+   "importance": 36
+  },
+  {
+   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
+   "link": "https://www.news1.kr/bio/healthcare/6371893",
+   "date": "2026-12-01",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 12,
+   "similar_count": 10,
+   "source": "news1.kr",
+   "importance": 35
   },
   {
    "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
@@ -521,17 +532,6 @@
    "similar_count": 11,
    "source": "doctorsnews.co.kr",
    "importance": 34
-  },
-  {
-   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
-   "link": "https://www.news1.kr/bio/healthcare/6371893",
-   "date": "2026-12-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 12,
-   "similar_count": 9,
-   "source": "news1.kr",
-   "importance": 33
   },
   {
    "title": "진료기록 5종 한데 모아 회신서 초안 작성…고대 연구팀 AI 개발",
@@ -678,6 +678,17 @@
   }
  ],
  "important_global": [
+  {
+   "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zQWZ4ZS1tbjFsZTRyYXJoVk9PUFZvN0djeHZJSGU3dVI1cTY1OVFLRUlrQ19KZVQ1RU1vZE9sQUIyc1lodVFqU2pncUV3clpkeTdOTHAxa0d5ajRKSEdn?oc=5",
+   "date": "2026-12-01",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 6,
+   "similar_count": 0,
+   "source": "Nature",
+   "importance": 9
+  },
   {
    "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
@@ -831,17 +842,6 @@
    "similar_count": 0,
    "source": "Patient Safety Learning - the hub",
    "importance": 2
-  },
-  {
-   "title": "List of 69 Native AI in Healthcare Startups in Australia & Market Trends (Nov 2026)",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRjA2TEh5RW9nZXZwRjN0UVVscHRsdzgxVWN0UTFVMzctMEpLeHpHZlIzRV82ZWY0TGZIT1RzbkZ0cU41OERmR3dwR3g1ZTRGZS1pMnludDlSS1VOYl84c2xZclhWQ3V5OVNpMkVtTHphbzRTQ3F6YTdfbGhrZWRGMGRhaHlnOEFjTHR6aDQxNnpPUFdqUElIakhZZFdKY3lLM2JfckJSd0w4MHNLUXc2Mmx5eGVsZzBJVVg3OA?oc=5",
-   "date": "2026-11-29",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 2,
-   "similar_count": 0,
-   "source": "Tracxn",
-   "importance": 2
   }
  ],
  "top_by_category": {
@@ -853,9 +853,9 @@
     "category": "국내 의료 AI 기업",
     "region": "국내",
     "score": 6,
-    "similar_count": 23,
+    "similar_count": 26,
     "source": "donga.com",
-    "importance": 55
+    "importance": 61
    },
    {
     "title": "HLB바이오스텝, 자회사 HLB바이오코드 흡수합병 의결… 내년 2월 2일 합...",
@@ -875,12 +875,23 @@
     "category": "국내 의료 AI 기업",
     "region": "국내",
     "score": 7,
-    "similar_count": 17,
+    "similar_count": 18,
     "source": "yna.co.kr",
-    "importance": 44
+    "importance": 46
    }
   ],
   "국내 · 국내 정책·규제": [
+   {
+    "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
+    "link": "https://www.news1.kr/bio/healthcare/6371893",
+    "date": "2026-12-01",
+    "category": "국내 정책·규제",
+    "region": "국내",
+    "score": 12,
+    "similar_count": 10,
+    "source": "news1.kr",
+    "importance": 35
+   },
    {
     "title": "디지털융합의약품 '화두', 식약처장이 대웅제약 찾아간 까닭?",
     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200328",
@@ -891,17 +902,6 @@
     "similar_count": 11,
     "source": "doctorsnews.co.kr",
     "importance": 34
-   },
-   {
-    "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
-    "link": "https://www.news1.kr/bio/healthcare/6371893",
-    "date": "2026-12-01",
-    "category": "국내 정책·규제",
-    "region": "국내",
-    "score": 12,
-    "similar_count": 9,
-    "source": "news1.kr",
-    "importance": 33
    },
    {
     "title": "복지부, 의료데이터 중심병원 성과 공유…“의료 AI 개발·실증 지원 확...",
@@ -1055,6 +1055,41 @@
     "importance": 12
    }
   ],
+  "해외 · 해외 의료기관 AI 도입·운영": [
+   {
+    "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zQWZ4ZS1tbjFsZTRyYXJoVk9PUFZvN0djeHZJSGU3dVI1cTY1OVFLRUlrQ19KZVQ1RU1vZE9sQUIyc1lodVFqU2pncUV3clpkeTdOTHAxa0d5ajRKSEdn?oc=5",
+    "date": "2026-12-01",
+    "category": "해외 의료기관 AI 도입·운영",
+    "region": "해외",
+    "score": 6,
+    "similar_count": 0,
+    "source": "Nature",
+    "importance": 9
+   },
+   {
+    "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
+    "date": "2026-11-30",
+    "category": "해외 의료기관 AI 도입·운영",
+    "region": "해외",
+    "score": 4,
+    "similar_count": 0,
+    "source": "Fierce Healthcare",
+    "importance": 7
+   },
+   {
+    "title": "AI-Powered Clinical Decision Support Systems Market to Hit USD",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlV3c01uTEo2UnY5OFkxTlNGWTdUUVhEOHZobVQwNFpsS1k4UHJpd2NOYnpIT0g4SFl3LWpEQ3FIajM3R1hzNmVBYWRyZHJ0MkJydUdTU1lyUnBybFRqME5XclZrQ0NXSlVkN3lNSU1qak5CWmtPVFhFTW5JMDlmanRHakFsUGV5dDQ1QjlhcjZLWElVQ1lxUVY1RHlnNjg?oc=5",
+    "date": "2026-11-30",
+    "category": "해외 의료기관 AI 도입·운영",
+    "region": "해외",
+    "score": 3,
+    "similar_count": 0,
+    "source": "openPR.com",
+    "importance": 3
+   }
+  ],
   "일간지 · 한국일보": [
    {
     "title": "충남 중증응급질환자 3명 중 1명 원정 진료… 상급병원 확대될까",
@@ -1114,8 +1149,8 @@
     "importance": 8
    },
    {
-    "title": "분만병원 살리려 ‘지역수가’ 주는데…분당은 받고, 강북구는 못 받아",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VVDR4ekdQb09HV3RGNFRwN3d4ZmNpLXFQRmx4dWtyNTltalY0cnl3ZDhhdFN2OFFrRzJ2Z0l5ZU5LOU85Qk8tckFDdldBQzU3RFRPX01n?oc=5",
+    "title": "‘친형 강제입원’ 언급한 李…복지부 “법 개정하고 119같은 상황실 만들 것”",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LZ0xmWTlXa2xycnRnMFBKU2dEemZadW1NcjBoTkVTUHloYk0wZXFhRFVVMmo1RmhlQURyMVNHWHFVdUNxVC10ZXdZTzRfTXdjQWhJOGln?oc=5",
     "date": "2026-12-01",
     "category": "중앙일보",
     "region": "일간지",
@@ -1263,41 +1298,6 @@
     "similar_count": 0,
     "source": "news.google.com",
     "importance": 7
-   }
-  ],
-  "해외 · 해외 의료기관 AI 도입·운영": [
-   {
-    "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
-    "date": "2026-11-30",
-    "category": "해외 의료기관 AI 도입·운영",
-    "region": "해외",
-    "score": 4,
-    "similar_count": 0,
-    "source": "Fierce Healthcare",
-    "importance": 7
-   },
-   {
-    "title": "AI-Powered Clinical Decision Support Systems Market to Hit USD",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlV3c01uTEo2UnY5OFkxTlNGWTdUUVhEOHZobVQwNFpsS1k4UHJpd2NOYnpIT0g4SFl3LWpEQ3FIajM3R1hzNmVBYWRyZHJ0MkJydUdTU1lyUnBybFRqME5XclZrQ0NXSlVkN3lNSU1qak5CWmtPVFhFTW5JMDlmanRHakFsUGV5dDQ1QjlhcjZLWElVQ1lxUVY1RHlnNjg?oc=5",
-    "date": "2026-11-30",
-    "category": "해외 의료기관 AI 도입·운영",
-    "region": "해외",
-    "score": 3,
-    "similar_count": 0,
-    "source": "openPR.com",
-    "importance": 3
-   },
-   {
-    "title": "Gulf Hospitals Report AI Gains in Care and Safety",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNOeng2ZmpzdXNEai1nbGZXS3hxVVZnZWxVb0xyLUJqa1JvR3QzdkFGQzJISzdjdWxIcDIyTnFVeWlmYzN0M0Z5UFpOZFRoSFduQ0JYazNyVldGWGp5MkxZOF9tbkNsOTlMaU1jUHZPMDlVMUNjQWNUdUJXV1ozc1prdEtJZUVoMEE?oc=5",
-    "date": "2026-12-01",
-    "category": "해외 의료기관 AI 도입·운영",
-    "region": "해외",
-    "score": 2,
-    "similar_count": 0,
-    "source": "Wisevoter",
-    "importance": 2
    }
   ],
   "일간지 · JTBC": [
