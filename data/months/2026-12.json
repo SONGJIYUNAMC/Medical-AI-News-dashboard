@@ -1,24 +1,24 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-03T00:08:53.451375+09:00",
+ "generated_at": "2026-12-03T00:38:19.211933+09:00",
  "prev_month": "2026-11",
  "collected_days": 3,
  "first_day": "2026-12-01",
  "last_day": "2026-12-03",
- "total": 758,
+ "total": 761,
  "prev_total": 6006,
  "by_region": {
-  "국내": 522,
+  "국내": 524,
   "일간지": 93,
   "해외": 135,
-  "정부": 8
+  "정부": 9
  },
  "weekly": {
   "2026-W49": {
-   "국내": 522,
+   "국내": 524,
    "일간지": 93,
    "해외": 135,
-   "정부": 8
+   "정부": 9
   }
  },
  "categories": [
@@ -30,15 +30,15 @@
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 152,
+   "count": 153,
    "prev": 1103,
-   "delta": -951
+   "delta": -950
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 70,
+   "count": 71,
    "prev": 551,
-   "delta": -481
+   "delta": -480
   },
   {
    "name": "국내 · 국내 의료기관",
@@ -125,16 +125,16 @@
    "delta": -47
   },
   {
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 3,
+   "prev": 6,
+   "delta": -3
+  },
+  {
    "name": "정부 · 보건복지부",
    "count": 3,
    "prev": 12,
    "delta": -9
-  },
-  {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 2,
-   "prev": 6,
-   "delta": -4
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -460,6 +460,17 @@
   }
  ],
  "government_other": [
+  {
+   "title": "AI 전환기, 인재와 교육체계 대전환 논의 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1OWY5LTZ6ZERwUnJwSUE2bEI4M0F5bTF4QzhOejZ1NWF5bjVGZkhsZDZxX2hwQ0RaY3lnTUVrV2lneDdFM3FhX1Q0QUUzT1dGZGVjVy1rZy1ydm5rbTJIZlVjSy1LZVk?oc=5",
+   "date": "2026-12-02",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
   {
    "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
