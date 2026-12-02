@@ -1,23 +1,23 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-02T22:53:15.737331+09:00",
+ "generated_at": "2026-12-02T23:28:33.057669+09:00",
  "prev_month": "2026-11",
  "collected_days": 2,
  "first_day": "2026-12-01",
  "last_day": "2026-12-02",
- "total": 746,
+ "total": 750,
  "prev_total": 6006,
  "by_region": {
   "국내": 519,
   "일간지": 93,
-  "해외": 126,
+  "해외": 130,
   "정부": 8
  },
  "weekly": {
   "2026-W49": {
    "국내": 519,
    "일간지": 93,
-   "해외": 126,
+   "해외": 130,
    "정부": 8
   }
  },
@@ -47,16 +47,16 @@
    "delta": -649
   },
   {
-   "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 51,
-   "prev": 400,
-   "delta": -349
+   "name": "해외 · 해외 정책·규제 (미국)",
+   "count": 53,
+   "prev": 238,
+   "delta": -185
   },
   {
-   "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 51,
-   "prev": 238,
-   "delta": -187
+   "name": "해외 · 해외 의료기관 AI 도입·운영",
+   "count": 52,
+   "prev": 400,
+   "delta": -348
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -71,16 +71,16 @@
    "delta": -369
   },
   {
+   "name": "해외 · 해외 정책·규제 (유럽·영국)",
+   "count": 20,
+   "prev": 87,
+   "delta": -67
+  },
+  {
    "name": "일간지 · 조선일보",
    "count": 19,
    "prev": 111,
    "delta": -92
-  },
-  {
-   "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 19,
-   "prev": 87,
-   "delta": -68
   },
   {
    "name": "일간지 · 중앙일보",
@@ -170,7 +170,7 @@
   },
   {
    "word": "FDA",
-   "count": 19,
+   "count": 20,
    "prev": 114,
    "status": ""
   },
@@ -253,6 +253,12 @@
    "status": ""
   },
   {
+   "word": "NHS",
+   "count": 7,
+   "prev": 39,
+   "status": ""
+  },
+  {
    "word": "코어라인",
    "count": 6,
    "prev": 39,
@@ -262,12 +268,6 @@
    "word": "심평원",
    "count": 6,
    "prev": 58,
-   "status": ""
-  },
-  {
-   "word": "NHS",
-   "count": 6,
-   "prev": 39,
    "status": ""
   },
   {
@@ -402,6 +402,17 @@
    "importance": 4
   },
   {
+   "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWlHX0NTM1BsRWlyQzIxOGMtLWFEZ2IxTVNaOEtsbU1MQkQ0Z2VRTk1BNmFCWU5zV2tGNC1Xb0tkUWdrSDZYQ2owaXNaRUxMOV9zVkhENExpRFJUcU1HdnU0a0QwMTRhWFVrNHNvU2RTZGMtZXdHM1VhNXBHN1hrZzJoWlVtQ3d6Rjl0UFlSYkFWWnJnNS13Znd4QVpLaFE2U3RBSU54RVpHN3F1OUZTSmsyZlkxNzJuT3k0?oc=5",
+   "date": "2026-12-02",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "HLTH, DOTmed",
+   "importance": 3
+  },
+  {
    "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
    "date": "2026-12-01",
@@ -461,17 +472,6 @@
    "importance": 0
   },
   {
-   "title": "인터뷰 및 기고",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53WGh3VURpU19VS3Jqa1VuZTNUVTlHRnZIZHZvOXZ3LVBLS0kxWmVTNXJycFp2UloxRUtKX2N5bjdoUndhQ0Z4QVhCWGx3QmNWMnJVYUhnZkQ?oc=5",
-   "date": "2026-12-02",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 3,
-   "source": "국가인공지능전략위원회",
-   "importance": 6
-  },
-  {
    "title": "인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188028",
    "date": "2026-12-01",
@@ -514,6 +514,17 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
+  },
+  {
+   "title": "[하이-라이트] 이제 문송합니다는 옛말?!",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZFRHdnhGemtndFNsZjZjemdmZjF0OGZGdm9MZW5BZGl5LVBTZVd0TWc2c0NjMUlIR3I5Um5GVS01Qzk0eDBlUldWVHhlczlpR0pQc211cnFqVE5Kd1RiQ1lEMGtmbnpS?oc=5",
+   "date": "2026-11-26",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 11,
+   "source": "국가인공지능전략위원회",
+   "importance": 22
   }
  ],
  "important_domestic": [
@@ -828,6 +839,17 @@
    "importance": 4
   },
   {
+   "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWlHX0NTM1BsRWlyQzIxOGMtLWFEZ2IxTVNaOEtsbU1MQkQ0Z2VRTk1BNmFCWU5zV2tGNC1Xb0tkUWdrSDZYQ2owaXNaRUxMOV9zVkhENExpRFJUcU1HdnU0a0QwMTRhWFVrNHNvU2RTZGMtZXdHM1VhNXBHN1hrZzJoWlVtQ3d6Rjl0UFlSYkFWWnJnNS13Znd4QVpLaFE2U3RBSU54RVpHN3F1OUZTSmsyZlkxNzJuT3k0?oc=5",
+   "date": "2026-12-02",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "HLTH, DOTmed",
+   "importance": 3
+  },
+  {
    "title": "Radiology Oversight Tools: Ferrum Health Adds Foundation Model Support to Its AI…",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82aVdSQzlzZlZmU29qZVdXWmxtS1RoTUU1MXhEVnNFRW5SMGlLUnVVc0RsNzQtVmhhMG5ZXzllX1hqVTFhbGE0UlVqNVMwVkYzcE1NLUZ2aEpOSHlXdExEam1sN1lkd1IzOGhUZA?oc=5",
    "date": "2026-12-02",
@@ -891,17 +913,6 @@
    "score": 3,
    "similar_count": 0,
    "source": "Applied Clinical Trials Online",
-   "importance": 3
-  },
-  {
-   "title": "Digital ailments: The risks that AI brings to the healthcare industry",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTBGSDZFQ2pXNTQxQTI0QUxvemtVN3M0U0dDOFdWM0tGRGJQS3l1WFhCZzJ1Wi05TExoZkE3UFlGVklJYm9KOTMzMWEtQi1NTHFrME9Fc1lXQ1JsLUlZSWpBZzkxM0FsNjFHLXUxbVBhOS1oUXlKTUhQYzVNZFZvY3pSOXdCcExQSjRvUzFYNWxwTzJWSmxZOTFLWWg3TUJGbHNn?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "SC Media",
    "importance": 3
   }
  ],
