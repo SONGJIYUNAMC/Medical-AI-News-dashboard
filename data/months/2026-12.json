@@ -1,110 +1,110 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-03T01:51:04.317370+09:00",
+ "generated_at": "2026-12-03T07:26:20.208856+09:00",
  "prev_month": "2026-11",
  "collected_days": 3,
  "first_day": "2026-12-01",
  "last_day": "2026-12-03",
- "total": 765,
+ "total": 800,
  "prev_total": 6006,
  "by_region": {
-  "국내": 525,
-  "일간지": 94,
-  "해외": 137,
-  "정부": 9
+  "국내": 539,
+  "일간지": 101,
+  "해외": 152,
+  "정부": 8
  },
  "weekly": {
   "2026-W49": {
-   "국내": 525,
-   "일간지": 94,
-   "해외": 137,
-   "정부": 9
+   "국내": 539,
+   "일간지": 101,
+   "해외": 152,
+   "정부": 8
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 154,
+   "count": 157,
    "prev": 1237,
-   "delta": -1083
+   "delta": -1080
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 153,
+   "count": 157,
    "prev": 1103,
-   "delta": -950
+   "delta": -946
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 71,
+   "count": 73,
    "prev": 551,
-   "delta": -480
+   "delta": -478
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 69,
+   "count": 72,
    "prev": 717,
-   "delta": -648
+   "delta": -645
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 56,
+   "count": 62,
    "prev": 400,
-   "delta": -344
+   "delta": -338
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 55,
+   "count": 59,
    "prev": 238,
-   "delta": -183
+   "delta": -179
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 40,
+   "count": 41,
    "prev": 439,
-   "delta": -399
+   "delta": -398
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 38,
+   "count": 39,
    "prev": 407,
-   "delta": -369
-  },
-  {
-   "name": "일간지 · 조선일보",
-   "count": 20,
-   "prev": 111,
-   "delta": -91
+   "delta": -368
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 20,
+   "count": 22,
    "prev": 87,
-   "delta": -67
+   "delta": -65
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 17,
+   "count": 21,
    "prev": 96,
-   "delta": -79
+   "delta": -75
+  },
+  {
+   "name": "일간지 · 조선일보",
+   "count": 21,
+   "prev": 111,
+   "delta": -90
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 15,
+   "count": 16,
    "prev": 116,
-   "delta": -101
+   "delta": -100
+  },
+  {
+   "name": "일간지 · 경향신문",
+   "count": 14,
+   "prev": 68,
+   "delta": -54
   },
   {
    "name": "일간지 · 한국일보",
    "count": 14,
    "prev": 96,
    "delta": -82
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 13,
-   "prev": 68,
-   "delta": -55
   },
   {
    "name": "일간지 · 한겨레",
@@ -114,9 +114,9 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 6,
+   "count": 9,
    "prev": 117,
-   "delta": -111
+   "delta": -108
   },
   {
    "name": "일간지 · JTBC",
@@ -125,16 +125,16 @@
    "delta": -47
   },
   {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 3,
-   "prev": 6,
-   "delta": -3
-  },
-  {
    "name": "정부 · 보건복지부",
    "count": 3,
    "prev": 12,
    "delta": -9
+  },
+  {
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 2,
+   "prev": 6,
+   "delta": -4
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -163,15 +163,15 @@
    "status": ""
   },
   {
-   "word": "식약처",
-   "count": 21,
-   "prev": 202,
+   "word": "FDA",
+   "count": 23,
+   "prev": 114,
    "status": ""
   },
   {
-   "word": "FDA",
-   "count": 20,
-   "prev": 114,
+   "word": "식약처",
+   "count": 22,
+   "prev": 202,
    "status": ""
   },
   {
@@ -187,21 +187,33 @@
    "status": ""
   },
   {
+   "word": "국회",
+   "count": 12,
+   "prev": 100,
+   "status": ""
+  },
+  {
    "word": "세브란스",
    "count": 11,
    "prev": 112,
    "status": ""
   },
   {
-   "word": "국회",
+   "word": "아산병원",
    "count": 11,
-   "prev": 100,
+   "prev": 106,
    "status": ""
   },
   {
-   "word": "아산병원",
+   "word": "AWS",
    "count": 10,
-   "prev": 106,
+   "prev": 19,
+   "status": ""
+  },
+  {
+   "word": "루닛",
+   "count": 9,
+   "prev": 105,
    "status": ""
   },
   {
@@ -211,27 +223,21 @@
    "status": ""
   },
   {
-   "word": "AWS",
-   "count": 9,
-   "prev": 19,
-   "status": ""
-  },
-  {
    "word": "세미나",
    "count": 8,
    "prev": 68,
    "status": ""
   },
   {
-   "word": "루닛",
-   "count": 7,
-   "prev": 105,
-   "status": ""
-  },
-  {
    "word": "제이엘케이",
    "count": 7,
    "prev": 37,
+   "status": ""
+  },
+  {
+   "word": "코어라인",
+   "count": 7,
+   "prev": 39,
    "status": ""
   },
   {
@@ -259,21 +265,15 @@
    "status": ""
   },
   {
-   "word": "코어라인",
+   "word": "뉴로핏",
    "count": 6,
-   "prev": 39,
+   "prev": 26,
    "status": ""
   },
   {
    "word": "심평원",
    "count": 6,
    "prev": 58,
-   "status": ""
-  },
-  {
-   "word": "뉴로핏",
-   "count": 5,
-   "prev": 26,
    "status": ""
   }
  ],
@@ -460,17 +460,6 @@
   }
  ],
  "government_other": [
-  {
-   "title": "AI 전환기, 인재와 교육체계 대전환 논의 본격화",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1OWY5LTZ6ZERwUnJwSUE2bEI4M0F5bTF4QzhOejZ1NWF5bjVGZkhsZDZxX2hwQ0RaY3lnTUVrV2lneDdFM3FhX1Q0QUUzT1dGZGVjVy1rZy1ydm5rbTJIZlVjSy1LZVk?oc=5",
-   "date": "2026-12-02",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "국가인공지능전략위원회",
-   "importance": 0
-  },
   {
    "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
@@ -683,6 +672,17 @@
    "importance": 31
   },
   {
+   "title": "동아ST, 메쥬·딥카디오와 디지털 헬스케어 제품 공동개발",
+   "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172291&ref=naverpc",
+   "date": "2026-12-02",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 6,
+   "similar_count": 11,
+   "source": "medicaltimes.com",
+   "importance": 31
+  },
+  {
    "title": "비급여 제도 개편 앞둔 개원가…메디게이트, 12월 13일 병원 경영·학술...",
    "link": "https://biz.heraldcorp.com/article/10956708?ref=naver",
    "date": "2026-12-02",
@@ -747,17 +747,6 @@
    "similar_count": 7,
    "source": "edaily.co.kr",
    "importance": 28
-  },
-  {
-   "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
-   "link": "https://www.joongang.co.kr/article/25483567",
-   "date": "2026-12-01",
-   "category": "국내 의료기관",
-   "region": "국내",
-   "score": 16,
-   "similar_count": 4,
-   "source": "joongang.co.kr",
-   "importance": 27
   }
  ],
  "important_global": [
@@ -771,6 +760,17 @@
    "similar_count": 0,
    "source": "Nature",
    "importance": 9
+  },
+  {
+   "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
+   "date": "2026-12-03",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "STAT",
+   "importance": 7
   },
   {
    "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
@@ -793,6 +793,17 @@
    "similar_count": 0,
    "source": "Fierce Healthcare",
    "importance": 7
+  },
+  {
+   "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xVkxqZ1lFU1NtcnFGN2w0cVFYMFE1TkxEekFxM2MyZGYyTVhWWkJFdlZNcTFnSlBmRUxsV0RVTVZ5TWtGNUJhOWdjYUNrUzUzQXNzUk1ydnJIaXB6aG1v?oc=5",
+   "date": "2026-12-03",
+   "category": "해외 연구·학술",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "Nature",
+   "importance": 6
   },
   {
    "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
@@ -902,28 +913,6 @@
    "score": 3,
    "similar_count": 0,
    "source": "DOTmed",
-   "importance": 3
-  },
-  {
-   "title": "271 Million Queries, 4 RCTs: Clinical AI Has a Legitimacy Crisis Hiding in Plain Sight",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVjQ2dE1MRzhmYnZVVF91ai1OTnRsWG54Qm90TkN5NjdWOURYRnlXajR5RWRrdFBrY1hKaC1DN3hJNi1ZdV9WZWRnUnNOS0lsT0ZwdWZhY19pd1gxcnE1YUJEYk03RHNhRV9TdUg0amRNaVQ1Z2VsOGhaMlFWQ3hfZElPbzZoVU5XZ3NaQmNvTUdTZGJvVlVaVFJpeHpVQ2ZXWnRSZjhCdlpuRkMxNWxwLVV5SG9Jd0VCemFFLXoxSVNrMVNKcm9neDVudmkzamU4aTRmTEpFTzlKQlE?oc=5",
-   "date": "2026-12-01",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "The Clinical Trial Vanguard",
-   "importance": 3
-  },
-  {
-   "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
-   "date": "2026-12-01",
-   "category": "해외 정책·규제 (유럽·영국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "GlobeNewswire, FinanzNachrichten.de",
    "importance": 3
   }
  ],
@@ -1138,6 +1127,41 @@
     "importance": 12
    }
   ],
+  "일간지 · 중앙일보": [
+   {
+    "title": "[단독] “국립대병원 의사 충원 절반 미달”…신설 의대 3곳 인력난 우려",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
+    "date": "2026-12-03",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "“최중증 환자 48명 돌본다” 퇴근 없는 루게릭 의사의 절규",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ObzFUR09XUzNDZUZqMWhqdzQ0eXJaRGd1M0R2b1V0cUh0UjA1U1gwTzJSQlltS3dWOVktQ0xzZWhmMk9UZmp1WTFyYkUydGxlWGxSajVn?oc=5",
+    "date": "2026-12-03",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   },
+   {
+    "title": "“엑스레이 쓰지마” 뿔난 의사들…간호사, 왜 한의사 편드나",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBKUGJPSXgxWGZkcE5ZcTFsT1h3dFdYNEgtamhGNUwwd0VXSVU2a01LcWNOUGdsMGxyUEJ0Yk9JS0wwOUZ1NGZKdElwN3cya2V4YlZB?oc=5",
+    "date": "2026-12-02",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   }
+  ],
   "일간지 · 동아일보": [
    {
     "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’ 척추·관절병원으로 확대",
@@ -1278,41 +1302,6 @@
     "importance": 7
    }
   ],
-  "일간지 · 중앙일보": [
-   {
-    "title": "“엑스레이 쓰지마” 뿔난 의사들…간호사, 왜 한의사 편드나",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBKUGJPSXgxWGZkcE5ZcTFsT1h3dFdYNEgtamhGNUwwd0VXSVU2a01LcWNOUGdsMGxyUEJ0Yk9JS0wwOUZ1NGZKdElwN3cya2V4YlZB?oc=5",
-    "date": "2026-12-02",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81M3JKNzJhTGRVbU52QzNfQlFZb2lzcGRXSkF5LVRBOHY1emJqUkMxd3p2UEdrcFM0VFhfMnFyWDBEOTV4SHVkU1AwLTBDNlNqLTdkZExn?oc=5",
-    "date": "2026-12-01",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "[단독] 의료 AI 유니콘 어소트 헬스, 8월 이어 또 보안 사고｜Global Money Club",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Zay1uc2JkZ0t1TXNMSXE4TTBscDJvNm9USVhsNzZFMXFKc2xnTEV5WnF6Q2JNODA1dE8wUTJoc2p6UWM2aGFhSWt6QWVqSERET0Z2N1VrZTZZWU0?oc=5",
-    "date": "2026-12-01",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   }
-  ],
   "일간지 · JTBC": [
    {
     "title": "[단독] 의대 시험서 'AI 부정'…10일 근신 처분에 \"솜방망이냐\"",
@@ -1420,6 +1409,17 @@
   ],
   "해외 · 해외 정책·규제 (미국)": [
    {
+    "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
+    "date": "2026-12-03",
+    "category": "해외 정책·규제 (미국)",
+    "region": "해외",
+    "score": 4,
+    "similar_count": 0,
+    "source": "STAT",
+    "importance": 7
+   },
+   {
     "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVh4VEhBZHBzMTh1bWJNd3NSVEZCYUFZQkx5Um16c2E4M0I1YlI0OHBWWjdfWTZHT2tYSmU3VjFHdGFyOHhyX05wNGdsclA5bmk5Z2FNa3MwT19rdFpEdU96RDktanBoMmpVallhRFE1UlhHWkZiOHlmcWtTM0lVNEFvT0o0ZE1KSUVnRjhPVWNfT21FcGwxSG1B?oc=5",
     "date": "2026-12-02",
@@ -1440,55 +1440,20 @@
     "similar_count": 0,
     "source": "STAT",
     "importance": 6
-   },
-   {
-    "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
-    "date": "2026-12-02",
-    "category": "해외 정책·규제 (미국)",
-    "region": "해외",
-    "score": 3,
-    "similar_count": 0,
-    "source": "MedCity News",
-    "importance": 6
-   }
-  ],
-  "해외 · 해외 정책·규제 (유럽·영국)": [
-   {
-    "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
-    "date": "2026-12-01",
-    "category": "해외 정책·규제 (유럽·영국)",
-    "region": "해외",
-    "score": 3,
-    "similar_count": 0,
-    "source": "GlobeNewswire, FinanzNachrichten.de",
-    "importance": 3
-   },
-   {
-    "title": "Mayo Clinic retreats from London bricks-and-mortar to bet on European AI",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEhHcmVOU3N3ZmRqdFhhTFdScHB2enhRRDQ0YTBxWHR1U05kT1lONEp5VWRuTGhMSGFQZ1NIRmNNTzg1YXBjdWxwZi1IZGFUS3JuQl9maFo5cGVVUEZwRHFXandrZTJ5VEdVZTJEWjFjdnQxSG5iOEEzbVRjMExBRldYLTdmdFFxdmVlUF9fS0JPUmN3Vlk3ajlRaFE5M0tNYXFabDEtN1lHWkk?oc=5",
-    "date": "2026-12-02",
-    "category": "해외 정책·규제 (유럽·영국)",
-    "region": "해외",
-    "score": 2,
-    "similar_count": 0,
-    "source": "Distilled Post",
-    "importance": 2
-   },
-   {
-    "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3UyTy1LMTEydnFXT3A5LU80RGNydmFWVXF3TGRENmptMVB0aVlpRS1yQkdKa0wzX0hiX0RIWThtOTFWUjBINHZfU3Zwb2xveDY4YzhReWdobV9zOWw1dDdndGtVV2ZWaWxhV01BaC1lNWJtVmVPQ09VRHpfbWpZUWRPX2pCeGZwNC01Zk1kXzBvclRXRHlYZmJlT2Jfd3R6QzJ3Mg?oc=5",
-    "date": "2026-12-02",
-    "category": "해외 정책·규제 (유럽·영국)",
-    "region": "해외",
-    "score": 2,
-    "similar_count": 0,
-    "source": "The Guardian, Patient Safety Learning - the hub",
-    "importance": 2
    }
   ],
   "해외 · 해외 연구·학술": [
+   {
+    "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xVkxqZ1lFU1NtcnFGN2w0cVFYMFE1TkxEekFxM2MyZGYyTVhWWkJFdlZNcTFnSlBmRUxsV0RVTVZ5TWtGNUJhOWdjYUNrUzUzQXNzUk1ydnJIaXB6aG1v?oc=5",
+    "date": "2026-12-03",
+    "category": "해외 연구·학술",
+    "region": "해외",
+    "score": 3,
+    "similar_count": 0,
+    "source": "Nature",
+    "importance": 6
+   },
    {
     "title": "Lancet Trial: AI-Guided MRI Cuts Missed Cancers",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUzJnVW1sdXJIdVQ1VU1Ha0ViWTBSeVN4eklZcDhLN0pEYmtJUWM5b3B5TXBwVkYyemlWdWEzbkVHTmtZRkJuTGpDbElldEQ0TkJEMk85WHNYYzNWbmpzNHY4WlNkcm5zUXFzYkN0eWZINm84Y0swcUhMVWV0bUlacklualRtbGZqRHFvamM2VEdpQmRx?oc=5",
@@ -1510,17 +1475,41 @@
     "similar_count": 0,
     "source": "Patient Safety Learning - the hub",
     "importance": 2
+   }
+  ],
+  "해외 · 해외 정책·규제 (유럽·영국)": [
+   {
+    "title": "Mayo Clinic and Affidea to Expand AI-Enabled, Data-Driven Care in the United Kingdom and Across Europe",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUcyTGZTeGF4aDZxRXJkODYyR1ZGLVFsTURCdjgzeUxUN25qMlhuVFliamhrY1FaOHZ6cjNDVlRQVlJBYkpnOWJyMXNxMDVaV3J3OTFUbFNEZnlyblMteUx5ZjVyeWhSRDd5U3NCUlFFVDc0V2VMdF9IS0k3NHk0WnYxMEZpazFTTDFHV0Vhc2kxOXZEWG5ZZmdQQXgtRjNPSDVVMVgyTnY1aFJBblg2bktGdnVxUVNKZVdOWF9QSTVZVUQ1MTdkbVdpSGZ5Sjd0QnFmZVRHNjN4NDZWaTF1YWtzOXJoY05zeTJKZ0VMVjdkdFA1QnRGb2t4NV9ua292bkhr?oc=5",
+    "date": "2026-12-01",
+    "category": "해외 정책·규제 (유럽·영국)",
+    "region": "해외",
+    "score": 3,
+    "similar_count": 0,
+    "source": "GlobeNewswire, FinanzNachrichten.de",
+    "importance": 3
    },
    {
-    "title": "Evidence Traceability and Structured Review Aid Medical Students Under Misleading AI",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGVVT1B3NURZQy04b0VaczNMMjBsWHNqdUotNzJjT3RqanlPZHp0Z1lYT1hRV2dRbWJUNV9pcU1VZEtmNWgxekJwT0tWOURtTjIxUUhqY2ZLWHh3UUJmN3dlLTFOUFpoZlV6REthUkg2Y0s2QWNDM0o5YkxZc3NXMkc4UnpIRDhJbkI1SUtPcG9oandTTnN4VzQ3all1TTNyOUNUTWY3M2ZtSTZkVUE?oc=5",
+    "title": "Mayo Clinic to hand its London facility over to a European partner as part of an AI deal",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjZ3Ylh4U21TUXBBaFZNb05nZjQwMVNqRWZmUGpGNl9WODByeE51bjJZcFdZV2RJTXB1S0Vra2h3TEdtak9oYmtOSkMyMVpLdkJsU29DcXFScFl0dm14ZU0tLUFJRXBWRHhVcndKSGliZzdGclFqYTdGTzlTODUxdVZFbHJLT2xKR3pHUlpNU3Z2S0d1QUlEbUhzTm1KVXFKVFFmejEtLUZkelRPU0tkMVFUWlJLWHRGd1VVdjItRTMxUGFU?oc=5",
     "date": "2026-12-03",
-    "category": "해외 연구·학술",
+    "category": "해외 정책·규제 (유럽·영국)",
     "region": "해외",
-    "score": 1,
+    "score": 2,
     "similar_count": 0,
-    "source": "Bioengineer.org",
-    "importance": 1
+    "source": "Post Bulletin",
+    "importance": 2
+   },
+   {
+    "title": "Mayo Clinic retreats from London bricks-and-mortar to bet on European AI",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEhHcmVOU3N3ZmRqdFhhTFdScHB2enhRRDQ0YTBxWHR1U05kT1lONEp5VWRuTGhMSGFQZ1NIRmNNTzg1YXBjdWxwZi1IZGFUS3JuQl9maFo5cGVVUEZwRHFXandrZTJ5VEdVZTJEWjFjdnQxSG5iOEEzbVRjMExBRldYLTdmdFFxdmVlUF9fS0JPUmN3Vlk3ajlRaFE5M0tNYXFabDEtN1lHWkk?oc=5",
+    "date": "2026-12-02",
+    "category": "해외 정책·규제 (유럽·영국)",
+    "region": "해외",
+    "score": 2,
+    "similar_count": 0,
+    "source": "Distilled Post",
+    "importance": 2
    }
   ]
  },
