@@ -23,19 +23,6 @@
       ]
     },
     {
-      "name": "JTBC",
-      "sites": [
-        "jtbc.co.kr",
-        "news-ex.jtbc.co.kr"
-      ],
-      "feeds": [
-        "https://news-ex.jtbc.co.kr/v1/get/rss/issue",
-        "https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh",
-        "https://news-ex.jtbc.co.kr/v1/get/rss/section/society",
-        "https://news-ex.jtbc.co.kr/v1/get/rss/section/politics"
-      ]
-    },
-    {
       "name": "동아일보",
       "sites": [
         "donga.com"
@@ -62,9 +49,35 @@
       ]
     },
     {
+      "name": "연합뉴스",
+      "sites": [
+        "yna.co.kr",
+        "yonhapnewstv.co.kr"
+      ],
+      "feeds": [
+        "https://www.yna.co.kr/rss/news.xml",
+        "https://www.yna.co.kr/rss/health.xml",
+        "https://www.yna.co.kr/rss/industry.xml",
+        "https://www.yna.co.kr/rss/politics.xml"
+      ]
+    },
+    {
       "name": "한국일보",
       "sites": [
         "hankookilbo.com"
+      ]
+    },
+    {
+      "name": "JTBC",
+      "sites": [
+        "jtbc.co.kr",
+        "news-ex.jtbc.co.kr"
+      ],
+      "feeds": [
+        "https://news-ex.jtbc.co.kr/v1/get/rss/issue",
+        "https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh",
+        "https://news-ex.jtbc.co.kr/v1/get/rss/section/society",
+        "https://news-ex.jtbc.co.kr/v1/get/rss/section/politics"
       ]
     }
   ],
