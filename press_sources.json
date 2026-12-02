@@ -68,6 +68,16 @@
       ]
     },
     {
+      "name": "KBS",
+      "sites": [
+        "kbs.co.kr"
+      ],
+      "feeds": [
+        "https://news.kbs.co.kr/news/rss/rss-news.xml",
+        "http://world.kbs.co.kr/rss/rss_news.htm?lang=k"
+      ]
+    },
+    {
       "name": "JTBC",
       "sites": [
         "jtbc.co.kr",
@@ -78,6 +88,29 @@
         "https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh",
         "https://news-ex.jtbc.co.kr/v1/get/rss/section/society",
         "https://news-ex.jtbc.co.kr/v1/get/rss/section/politics"
+      ]
+    },
+    {
+      "name": "MBC",
+      "sites": [
+        "imbc.com",
+        "imnews.imbc.com",
+        "mbc.co.kr"
+      ],
+      "feeds": [
+        "https://imnews.imbc.com/rss/news/news_00.xml",
+        "https://imnews.imbc.com/rss/news/news_03.xml"
+      ]
+    },
+    {
+      "name": "SBS",
+      "sites": [
+        "sbs.co.kr"
+      ],
+      "feeds": [
+        "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
+        "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER",
+        "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER"
       ]
     }
   ],
