@@ -1,38 +1,38 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-02T23:28:33.057669+09:00",
+ "generated_at": "2026-12-03T00:08:53.451375+09:00",
  "prev_month": "2026-11",
- "collected_days": 2,
+ "collected_days": 3,
  "first_day": "2026-12-01",
- "last_day": "2026-12-02",
- "total": 750,
+ "last_day": "2026-12-03",
+ "total": 758,
  "prev_total": 6006,
  "by_region": {
-  "국내": 519,
+  "국내": 522,
   "일간지": 93,
-  "해외": 130,
+  "해외": 135,
   "정부": 8
  },
  "weekly": {
   "2026-W49": {
-   "국내": 519,
+   "국내": 522,
    "일간지": 93,
-   "해외": 130,
+   "해외": 135,
    "정부": 8
   }
  },
  "categories": [
   {
+   "name": "국내 · 국내 정책·규제",
+   "count": 153,
+   "prev": 1237,
+   "delta": -1084
+  },
+  {
    "name": "국내 · 국내 의료 AI 기업",
    "count": 152,
    "prev": 1103,
    "delta": -951
-  },
-  {
-   "name": "국내 · 국내 정책·규제",
-   "count": 151,
-   "prev": 1237,
-   "delta": -1086
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -42,21 +42,21 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 68,
+   "count": 69,
    "prev": 717,
-   "delta": -649
+   "delta": -648
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 53,
+   "count": 55,
    "prev": 238,
-   "delta": -185
+   "delta": -183
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 52,
+   "count": 54,
    "prev": 400,
-   "delta": -348
+   "delta": -346
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -113,16 +113,16 @@
    "delta": -77
   },
   {
+   "name": "해외 · 해외 연구·학술",
+   "count": 6,
+   "prev": 117,
+   "delta": -111
+  },
+  {
    "name": "일간지 · JTBC",
    "count": 5,
    "prev": 52,
    "delta": -47
-  },
-  {
-   "name": "해외 · 해외 연구·학술",
-   "count": 5,
-   "prev": 117,
-   "delta": -112
   },
   {
    "name": "정부 · 보건복지부",
@@ -158,7 +158,7 @@
  "keywords": [
   {
    "word": "서울대병원",
-   "count": 22,
+   "count": 23,
    "prev": 208,
    "status": ""
   },
@@ -784,6 +784,28 @@
    "importance": 7
   },
   {
+   "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFtc2NwUlNOQ2lGV0ZtN1htU0FLVlRyVm1YQjg5RzJDckttU3hTeFpNVk9nUnliNUNCQU94Z29PZkRMXzg2dmV4REdWSXhHZ1lGVzBjYXNNckthYlB2bVdhR3FXaFlPUWRNMi03MmNyLVdabDVNa2VBVW43RVdwSFcyYTdwS0tFdnQzVUZNSjU3NmVwOXVfbnVnVmh2MTNEUXFoeFNHNW5talRI?oc=5",
+   "date": "2026-12-03",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "STAT",
+   "importance": 6
+  },
+  {
+   "title": "Healthcare AI governance requires a new playbook",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZ0cHp1NWo4SVd4eVIzYkQ2Y3ZMVDNacGpVeEFIazJ3V014SjhrX3Z3YjNqY2FEdkxIeElHcTJudTNiMS1RSTlDU0NaWXZlbVNIQ3FYY3ZVUnJqNmN3Ni10U1lEYWE2UTJjeWxlMFNURTFYV2E0TVNrenJHMzBwMjZ6czBzNDlQNmxn?oc=5",
+   "date": "2026-12-03",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 3,
+   "similar_count": 0,
+   "source": "MobiHealthNews",
+   "importance": 6
+  },
+  {
    "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
    "date": "2026-12-02",
@@ -891,28 +913,6 @@
    "score": 3,
    "similar_count": 0,
    "source": "GlobeNewswire, FinanzNachrichten.de",
-   "importance": 3
-  },
-  {
-   "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
-   "date": "2026-12-01",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "KFF",
-   "importance": 3
-  },
-  {
-   "title": "AI in Clinical Study Design: What Sponsors Need to Know About LLMs, Data, and Decision Support",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnBPRGxYRmFwRjRfUXQtR2lJdW5vX29Deml4b3ZNZkEwSFVjSDN3VGxYRERIWkJpZnVWR2NfVDZfOXdMWEFyWU1LUkdoVWprQUNDSjA2WHNCYW93Mk9oaWd4a2dUTlR0WGVtMmlIN2JoRXVsaTdxZHlNUzdfcE91Uld3U0NLdmxRTGlUYThZYlF0MDM1dTR4My1ORXZvOW5WblhPY05pcnFaZkVKRmFBM1FjWnNLZHozUEFqRTB0b0taYlJOckdFYg?oc=5",
-   "date": "2026-12-01",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "Applied Clinical Trials Online",
    "importance": 3
   }
  ],
@@ -1221,14 +1221,14 @@
     "importance": 7
    },
    {
-    "title": "How healthcare’s AI surge is testing return on investment",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGxMXzhyWkV1c2tEMVVIVnA2eEZVYlhZMUFmeWRYYVlUZTN5UUZxQkdxb3hHalVQX2t5MFNDWmJldmJ5R2IxMlo4aDVua2RJSGtxUXp5OE90WmxtU2JVS0hqZDRPTlNPSlpPYlJNLW1MMEhVX2pZeklaVGF5SFlwamRvcHlsOUdjRDBWemtReGlSbkk?oc=5",
-    "date": "2026-12-02",
+    "title": "Healthcare AI governance requires a new playbook",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZ0cHp1NWo4SVd4eVIzYkQ2Y3ZMVDNacGpVeEFIazJ3V014SjhrX3Z3YjNqY2FEdkxIeElHcTJudTNiMS1RSTlDU0NaWXZlbVNIQ3FYY3ZVUnJqNmN3Ni10U1lEYWE2UTJjeWxlMFNURTFYV2E0TVNrenJHMzBwMjZ6czBzNDlQNmxn?oc=5",
+    "date": "2026-12-03",
     "category": "해외 의료기관 AI 도입·운영",
     "region": "해외",
     "score": 3,
     "similar_count": 0,
-    "source": "Modern Healthcare News",
+    "source": "MobiHealthNews",
     "importance": 6
    }
   ],
@@ -1420,6 +1420,17 @@
     "importance": 7
    },
    {
+    "title": "Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFtc2NwUlNOQ2lGV0ZtN1htU0FLVlRyVm1YQjg5RzJDckttU3hTeFpNVk9nUnliNUNCQU94Z29PZkRMXzg2dmV4REdWSXhHZ1lGVzBjYXNNckthYlB2bVdhR3FXaFlPUWRNMi03MmNyLVdabDVNa2VBVW43RVdwSFcyYTdwS0tFdnQzVUZNSjU3NmVwOXVfbnVnVmh2MTNEUXFoeFNHNW5talRI?oc=5",
+    "date": "2026-12-03",
+    "category": "해외 정책·규제 (미국)",
+    "region": "해외",
+    "score": 3,
+    "similar_count": 0,
+    "source": "STAT",
+    "importance": 6
+   },
+   {
     "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
     "date": "2026-12-02",
@@ -1429,17 +1440,6 @@
     "similar_count": 0,
     "source": "MedCity News",
     "importance": 6
-   },
-   {
-    "title": "AI in Medicine: Is Clinical Adoption Outpacing Evidence?",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmpicnpscGVYejRQSGFGbzJxWVVJbTd5eXhIRDNzVlphMDJYSkZMNnBveWlpNUkyUU5TVU9jcVNPZzVhVmJOdlNvVUY2TGNqZnpKZGx1YjVvOUpVTVBRV19HdWtEaW5FSTZ5SkRLU25JajJZZmNqVFViRlRoYWN5YXdnVjMzMVVNOTVvSDVxTHdsOTQwcWJVbWdsdkwyQkk?oc=5",
-    "date": "2026-12-02",
-    "category": "해외 정책·규제 (미국)",
-    "region": "해외",
-    "score": 4,
-    "similar_count": 0,
-    "source": "Medscape",
-    "importance": 4
    }
   ],
   "해외 · 해외 정책·규제 (유럽·영국)": [
@@ -1501,9 +1501,9 @@
     "importance": 2
    },
    {
-    "title": "Dutch Clinicians Report Simpler Decisions, Declining Relevance Using AI Evidence Tool",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0E1VWhabjVOMkNQMk9nVy1YeHpTbnVQZDNqWHlWY3pPUlVpdDBhR1FOWXNaS3gwcFVmaFZ3MGdaRkFBUXByTmpiNW1uLV9zeVNSMlJoQk9va1g4eTJNb01DNjM1TXRLaHNBOUtsRnRqZ24zQUZSRVA5TEZnQ1J3cHdoUnVTYV9WTFlVZ1ZIalpVVHA4dTZRXzV5Rk94T3VIR2s5bDhrNjZYcklSbnc?oc=5",
-    "date": "2026-12-02",
+    "title": "Evidence Traceability and Structured Review Aid Medical Students Under Misleading AI",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGVVT1B3NURZQy04b0VaczNMMjBsWHNqdUotNzJjT3RqanlPZHp0Z1lYT1hRV2dRbWJUNV9pcU1VZEtmNWgxekJwT0tWOURtTjIxUUhqY2ZLWHh3UUJmN3dlLTFOUFpoZlV6REthUkg2Y0s2QWNDM0o5YkxZc3NXMkc4UnpIRDhJbkI1SUtPcG9oandTTnN4VzQ3all1TTNyOUNUTWY3M2ZtSTZkVUE?oc=5",
+    "date": "2026-12-03",
     "category": "해외 연구·학술",
     "region": "해외",
     "score": 1,
