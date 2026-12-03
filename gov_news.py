@@ -310,6 +310,7 @@ def main():
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
     ai, health = rx(cfg["require_ai"]), rx(cfg["require_health"])
+    topic = rx(cfg.get("wide_topics", []))
     policy = rx(cfg.get("policy_pass", []))
     cutoff = datetime.now(KST) - timedelta(hours=cfg.get("hours", 168))
     api_key = os.getenv("DATA_GO_KR_KEY", "").strip()
@@ -336,7 +337,9 @@ def main():
                 dropped += 1
                 return
             a["title"] = re.sub(r"\s-\s[^-]+$", "", a["title"])  # 제목 끝 '- 매체명' 제거
-        if not any(p.search(text) for p in ai) or not (hc or any(p.search(text) for p in health) or any(p.search(text) for p in policy)):
+        wide = agency in cfg.get("wide_agencies", []) and any(p.search(text) for p in topic)
+        if not wide and (not any(p.search(text) for p in ai)
+                         or not (hc or any(p.search(text) for p in health) or any(p.search(text) for p in policy))):
             dropped += 1
             return
         key = re.sub(r"\W+", "", a["title"])
