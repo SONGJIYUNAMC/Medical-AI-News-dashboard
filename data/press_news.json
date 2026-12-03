@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T03:08:23.079165+09:00",
+  "generated_at": "2026-12-04T03:52:20.452016+09:00",
   "window_hours": 24,
-  "count": 63,
-  "filtered_out": 1785,
+  "count": 64,
+  "filtered_out": 1993,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -17,6 +17,10 @@
     "SBS"
   ],
   "errors": [
+    {
+      "query": "동아일보 RSS science.xml",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) → 구글 뉴스 검색으로 대체"
+    },
     {
       "query": "KBS RSS rss-news.xml",
       "error": "404 Client Error: Not Found for url: https://news.kbs.co.kr/news/rss/rss-news.xml → 구글 뉴스 검색으로 대체"
@@ -37,9 +41,9 @@
   "items": [
     {
       "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함",
-      "link": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
-      "summary": "병원 예약·접수 및 비대면 진료 플랫폼 ‘굿닥’에서 이용자 9만여 명의 개인정보가 유출됐다. 이달 24일부터 비대면 진료가 정식 시행되는 가운데 헬스케어 플랫폼들의 보안 체계에 대한 우려가 커지고 있다.3일 굿닥에 따르면 지난달 27일 오전 11시 17분경 외부에서 굿닥의 예약관리 시스템에 무단으로 침입하는 사고가 발생했다. 프로그램 간 데이터를 주고받는 통로인 응용프로그램 인터페이스(API)의 인증 단계에 보안상 허점이 있었던 것으로 알려졌다.이 과정에서 굿닥을 통해 병원에 접수한 이용자 9만3332명의 개인정보가 빠져나갔다. 이",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15enEzaDZGaTFfRDgtNnczcW9Xc1RpYXFHb2RSWEVTakFISkdhdmpNWWtaTGlabVJfT0N4cmRrRm94NHFuRGpmXzBSQXVoWW50VUpTNjZPOERnZFdKaDBSeldOYjZvNjNMSjJiMlI1REFmR3cxQUHSAWZBVV95cUxNV213UnBZYkptemw5c1BLRHg3dkhwN2NFTGRGV1dGOUJGd3d2ZXpOU2RVUnBRS1RlT3kzaW1NWW5xc25nTVhvUVM1VGprZ3VBNGtMam9UOC1ncUFrcFo3cE9fR1p6cHc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15enEzaDZGaTFfRDgtNnczcW9Xc1RpYXFHb2RSWEVTakFISkdhdmpNWWtaTGlabVJfT0N4cmRrRm94NHFuRGpmXzBSQXVoWW50VUpTNjZPOERnZFdKaDBSeldOYjZvNjNMSjJiMlI1REFmR3cxQUHSAWZBVV95cUxNV213UnBZYkptemw5c1BLRHg3dkhwN2NFTGRGV1dGOUJGd3d2ZXpOU2RVUnBRS1RlT3kzaW1NWW5xc25nTVhvUVM1VGprZ3VBNGtMam9UOC1ncUFrcFo3cE9fR1p6cHc?oc=5",
+      "summary": "",
       "pubDate": "2026-12-03T17:37:00+09:00",
       "category": "동아일보",
       "press": "동아일보",
@@ -409,22 +413,6 @@
       "score": 5
     },
     {
-      "title": "고성에서도 야생조류 ‘고병원성 AI’ 바이러스 검출",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-03T06:01:45+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원",
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "“최중증 환자 48명 돌본다” 퇴근 없는 루게릭 의사의 절규",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ObzFUR09XUzNDZUZqMWhqdzQ0eXJaRGd1M0R2b1V0cUh0UjA1U1gwTzJSQlltS3dWOVktQ0xzZWhmMk9UZmp1WTFyYkUydGxlWGxSajVn?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ObzFUR09XUzNDZUZqMWhqdzQ0eXJaRGd1M0R2b1V0cUh0UjA1U1gwTzJSQlltS3dWOVktQ0xzZWhmMk9UZmp1WTFyYkUydGxlWGxSajVn?oc=5",
@@ -541,6 +529,21 @@
       "source": "연합뉴스",
       "queries": [
         "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "주사액에 몰래 락스-세제 섞은 방사선사…환자 7명 피해",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YX0ZfeWREZGxEZmNzQWRKOGlYejdNbGswQ2FMaTBzaHpmOFgxVHNUa0dvV2ZydjJ6VGhrNXRfMVdwNkJOcEN1cWNTcmhJZlQ2aGFtU2V0cnNjcVZ3czJ4dWNmOVRoZ25FNVF1dHlpLVc4WXpiZXfSAWZBVV95cUxPNEYtQ1p4LU1FUkUxODJfUHJRcExpWmFDXzhwMHk4Y1JPbVhMSklfRERoRW54RmE4bmRNR0V1aFVLc1lpaWl4NjFwT3ptVTlSaTVkTVhyQVRzVlR1RGpDR1ZfQlRvQ1E?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YX0ZfeWREZGxEZmNzQWRKOGlYejdNbGswQ2FMaTBzaHpmOFgxVHNUa0dvV2ZydjJ6VGhrNXRfMVdwNkJOcEN1cWNTcmhJZlQ2aGFtU2V0cnNjcVZ3czJ4dWNmOVRoZ25FNVF1dHlpLVc4WXpiZXfSAWZBVV95cUxPNEYtQ1p4LU1FUkUxODJfUHJRcExpWmFDXzhwMHk4Y1JPbVhMSklfRERoRW54RmE4bmRNR0V1aFVLc1lpaWl4NjFwT3ptVTlSaTVkTVhyQVRzVlR1RGpDR1ZfQlRvQ1E?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T20:40:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "환자"
       ],
       "source_type": "major",
       "score": 4
@@ -696,16 +699,16 @@
       "score": 4
     },
     {
-      "title": "광명시 ‘헌법친화도시’ 선포…15개 지자체 동참 의사 밝혀",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vMlpLVTNjN0JyZ0hMQ3BDbF95a2JmM3c1VWMtankxR0Q1eDJZQU1vYVVhM0pVX1cwbkw3Y2RrMmxjbGtNb1ZsbWlpYWp3aUdCbkdtV0VvYjc3UlE?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vMlpLVTNjN0JyZ0hMQ3BDbF95a2JmM3c1VWMtankxR0Q1eDJZQU1vYVVhM0pVX1cwbkw3Y2RrMmxjbGtNb1ZsbWlpYWp3aUdCbkdtV0VvYjc3UlE?oc=5",
+      "title": "실손보험 자기부담률 높이면 의료비 감소…4세대 연 59만원 덜 썼다",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fNWpmZmpjZjBBMGVoS0RyV2ZQU0poc1RJTE1pTkRJaERrSlZRWWRqNm9hUHVwUjZXYnl4d1IxdDFlUmtaN1R1UXFwRklpTjVUU1pjdmtvR0c3aVlhUmZNbDNLa1hobGZYMFp6MGZwcVRaX1pOTXfSAWZBVV95cUxOX3RzdU1PeWE1Sy1ERlJCdkdJQXp0TlJQajBLQWVxMU1Db1Y0UDVFc0dVc0c5MTVBd3A4SWc5Y2tFNGozNGdmUHBHTGVlNHczb2RyNXZiS3k2U3JHT2RJb3dOM3BvMmc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fNWpmZmpjZjBBMGVoS0RyV2ZQU0poc1RJTE1pTkRJaERrSlZRWWRqNm9hUHVwUjZXYnl4d1IxdDFlUmtaN1R1UXFwRklpTjVUU1pjdmtvR0c3aVlhUmZNbDNLa1hobGZYMFp6MGZwcVRaX1pOTXfSAWZBVV95cUxOX3RzdU1PeWE1Sy1ERlJCdkdJQXp0TlJQajBLQWVxMU1Db1Y0UDVFc0dVc0c5MTVBd3A4SWc5Y2tFNGozNGdmUHBHTGVlNHczb2RyNXZiS3k2U3JHT2RJb3dOM3BvMmc?oc=5",
       "summary": "",
-      "pubDate": "2026-12-03T15:20:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
+      "pubDate": "2026-12-03T16:31:09+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
       "queries": [
-        "의사"
+        "의료"
       ],
       "source_type": "major",
       "score": 4
@@ -742,9 +745,9 @@
     },
     {
       "title": "급성심정지 환자 생존율 9.5%…심폐소생술 하면 15%",
-      "link": "https://www.donga.com/news/Society/article/all/20261203/135137217/1",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261203/135137217/1",
-      "summary": "급성심장정지 환자 생존율이 평균 9.5%이지만 심폐소생술을 하면 15%까지 증가하는 것으로 나타났다.질병관리청과 소방청은 3일 서울대에서 제15차 급성심장정지조사 심포지엄을 공동 개최했다. 이날 발표한 급성심장정지조사 통계를 보면 119 구급대가 의료기관으로 이송한 급성심장정지 환자는 2025년 기준 3만1764명으로 인구 10만명당 62.3명이다. 남자가 64.9%로 여자보다 많았고 연령별로는 80세 이상 31.1%, 70대 21.8%, 60대 19.1%, 50대 13.3%, 40대 6.8%, 30대 3.6%, 20대 2.2%, ",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUDk2bUNaeWl3TFh4NUpDSlRWWkdBMkJDRE5vemNRMWJfcFB5WTYzWUxPajFscG51ZllTRkx3LXVfWEo5eXZqVzRqN2dIWjRvMW1kSm1aTGVTNWZKUFR5dnVGX1ZieTAzaV8yMDhGZ3dMM085cGfSAWZBVV95cUxQY3ZrVTlWcUplbzVmT3pqTDFTc0R0YlRfZXNJbVNYeXJuWXBPbkdoMGhVWTVZbjhTQ29DeVlIZk5pQnpPaWNrWWdCWjQ5c3UwQi1SVDRSMzZZWGZERmt1bVdVSnZhRWc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkUDk2bUNaeWl3TFh4NUpDSlRWWkdBMkJDRE5vemNRMWJfcFB5WTYzWUxPajFscG51ZllTRkx3LXVfWEo5eXZqVzRqN2dIWjRvMW1kSm1aTGVTNWZKUFR5dnVGX1ZieTAzaV8yMDhGZ3dMM085cGfSAWZBVV95cUxQY3ZrVTlWcUplbzVmT3pqTDFTc0R0YlRfZXNJbVNYeXJuWXBPbkdoMGhVWTVZbjhTQ29DeVlIZk5pQnpPaWNrWWdCWjQ5c3UwQi1SVDRSMzZZWGZERmt1bVdVSnZhRWc?oc=5",
+      "summary": "",
       "pubDate": "2026-12-03T14:11:18+09:00",
       "category": "동아일보",
       "press": "동아일보",
@@ -811,6 +814,21 @@
       "source": "중앙일보",
       "queries": [
         "과기정통부"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "의료·제약계 소식 | 헬스동아",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BX1BNbXl2SmpDRXo5MVB1X2E4VkVDdjJsVm1pMmFEZ0dXVWNrMnVCdUlMY3p0cndZVDNpM0R4NWRhbjBhSDZOblZuY1U4TVU4TnZ2d3JKLTc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BX1BNbXl2SmpDRXo5MVB1X2E4VkVDdjJsVm1pMmFEZ0dXVWNrMnVCdUlMY3p0cndZVDNpM0R4NWRhbjBhSDZOblZuY1U4TVU4TnZ2d3JKLTc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T12:06:07+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료"
       ],
       "source_type": "major",
       "score": 4
@@ -891,10 +909,10 @@
       "score": 4
     },
     {
-      "title": "사치바이오, 피부과 전문의 6명으로  PLLA 의료기기 ‘매쿰7’ 자문위원단 구성",
-      "link": "https://www.donga.com/news/It/article/all/20261203/135135429/1",
-      "originallink": "https://www.donga.com/news/It/article/all/20261203/135135429/1",
-      "summary": "사치바이오가 PLLA 기반 의료기기 ‘매쿰7(McCoom7)’의 자문위원단을 꾸렸다고 3일 밝혔다. 의료 현장의 임상 경험을 모아 제품 활용의 학술 근거를 마련하겠다는 취지다. 사치바이오는 지난달 30일 서울 강남에서 자문위원단 첫 회의를 열고 매쿰7의 임상 활용 방향과 향후 연구 계획을 논의했다. 자문위원단에는 피부과 전문의 6명(성현철·정성규·노성민·심준호·신동윤·서지명 원장)이 참여했다. 매쿰7은 PLLA(폴리-L-락트산)와 HA(히알루론산)를 주성분으로 한 4등급 의료기기다. 회사 측은 자체 HDMS(High Density ",
+      "title": "사치바이오, 피부과 전문의 6명으로 PLLA 의료기기 ‘매쿰7’ 자문위원단 구성",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsaXREa1F4VGtxMTdSdTVRLWNXQ3hLeTAtdnJTUmh1MlhVSE16dkZEcHlhY1hZb3NoakFacHlZc0k1bG5oeUVlUHJpRXNiWEwxRHRBcG1BLUVEdU1TZVgyV19lLUtwazQ5bGY0ci1OONIBZkFVX3lxTE5ld2RvVkV4aFVxdElmeWNwdVFVMURvX0NyTENxYlpQN1FpVUI2c1AwSlNsNU9nWS1uU0lScGVycWlSSzRncFluOVk0U1d0QjROT2ZXY21ndnVRUm5BNUJralUwUm0zZw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsaXREa1F4VGtxMTdSdTVRLWNXQ3hLeTAtdnJTUmh1MlhVSE16dkZEcHlhY1hZb3NoakFacHlZc0k1bG5oeUVlUHJpRXNiWEwxRHRBcG1BLUVEdU1TZVgyV19lLUtwazQ5bGY0ci1OONIBZkFVX3lxTE5ld2RvVkV4aFVxdElmeWNwdVFVMURvX0NyTENxYlpQN1FpVUI2c1AwSlNsNU9nWS1uU0lScGVycWlSSzRncFluOVk0U1d0QjROT2ZXY21ndnVRUm5BNUJralUwUm0zZw?oc=5",
+      "summary": "",
       "pubDate": "2026-12-03T10:14:32+09:00",
       "category": "동아일보",
       "press": "동아일보",
@@ -951,6 +969,21 @@
       "score": 4
     },
     {
+      "title": "149곳 돌며 프로포폴 179회 투약…식약처, 43명 수사의뢰",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdFJQaE80SmpsTDhQSlpIZGllUVM5Nl9ZRlRkZGZLRmRZV0JzYWZiUHRVRkpZZEtRZ2NiUkFHWnVka0x1Q0JEUjRZT2RNQXh3YTlTbUgzZ0MzWTlfSE9rLWYxbENaM3lfQmVWYjNrMkRwTi1RSnfSAWZBVV95cUxNQW5NcVN1Q3pTbDJ6bkJLajdTa3RyeXBZSnpvMEFnWHNjOUExOEU5R2pYOWFvdi1sekg3LWg3SkVmZm5tTzk3Y3drc1BoWEx0QzJob0xXNXA1Tm9YYXBuX0V3M21Nemc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pdFJQaE80SmpsTDhQSlpIZGllUVM5Nl9ZRlRkZGZLRmRZV0JzYWZiUHRVRkpZZEtRZ2NiUkFHWnVka0x1Q0JEUjRZT2RNQXh3YTlTbUgzZ0MzWTlfSE9rLWYxbENaM3lfQmVWYjNrMkRwTi1RSnfSAWZBVV95cUxNQW5NcVN1Q3pTbDJ6bkJLajdTa3RyeXBZSnpvMEFnWHNjOUExOEU5R2pYOWFvdi1sekg3LWg3SkVmZm5tTzk3Y3drc1BoWEx0QzJob0xXNXA1Tm9YYXBuX0V3M21Nemc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T08:28:07+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "‘계약형 지역필수의사제’ 하반기 경북서 시행",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xOU1TbmxiQXlBZFZkWlVRMk1jM2c0andKa01ZQVdOOGpZNEN4V3NUU3NiQ293ajhuSnpPbndLd2lWdHBQejJzS0J2MzBvd2ZyeWxlRGlydEpWR0ZsRERTbGxoZkQ1N0Fh?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xOU1TbmxiQXlBZFZkWlVRMk1jM2c0andKa01ZQVdOOGpZNEN4V3NUU3NiQ293ajhuSnpPbndLd2lWdHBQejJzS0J2MzBvd2ZyeWxlRGlydEpWR0ZsRERTbGxoZkQ1N0Fh?oc=5",
@@ -991,21 +1024,6 @@
       "source": "중앙일보",
       "queries": [
         "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[만화 그리는 의사들]〈433〉이것도 위험해요",
-      "link": "https://www.donga.com/news/It/article/all/20261203/135133362/2",
-      "originallink": "https://www.donga.com/news/It/article/all/20261203/135133362/2",
-      "summary": "",
-      "pubDate": "2026-12-03T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의사"
       ],
       "source_type": "major",
       "score": 4

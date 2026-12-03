@@ -1,23 +1,23 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-04T03:08:24.389117+09:00",
+ "generated_at": "2026-12-04T03:52:21.430721+09:00",
  "prev_month": "2026-11",
  "collected_days": 4,
  "first_day": "2026-12-01",
  "last_day": "2026-12-04",
- "total": 1100,
+ "total": 1114,
  "prev_total": 6006,
  "by_region": {
   "국내": 738,
-  "해외": 190,
-  "일간지": 158,
+  "해외": 201,
+  "일간지": 161,
   "정부": 14
  },
  "weekly": {
   "2026-W49": {
    "국내": 738,
-   "해외": 190,
-   "일간지": 158,
+   "해외": 201,
+   "일간지": 161,
    "정부": 14
   }
  },
@@ -48,15 +48,15 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 75,
+   "count": 82,
    "prev": 400,
-   "delta": -325
+   "delta": -318
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 70,
+   "count": 74,
    "prev": 238,
-   "delta": -168
+   "delta": -164
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -89,16 +89,16 @@
    "delta": -87
   },
   {
+   "name": "일간지 · 동아일보",
+   "count": 22,
+   "prev": 116,
+   "delta": -94
+  },
+  {
    "name": "일간지 · 한국일보",
    "count": 20,
    "prev": 96,
    "delta": -76
-  },
-  {
-   "name": "일간지 · 동아일보",
-   "count": 19,
-   "prev": 116,
-   "delta": -97
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -188,7 +188,7 @@
  "keywords": [
   {
    "word": "식약처",
-   "count": 35,
+   "count": 36,
    "prev": 202,
    "status": ""
   },
@@ -199,15 +199,15 @@
    "status": ""
   },
   {
-   "word": "국회",
-   "count": 28,
-   "prev": 100,
+   "word": "FDA",
+   "count": 30,
+   "prev": 114,
    "status": ""
   },
   {
-   "word": "FDA",
+   "word": "국회",
    "count": 28,
-   "prev": 114,
+   "prev": 100,
    "status": ""
   },
   {
@@ -863,10 +863,10 @@
    "date": "2026-12-03",
    "category": "해외 정책·규제 (미국)",
    "region": "해외",
-   "score": 6,
+   "score": 7,
    "similar_count": 0,
    "source": "Modern Healthcare News",
-   "importance": 9
+   "importance": 10
   },
   {
    "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity",
@@ -1254,10 +1254,10 @@
     "date": "2026-12-03",
     "category": "해외 정책·규제 (미국)",
     "region": "해외",
-    "score": 6,
+    "score": 7,
     "similar_count": 0,
     "source": "Modern Healthcare News",
-    "importance": 9
+    "importance": 10
    },
    {
     "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
