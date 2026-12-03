@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 기사별 표시(중요도·뉴스레터 후보·분류·주간 올리기): 누구나 읽기, 로그인한 사람만 저장
+    match /marks/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['k', 'imp', 'nl', 'cat', 'ti', 'wk', 't'])
+        && request.resource.data.k is string && request.resource.data.k.size() < 600
+        && (!('imp' in request.resource.data) || request.resource.data.imp in ['', '0', '2', '3'])
+        && (!('nl' in request.resource.data) || request.resource.data.nl is bool)
+        && (!('wk' in request.resource.data) || request.resource.data.wk is bool)
+        && (!('cat' in request.resource.data) || (request.resource.data.cat is string && request.resource.data.cat.size() < 40))
+        && (!('ti' in request.resource.data) || (request.resource.data.ti is string && request.resource.data.ti.size() < 300));
+      allow delete: if false;
+    }
+
+    // 카테고리별 대표 기사 고정
+    match /pins/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['k', 'keys', 't'])
+        && request.resource.data.k is string && request.resource.data.k.size() < 200
+        && request.resource.data.keys is list && request.resource.data.keys.size() <= 2;
+      allow delete: if false;
+    }
+
+    // 주간 확정본(이번 주 확정)
+    match /weeks/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['w', 'rows', 'n', 't'])
+        && request.resource.data.w is string && request.resource.data.w.size() < 20
+        && request.resource.data.rows is string && request.resource.data.rows.size() < 900000
+        && (!('n' in request.resource.data) || request.resource.data.n is int);
+      allow delete: if false;
+    }
+  }
+}
