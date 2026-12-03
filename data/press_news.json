@@ -1,19 +1,108 @@
 {
-  "generated_at": "2026-12-03T07:26:19.217385+09:00",
+  "generated_at": "2026-12-04T03:08:23.079165+09:00",
   "window_hours": 24,
-  "count": 34,
-  "filtered_out": 1222,
+  "count": 63,
+  "filtered_out": 1785,
   "category_order": [
     "조선일보",
     "중앙일보",
-    "JTBC",
     "동아일보",
     "한겨레",
     "경향신문",
-    "한국일보"
+    "연합뉴스",
+    "한국일보",
+    "KBS",
+    "JTBC",
+    "MBC",
+    "SBS"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "KBS RSS rss-news.xml",
+      "error": "404 Client Error: Not Found for url: https://news.kbs.co.kr/news/rss/rss-news.xml → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "KBS RSS rss_news.htm?lang=k",
+      "error": "no element found: line 1, column 0 → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "MBC RSS news_00.xml",
+      "error": "mismatched tag: line 40, column 2 → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "MBC RSS news_03.xml",
+      "error": "mismatched tag: line 40, column 2 → 구글 뉴스 검색으로 대체"
+    }
+  ],
   "items": [
+    {
+      "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함",
+      "link": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
+      "summary": "병원 예약·접수 및 비대면 진료 플랫폼 ‘굿닥’에서 이용자 9만여 명의 개인정보가 유출됐다. 이달 24일부터 비대면 진료가 정식 시행되는 가운데 헬스케어 플랫폼들의 보안 체계에 대한 우려가 커지고 있다.3일 굿닥에 따르면 지난달 27일 오전 11시 17분경 외부에서 굿닥의 예약관리 시스템에 무단으로 침입하는 사고가 발생했다. 프로그램 간 데이터를 주고받는 통로인 응용프로그램 인터페이스(API)의 인증 단계에 보안상 허점이 있었던 것으로 알려졌다.이 과정에서 굿닥을 통해 병원에 접수한 이용자 9만3332명의 개인정보가 빠져나갔다. 이",
+      "pubDate": "2026-12-03T17:37:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "병원",
+        "진료",
+        "비대면 진료"
+      ],
+      "source_type": "major",
+      "score": 6
+    },
+    {
+      "title": "의료질평가 13년만에 개편…대형병원 중증 진료 집중 유도",
+      "link": "https://www.yna.co.kr/view/AKR20261202185800530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261202185800530",
+      "summary": "(서울=연합뉴스) 성서호 기자 = 상급종합병원은 중증 진료에, 종합병원은 지역의료에 집중하도록 정부의 의료질평가 체계가 13년 만에 전면 개편된...",
+      "pubDate": "2026-12-03T12:32:14+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "병원",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 6
+    },
+    {
+      "title": "유신혜 서울대병원 교수, 서재필프런티어의사상…상금 전액 기부",
+      "link": "https://www.yna.co.kr/view/AKR20261203089700530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203089700530",
+      "summary": "(서울=연합뉴스) 김잔디 기자 = 서울대병원은 유신혜 완화의료·임상윤리센터 교수가 '제2회 서재필프런티어의사상'을 받아 상금 1천만원 전액을 병...",
+      "pubDate": "2026-12-03T11:29:30+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의사",
+        "병원",
+        "서울대병원"
+      ],
+      "source_type": "major",
+      "score": 6
+    },
+    {
+      "title": "국립경국대 의대에 500병상 이상 대학병원…경북 의료지형 바꾼다",
+      "link": "https://www.yna.co.kr/view/AKR20261203059900053",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203059900053",
+      "summary": "(안동=연합뉴스) 이승형 기자 = 경북도가 국립경국대 의과대학 신설을 발판으로 지역 의료산업 육성 기반을 마련한다.",
+      "pubDate": "2026-12-03T10:02:28+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "병원",
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 6
+    },
     {
       "title": "[단독] “국립대병원 의사 충원 절반 미달”…신설 의대 3곳 인력난 우려",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
@@ -32,55 +121,308 @@
       "score": 6
     },
     {
-      "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’ 척추·관절병원으로 확대",
-      "link": "https://www.donga.com/news/Economy/article/all/20261202/135133064/1",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261202/135133064/1",
-      "summary": "대웅제약은 오산 버팀병원이 인공지능(AI) 기반 스마트 병상 모니터링 시스템 ‘씽크(thynC)’를 도입했다고 2일 밝혔다.오산 버팀병원은 감염병 중환자실과 중증환자 전담병동 등 총 30병상에 씽크를 적용했다. 척추·관절 수술을 받는 고령 환자의 심혈관계 이상 징후를 지속적으로 관찰하고 수술 전후 환자 상태를 관리하는 데 활용한다고 한다.씽크는 환자의 생체신호를 24시간 수집·분석하고 이상 징후가 감지되면 의료진에게 알림을 전송하는 시스템이다. 수집된 데이터는 병원 전자의무기록(EMR) 시스템과 연동되며 의료진은 간호사실 중앙 모니",
-      "pubDate": "2026-12-02T18:38:24+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
+      "title": "병원 도착 전 일반인에게 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
+      "link": "https://www.khan.co.kr/article/202612032056025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612032056025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "시행률 33.8%, 10년 새 2배 이상 늘어…작년 생존율·회복률 역대 최고급성심장정지 환자 중 병원 도착 전 일반인에게 심폐소생술을 받은 환자는 그렇지 않은 환자보다 생존율이 2.5배, 뇌기능회복률은 3.2배 높은 것으로 나타났다. 질병관리청과 소방청은 3일 ‘제15차 급성심장정지조사 심포지엄’을 열고 이 같은 내용의 ‘2025년 급성심장정지조사 통계’를···",
+      "pubDate": "2026-12-03T20:56:02+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
       "queries": [
         "병원",
-        "환자",
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "의사·한의사 면허 하나로 합쳐질까…의료일원화 논의 재점화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvdGFiTE1xVHJHVDhqelpPb1VrU3FPUWtMZ3RHc29HUkthcVpxQmtRc1dhOEpWN29VNkN3TVlHYmdvOGtwdVE3TG1vT00yWUg2Ul9jcEtn?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvdGFiTE1xVHJHVDhqelpPb1VrU3FPUWtMZ3RHc29HUkthcVpxQmtRc1dhOEpWN29VNkN3TVlHYmdvOGtwdVE3TG1vT00yWUg2Ul9jcEtn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T18:56:26+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의료",
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "내년 과기정통부 예산 29.7조…'AI 대전환' 확대",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 과학기술정보통신부과학기술정보통신부는 정부안에서 815억 원 증액된 29조 7천290억 원 규모의 내년 예산과 기금운용계획이 국회 …",
+      "pubDate": "2026-12-03T18:00:59+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "과기정통부",
         "AI"
       ],
       "source_type": "major",
-      "score": 6
+      "score": 5
     },
     {
-      "title": "부산 무이재한방병원 개원…암 환자 회복관리·재활 진료",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
+      "title": "4세대 실손 의료비, 1세대 보다 59만 원↓… 4세대가 필수진료 이용 더 해",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlOW9pNjF2TzlmZ1pxYWE4NXRFeXZzaXNZaUlJUGZtVGwwNFZmVkVybWROcWtqTU5Icy1WZDhUMVV4Q2x3STFtWnRmOWVLb0I5YnFMS3ViTFVrQ1RxQkI5QlB1dWZfN1ZUSnIxb3Fn0gFzQVVfeXFMTm5pV1hMVlhHcWlPSUYwaThXVHJoQXY4bnNBOHF3UmJOa0JvRG1fMXFLYlQtVFhGRG1kZ2tGWFk5T2l5R0JMRTlUNEM3WVdmVTEtV0JZRS1McVZRb21PajFZMTBOcS12TkdmeHhWdUtkNko0Zw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlOW9pNjF2TzlmZ1pxYWE4NXRFeXZzaXNZaUlJUGZtVGwwNFZmVkVybWROcWtqTU5Icy1WZDhUMVV4Q2x3STFtWnRmOWVLb0I5YnFMS3ViTFVrQ1RxQkI5QlB1dWZfN1ZUSnIxb3Fn0gFzQVVfeXFMTm5pV1hMVlhHcWlPSUYwaThXVHJoQXY4bnNBOHF3UmJOa0JvRG1fMXFLYlQtVFhGRG1kZ2tGWFk5T2l5R0JMRTlUNEM3WVdmVTEtV0JZRS1McVZRb21PajFZMTBOcS12TkdmeHhWdUtkNko0Zw?oc=5",
       "summary": "",
-      "pubDate": "2026-12-02T17:06:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "스포츠경향",
+      "pubDate": "2026-12-03T17:57:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "의료",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "식약처, 병원 돌며 '프로포폴 쇼핑' 43명 수사 의뢰‥케타민 투약도 확인",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tcU14ai1QckRqQzBreVh3UGM5UGtJRWJqT19OLW5tSzdPc1pQM3hHendZVzl1c2lrZDdxSUViSV9KU2RKZG12a3JwT1F2OE9GZk1iOFBWRWw0YXhDbzNmYW9majVvRmFxT08wY1FFZTFsa1puRnA40gF3QVVfeXFMTy1xTXhqLVByRGpDMGt5WHdQYzlQa0lFYmpPX04tbm1LN09zWlAzeEd6d1lXOXVzaWtkN3FJRWJJX0pTZEpkbXZrcnBPUXY4T0ZmTWI4UFZFbDRheENvM2Zhb2ZqNW9GYXFPTzBjUUVlMWxrWm5GcDg?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tcU14ai1QckRqQzBreVh3UGM5UGtJRWJqT19OLW5tSzdPc1pQM3hHendZVzl1c2lrZDdxSUViSV9KU2RKZG12a3JwT1F2OE9GZk1iOFBWRWw0YXhDbzNmYW9majVvRmFxT08wY1FFZTFsa1puRnA40gF3QVVfeXFMTy1xTXhqLVByRGpDMGt5WHdQYzlQa0lFYmpPX04tbm1LN09zWlAzeEd6d1lXOXVzaWtkN3FJRWJJX0pTZEpkbXZrcnBPUXY4T0ZmTWI4UFZFbDRheENvM2Zhb2ZqNW9GYXFPTzBjUUVlMWxrWm5GcDg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:42:40+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
       "queries": [
         "병원",
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
+      "link": "https://www.yna.co.kr/view/AKR20261203170900017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203170900017",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 식품의약품안전처는 내년도 예산이 올해보다 6.4% 증가한 8천850억원으로 확정됐다고 3일 밝혔다.",
+      "pubDate": "2026-12-03T17:16:57+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "식약처",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "의사·한의사 통합 논의 재개… 의학한림원 “내년 8월까지 밑그림”",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/03/ULPZWV532FGHBGUEMABPJRBOWU/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/03/ULPZWV532FGHBGUEMABPJRBOWU/",
+      "summary": "",
+      "pubDate": "2026-12-03T17:15:29+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의사",
+        "의학"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "병원 149곳 돌며 179차례 프로포폴…의료쇼핑 43명 수사 의뢰",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876644&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876644&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 식품의약품안전처의료기관을 돌아다니며 프로포폴을 과다 투약받는 이른바 '의료쇼핑' 투약자들이 무더기로 당국에 적발됐습…",
+      "pubDate": "2026-12-03T17:09:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "중증 환자 많이 맡을수록 더 지원받는다… 병원 평가 13년 만에 개편",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwa1lRbGphNHl1YTBIMzk5MTZodkw3MGFJck1pUFl4ZjF4YV9oWThwOGlDOExFNk11bUFlZ0ZsMjJialhhWng4c0twSy1yN2NmeFRfN09lcTBJUVZjNlBtTzNIQXN2TlRhRzBMbEhB0gFzQVVfeXFMTkY3QVA1ZFJmNUlIZGE1Z3dLQjJST1Z3QzAzdklGU2xaRnN1RDkzRkotbS01OWFzR2Q1LXJnVkE2WXhzWVc0RU95c3g5eEdFeDhyWTgycEV5MlcwT0hLR1R4aGl1Y25IQUcxLUFFQXdqVlgySQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwa1lRbGphNHl1YTBIMzk5MTZodkw3MGFJck1pUFl4ZjF4YV9oWThwOGlDOExFNk11bUFlZ0ZsMjJialhhWng4c0twSy1yN2NmeFRfN09lcTBJUVZjNlBtTzNIQXN2TlRhRzBMbEhB0gFzQVVfeXFMTkY3QVA1ZFJmNUlIZGE1Z3dLQjJST1Z3QzAzdklGU2xaRnN1RDkzRkotbS01OWFzR2Q1LXJnVkE2WXhzWVc0RU95c3g5eEdFeDhyWTgycEV5MlcwT0hLR1R4aGl1Y25IQUcxLUFFQXdqVlgySQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T16:17:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "병원",
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/03/ECNSKCUWSRHZVOTBFXEBFYGTHQ/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/03/ECNSKCUWSRHZVOTBFXEBFYGTHQ/",
+      "summary": "",
+      "pubDate": "2026-12-03T14:56:30+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "진료",
+        "비대면 진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "“병원 149곳 돌며 프로포폴 179회 투약”…'의료쇼핑' 의심 43명 수사 의뢰",
+      "link": "https://news.jtbc.co.kr/article/NB12331149",
+      "originallink": "https://news.jtbc.co.kr/article/NB12331149",
+      "summary": "의료기관을 돌며 프로포폴을 과다 투약받는 오남용 투약자 43명에 대해 식품의약품안전처가 수사 의뢰에 나섰습니다. 식약처는 지난해 프로포폴을 주 1회 이상 투약한 투약자 43명이 가장 많이 방문한 상위 의원급 의료기",
+      "pubDate": "2026-12-03T12:06:51+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "서재필의학상 이승규 교수, 프런티어의사상에 유신혜 교수 수상",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oYzJLLWRySlRzalh4b191eWwwVlFXNmw4WmcxZ0dTd1YxQ3NGbnM0aXRJUjZORnd2aUVsSXZiV2dTX3ZKek01N0NwM1NBcl9EcWxPdjd3?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oYzJLLWRySlRzalh4b191eWwwVlFXNmw4WmcxZ0dTd1YxQ3NGbnM0aXRJUjZORnd2aUVsSXZiV2dTX3ZKek01N0NwM1NBcl9EcWxPdjd3?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T11:10:42+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의사",
+        "의학"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CYWp5Z0xrWF9kcXJzbEZCYlRSQ0tQVWlrVjU5dTFONy05S2FmZTRGNXlmMWtzZE5XLXlYUW0yN21rMDNzRHROYks0Xzhmak1qMExtR2d0TDZaYzF5eDNTR2NjYmR3b3VNdWdsSWMyOUJwUVp0TDBz0gF3QVVfeXFMT0JhanlnTGtYX2RxcnNsRkJiVFJDS1BVaWtWNTl1MU43LTlLYWZlNEY1eWYxa3NkTlcteVhRbTI3bWswM3NEdE5iSzRfOGZqTWowTG1HZ3RMNlpjMXl4M1NHY2NiZHdvdU11Z2xJYzI5QnBRWnRMMHM?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CYWp5Z0xrWF9kcXJzbEZCYlRSQ0tQVWlrVjU5dTFONy05S2FmZTRGNXlmMWtzZE5XLXlYUW0yN21rMDNzRHROYks0Xzhmak1qMExtR2d0TDZaYzF5eDNTR2NjYmR3b3VNdWdsSWMyOUJwUVp0TDBz0gF3QVVfeXFMT0JhanlnTGtYX2RxcnNsRkJiVFJDS1BVaWtWNTl1MU43LTlLYWZlNEY1eWYxa3NkTlcteVhRbTI3bWswM3NEdE5iSzRfOGZqTWowTG1HZ3RMNlpjMXl4M1NHY2NiZHdvdU11Z2xJYzI5QnBRWnRMMHM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T10:53:35+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
+      "queries": [
         "진료",
         "환자"
       ],
       "source_type": "major",
-      "score": 6
+      "score": 5
     },
     {
-      "title": "건강검진서 고혈압 의심돼도 병원 진료 22.7%…AI가 사후관리 돕는다",
-      "link": "https://www.donga.com/news/It/article/all/20261202/135127886/2",
-      "originallink": "https://www.donga.com/news/It/article/all/20261202/135127886/2",
-      "summary": "건강검진에서 고혈압과 당뇨병이 새롭게 의심된 수검자의 병원 진료 연계율이 각각 22.7%, 39.1%에 그쳤다. 건강검진전문기관협의회와 대한검진의학회는 국회 토론회에서 AI를 활용한 질병 위험 예측과 사후관리 개선 방안을 논의했다.",
-      "pubDate": "2026-12-02T10:43:23+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
+      "title": "제주대병원, 진료교수 40명 공채…필수·중증진료 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261203075800056",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203075800056",
+      "summary": "(제주=연합뉴스) 김호천 기자 = 제주 지역의 필수·중증진료와 중환자 진료가 한층 강화될 전망이다.",
+      "pubDate": "2026-12-03T10:40:46+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
       "queries": [
         "병원",
-        "진료",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "원주 의료기기 산업 인공지능 전환 본격화…내년 국비 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261203063200062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203063200062",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주지역 의료기기 산업의 인공지능 전환을 위한 사전 실증사업 예산 32억원이 내년도 정부 예산에 새로 반...",
+      "pubDate": "2026-12-03T10:04:40+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "삼척의료원 소아 진료 밤 10시 30분까지 5시간 연장",
+      "link": "https://www.yna.co.kr/view/AKR20261203053500062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203053500062",
+      "summary": "(삼척=연합뉴스) 유형재 기자 = 강원 삼척의료원이 3일부터 평일 야간 소아청소년과 진료를 본격적으로 운영한다.",
+      "pubDate": "2026-12-03T09:40:17+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "프로포폴 맞으려 병원 149곳 돌았다…‘의료쇼핑’ 43명 수사 의뢰",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43T3d3b1Z0RFNtMzZPV0RwTmtpcUxnQW10dEN2cl9DZEkxdE5CVTBjeEptQXY5UFNXTnVBWlJKRTBNYlkwZ3ctbHJHZzdYUWk2cm14SU1n?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43T3d3b1Z0RFNtMzZPV0RwTmtpcUxnQW10dEN2cl9DZEkxdE5CVTBjeEptQXY5UFNXTnVBWlJKRTBNYlkwZ3ctbHJHZzdYUWk2cm14SU1n?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T09:25:51+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "병원 149곳 돌며 179차례 프로포폴…의료쇼핑 43명 수사 의뢰",
+      "link": "https://www.yna.co.kr/view/AKR20261203030900017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203030900017",
+      "summary": "(서울=연합뉴스) 한민구 기자 = 의료기관을 돌아다니며 프로포폴을 과다 투약받는 이른바 '의료쇼핑' 투약자들이 무더기로 당국에 적발됐다.",
+      "pubDate": "2026-12-03T08:58:48+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "고성에서도 야생조류 ‘고병원성 AI’ 바이러스 검출",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T06:01:45+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "병원",
         "AI"
       ],
       "source_type": "major",
-      "score": 6
+      "score": 5
     },
     {
       "title": "“최중증 환자 48명 돌본다” 퇴근 없는 루게릭 의사의 절규",
@@ -99,96 +441,526 @@
       "score": 5
     },
     {
-      "title": "“엑스레이 쓰지마” 뿔난 의사들…간호사, 왜 한의사 편드나",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBKUGJPSXgxWGZkcE5ZcTFsT1h3dFdYNEgtamhGNUwwd0VXSVU2a01LcWNOUGdsMGxyUEJ0Yk9JS0wwOUZ1NGZKdElwN3cya2V4YlZB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2UHBKUGJPSXgxWGZkcE5ZcTFsT1h3dFdYNEgtamhGNUwwd0VXSVU2a01LcWNOUGdsMGxyUEJ0Yk9JS0wwOUZ1NGZKdElwN3cya2V4YlZB?oc=5",
+      "title": "실손 자기부담 10%p 오르면 연간 의료비 3만9천원 감소",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMmVMX3JiaUJDa3pyQzY3V0ExdTdyTFpjdmFENGxwRkNnUy1kbjZxcGphb016Tjc5QUhycEIwYkRpVDdJZmxXZ1RCamNJdW9uUWNPMnEzcUd5YlVEWlZyWllmRnlWdDA?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMmVMX3JiaUJDa3pyQzY3V0ExdTdyTFpjdmFENGxwRkNnUy1kbjZxcGphb016Tjc5QUhycEIwYkRpVDdJZmxXZ1RCamNJdW9uUWNPMnEzcUd5YlVEWlZyWllmRnlWdDA?oc=5",
       "summary": "",
-      "pubDate": "2026-12-02T17:25:30+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의사",
-        "간호사"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "[스타트업-ing] “의료 AI는 검증이 핵심” 에버엑스, 재활 특화 AI 에이전트로 향한다",
-      "link": "https://www.donga.com/news/It/article/all/20261202/135130804/1",
-      "originallink": "https://www.donga.com/news/It/article/all/20261202/135130804/1",
-      "summary": "근골격계 디지털 헬스케어 스타트업 에버엑스의 디지털 치료기기 ‘모라큐어’가 최근 신의료기술평가 유예 고시에 따라 비급여로 병원 처방의 길이 열렸다. 지난해 12월 식약처 제조인증을 받은 지 약 11개월 만이다. 에버엑스는 미국에서 원격 재활 관리 솔루션 ‘에버엑스 리햅’으로 약 200곳과 계약을 맺었고, 싱가포르와 일본에도 법인을 세웠다.윤찬 에버엑스 대표는 정형외과 전문의 출신이다. 현재는 진료 대신 에버엑스 운영에 집중하고 있다. 사업 경험 없이 창업해 웨어러블에서 디지털 치료기기로, 다시 미국 시장으로 방향을 틀어 왔다. 윤찬",
-      "pubDate": "2026-12-02T15:37:16+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료",
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "국제성모병원, 2026 대한민국 존경받는 의료대상 수상",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4eTR3U3ZiZFp5RFl2VGZDOV83QXlkZzBSaFBQbTVITTA1aVhvZXZfRENlYS1waTQzSUsxb0FORGxOdkJyRmhvdGF4b084ejdmZDRvVXR5SWNtaW5yMU9B0gFfQVVfeXFMUHh5NHdTdmJkWnlEWXZUZkM5XzdBeWRnMFJoUFBtNUhNMDVpWG9ldl9EQ2VhLXBpNDNJSzFvQU5EbE52QnJGaG90YXhvTzh6N2ZkNG9VdHlJY21pbnIxT0E?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4eTR3U3ZiZFp5RFl2VGZDOV83QXlkZzBSaFBQbTVITTA1aVhvZXZfRENlYS1waTQzSUsxb0FORGxOdkJyRmhvdGF4b084ejdmZDRvVXR5SWNtaW5yMU9B0gFfQVVfeXFMUHh5NHdTdmJkWnlEWXZUZkM5XzdBeWRnMFJoUFBtNUhNMDVpWG9ldl9EQ2VhLXBpNDNJSzFvQU5EbE52QnJGaG90YXhvTzh6N2ZkNG9VdHlJY21pbnIxT0E?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:24:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "의료",
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "건강검진 폐암 놓친 의사 3억5천만원 배상 판결…환자도 의사였다",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQkF4VlNnaGxYbmd0d0NrMXdwVGhhY2tsbXZPQ0pjenRYTXhxVkFBR3BOVE82OGxKSmJiekN6WG9MUGNmbC1zenFhRWdNX3A1cnFjZzc1NVhqUDlNZ2RNSF8wbnA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQkF4VlNnaGxYbmd0d0NrMXdwVGhhY2tsbXZPQ0pjenRYTXhxVkFBR3BOVE82OGxKSmJiekN6WG9MUGNmbC1zenFhRWdNX3A1cnFjZzc1NVhqUDlNZ2RNSF8wbnA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T14:58:00+09:00",
+      "pubDate": "2026-12-04T01:02:00+09:00",
       "category": "한겨레",
       "press": "한겨레",
       "source": "한겨레",
       "queries": [
-        "의사",
-        "환자"
+        "의료"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "민간 의료기관 없는 읍·면 547곳···‘이동형 병원’ 개발하고도 제도에 발목",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0RnVOUnFqamRtdkUtOFQ2OE1PUWVENU1OSE5oV2FiNUpqVzliOFI1bmREd29jakxKZXpBbkF0NlFMb19HUlFSNVIzckNPb1lLUzN0Skpmc2xISEhfZFd30gFfQVVfeXFMUHRGdU5ScWpqZG12RS04VDY4TU9RZUQ1TU5ITmhXYWI1SmpXOWI4UjVuZER3b2NqTEplekFuQXQ2UUxvX0dSUVI1UjNyQ09vWUtTM3RKSmZzbEhISF9kV3c?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0RnVOUnFqamRtdkUtOFQ2OE1PUWVENU1OSE5oV2FiNUpqVzliOFI1bmREd29jakxKZXpBbkF0NlFMb19HUlFSNVIzckNPb1lLUzN0Skpmc2xISEhfZFd30gFfQVVfeXFMUHRGdU5ScWpqZG12RS04VDY4TU9RZUQ1TU5ITmhXYWI1SmpXOWI4UjVuZER3b2NqTEplekFuQXQ2UUxvX0dSUVI1UjNyQ09vWUtTM3RKSmZzbEhISF9kV3c?oc=5",
+      "title": "이승규 ‘서재필 의학상’",
+      "link": "https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/",
+      "originallink": "https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/",
       "summary": "",
-      "pubDate": "2026-12-02T11:51:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "의료",
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "박정수, 31년 떨어져 산 둘째딸에 눈물 \"美 의대 진학했지만 미안해\"('유퀴즈')",
-      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MVSWEZRWMI3TMYTBMEZDINLGGM/",
-      "originallink": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MVSWEZRWMI3TMYTBMEZDINLGGM/",
-      "summary": "[OSEN=오세진 기자] ‘유퀴즈 온 더 블럭’ 배우 박정수가 홀로 기른 두 딸 중 둘째 딸에 대해 안타까움을 전했다.2일 방영된 tvN ‘유퀴즈 온 더 블럭’(이하 ‘유퀴즈’)에서는 배우 박정수가 출연했다. 현재 배우로서, 연예인으로서 유튜브 채널과 예능 출연 등을 활발하게 하지만 사실 박정수는 처음에 연기에 대해 욕심이 크지 않았다. 스물한 살 나이에",
-      "pubDate": "2026-12-03T07:15:00+09:00",
+      "pubDate": "2026-12-04T00:39:00+09:00",
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
       "queries": [
+        "의학"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "심정지 상태로 병원 이송된 생후 6개월 여아…경찰 ‘학대 의심’ 수사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZktTVXpuQ29FVm9ENlZmX1VBdHA3engxOVpYUWUwU1RuTmI1bzJjUjlNQ0c1R0VHSE5xclVmNlA2d1dMMl94OHg3TU1zRkYzVks1ejhn?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZktTVXpuQ29FVm9ENlZmX1VBdHA3engxOVpYUWUwU1RuTmI1bzJjUjlNQ0c1R0VHSE5xclVmNlA2d1dMMl94OHg3TU1zRkYzVks1ejhn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T00:12:57+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[사랑방] 이승규 교수, 서재필의학상 수상",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM2tFNUcySFRnU3ZFdUdyaDR2MXVpSThCbWVMV0RBVVYzTzFmbjZEWmlCYkhybFJGdzBfaFNpY1dndTlHMGg0YTV2ZE1RaG1BVUZYcXhn?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM2tFNUcySFRnU3ZFdUdyaDR2MXVpSThCbWVMV0RBVVYzTzFmbjZEWmlCYkhybFJGdzBfaFNpY1dndTlHMGg0YTV2ZE1RaG1BVUZYcXhn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T00:08:19+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의학"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "포항 해병대 사격장서 총기 안전 점검 중 총상···장교 병원 후송",
+      "link": "https://www.khan.co.kr/article/202612032201001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612032201001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "해병대해병대 위관급 장교가 사격장에서 총기 안전 점검을 하던 중 총상을 입어 병원으로 후송됐다.3일 해병대에 따르면 이날 오전 경북 포항에 있는 해병대 1사단 사격장에서 장교 A씨가 사격 통제 업무를 담당하던 중 다리에 총상을 입었다.A씨는 소총 내 남은 탄을 확인하는 과정에서 총알이 발사돼 다친 것으로 전해졌다.사고 직후 A씨는 해군포항병원을 거쳐 국군수···",
+      "pubDate": "2026-12-03T22:01:00+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "해병대 사격장서 총기 안전점검하던 장교 총상…병원 후송",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU0lTMGFHblVacEhuY0RKZDJaXy1FckotLXI3bE1Id3hoRHo2SFBQbG9Zb1JlRnFEQVZ6MG9UOFE4cXA0NUdWQ1ZEQllIcnhXbTZGdC1n?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU0lTMGFHblVacEhuY0RKZDJaXy1FckotLXI3bE1Id3hoRHo2SFBQbG9Zb1JlRnFEQVZ6MG9UOFE4cXA0NUdWQ1ZEQllIcnhXbTZGdC1n?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T21:16:48+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "사격장서 총기 안전점검하던 해병대 장교 총상…병원 후송",
+      "link": "https://www.yna.co.kr/view/AKR20261203193900053",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203193900053",
+      "summary": "(포항=연합뉴스) 손대성 기자 = 해병대 위관 장교가 사격장에서 총기 안전 점검 도중 총상을 입어 병원으로 후송됐다.",
+      "pubDate": "2026-12-03T20:58:31+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"실손보험 자기부담률 높이면 의료비 감소…4세대 연 59만원↓\"(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261203134251002",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203134251002",
+      "summary": "(서울=연합뉴스) 강수련 기자 = 실손보험의 자기부담률이 높을수록 가입자의 의료비가 감소한다는 연구 결과가 나왔다. 비급여 자기부담률을 30%로...",
+      "pubDate": "2026-12-03T18:48:15+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "내년 1∼6월 출생아도 '아동기본수당' 받는다‥복지부 예산 153조원 확정",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Smg2cU54dVd2cFJsckxIQW1MTnpvQWJxX1JtZnhIUk0xQ0tXZlcxWjZSelJhVUtGdDFOYmNsaWVCZWdFTTZuQXVpdFcySmk5VG0xUHVxcER3NDJ3R1RJdU4xcUg2QWIxM0FjZ1BBUmNOd2lBZjFj0gF3QVVfeXFMUDl3TDBCc3J5SXdIbWhKRTh2NHp1LTRKdWs5TnZNT0xlWmlCNC1zQ3czcXBBYUhMeVpfS3pWQXI5bTV5Nmp4czRYTUgwQThLTnVEbVkxNi1odFdQOEoyZ3hCTGE2M2t6aTU0bzFiTW9rY3FGa3pjNjA?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Smg2cU54dVd2cFJsckxIQW1MTnpvQWJxX1JtZnhIUk0xQ0tXZlcxWjZSelJhVUtGdDFOYmNsaWVCZWdFTTZuQXVpdFcySmk5VG0xUHVxcER3NDJ3R1RJdU4xcUg2QWIxM0FjZ1BBUmNOd2lBZjFj0gF3QVVfeXFMUDl3TDBCc3J5SXdIbWhKRTh2NHp1LTRKdWs5TnZNT0xlWmlCNC1zQ3czcXBBYUhMeVpfS3pWQXI5bTV5Nmp4czRYTUgwQThLTnVEbVkxNi1odFdQOEoyZ3hCTGE2M2t6aTU0bzFiTW9rY3FGa3pjNjA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:39:03+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
+      "queries": [
+        "복지부"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "독감 의심 환자 6주 연속 증가세…‘1천명 당 48.2명’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVkYwQXB4RXAzLXNjd2NLeHgxTEFrODZNbGRKY3BzOEE4S3g1S1lwVzBsZ3RibkpLVG1fNllGa2oxZ2kzSlFpZHRaeHhOckJybmV4eUM2WWZZWGs?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nVkYwQXB4RXAzLXNjd2NLeHgxTEFrODZNbGRKY3BzOEE4S3g1S1lwVzBsZ3RibkpLVG1fNllGa2oxZ2kzSlFpZHRaeHhOckJybmV4eUM2WWZZWGs?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:32:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "“자기부담률 높을수록 의료비 감소”…4세대 실손, 1세대보다 연 59만 원↓",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xN1JYemJ5ZXphUk5OSC0xelROdlVuanpIVUJQejNxVkhYTWR3OTFTb2dzNldtTlhWQV9rOFdpZWZPWER4SFBtRkVUdHNzS3NxUi1VSGY4SnJpRkk?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xN1JYemJ5ZXphUk5OSC0xelROdlVuanpIVUJQejNxVkhYTWR3OTFTb2dzNldtTlhWQV9rOFdpZWZPWER4SFBtRkVUdHNzS3NxUi1VSGY4SnJpRkk?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:28:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "영국 의사당서 ‘스마트 안경’ 사용 금지…“변태 안경 판매 제한해야” 주장도",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udE44MEJ2d0VCV2hMRzEyNFhkbGRNMmNFZ3hydDdNTjlEY2ZyRmJIWWVYenZJUkFGbjVQWlB5NXM3dkItR2stR0w1aElzbW9GQ1lRX2FXZUFMRnJoZWdjaEhZT3BhWWhDSHdPa0VB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udE44MEJ2d0VCV2hMRzEyNFhkbGRNMmNFZ3hydDdNTjlEY2ZyRmJIWWVYenZJUkFGbjVQWlB5NXM3dkItR2stR0w1aElzbW9GQ1lRX2FXZUFMRnJoZWdjaEhZT3BhWWhDSHdPa0VB?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:21:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "경북도, 국립경국대 의대 맞춰 500병상 이상 메디컬캠퍼스 조성 본격화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vTHVuOXU1dGJLTHBoZ2VUbEVEVGVXMnMzY3E2YWVmTjVIQllyVFZ6aHNIOE1IcVZhcHV2WTBQMzgwSVF5SERMblJiMFJ6NjNJUjBNYU44RXgwcEYxX09UYTM0UmlGZ3ZTRlgtZkJWTGdnZjDSAXNBVV95cUxOb0x1bjl1NXRiS0xwaGdlVGxFRFRlVzJzM2NxNmFlZk41SEJZclRWemhzSDhNSHFWYXB1dlkwUDM4MElReUhETG5SYjBSejYzSVIwTWFOOEV4MHBGMV9PVGEzNFJpRmd2U0ZYLWZCVkxnZ2Yw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vTHVuOXU1dGJLTHBoZ2VUbEVEVGVXMnMzY3E2YWVmTjVIQllyVFZ6aHNIOE1IcVZhcHV2WTBQMzgwSVF5SERMblJiMFJ6NjNJUjBNYU44RXgwcEYxX09UYTM0UmlGZ3ZTRlgtZkJWTGdnZjDSAXNBVV95cUxOb0x1bjl1NXRiS0xwaGdlVGxFRFRlVzJzM2NxNmFlZk41SEJZclRWemhzSDhNSHFWYXB1dlkwUDM4MElReUhETG5SYjBSejYzSVIwTWFOOEV4MHBGMV9PVGEzNFJpRmd2U0ZYLWZCVkxnZ2Yw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T17:10:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
         "의대"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[인사] 질병관리청",
+      "link": "https://www.yna.co.kr/view/AKR20261203172200530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203172200530",
+      "summary": "◇ 과장급 승진",
+      "pubDate": "2026-12-03T17:07:54+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "질병관리청"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "음성군 \"공공기관 2차 이전, 충북혁신도시가 최적지\" 결의대회",
+      "link": "https://www.yna.co.kr/view/AKR20261203167500064",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203167500064",
+      "summary": "(음성=연합뉴스) 박재천 기자 = 충북 음성군은 제2차 공공기관 지방 이전과 관련, 3일 음성명작관에서 조병옥 군수와 군민 등 500여명이 참석...",
+      "pubDate": "2026-12-03T16:50:17+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "복지부 내년 예산 153조원…올해보다 11.5%↑",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VnRoVVY2RzNzQVNRcEcyVG1QZVFUZl9ONlZkNm1aeWZsbjExN19qRU5mWEEtYm44aDBSN241QkU0Y2tzdGNKcF9IbFdlaU0tZlNvbFpNMlZrUjg?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VnRoVVY2RzNzQVNRcEcyVG1QZVFUZl9ONlZkNm1aeWZsbjExN19qRU5mWEEtYm44aDBSN241QkU0Y2tzdGNKcF9IbFdlaU0tZlNvbFpNMlZrUjg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T16:41:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "복지부"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "이동근 서울센트럴병원 대표원장, 세계척추내시경학회 최우수 발표상",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MeHBkaEdmemo2b0NfcVlmYmJienBLRk5CRXNOREM2bjdacTFfa0s0ZWc0ak02SS1Ebk04UDBtbUx5YkVGdjBqUEVtOGw3N2I1U3F1emFR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MeHBkaEdmemo2b0NfcVlmYmJienBLRk5CRXNOREM2bjdacTFfa0s0ZWc0ak02SS1Ebk04UDBtbUx5YkVGdjBqUEVtOGw3N2I1U3F1emFR?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T16:40:00+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "광명시 ‘헌법친화도시’ 선포…15개 지자체 동참 의사 밝혀",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vMlpLVTNjN0JyZ0hMQ3BDbF95a2JmM3c1VWMtankxR0Q1eDJZQU1vYVVhM0pVX1cwbkw3Y2RrMmxjbGtNb1ZsbWlpYWp3aUdCbkdtV0VvYjc3UlE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vMlpLVTNjN0JyZ0hMQ3BDbF95a2JmM3c1VWMtankxR0Q1eDJZQU1vYVVhM0pVX1cwbkw3Y2RrMmxjbGtNb1ZsbWlpYWp3aUdCbkdtV0VvYjc3UlE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T15:20:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "병원 149곳에서 179차례 프로포폴 투약…오남용 의심 43명 수사의뢰",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STExvV0NsZk9wSk9DdVFyd1plRjhlZEdWR2JGbVBhRTVPcHFydTBKZXBlSkt0ZDVBbm51T2JPc3hTNVNCR2FQSWphRVNEbW13bXdhdEFBWFBESjg?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9STExvV0NsZk9wSk9DdVFyd1plRjhlZEdWR2JGbVBhRTVPcHFydTBKZXBlSkt0ZDVBbm51T2JPc3hTNVNCR2FQSWphRVNEbW13bXdhdEFBWFBESjg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T15:13:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "원주시, 내년 주요 현안사업 국비 증액…의료·안전 분야 집중",
+      "link": "https://www.yna.co.kr/view/AKR20261203138100062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203138100062",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시는 내년도 정부 예산의 국회 심의 과정에서 의료산업 육성과 시민 안전을 위한 주요 현안사업의 국비를...",
+      "pubDate": "2026-12-03T15:04:40+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "급성심정지 환자 생존율 9.5%…심폐소생술 하면 15%",
+      "link": "https://www.donga.com/news/Society/article/all/20261203/135137217/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261203/135137217/1",
+      "summary": "급성심장정지 환자 생존율이 평균 9.5%이지만 심폐소생술을 하면 15%까지 증가하는 것으로 나타났다.질병관리청과 소방청은 3일 서울대에서 제15차 급성심장정지조사 심포지엄을 공동 개최했다. 이날 발표한 급성심장정지조사 통계를 보면 119 구급대가 의료기관으로 이송한 급성심장정지 환자는 2025년 기준 3만1764명으로 인구 10만명당 62.3명이다. 남자가 64.9%로 여자보다 많았고 연령별로는 80세 이상 31.1%, 70대 21.8%, 60대 19.1%, 50대 13.3%, 40대 6.8%, 30대 3.6%, 20대 2.2%, ",
+      "pubDate": "2026-12-03T14:11:18+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "작년 급성심장정지 환자 3만2천명…생존율 9.5% 역대 최고",
+      "link": "https://www.yna.co.kr/view/AKR20261203108000530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203108000530",
+      "summary": "(서울=연합뉴스) 성서호 기자 = 지난해 인구 10만명당 62명가량이 급성심장정지를 겪은 것으로 조사됐다.",
+      "pubDate": "2026-12-03T14:00:02+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "충북대·중앙대병원 등에 신종감염병 대응 우수기관 표창",
+      "link": "https://www.yna.co.kr/view/AKR20261203059000530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203059000530",
+      "summary": "(서울=연합뉴스) 성서호 기자 = 질병관리청은 3일 올해 제2회 신종감염병 의료대응 관계기관 협의체를 열고, 우수기관과 유공자에 질병청장 표창을...",
+      "pubDate": "2026-12-03T13:30:03+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "송미령 장관, 공공거점동물병원 방문…내년 시범사업 준비 점검",
+      "link": "https://www.yna.co.kr/view/AKR20261203074300030",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203074300030",
+      "summary": "(서울=연합뉴스) 김세린 기자 = 송미령 농림축산식품부 장관은 3일 충북 청주시 충북대학교 수의과대학 동물병원을 방문해 내년 공공거점동물병원 시...",
+      "pubDate": "2026-12-03T13:30:02+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "과기정통부 예산 29.7조…R&D는 2년 새 10조 늘려",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSE93RHlrLVhXeGgwTXNWZlNqYXJlNXlnUGNJUk9NTDA0cjBWY3o3OGMxQjhld1VITEtlQjJvVFhGUEVaRlFvdjVpbWQ3bEJNQWZJSU9B?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZSE93RHlrLVhXeGgwTXNWZlNqYXJlNXlnUGNJUk9NTDA0cjBWY3o3OGMxQjhld1VITEtlQjJvVFhGUEVaRlFvdjVpbWQ3bEJNQWZJSU9B?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T12:46:57+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "과기정통부"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "당뇨병 환자, 이유 없이 살 빠지면 위·대장 내시경 검사를",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZXFBNDNmdXhaR0FQaW9lVm5jejlaQ2M1N1h5RDBxbUdCd0dhN0x5d2pVamRqN01JeFpHMGU2WGxTUUFPNFhrSUNDOG1UODVlcXlCZkowc0NvcjhlSXBTalRFV0p4SE5ZVkw2d0I5WV9GNVXSAXNBVV95cUxPNWVxQTQzZnV4WkdBUGlvZVZuY3o5WkNjNTdYeUQwcW1HQndHYTdMeXdqVWpkajdNSXhaRzBlNlhsU1FBTzRYa0lDQzhtVDg1ZXF5QmZKMHNDb3I4ZUlwU2pURVdKeEhOWVZMNndCOVlfRjVV?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZXFBNDNmdXhaR0FQaW9lVm5jejlaQ2M1N1h5RDBxbUdCd0dhN0x5d2pVamRqN01JeFpHMGU2WGxTUUFPNFhrSUNDOG1UODVlcXlCZkowc0NvcjhlSXBTalRFV0p4SE5ZVkw2d0I5WV9GNVXSAXNBVV95cUxPNWVxQTQzZnV4WkdBUGlvZVZuY3o5WkNjNTdYeUQwcW1HQndHYTdMeXdqVWpkajdNSXhaRzBlNlhsU1FBTzRYa0lDQzhtVDg1ZXF5QmZKMHNDb3I4ZUlwU2pURVdKeEhOWVZMNndCOVlfRjVV?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T11:43:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "폐렴 입원 노인 절반이 80세 이상… \"초고령 환자 퇴원 후에도 관리를\"",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxUHdUdTlha3ZHSEFKVlE2UnlFMGhiTFp0ZXkzc29TeUVHbnc5Si1HUmN3N0VVQWZxMER2SVltVWJScXBjSEF5VjNlMzFDcmpIY0xHc3BsLWc1V2pfQzY4WXZ5eFZYcnFiRF9UN2pWZ2R3RmfSAXNBVV95cUxQcVB3VHU5YWt2R0hBSlZRNlJ5RTBoYkxadGV5M3NvU3lFR253OUotR1JjdzdFVUFmcTBEdklZbVViUnFwY0hBeVYzZTMxQ3JqSGNMR3NwbC1nNVdqX0M2OFl2eXhWWHJxYkRfVDdqVmdkd0Zn?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxUHdUdTlha3ZHSEFKVlE2UnlFMGhiTFp0ZXkzc29TeUVHbnc5Si1HUmN3N0VVQWZxMER2SVltVWJScXBjSEF5VjNlMzFDcmpIY0xHc3BsLWc1V2pfQzY4WXZ5eFZYcnFiRF9UN2pWZ2R3RmfSAXNBVV95cUxQcVB3VHU5YWt2R0hBSlZRNlJ5RTBoYkxadGV5M3NvU3lFR253OUotR1JjdzdFVUFmcTBEdklZbVViUnFwY0hBeVYzZTMxQ3JqSGNMR3NwbC1nNVdqX0M2OFl2eXhWWHJxYkRfVDdqVmdkd0Zn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T11:34:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[바이오스냅] 식약처, 마약류 감시 공무원 역량 강화 교육",
+      "link": "https://www.yna.co.kr/view/AKR20261203030600017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261203030600017",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 식품의약품안전처는 지방식품의약품안전청, 지방 정부의 마약류 감시 업무 담당 공무원을 대상으로 한 온라인 교육을...",
+      "pubDate": "2026-12-03T11:10:54+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "대구세계마스터즈대회, 응급 의료 체계 구축",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRVlN2blhyblZXbnJyLVRBODh6ZUZBRlQwb1BGUnFlaU1TaXVrZWxDX3hMOTBVSkRDNWZ0aTBhcVgtVXFMbi1DZHNxbENEZFgtdXR3ZXVkdEVqTU5LaGJyX1daTmFRTU90?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRVlN2blhyblZXbnJyLVRBODh6ZUZBRlQwb1BGUnFlaU1TaXVrZWxDX3hMOTBVSkRDNWZ0aTBhcVgtVXFMbi1DZHNxbENEZFgtdXR3ZXVkdEVqTU5LaGJyX1daTmFRTU90?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T10:32:22+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "사치바이오, PLLA 의료기기 ‘매쿰7’ 전문 자문위원단 출범",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfclNRNTBFUFFnQjhmQXVrNS0yWFJYMFpFeVFXWG13OFZDcS1xUU1OR1VzMFJMUm10N3F5X01BcWU3Zm5FX1JGZGlYX2xKVVdON2lScE55X19NWHVJZ3ktRy1oNHprTVRsR21DVkx30gFzQVVfeXFMT21VQWRqQU9qU1VFNERDUXVfT0RJYk1VZlNYVkRDc2YyLTdodmhSVkl3UjEyZGNRYkVRZV9IYmRHa1E3RjViSUN3Y1VkUUZGendjWXJvV2RmalNsTVh0VklWU29nUzNzMTk3WVhnSUkyZXhxUQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfclNRNTBFUFFnQjhmQXVrNS0yWFJYMFpFeVFXWG13OFZDcS1xUU1OR1VzMFJMUm10N3F5X01BcWU3Zm5FX1JGZGlYX2xKVVdON2lScE55X19NWHVJZ3ktRy1oNHprTVRsR21DVkx30gFzQVVfeXFMT21VQWRqQU9qU1VFNERDUXVfT0RJYk1VZlNYVkRDc2YyLTdodmhSVkl3UjEyZGNRYkVRZV9IYmRHa1E3RjViSUN3Y1VkUUZGendjWXJvV2RmalNsTVh0VklWU29nUzNzMTk3WVhnSUkyZXhxUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T10:32:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "사치바이오, 피부과 전문의 6명으로  PLLA 의료기기 ‘매쿰7’ 자문위원단 구성",
+      "link": "https://www.donga.com/news/It/article/all/20261203/135135429/1",
+      "originallink": "https://www.donga.com/news/It/article/all/20261203/135135429/1",
+      "summary": "사치바이오가 PLLA 기반 의료기기 ‘매쿰7(McCoom7)’의 자문위원단을 꾸렸다고 3일 밝혔다. 의료 현장의 임상 경험을 모아 제품 활용의 학술 근거를 마련하겠다는 취지다. 사치바이오는 지난달 30일 서울 강남에서 자문위원단 첫 회의를 열고 매쿰7의 임상 활용 방향과 향후 연구 계획을 논의했다. 자문위원단에는 피부과 전문의 6명(성현철·정성규·노성민·심준호·신동윤·서지명 원장)이 참여했다. 매쿰7은 PLLA(폴리-L-락트산)와 HA(히알루론산)를 주성분으로 한 4등급 의료기기다. 회사 측은 자체 HDMS(High Density ",
+      "pubDate": "2026-12-03T10:14:32+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "병원·학교 모두 닫혔다…UAE, 이란과 사실상 단교 직전",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ZzdPblV0S1FKbmphVXFTTnN4aWF5VEU0cF84aUVyaFN4cTd0dWwzVTJiOEN1U1BsSE9rVktDT0swMnZhbUNDcG1HS19DbHU0aUdwVzhCQ0I3ZmtTNWdURzBTVU9pX25Z?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ZzdPblV0S1FKbmphVXFTTnN4aWF5VEU0cF84aUVyaFN4cTd0dWwzVTJiOEN1U1BsSE9rVktDT0swMnZhbUNDcG1HS19DbHU0aUdwVzhCQ0I3ZmtTNWdURzBTVU9pX25Z?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T09:42:58+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "울산 희귀질환 신규 등록 환자 1년 새 26% 감소",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NcUdrOTMtWU1rRVlVVUlBenl3dklHaXlrQlBnMWJ5dElmZVJ6WkswcDc5aGVzSWt4MGdUb3IzTHdNdExXMEM0SzVzbmdsM21Bb2xLZ2dZZHBJblE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NcUdrOTMtWU1rRVlVVUlBenl3dklHaXlrQlBnMWJ5dElmZVJ6WkswcDc5aGVzSWt4MGdUb3IzTHdNdExXMEM0SzVzbmdsM21Bb2xLZ2dZZHBJblE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T09:24:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "병원서 휠체어 탄 흉기범…법원 갈 땐 '두 발로' 걸었다",
+      "link": "https://news.jtbc.co.kr/article/NB12331073",
+      "originallink": "https://news.jtbc.co.kr/article/NB12331073",
+      "summary": "[앵커] 세종시 중학교에 무단 침입해 흉기로 1명을 숨지게 하고 1명을 다치게 한 30대 김모 씨가 어제 구속됐습니다. 휠체어를 타고 병원에서 나왔던 김 씨는 법원에서는 두 발로 걸어 들어갔습니다. 배승주 기자입",
+      "pubDate": "2026-12-03T08:57:28+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "‘계약형 지역필수의사제’ 하반기 경북서 시행",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xOU1TbmxiQXlBZFZkWlVRMk1jM2c0andKa01ZQVdOOGpZNEN4V3NUU3NiQ293ajhuSnpPbndLd2lWdHBQejJzS0J2MzBvd2ZyeWxlRGlydEpWR0ZsRERTbGxoZkQ1N0Fh?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xOU1TbmxiQXlBZFZkWlVRMk1jM2c0andKa01ZQVdOOGpZNEN4V3NUU3NiQ293ajhuSnpPbndLd2lWdHBQejJzS0J2MzBvd2ZyeWxlRGlydEpWR0ZsRERTbGxoZkQ1N0Fh?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-03T06:01:19+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의사"
       ],
       "source_type": "major",
       "score": 4
@@ -224,7 +996,7 @@
       "score": 4
     },
     {
-      "title": "[만화 그리는 의사들]〈433〉비법은 수면",
+      "title": "[만화 그리는 의사들]〈433〉이것도 위험해요",
       "link": "https://www.donga.com/news/It/article/all/20261203/135133362/2",
       "originallink": "https://www.donga.com/news/It/article/all/20261203/135133362/2",
       "summary": "",
@@ -234,306 +1006,6 @@
       "source": "동아일보",
       "queries": [
         "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[Dr.이은봉의 의학 연구 다이제스트] 뼈·뇌는 한몸… 골밀도 높으면 인지기능도 좋아",
-      "link": "https://www.chosun.com/medical/2026/12/03/ZAP63T3ZNFG5VFLCTL3O4E2LYM/",
-      "originallink": "https://www.chosun.com/medical/2026/12/03/ZAP63T3ZNFG5VFLCTL3O4E2LYM/",
-      "summary": "",
-      "pubDate": "2026-12-03T00:39:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의학"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "졸음운전하다 유치원 버스 ‘쾅’…어린이 19명 등 22명 병원行",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sREVJQU9UME03NXdEZW52dDVrbDVNQmRhS0hvb1pFbWh5M2Q2VkdBX0cyYnRRdnAxNnBNUUltc2Z0ZTRGSWJ3bWRFQ0VCaFFORnF6Y2FB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sREVJQU9UME03NXdEZW52dDVrbDVNQmRhS0hvb1pFbWh5M2Q2VkdBX0cyYnRRdnAxNnBNUUltc2Z0ZTRGSWJ3bWRFQ0VCaFFORnF6Y2FB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T18:23:34+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "장애인도 쉽게 읽는 판결문… 서울행정법원, 복지부 장관 표창",
-      "link": "https://www.chosun.com/national/court_law/2026/12/02/WOY5RH4QBRHDZGTO3NU6QSIGY4/",
-      "originallink": "https://www.chosun.com/national/court_law/2026/12/02/WOY5RH4QBRHDZGTO3NU6QSIGY4/",
-      "summary": "",
-      "pubDate": "2026-12-02T18:20:50+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "SCL, 무증상 말라리아 감염자 조기 발견…질병관리청장 표창",
-      "link": "https://www.donga.com/news/It/article/all/20261202/135132830/2",
-      "originallink": "https://www.donga.com/news/It/article/all/20261202/135132830/2",
-      "summary": "서울의과학연구소(SCL)가 말라리아 감염자 조기 발견과 국가 감염병 감시체계 강화에 기여한 공로로 질병관리청장 표창을 받았다. SCL은 일반 검체 분석 과정에서 무증상 감염자를 발견하고 양성 발생 현황을 매월 정기 보고해 왔다.",
-      "pubDate": "2026-12-02T18:14:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "질병관리청"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "중앙선 침범 SUV, 유치원 버스와 충돌...어린이 19명 등 22명 병원 이송",
-      "link": "https://news.jtbc.co.kr/article/NB12331021",
-      "originallink": "https://news.jtbc.co.kr/article/NB12331021",
-      "summary": "전북 전주의 한 도로에서 유치원 통학버스와 SUV가 충돌해 어린이 등 22명이 다쳤습니다. 오늘(2일) 오후 2시 39분쯤 전북 전주시 덕진구 우아동의 한 도로에서 유치원 통학버스와 SUV 차량이 충돌하는 사고가",
-      "pubDate": "2026-12-02T17:30:18+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "당뇨 환자, 무조건 살 빼라?…\"위장관암 사망 위험 저체중일 때 더 높다\"",
-      "link": "https://news.jtbc.co.kr/article/NB12330994",
-      "originallink": "https://news.jtbc.co.kr/article/NB12330994",
-      "summary": "당뇨병 환자가 체중을 줄인다고 해서 방심할 수는 없다는 의료계 경고가 나왔습니다. 마른 당뇨병 환자가 오히려 고도비만인 환자보다 식도암이나 위암, 대장암 같은 위장관암으로 사망할 위험이 더 크다는 연구 결과가 나온",
-      "pubDate": "2026-12-02T16:51:39+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "전주서 유치원 버스·승용차 충돌… 어린이 등 22명 병원 이송",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WU19YOU85STcxT1NyX1RrRXBIV2NyLVVqN2NZRDY2eHFfSjY3c1BHaUp3RjFsdGQ2N1Z4OUsyMWlieUxZVDdkcFdaaG1xRXBWUEtzdUpYVkt2NlNNbFZtQ3F0ZUswTlFwNjV2VXlB0gFzQVVfeXFMTjZjQ29MY1JuOFNMWU9mWDNseGdmUXJVTkNzMVpkMWxjdTVQRHhVVjh0N3RVbGo5blRkSkVaTGxaR0VENi1VdVF3NXNHMm5IQ2lyckJLQTE1elI5R0lzRlJOZG5TNTl0Mk5MVEJYVk41T1lidw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WU19YOU85STcxT1NyX1RrRXBIV2NyLVVqN2NZRDY2eHFfSjY3c1BHaUp3RjFsdGQ2N1Z4OUsyMWlieUxZVDdkcFdaaG1xRXBWUEtzdUpYVkt2NlNNbFZtQ3F0ZUswTlFwNjV2VXlB0gFzQVVfeXFMTjZjQ29MY1JuOFNMWU9mWDNseGdmUXJVTkNzMVpkMWxjdTVQRHhVVjh0N3RVbGo5blRkSkVaTGxaR0VENi1VdVF3NXNHMm5IQ2lyckJLQTE1elI5R0lzRlJOZG5TNTl0Mk5MVEJYVk41T1lidw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T16:42:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "서울행정법원, 복지부장관 표창...\"장애인 사법 접근권 강화\"",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NYmVWU1JyWmNrU1NneUNDV2JKN3MtdmQyWFg1aldvaWpWNjVXZjdWdmdObDVwOGUxZmozMzlJMkpoSW5iM3JSMlRFWWxpSmw2U1RQWE15cG43MmpPRVRBS3UxZWU1eXl0elN5NWFrb3JWb1HSAXNBVV95cUxNTWJlVlNSclpja1NTZ3lDQ1diSjdzLXZkMlhYNWpXb2lqVjY1V2Y3VnZnTmw1cDhlMWZqMzM5STJKaEluYjNyUjJURVlsaUpsNlNUUFhNeXBuNzJqT0VUQUt1MWVlNXl5dHpTeTVha29yVm9R?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NYmVWU1JyWmNrU1NneUNDV2JKN3MtdmQyWFg1aldvaWpWNjVXZjdWdmdObDVwOGUxZmozMzlJMkpoSW5iM3JSMlRFWWxpSmw2U1RQWE15cG43MmpPRVRBS3UxZWU1eXl0elN5NWFrb3JWb1HSAXNBVV95cUxNTWJlVlNSclpja1NTZ3lDQ1diSjdzLXZkMlhYNWpXb2lqVjY1V2Y3VnZnTmw1cDhlMWZqMzM5STJKaEluYjNyUjJURVlsaUpsNlNUUFhNeXBuNzJqT0VUQUt1MWVlNXl5dHpTeTVha29yVm9R?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T16:36:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "교통안전공단, 복지부 장관 표창…교통안전 전문성 살린 지역 상생",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XdFBPZTZKRWZKRjdRaXZ1QVM3cXZyVVFoVS1QaHZEMmlRMzgwd3NrNjBMMkhqUExNXy1ZQ1FTai1yOXhMcmhYZFdmeGNBSFNnTmVfSE9MTEVVUEdFb1o0R0hxeGxuRk9NQ0ZXLTlGdTVIRzTSAXNBVV95cUxPV3RQT2U2SkVmSkY3UWl2dUFTN3F2clVRaFUtUGh2RDJpUTM4MHdzazYwTDJIalBMTV8tWUNRU2otcjl4THJoWGRXZnhjQUhTZ05lX0hPTExFVVBHRW9aNEdIcXhsbkZPTUNGVy05RnU1SEc0?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XdFBPZTZKRWZKRjdRaXZ1QVM3cXZyVVFoVS1QaHZEMmlRMzgwd3NrNjBMMkhqUExNXy1ZQ1FTai1yOXhMcmhYZFdmeGNBSFNnTmVfSE9MTEVVUEdFb1o0R0hxeGxuRk9NQ0ZXLTlGdTVIRzTSAXNBVV95cUxPV3RQT2U2SkVmSkY3UWl2dUFTN3F2clVRaFUtUGh2RDJpUTM4MHdzazYwTDJIalBMTV8tWUNRU2otcjl4THJoWGRXZnhjQUhTZ05lX0hPTExFVVBHRW9aNEdIcXhsbkZPTUNGVy05RnU1SEc0?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:50:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "서동원 바른세상병원장, ‘한국 사회공헌 스포츠 대상’ 수상",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1maUVtbmVXRjZibkZEa0hXOEpBek5fckJzOXUyQXFXZHNmX0FqN005Q2JXNUgxNnlNLV85MlA5SUQ0bnBlcHZKV2xCWHVhZmFqNzVyWmFja0xQWVZybHNR0gFfQVVfeXFMTWZpRW1uZVdGNmJuRkRrSFc4SkF6Tl9yQnM5dTJBcVdkc2ZfQWo3TTlDYlc1SDE2eU0tXzkyUDlJRDRucGVwdkpXbEJYdWFmYWo3NXJaYWNrTFBZVnJsc1E?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1maUVtbmVXRjZibkZEa0hXOEpBek5fckJzOXUyQXFXZHNmX0FqN005Q2JXNUgxNnlNLV85MlA5SUQ0bnBlcHZKV2xCWHVhZmFqNzVyWmFja0xQWVZybHNR0gFfQVVfeXFMTWZpRW1uZVdGNmJuRkRrSFc4SkF6Tl9yQnM5dTJBcVdkc2ZfQWo3TTlDYlc1SDE2eU0tXzkyUDlJRDRucGVwdkpXbEJYdWFmYWo3NXJaYWNrTFBZVnJsc1E?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:38:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "우상호 강원지사 “속초의료원 12월부터 임금 정상 지급”…재정 지원 약속",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wNGlaa0I2TjVHTmtSbTJnUkdUYWxwT29PcnluUk9iNWNxRFpWcUpVdFkyS0FqeXpiTTAxR2NodzFVTGQxTzRxWnVMZGtoa2tadmFiY1NodTJybU1oaE9HYkdSVQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wNGlaa0I2TjVHTmtSbTJnUkdUYWxwT29PcnluUk9iNWNxRFpWcUpVdFkyS0FqeXpiTTAxR2NodzFVTGQxTzRxWnVMZGtoa2tadmFiY1NodTJybU1oaE9HYkdSVQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:35:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘속초의료원 12월부터 임금 정상화’…우상호 강원지사, 긴급 지시",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wNGlaa0I2TjVHTmtSbTJnUkdUYWxwT29PcnluUk9iNWNxRFpWcUpVdFkyS0FqeXpiTTAxR2NodzFVTGQxTzRxWnVMZGtoa2tadmFiY1NodTJybU1oaE9HYkdSVQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wNGlaa0I2TjVHTmtSbTJnUkdUYWxwT29PcnluUk9iNWNxRFpWcUpVdFkyS0FqeXpiTTAxR2NodzFVTGQxTzRxWnVMZGtoa2tadmFiY1NodTJybU1oaE9HYkdSVQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:29:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "'친한' 안상훈 \"한동훈, 복당 후 전대 출마 의사… 판 바뀔 것\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tWERMZldhSkx3akstVEozMi1fS0lGNzdyMVdPc0hDUWMweTlMdkNCS0Y5WERwekRnSmxEaE5kWXZFSWJ0S1BydmRueTZNaHdIT3ZXLXhUSnlEekFkWTZEU0d4eVBnSTRoWWtBVXR30gFzQVVfeXFMUFNReVBMVE93Qi01anBjUGNCZ2hBTUdNVm9jdFhRMjdLUFpUNzJVSnNTS3h0QmNaOVZsR1VKUFVzM2Vsblo1RkRVZ3dvMElPYXpHOXVzQ2ZpaVRuTDZOejJveFhpT29HZl9yc0dST2Eya2FLNA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tWERMZldhSkx3akstVEozMi1fS0lGNzdyMVdPc0hDUWMweTlMdkNCS0Y5WERwekRnSmxEaE5kWXZFSWJ0S1BydmRueTZNaHdIT3ZXLXhUSnlEekFkWTZEU0d4eVBnSTRoWWtBVXR30gFzQVVfeXFMUFNReVBMVE93Qi01anBjUGNCZ2hBTUdNVm9jdFhRMjdLUFpUNzJVSnNTS3h0QmNaOVZsR1VKUFVzM2Vsblo1RkRVZ3dvMElPYXpHOXVzQ2ZpaVRuTDZOejJveFhpT29HZl9yc0dST2Eya2FLNA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:19:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "60대 촉법 김갑수 \"노인전문 내과의사가 진단한 유시민의 증상은~\"(261202 수요일 방송) 김용남 김갑수 박진영 허재무",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSeW9IYXc0ZDk4TFNrdERUbnBUS05lUjhlNEJPS3VfM3pUb0FKVmwzRWF1R085eXJqeHNDVEpnckRFMXVCb0ZwanV0ODdWU3V5c3UzT2p4d2U4WEJuYjE3a2JR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSeW9IYXc0ZDk4TFNrdERUbnBUS05lUjhlNEJPS3VfM3pUb0FKVmwzRWF1R085eXJqeHNDVEpnckRFMXVCb0ZwanV0ODdWU3V5c3UzT2p4d2U4WEJuYjE3a2JR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T15:10:10+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "김진국 제이피아이헬스케어 대표 “40년 쌓은 그리드 기술, 의료 넘어 산업 현장으로”",
-      "link": "https://www.donga.com/news/It/article/all/20261202/135130220/1",
-      "originallink": "https://www.donga.com/news/It/article/all/20261202/135130220/1",
-      "summary": "1980년 설립된 국내 첫 그리드(Grid) 제조사 제이피아이헬스케어가 부품 중심 사업의 틀을 넘어 의료영상 완제품과 산업용 검사 시장으로 영역을 넓힌다. 그리드는 엑스레이 장비의 핵심 부품으로, 피사체에서 나온 산란 X선을 걸러내 영상 화질을 또렷하게 한다.제이피아이헬스케어 측에 따르면 그리드 부문 글로벌 점유율은 약 40%로 1위이며, 80여 개국 약 300개 협력사와 거래하고 있다. 부품에서 쌓은 기술과 신뢰를 토대로 완제품 개발에 힘을 싣는 방식으로 성장 전략을 짜고 있다. 46년 역사를 이어온 회사의 경영 판단과 상장 이후",
-      "pubDate": "2026-12-02T14:53:02+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "경복대 간호대학, 13개 의료기관과 ‘미래 간호교육 방향’ 논의",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50bmluMW43ME9OOTRseFB4WmRXS05xR3k3TWdacDZldml0R0szaWMzeUFQd3V3UV9QYVhwYXZCX0puY1YtZS1JSTJGMXhjX0tOTmdYUHNR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50bmluMW43ME9OOTRseFB4WmRXS05xR3k3TWdacDZldml0R0szaWMzeUFQd3V3UV9QYVhwYXZCX0puY1YtZS1JSTJGMXhjX0tOTmdYUHNR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T14:50:00+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "충북 증평 식품 물류센터에서 암모니아 누출…직원 4명 병원 이송",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CTmM4dENKZzNUQU93akVqeWZTQW81MFdMVDJnNFlCZDNLNlJmLWVmcUljNFUzeTY4NWFZbWE2WTU3bzFWTy1NbEtHc0VmMDJ6ZGtDc1h6NFRiY0ViOHM4cnRxOU9lWlZk?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CTmM4dENKZzNUQU93akVqeWZTQW81MFdMVDJnNFlCZDNLNlJmLWVmcUljNFUzeTY4NWFZbWE2WTU3bzFWTy1NbEtHc0VmMDJ6ZGtDc1h6NFRiY0ViOHM4cnRxOU9lWlZk?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T14:05:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "\"안전한 다회용기 사용\"... 맘마워시, 대구 유일 식약처 안심세척업소 선정",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wY1hiSkxDVy15aVpZazl1eHEwLXhtTUVkbFNzTFZ3VWRwZlFDdHRxTzFxWlFPYUZIZGU5dkhIRmxCMEdkSXkyMDBaMEJJM2dFdGI4ejcwRlplSVJGMjVLTzB3em5jazQxTWlVU0VR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wY1hiSkxDVy15aVpZazl1eHEwLXhtTUVkbFNzTFZ3VWRwZlFDdHRxTzFxWlFPYUZIZGU5dkhIRmxCMEdkSXkyMDBaMEJJM2dFdGI4ejcwRlplSVJGMjVLTzB3em5jazQxTWlVU0VR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T11:25:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "식약처"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "피노, ‘2026 고객 신뢰도 1위 프리미엄 브랜드’ 의료기기디자인 부문 수상",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsZGRJZExYQXBNQnF1amNzcEE4bVJRVUZwN1djRDZzczlUVm1EcXVLaXNKMkxxZV9UZjNYOHJseVBMUDY5SXlNaUh3aGN4TU0ySHdwbWV4UnotZU5EbmRBVW9LZTNrdXRrRkhTSWFn0gFzQVVfeXFMT3FBR2dpV1JYc0MwMk83OGFhbWxjUFRBNGlfdzNvdEZ4aVcwTDFBZHM4NUlHYmtZUFdIMHZsV2N3VS1RY0FGZTJEU3NhUGZVUGFrM1QtbXlRUnFiVTE4ZUtwc0o3LW9URUNvNlZTMlJTakFBSQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsZGRJZExYQXBNQnF1amNzcEE4bVJRVUZwN1djRDZzczlUVm1EcXVLaXNKMkxxZV9UZjNYOHJseVBMUDY5SXlNaUh3aGN4TU0ySHdwbWV4UnotZU5EbmRBVW9LZTNrdXRrRkhTSWFn0gFzQVVfeXFMT3FBR2dpV1JYc0MwMk83OGFhbWxjUFRBNGlfdzNvdEZ4aVcwTDFBZHM4NUlHYmtZUFdIMHZsV2N3VS1RY0FGZTJEU3NhUGZVUGFrM1QtbXlRUnFiVTE4ZUtwc0o3LW9URUNvNlZTMlJTakFBSQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T10:43:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[단독] 필수의료 살린다더니…이달 전공의 수련수당 40% 삭감",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dDZ2ajNZUjFMdlM5THMzWkVGNERpSlpkcUNUU2k4LXJFbzBTZlNXOWpvOTFrWnZiYjlpVGtzaWluQTdKczA4VUFpOWYyRW5HamY5d0J3?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dDZ2ajNZUjFMdlM5THMzWkVGNERpSlpkcUNUU2k4LXJFbzBTZlNXOWpvOTFrWnZiYjlpVGtzaWluQTdKczA4VUFpOWYyRW5HamY5d0J3?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-02T10:02:29+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의료"
       ],
       "source_type": "major",
       "score": 4
