@@ -1,15 +1,20 @@
 {
-  "generated_at": "2026-12-04T05:11:05.522853+09:00",
+  "generated_at": "2026-12-04T06:01:40.228775+09:00",
   "window_hours": 48,
-  "count": 98,
-  "filtered_out": 523,
+  "count": 87,
+  "filtered_out": 451,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
     "해외 의료기관 AI 도입·운영",
     "해외 연구·학술"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "Nature Medicine artificial intelligence [US]",
+      "error": "HTTP 429"
+    }
+  ],
   "items": [
     {
       "title": "AI Tracker: Study finds AI can flag critical patient messages",
@@ -32,6 +37,25 @@
       ],
       "preferred": true,
       "score": 6
+    },
+    {
+      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRE9rV0IxVUpRU3R3R2lzOTBsS2w0bHNwRFNCZk4tQU1UcnprMkVZT0VucFpFbjJqR1BJdnc5MVRqZDZETXZGNzdpSlF0Ny1QRTFaZ1JRVXBUY2FkTVV6WGhWU1JWYmVWZXFCX0F0aWMxMjl1XzdzaEo1RnhKekVfbmdnTE5fWG5HMlhxb25xeEZKQmJEYjFKYUp2SkhJV3lRcEpIWUI2U3dVdTI1Szg0RVN6dnAtMUpoa19lNHM4WjNzYjdZOGNUVGdLdzhudExKdklhMVJFVWZNOGZW?oc=5",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "pubDate": "2026-12-04T00:30:00+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA AI-enabled medical devices",
+        "FDA artificial intelligence guidance medical"
+      ],
+      "sources": [
+        "PR Newswire",
+        "Yahoo Finance",
+        "ECRI"
+      ],
+      "preferred": false,
+      "score": 4
     },
     {
       "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study",
@@ -119,24 +143,6 @@
       "score": 3
     },
     {
-      "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRE9rV0IxVUpRU3R3R2lzOTBsS2w0bHNwRFNCZk4tQU1UcnprMkVZT0VucFpFbjJqR1BJdnc5MVRqZDZETXZGNzdpSlF0Ny1QRTFaZ1JRVXBUY2FkTVV6WGhWU1JWYmVWZXFCX0F0aWMxMjl1XzdzaEo1RnhKekVfbmdnTE5fWG5HMlhxb25xeEZKQmJEYjFKYUp2SkhJV3lRcEpIWUI2U3dVdTI1Szg0RVN6dnAtMUpoa19lNHM4WjNzYjdZOGNUVGdLdzhudExKdklhMVJFVWZNOGZW?oc=5",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "pubDate": "2026-12-04T00:30:00+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA AI-enabled medical devices",
-        "FDA artificial intelligence guidance medical"
-      ],
-      "sources": [
-        "PR Newswire",
-        "Yahoo Finance"
-      ],
-      "preferred": false,
-      "score": 3
-    },
-    {
       "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
       "source": "STAT",
@@ -180,22 +186,6 @@
       ],
       "sources": [
         "MobiHealthNews"
-      ],
-      "preferred": true,
-      "score": 3
-    },
-    {
-      "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9oTERMYVJHaTVOcVhTUEFnQmY3Q0NRN3pUSFQ1OTdxeUY4eFY5OGRNOWgwcTgwV1phN0dWdGhpU1hzVEdJbnBfOE92eHlvdEozZU1zamkyeVNHeDRRZGxEblNKbE43SDRNcjFKbnFmWTZTV09yWHhwSnE5YlNJNXpDbmtMNnJPSTU4M1BnbVdrcURIVmlNWmY5Y3pEOEVOVUdFeVhHRUx5TFNnSU9ZamVCNzFoQlNtbERfa254ZDFhZw?oc=5",
-      "source": "MedCity News",
-      "source_url": "https://medcitynews.com",
-      "pubDate": "2026-12-02T09:12:23+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA artificial intelligence guidance medical"
-      ],
-      "sources": [
-        "MedCity News"
       ],
       "preferred": true,
       "score": 3
@@ -354,23 +344,6 @@
       "score": 2
     },
     {
-      "title": "What Does the FDA Pathway Update Mean for Echo IQ Limited (ASX:EIQ) and Its Cardiac AI Platform?",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFqQnVINEp6cWJFZl9tR2pGd2t5M1NIaHp2WUNNOTNtUUlWS3JDOGJOLXhZeXFmbjUxd2twSzF4Y0xqY0FHNV92cElRTVNHNi1DY2Z0MUVnMFFIX3ZjcllDYS0zWFFPWFVrRTB6d0dXUkpJRGo0VnJ2dEZzVEJsbGRfU29DMVBGSTRTcTRBUGZFN1lHQWNoYWZ4Y3phTmN6SWtXMnBaeHZ2cDRPX2hnc09NdlV5bXB0R24yd19LbWtTWGRFcmJ5bjlJMA?oc=5",
-      "source": "Kalkine",
-      "source_url": "https://kalkine.com.au",
-      "pubDate": "2026-12-02T20:55:00+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA artificial intelligence guidance medical",
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "Kalkine"
-      ],
-      "preferred": false,
-      "score": 2
-    },
-    {
       "title": "The ‘AI penalty’: Could disagreeing with an algorithm land physicians in legal trouble?",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc1JoSmltSFBpSTJCdElOWHdkWlBEelcxYmYtbXQ5NW0xeTd3ZXNjX1dUWm5hT25lNGxfQ2s1VWlGNlg5a3QwcjNSZnl1Y0Z0NlVDMlZ6X3c4ZHh1d3hxbDRfMGRBYUN2YzB6Wk5OSjFad2YxQXpOdGFCM0k1U2Zxdm0wWElkMzJxb2lkTFpjUXlIc0U5cldHTUpNYXE4dlo0TVliQU1sZjNsOFJmWFdhTEcwQWFubDd1Q3pUREtYa0lEZGRKSGVoa1VhLTlLSXlVSS1N?oc=5",
       "source": "MDLinx",
@@ -422,23 +395,6 @@
       "score": 2
     },
     {
-      "title": "Strategic Dormancy as a Governance Design Question for Clinical AI",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2Z5Ty1sWkZ6bFBfOUtJdGM1Q0hkNzZWOFNhTnFzOTBOV2tTX3plc3pZVHRuZGRWdmlzNFZXQjUyeXJSQmJ3bXhCVjlqWk5SYVUwdGVFN0oxR1RtTlliZXVXeF9lenF5RUd0cklIZUFQS0ZQVF96VUlzaUFrcEFtcUFWdU1ya1lDOVFCMDBoNUZaamUyWm1jdWl3MDZqclhLS01WMG9zNy1lNzVtbWktOE5oSDhzeGNtZ2ttcGh4RXdJalhyVVlR?oc=5",
-      "source": "The Des Moines Register",
-      "source_url": "https://www.desmoinesregister.com",
-      "pubDate": "2026-12-02T08:47:22+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "The Des Moines Register",
-        "Columbia Daily Tribune"
-      ],
-      "preferred": false,
-      "score": 2
-    },
-    {
       "title": "Kenya moves to Integrate Artificial Intelligence into Health Services",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemlfQ01VRjJONW1aUnFnWGlyc2Mxd1A3dzUyakhmVmhEbGM0SDcyWTM3Qk43a2Z4QWxfN09Yd3R5eHg1UTZFVGJGUHhTN3lhTDU2aTBNbWgyQ1dENzlSU3RSVDRab1lUQXdqZTVfY0hfY2VNNDU0bFQwdGtyQUlYeUQwdGNlcjg2aW52Sm1ZWWxjb1ZieG10a1lB?oc=5",
       "source": "Radiokaya",
@@ -450,6 +406,22 @@
       ],
       "sources": [
         "Radiokaya"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Surgical Patient Set on Fire, Suit Claims; Doc Missing; Hospital Sued Over AI Scribe",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96MG1jblBmTTktWTMxQUsxd1FmcGRqUDUxZlZkdEFod2RrU0V3RjM1bTlmeHM3R05GX3Z0a0V4UE5yVDBDT2EwYkQtWERLU24yLVVhU3c1cWhoZV9mY0RMWDZYcVFNUG8zWS1xeA?oc=5",
+      "source": "MedPage Today",
+      "source_url": "https://www.medpagetoday.com",
+      "pubDate": "2026-12-04T03:44:25+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system ambient AI scribe"
+      ],
+      "sources": [
+        "MedPage Today"
       ],
       "preferred": false,
       "score": 1
@@ -594,22 +566,6 @@
       ],
       "sources": [
         "techbuzzireland.com"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "How Can Health Systems Apply AI to Patient Navigation Gaps?",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNl96TWtHY3ZaVnlORGljSUs1b0hOMllDc2x0UmZ5VllIcWJMMHlqdWpZVkVVN2F5TkM4dHBZckxEV1BmR1ByVGdJNXc3THlPb0NLMjZKMzREc2xoU3ZuOG1YN3ZncXdhVjlWck8zSERmSHFqZWNZaE5iZGc3eTZCaFRZQVpkMkEtZHBod0VmMkNNZngzV2tOWkJEZ0dQeHhkUHc3My1QRHNwTG1iMC1YOGhjT21VUmJVYUtxT1pDb09rZWRDTHIwblJBa3B3VGFFemZDQ1A0azFHN2RUQXFub3JSSDVNa21DZl9vTld3?oc=5",
-      "source": "HCI Innovation Group",
-      "source_url": "https://www.hcinnovationgroup.com",
-      "pubDate": "2026-12-04T01:11:09+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "HCI Innovation Group"
       ],
       "preferred": false,
       "score": 1
@@ -786,22 +742,6 @@
       ],
       "sources": [
         "NeoTeo"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "eClinicalWorks Reimagines the Future of EHR With AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkUyVVFjMWdJbjlnYmFpSlk1MmZ4VXdvSW1zS2sxWTU5Vlg4SHJYdDlnUzRVQk4xVS1pc3lxUHBZY0tMUFlSVDFUbk9ha0pOSkhnMWdTZzFlVHZaakdqUUQxaFgwQVRYYUk0cmZzelVYajBRMzEwQ1hiVkliX1k0d0VNaUUyeDdiODRablZZd2w?oc=5",
-      "source": "Digital Health News",
-      "source_url": "https://www.digitalhealthnews.com",
-      "pubDate": "2026-12-03T18:24:00+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Cleveland Clinic AI"
-      ],
-      "sources": [
-        "Digital Health News"
       ],
       "preferred": false,
       "score": 1
@@ -1047,22 +987,6 @@
       "score": 1
     },
     {
-      "title": "EU ban on AI deepfakes: nudification sites remain online",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGdDQlQ5Q3poS256Rkw1WlgycjFlRGJXcmpyc1k0MW9FNXp1blktaVA3NWJuTlROcEdZNGxkLUhmdmtJSTF2UGt1by1sUDFnRE0xdTJMajQ2QTlJX1NvdC00Nnk4Zm5DTUJQa0EtX3gyRE1BakYwdTEwV29NUkR2Uzk1QnowaGY5ekw1U2JReGpkN2N2SzdpbGJpUkptZ2dBMVRKVXZCZkRlV0hJbmRUbjhJX0x5bktyN3ptbjVB?oc=5",
-      "source": "KarloBag.eu",
-      "source_url": "https://karlobag.eu",
-      "pubDate": "2026-12-03T03:54:22+09:00",
-      "category": "해외 정책·규제 (유럽·영국)",
-      "queries": [
-        "EU AI Act medical devices"
-      ],
-      "sources": [
-        "KarloBag.eu"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "FDB Upgrades AlertSpace with AI Guidance and Embedded Analytics to Help Health Systems Cut Alert Fatigue",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZmluNGpoZGxWbFJHRElJU0QzcUR3aWdGbG05UkJXYUpQSTItNVI2LXV1ZmFYTjd4aXpPc3Y4VXZzVkI3TWdyODVPWXJXTmExanRpU0tJYXpnOWV0OTRNYm9VSjdfQXdiLWczdzIzczJzVTk1WXY1dl8wMlVHaTN1N0xhQzdydUREOTlLck9oU3BUcjBTS29WM1ZURkVoTTViRVg5VmdmN2NNc2xqWFpGeE9FZHBfdXdoeHR6dVlFSDFWZ2xFTTNmSnRlbWw3ZkE4MGY2NV9mV3VwQXM?oc=5",
       "source": "citybiz",
@@ -1111,22 +1035,6 @@
       "score": 1
     },
     {
-      "title": "Children’s National named HARBOR partner for privacy-protecting medical AI",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORjZyN25fRmIwd0UyMUhGSVMwMEhRM1VuM1d0cjVaUUVJUkFWSGNmTFhxMGxDRUIwRmxBWmRqMGZqcVdTR3U4emZSWDZUNjJ0NWZYTkhiZ0puWWE2aXZRbGVhb1pzMDJDSUtadUFRaXg3QTBJdXpoYUw4SU1HcFh0TmNXd28xY2xiU0ZsVVFndlJNdFQzZlVSSHNJa1B4OTZMU2J2RHB3OUplV0VlY1pFd3NuSFBkaTU3OW5HTUxIMk4?oc=5",
-      "source": "Children's National",
-      "source_url": "https://innovationdistrict.childrensnational.org",
-      "pubDate": "2026-12-03T02:15:31+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "Children's National"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "Health Systems Tighten AI Controls After Patient Data Leaks",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFdnOThPSDRYelNBRUo3ZjNjZlUzR1lYNHozdnBrUXhEVzd1WmMzVTRfR25XS0I3S0g2aHVyTHdpNnM5Vi1IMDh1dTI3ZnBqd1MwZ1JBNi0waEZKcmg5UzVOMU5IcGNXUnZ2TEkzSlllOEZ0UVNmSU5ZUjNMZEgwOHdwQjBEbG5ydmp1RjJ1akZQTk0?oc=5",
       "source": "Wisevoter",
@@ -1143,22 +1051,6 @@
       "score": 1
     },
     {
-      "title": "AI chatbots explain common medicines above most patients’ reading level, US study finds",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUJQN2hBaVl1YVIzbkc5UGpqQWJTN1dLai14aG1vREFCak5mVWFJcFlhN19ZNGpXeFY0Q3c5LU5PSHZzaWY3OV8taVdKMFB0ajlHZmR6cU1pREdYSDhaZGtRMzliZDJNaDI2cF9HZWRfbF9wMTVEMzJTRVF5SXo3T2JYTHNxbWpYZDVuOHB6TUF5RjdqSjMzV3lEQWZXcktWNlVUZ0ctdFhxc0JzaDlEVDV2NDfSAbwBQVVfeXFMT2dHOU8wYjZ1Sl9Md05hU2VBOFY0ektqMWVITE9DMFpxblpLQlRYdzEtT0xYM2FhNDdLLXFDSEs2ZEdlek0yd3Q2M2gyTkhoaUxSSnVCNXh2TmsxemJkOEFjVkxYWHQzTWo0VXdab2h6LW1LeGJlbFNPQVlYZm00QlpHcmxxUnZOWHBhQ1NWMjBHQzl5RFNNenQ3UXpueGxVVHRoUkpHd1ROZklLdFhiNTZ1YmpKSnZoalp2dDI?oc=5",
-      "source": "Mangalorean.com",
-      "source_url": "https://www.mangalorean.com",
-      "pubDate": "2026-12-03T01:21:54+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "Mangalorean.com"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "Reviewing AI scribe notes should be taught like a clinical skill, researchers say",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR3VOblZDeXc1bE81cFp1N2llNHdQN21OSkxHUy1QRkZaMEpiX09mTTlYUjdGa2ZGRkdBQmdPd25UbDhFbEVZRTR0aVM5VjF0c0F3OFJWTlRtSE1jQ21sUlBsQXFENkJybElRVkZaaW9JaTIzYld4QUYxeFNBNUVOclBNOTEtVmJtUGM1cjFkY1RoXzBoX2lralNBUWRzcVZIaWJlREpOejRBSURBRUYwUTUwMXdlYWhuS0E?oc=5",
       "source": "Medical Economics",
@@ -1170,22 +1062,6 @@
       ],
       "sources": [
         "Medical Economics"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "GE HealthCare Technologies (GEHC) Could Be 6% Undervalued Following New FDA AI Filings",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFRaLTRfUmJqMVlRRFpIUElwR21zVkVyRnlOTnk5OFlTN2FhUUppLUV6WW10RnpJZmVyY1QzZHZiSWVfSFFIYjBLWVlrMU5Xd1V6NTh4SG5qUHhGX1E1aEdEWmQzSFN3OWN5dVEwVzhKaEcwWVZEVnNUUUxLVkR3Y3NPOXp4ckExMmF2UlhpSnl0QU5CSlY5NWJNRFp5c2M?oc=5",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "pubDate": "2026-12-03T00:12:33+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "Yahoo Finance"
       ],
       "preferred": false,
       "score": 1
@@ -1239,38 +1115,6 @@
       "score": 1
     },
     {
-      "title": "AI tool that predicts 10-year heart attack risk approved for NHS",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV1U4cDNybmlUMElVa1FMN2hvaGxkOGh1aEJwWGFQbm1OT0s5WFlqSkZEM2xzaU1mS0JIYnR4aGJscVg5Uy1xMkRocExTQjFoYVk4RkdiLUw2dFVHR2EydGd4eDJ6Nm1QbEtVNFdYdjZuLXktQWxzTkpCOWhkR2VhMkZXQlEzeXBrZUFRbF9HalhtN3hQZ1ZydmhLLXZUZkRGTndwQ293?oc=5",
-      "source": "Home | Digital Health",
-      "source_url": "https://www.digitalhealth.net",
-      "pubDate": "2026-12-02T22:38:54+09:00",
-      "category": "해외 정책·규제 (유럽·영국)",
-      "queries": [
-        "NHS AI rollout"
-      ],
-      "sources": [
-        "Home | Digital Health"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Dutch Clinicians Report Simpler Decisions, Declining Relevance Using AI Evidence Tool",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0E1VWhabjVOMkNQMk9nVy1YeHpTbnVQZDNqWHlWY3pPUlVpdDBhR1FOWXNaS3gwcFVmaFZ3MGdaRkFBUXByTmpiNW1uLV9zeVNSMlJoQk9va1g4eTJNb01DNjM1TXRLaHNBOUtsRnRqZ24zQUZSRVA5TEZnQ1J3cHdoUnVTYV9WTFlVZ1ZIalpVVHA4dTZRXzV5Rk94T3VIR2s5bDhrNjZYcklSbnc?oc=5",
-      "source": "Bioengineer.org",
-      "source_url": "https://bioengineer.org",
-      "pubDate": "2026-12-02T22:24:59+09:00",
-      "category": "해외 연구·학술",
-      "queries": [
-        "randomized trial AI clinical decision support"
-      ],
-      "sources": [
-        "Bioengineer.org"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "Oxford-developed AI heart-risk tool recommended for NHS use",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXpxSEpNTXU5eGFhNnhVT0M3NnM5bjZRQTZtYkF4eGM5WDlWTWZhWjlHQ01BemF4NkZJbE1IZnpPN3k1ZUp5aUFfZWFJZllxZU1uNUNuUEdaeXhUNnFlQk4ySFlwZzdUdW1PWDYtUDd5dWJNbWFiYW12eG56SWxuSHM4SWZEMFBqbDlPc3BEeXNGNVpzY0VXa0NR?oc=5",
       "source": "Oxfordshire Guardian",
@@ -1298,6 +1142,22 @@
       ],
       "sources": [
         "The Detroit News"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "What Does the FDA Pathway Update Mean for Echo IQ Limited (ASX:EIQ) and Its Cardiac AI Platform?",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFqQnVINEp6cWJFZl9tR2pGd2t5M1NIaHp2WUNNOTNtUUlWS3JDOGJOLXhZeXFmbjUxd2twSzF4Y0xqY0FHNV92cElRTVNHNi1DY2Z0MUVnMFFIX3ZjcllDYS0zWFFPWFVrRTB6d0dXUkpJRGo0VnJ2dEZzVEJsbGRfU29DMVBGSTRTcTRBUGZFN1lHQWNoYWZ4Y3phTmN6SWtXMnBaeHZ2cDRPX2hnc09NdlV5bXB0R24yd19LbWtTWGRFcmJ5bjlJMA?oc=5",
+      "source": "Kalkine",
+      "source_url": "https://kalkine.com.au",
+      "pubDate": "2026-12-02T20:55:00+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "Mayo Clinic AI"
+      ],
+      "sources": [
+        "Kalkine"
       ],
       "preferred": false,
       "score": 1
@@ -1399,22 +1259,6 @@
       "score": 1
     },
     {
-      "title": "AI-Powered Clinician Coaching: Wexl Integrates Patient Feedback With Targeted Coaching",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zLVMwVFhoNG5qUXE5YUEyR1RJR1JHUUg4Q1ZBR3YteXVRYmN4QXYzZnFSR3otYkd4VF9fdDd6cjN6NVNTZVBGMElObldOeWE3Y3psbDQwWVdGZEFwZERWcm1MaXp0bllBdWcyOVdVYUE3QQ?oc=5",
-      "source": "Trend Hunter",
-      "source_url": "https://www.trendhunter.com",
-      "pubDate": "2026-12-02T19:00:45+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "Trend Hunter"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
       "title": "Artificial Intelligence in Medical Imaging",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeGtWdGxDWmxFNjBNbGRTbGpRM08xUElBZTEtUjhKd3B6NHBQLXJjempueV9DSWdiU0trS25KekZwbHNiVmIyMzYzdzg3aktSMXpWNmRCYWhIRUc5aHhacWQ0Z0pUMjZKSkVZczROT2toRENtMXhBc2xMNWh0WmFpaHBn?oc=5",
       "source": "Trade.gov.pl",
@@ -1511,17 +1355,17 @@
       "score": 1
     },
     {
-      "title": "Pro Medicus (ASX:PME): Will the ASX 50 Imaging Leader Widen Visage After Its FDA AI Nod?",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlNJbjFTclVtWHlvZlZUUHhNZ29LSUZzRWsyTE1GOHgxM3o5YnJZdEdaWDNXOUxiSnktaEdGVl9QNi1fd3hMWk56VkJlck5jT2RzQVB6SWh5a2NXY0sybUNqbE1tVk1jdndwMk13UTRkUmwyeGpIN3RuR1RUME1BMjBWY2tQVy1qVUk3ZGtaN1ZVbGFqZGVHVzFLc3V4S3pnX0FfRmE1M0JWSlRSYTU3SmlIZ0JUX0EtdDM4djgxc2o3RE5GMmx3ZA?oc=5",
-      "source": "Kalkine Media",
-      "source_url": "https://kalkinemedia.com",
-      "pubDate": "2026-12-02T09:49:00+09:00",
-      "category": "해외 정책·규제 (미국)",
+      "title": "Strategic Dormancy as a Governance Design Question for Clinical AI",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUl9keGJVTnVZQVJQLWR1WVRtUU8zYTB0cGNhbzcxaTZlZUE4bFNMWm5oRW4zMXRvQTdlbHVnakxTdzJWdG95OVZZay1JYnl1UGNIX2ZxR0syN2JVck94enRWVzFKS1FoZ1F6Y1F5Vk9nOEdiaVRfNC0zcFQ1U0ZjSUtUTGY3TXhzU0xveTgtWlhvdm0wZ1V3U2Q0Z0RlbWhEemdlbWNfSGc2RDdKZW5vNXY3V2djS2laM2JnSVZabFJTVkph?oc=5",
+      "source": "Columbia Daily Tribune",
+      "source_url": "https://www.columbiatribune.com",
+      "pubDate": "2026-12-02T09:36:55+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "FDA artificial intelligence guidance medical"
+        "health system AI governance"
       ],
       "sources": [
-        "Kalkine Media"
+        "Columbia Daily Tribune"
       ],
       "preferred": false,
       "score": 1
@@ -1586,22 +1430,6 @@
       ],
       "sources": [
         "Royal Australian College of General Practitioners (RACGP)"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "FDA Weighs Rules for Generative AI in Radiology",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcGR2bUZ1SzR3VTR1YmdZbmNqeGRjemg0Z3JqRkw0TUZKSEEzTzdvU19aUFY1MU1QMXZIQXNueTNCREdPdWVpaFMycTZUdWZjdUJ2aHZCYjV6UlJkck5lc1FlVEkwaUxtdDZHeVJDQ1k3OVY1bmdaZ29oTU1HbzBrWWh0T2VQWUk?oc=5",
-      "source": "Wisevoter",
-      "source_url": "https://wisevoter.com",
-      "pubDate": "2026-12-02T05:45:03+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA AI-enabled medical devices"
-      ],
-      "sources": [
-        "Wisevoter"
       ],
       "preferred": false,
       "score": 1

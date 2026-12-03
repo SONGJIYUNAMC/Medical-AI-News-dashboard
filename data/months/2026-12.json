@@ -1,24 +1,24 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-04T05:12:55.247873+09:00",
+ "generated_at": "2026-12-04T06:03:24.078353+09:00",
  "prev_month": "2026-11",
  "collected_days": 4,
  "first_day": "2026-12-01",
  "last_day": "2026-12-04",
- "total": 1125,
+ "total": 1127,
  "prev_total": 6006,
  "by_region": {
   "국내": 741,
-  "해외": 205,
+  "해외": 206,
   "일간지": 165,
-  "정부": 14
+  "정부": 15
  },
  "weekly": {
   "2026-W49": {
    "국내": 741,
-   "해외": 205,
+   "해외": 206,
    "일간지": 165,
-   "정부": 14
+   "정부": 15
   }
  },
  "categories": [
@@ -48,9 +48,9 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 85,
+   "count": 86,
    "prev": 400,
-   "delta": -315
+   "delta": -314
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -137,16 +137,16 @@
    "delta": -45
   },
   {
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 6,
+   "prev": 6,
+   "delta": 0
+  },
+  {
    "name": "정부 · 보건복지부",
    "count": 5,
    "prev": 12,
    "delta": -7
-  },
-  {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 5,
-   "prev": 6,
-   "delta": -1
   },
   {
    "name": "일간지 · MBC",
@@ -421,6 +421,17 @@
  ],
  "issues_global": [
   {
+   "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRE9rV0IxVUpRU3R3R2lzOTBsS2w0bHNwRFNCZk4tQU1UcnprMkVZT0VucFpFbjJqR1BJdnc5MVRqZDZETXZGNzdpSlF0Ny1QRTFaZ1JRVXBUY2FkTVV6WGhWU1JWYmVWZXFCX0F0aWMxMjl1XzdzaEo1RnhKekVfbmdnTE5fWG5HMlhxb25xeEZKQmJEYjFKYUp2SkhJV3lRcEpIWUI2U3dVdTI1Szg0RVN6dnAtMUpoa19lNHM4WjNzYjdZOGNUVGdLdzhudExKdklhMVJFVWZNOGZW?oc=5",
+   "date": "2026-12-04",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "PR Newswire, Yahoo Finance",
+   "importance": 4
+  },
+  {
    "title": "GE HealthCare expands leadership in deep learning solutions to accelerate magnetic resonance imaging technology",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXdvMEpEbXFKM1BfVTZhQ3BEMWI2d2xVbkVOWWtTekk2ZVNhS0hrb1RSZDZfc1E4QVZUMXd5eXo0QWNKTkVEcVZBRk1OczU4bkdyWURyNzFXQTRWZTk1Nm5fQzkxLTE3dXFrNEVGRW1YUWJFdmh1em1uejZzak5abG0yMUE0bnNwUVZfZVFBRjE0VVUzTk1XeEhRb3FUY3d6NjdZekp5ZXpUWVl6UGl6YzhpVHNWX0oxLWRjU1YxYm1qdy1iSVJ2NVA3aDZlMGhsTTYwTDFVZTZxZUFLSVpwQmhCNnVSUQ?oc=5",
    "date": "2026-11-30",
@@ -430,17 +441,6 @@
    "similar_count": 0,
    "source": "BioSpace, Quantisnow",
    "importance": 4
-  },
-  {
-   "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRE9rV0IxVUpRU3R3R2lzOTBsS2w0bHNwRFNCZk4tQU1UcnprMkVZT0VucFpFbjJqR1BJdnc5MVRqZDZETXZGNzdpSlF0Ny1QRTFaZ1JRVXBUY2FkTVV6WGhWU1JWYmVWZXFCX0F0aWMxMjl1XzdzaEo1RnhKekVfbmdnTE5fWG5HMlhxb25xeEZKQmJEYjFKYUp2SkhJV3lRcEpIWUI2U3dVdTI1Szg0RVN6dnAtMUpoa19lNHM4WjNzYjdZOGNUVGdLdzhudExKdklhMVJFVWZNOGZW?oc=5",
-   "date": "2026-12-04",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "PR Newswire, Yahoo Finance",
-   "importance": 3
   },
   {
    "title": "GE HealthCare and DeepHealth Expand AI Collaboration Across X-ray and Ultrasound Imaging",
@@ -515,6 +515,17 @@
   {
    "title": "임문영 부위원장, OpenAI 크리스리헤인 대외협력 최고책임자) 면담, OpenAI 한국의 AI정책 제언",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NVXlxZWZXWnFGdGxVTjhIckpya2h2alkyN0M4Q0w2VHpwUDhDblJKX3l5bHpSazBVZWRCWGdpOXlPOExEek83QXRNVnVGY1k5LVBkLUNMNWFLMm9heEpKRUVRVGFWMzA?oc=5",
+   "date": "2026-12-03",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
+  {
+   "title": "국정자원 화재 관련 근본적 대응방안 마련을 위한 『AI인프라 거버넌스·혁신 TF』 구성 추진",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QM3p1V2xBY3B6TGRYZ1k3TzhLRW5ZZnZXMkZwQ3VQQTBNSml4VUZxbnJPNG5uX0JzN3ZvcHVGWVNJbms5TFRwOE5VcnVIM01lUVRfT1ppRHZ1bEZ3eEtlUnB4SkhzQ2c?oc=5",
    "date": "2026-12-03",
    "category": "국가인공지능전략위원회",
    "region": "정부",
@@ -1001,6 +1012,17 @@
    "importance": 6
   },
   {
+   "title": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRE9rV0IxVUpRU3R3R2lzOTBsS2w0bHNwRFNCZk4tQU1UcnprMkVZT0VucFpFbjJqR1BJdnc5MVRqZDZETXZGNzdpSlF0Ny1QRTFaZ1JRVXBUY2FkTVV6WGhWU1JWYmVWZXFCX0F0aWMxMjl1XzdzaEo1RnhKekVfbmdnTE5fWG5HMlhxb25xeEZKQmJEYjFKYUp2SkhJV3lRcEpIWUI2U3dVdTI1Szg0RVN6dnAtMUpoa19lNHM4WjNzYjdZOGNUVGdLdzhudExKdklhMVJFVWZNOGZW?oc=5",
+   "date": "2026-12-04",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "PR Newswire, Yahoo Finance",
+   "importance": 4
+  },
+  {
    "title": "AI in Medicine: Is Clinical Adoption Outpacing Evidence?",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmpicnpscGVYejRQSGFGbzJxWVVJbTd5eXhIRDNzVlphMDJYSkZMNnBveWlpNUkyUU5TVU9jcVNPZzVhVmJOdlNvVUY2TGNqZnpKZGx1YjVvOUpVTVBRV19HdWtEaW5FSTZ5SkRLU25JajJZZmNqVFViRlRoYWN5YXdnVjMzMVVNOTVvSDVxTHdsOTQwcWJVbWdsdkwyQkk?oc=5",
    "date": "2026-12-02",
@@ -1009,17 +1031,6 @@
    "score": 4,
    "similar_count": 0,
    "source": "Medscape",
-   "importance": 4
-  },
-  {
-   "title": "GE HealthCare expands leadership in deep learning solutions to accelerate magnetic resonance imaging technology",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXdvMEpEbXFKM1BfVTZhQ3BEMWI2d2xVbkVOWWtTekk2ZVNhS0hrb1RSZDZfc1E4QVZUMXd5eXo0QWNKTkVEcVZBRk1OczU4bkdyWURyNzFXQTRWZTk1Nm5fQzkxLTE3dXFrNEVGRW1YUWJFdmh1em1uejZzak5abG0yMUE0bnNwUVZfZVFBRjE0VVUzTk1XeEhRb3FUY3d6NjdZekp5ZXpUWVl6UGl6YzhpVHNWX0oxLWRjU1YxYm1qdy1iSVJ2NVA3aDZlMGhsTTYwTDFVZTZxZUFLSVpwQmhCNnVSUQ?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "BioSpace, Quantisnow",
    "importance": 4
   }
  ],
