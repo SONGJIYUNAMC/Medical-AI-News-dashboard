@@ -1162,24 +1162,26 @@ function renderWeekly(list) {
     return;
   }
 
-  // 올렸는데 이 화면에 안 보이는 기사 안내(다른 주차·다른 구분에 속한 경우)
+  // 올렸는데 이 화면에 안 보이는 기사 안내 — 불러오지 않은 주차까지 찾아본다
   const shownKeys = new Set();
   weeklyBy().forEach(arr => arr.forEach(x => shownKeys.add(ovKey(x.it))));
-  const missing = state.items.filter(it => isWk(it) && !shownKeys.has(ovKey(it)));
-  if (missing.length) {
-    const otherWeek = missing.filter(it => nlEnd(it.first_seen || "") !== state.nlWeek);
-    const otherReg = missing.filter(it => nlEnd(it.first_seen || "") === state.nlWeek);
-    const box = el("div", { className: "why wide" }, []);
-    if (otherWeek.length) {
-      const wks = [...new Set(otherWeek.map(it => nlEnd(it.first_seen)))].sort().reverse();
-      box.append(el("span", { textContent: `올린 기사 ${otherWeek.length}건은 다른 주차(${wks.map(nlLabel).join(", ")})에 들어 있습니다. ` }));
-      wks.slice(0, 3).forEach(w => {
-        const b = el("button", { type: "button", className: "tab mini", textContent: nlLabel(w) + " 보기" });
-        b.onclick = () => { state.nlWeek = w; render(); };
-        box.append(b);
-      });
+  const promoted = Object.keys(state.ov.wk || {}).concat(Object.keys(state.ov.nl || {}));
+  const unseen = [...new Set(promoted)].filter(k => !shownKeys.has(k));
+  if (unseen.length) {
+    const box = el("div", { className: "why wide" }, [el("span", { textContent: `이 주차·구분에 안 보이는, 올린 기사 ${unseen.length}건이 있습니다. ` })]);
+    const known = state.wkIndex || {};
+    const byWeek = {};
+    unseen.forEach(k => { const w = known[k]; if (w) byWeek[w] = (byWeek[w] || 0) + 1; });
+    Object.keys(byWeek).sort().reverse().slice(0, 4).forEach(w => {
+      const b = el("button", { type: "button", className: "tab mini", textContent: `${nlLabel(w)} ${byWeek[w]}건 보기` });
+      b.onclick = () => { state.nlWeek = w; render(); };
+      box.append(b);
+    });
+    if (!state.wkIndex) {
+      const f = el("button", { type: "button", className: "tab mini", textContent: "어느 주차에 있는지 찾기" });
+      f.onclick = () => { findPromoted().then(render); f.textContent = "찾는 중…"; };
+      box.append(f);
     }
-    if (otherReg.length) box.append(el("span", { textContent: ` 올린 기사 ${otherReg.length}건은 다른 구분(해외·주요 일간지)에 있습니다 — 위 구분 단추를 바꿔 보세요.` }));
     list.append(box);
   }
 
@@ -1360,6 +1362,22 @@ function buildTrend(files) {
   });
   $("trend").replaceChildren(t);
   $("trendBox").style.display = state.items.length ? "" : "none";
+}
+
+async function findPromoted() {   // 올린 기사(주간 등록·뉴스레터 후보)가 각각 어느 주차에 있는지 조사
+  const want = new Set(Object.keys(state.ov.wk || {}).concat(Object.keys(state.ov.nl || {})));
+  const idx = {};
+  for (const w of (state.manifest || []).slice(0, 8)) {
+    try {
+      const f = await getJson(`data/weeks/${w.week}.json`);
+      (f.items || []).forEach(it => {
+        const k = it.originallink || it.link || it.title;
+        if (want.has(k) && it.first_seen) idx[k] = nlEnd(it.first_seen);
+      });
+    } catch (e) {}
+  }
+  state.wkIndex = idx;
+  return idx;
 }
 
 async function loadNlWeek(id) {
