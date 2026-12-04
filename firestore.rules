@@ -6,11 +6,12 @@ service cloud.firestore {
     match /marks/{id} {
       allow read: if true;
       allow create, update: if request.auth != null
-        && request.resource.data.keys().hasOnly(['k', 'imp', 'nl', 'cat', 'ti', 'wk', 't'])
-        && request.resource.data.k is string && request.resource.data.k.size() < 600
+        && request.resource.data.keys().hasOnly(['k', 'imp', 'nl', 'cat', 'ti', 'wk', 'ww', 't'])
+        && request.resource.data.k is string && request.resource.data.k.size() < 1200
         && (!('imp' in request.resource.data) || request.resource.data.imp in ['', '0', '2', '3'])
         && (!('nl' in request.resource.data) || request.resource.data.nl is bool)
         && (!('wk' in request.resource.data) || request.resource.data.wk is bool)
+        && (!('ww' in request.resource.data) || (request.resource.data.ww is string && request.resource.data.ww.size() < 20))
         && (!('cat' in request.resource.data) || (request.resource.data.cat is string && request.resource.data.cat.size() < 40))
         && (!('ti' in request.resource.data) || (request.resource.data.ti is string && request.resource.data.ti.size() < 300));
       allow delete: if false;

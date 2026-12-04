@@ -240,7 +240,7 @@ const IMP_RULES = [
 
 // ---- 직접 지정(중요도·대표 기사·카테고리): 이 브라우저에 저장, 내보내기 파일(data/overrides.json)로 공유 ----
 const OV_KEY = "newsOverrides";
-state.ov = { t: 0, imp: {}, pin: {}, cat: {}, nl: {}, ti: {}, wk: {} };
+state.ov = { t: 0, imp: {}, pin: {}, cat: {}, nl: {}, ti: {}, wk: {}, ww: {} };
 state.snap = {};                                  // 주간 확정본: 주 코드 → {w, t, rows}
 const SNAP_KEY = "medai_snap_v1";
 function snapLoad() { try { state.snap = JSON.parse(localStorage.getItem(SNAP_KEY) || "{}") || {}; } catch (e) { state.snap = {}; } }
@@ -248,7 +248,7 @@ function snapSaveLocal() { try { localStorage.setItem(SNAP_KEY, JSON.stringify(s
 snapLoad();
 const ovKey = it => it.originallink || it.link || it.title;
 function ovSave() { state.ov.t = Date.now(); try { localStorage.setItem(OV_KEY, JSON.stringify(state.ov)); } catch (e) {} if (!fbDb) ghSync(); }
-function ovNorm(o) { return { t: +(o && o.t) || 0, imp: (o && o.imp) || {}, pin: (o && o.pin) || {}, cat: (o && o.cat) || {}, nl: (o && o.nl) || {}, ti: (o && o.ti) || {}, wk: (o && o.wk) || {} }; }
+function ovNorm(o) { return { t: +(o && o.t) || 0, imp: (o && o.imp) || {}, pin: (o && o.pin) || {}, cat: (o && o.cat) || {}, nl: (o && o.nl) || {}, ti: (o && o.ti) || {}, wk: (o && o.wk) || {}, ww: (o && o.ww) || {} }; }
 // 이 브라우저 저장본과 GitHub 파일 중 더 최근에 바꾼 쪽을 사용
 function ovLoad(fileOv) {
   let loc = null; try { loc = JSON.parse(localStorage.getItem(OV_KEY) || "null"); } catch (e) {}
@@ -649,9 +649,9 @@ function fbInit() {
   };
   const bad = e => fbStatus("공유 저장 오류: " + (e.code === "permission-denied" ? "읽기 권한 없음(보안 규칙 확인)" : e.message));
   fbDb.collection("marks").onSnapshot(snap => {
-    const imp = {}, nl = {}, cat = {}, ti = {}, wk = {};
-    snap.forEach(d => { const x = d.data(); if (!x.k) return; if (x.imp) imp[x.k] = x.imp; if (x.nl) nl[x.k] = 1; if (x.cat) cat[x.k] = x.cat; if (x.ti) ti[x.k] = x.ti; if (x.wk) wk[x.k] = 1; });
-    state.ov.imp = imp; state.ov.nl = nl; state.ov.cat = cat; state.ov.ti = ti; state.ov.wk = wk; done(snap);
+    const imp = {}, nl = {}, cat = {}, ti = {}, wk = {}, ww = {};
+    snap.forEach(d => { const x = d.data(); if (!x.k) return; if (x.imp) imp[x.k] = x.imp; if (x.nl) nl[x.k] = 1; if (x.cat) cat[x.k] = x.cat; if (x.ti) ti[x.k] = x.ti; if (x.wk) wk[x.k] = 1; if (x.ww) ww[x.k] = x.ww; });
+    state.ov.imp = imp; state.ov.nl = nl; state.ov.cat = cat; state.ov.ti = ti; state.ov.wk = wk; state.ov.ww = ww; done(snap);
   }, bad);
   fbDb.collection("weeks").onSnapshot(snap => {
     const sn = {};
@@ -692,13 +692,19 @@ function fbWrite(coll, key, data) {
         : "변경 내용이 저장되지 않았습니다: " + code);
     });
 }
+const curWeekId = () => nlEnd(todayKST());   // 지금이 속한 뉴스레터 주차(화~다음 월)
 function markSet(k, f, v, ti) {
   if (ti) { state.ov.ti = state.ov.ti || {}; state.ov.ti[k] = String(ti).slice(0, 200); }
+  let ww = null;
+  state.ov.ww = state.ov.ww || {};
+  if ((f === "wk" || f === "nl") && v && !state.ov.ww[k]) { ww = curWeekId(); state.ov.ww[k] = ww; }
   if (f === "imp") { if (v === "") delete state.ov.imp[k]; else state.ov.imp[k] = v; }
   if (f === "nl") { if (v) { state.ov.nl[k] = 1; state.ov.wk = state.ov.wk || {}; state.ov.wk[k] = 1; } else delete state.ov.nl[k]; }
   if (f === "cat") { if (v === "") delete state.ov.cat[k]; else state.ov.cat[k] = v; }
   if (f === "wk") { state.ov.wk = state.ov.wk || {}; if (v) state.ov.wk[k] = 1; else delete state.ov.wk[k]; }
-  ovSave(); fbWrite("marks", k, { k, [f]: (f === "nl" || f === "wk") ? !!v : v, ...(f === "nl" && v ? { wk: true } : {}), ...(ti ? { ti: String(ti).slice(0, 200) } : {}) }); render();
+  if (f === "wk" && !v) delete state.ov.ww[k];
+  ovSave(); fbWrite("marks", k, { k, [f]: (f === "nl" || f === "wk") ? !!v : v, ...(f === "nl" && v ? { wk: true } : {}),
+    ...(ww ? { ww } : {}), ...(ti ? { ti: String(ti).slice(0, 200) } : {}) }); render();
 }
 function pinSet(pk, arr) { state.ov.pin[pk] = arr; ovSave(); fbWrite("pins", pk, { k: pk, keys: arr }); render(); }
 
@@ -1032,6 +1038,8 @@ function newsletterXlsx(w, rows) {
 }
 function csvBtn(label, fn) { const b = el("button", { type: "button", className: "tab", textContent: label }); b.onclick = fn; return b; }
 const isWk = it => { const k = ovKey(it); return !!(state.ov.wk || {})[k] || !!state.ov.nl[k]; };   // 뉴스레터 후보는 자동으로 주간 등록
+// 어느 주차에 속하는가: 올린 시점이 기록돼 있으면 그 주차, 아니면 수집일이 속한 주차
+const weekOfItem = it => (state.ov.ww || {})[ovKey(it)] || nlEnd(it.first_seen || "");
 function weeklyBy(gl) {   // 선택한 주간(화~다음 월) 중 '주간 대시보드에 올리기'를 누른 기사만 모음
   const by = new Map(), region = (gl === undefined ? state.wkReg : gl) || "국내";
   (state.nlItems || []).forEach(it => {
@@ -1141,6 +1149,15 @@ function renderWeekly(list) {
   list.append(cp);
 
   if (snRows) {   // 확정본: 고정된 내용 그대로 표시
+    const frozen = new Set(snRows.map(r => r[5]));
+    const after = Object.keys(state.ov.wk || {}).concat(Object.keys(state.ov.nl || {}))
+      .filter((k, i, a) => a.indexOf(k) === i && !frozen.has(k)).length;
+    const warn = el("div", { className: "savewarn" }, [
+      el("span", { textContent: `이 주차는 '확정' 상태라 화면이 고정되어 있습니다. 확정 이후 올린 기사는 여기에 나타나지 않습니다${after ? ` (확정본에 없는 올린 기사 ${after}건)` : ""}. ` })]);
+    const un = el("button", { type: "button", className: "tab mini", textContent: "확정 해제하고 최신 상태 보기" });
+    un.onclick = () => snapSet(wk, []);
+    warn.append(un);
+    list.append(warn);
     const reg = state.wkReg || "국내";
     const by = new Map();
     snRows.filter(r => r[0] === reg).forEach(r => { if (!by.has(r[2])) by.set(r[2], []); by.get(r[2]).push(r); });
@@ -1169,7 +1186,7 @@ function renderWeekly(list) {
   const unseen = [...new Set(promoted)].filter(k => !shownKeys.has(k));
   if (unseen.length) {
     const box = el("div", { className: "why wide" }, [el("span", { textContent: `이 주차·구분에 안 보이는, 올린 기사 ${unseen.length}건이 있습니다. ` })]);
-    const known = state.wkIndex || {};
+    const known = { ...(state.wkIndex || {}), ...(state.ov.ww || {}) };
     const byWeek = {};
     unseen.forEach(k => { const w = known[k]; if (w) byWeek[w] = (byWeek[w] || 0) + 1; });
     Object.keys(byWeek).sort().reverse().slice(0, 4).forEach(w => {
@@ -1382,14 +1399,28 @@ async function findPromoted() {   // 올린 기사(주간 등록·뉴스레터 �
 
 async function loadNlWeek(id) {
   const man = state.manifest || [];
-  const ids = [...new Set([isoWeekId(addDays(id, -6)), isoWeekId(id)])].filter(w => man.some(x => x.week === w));
-  const res = await Promise.allSettled(ids.map(w => getJson(`data/weeks/${w}.json`)));
-  const items = [];
-  res.filter(r => r.status === "fulfilled").forEach(r => (r.value.items || []).filter(keepItem).forEach(it => {
-    if (!it.first_seen || nlEnd(it.first_seen) !== id) return;
-    items.push({ ...it, _week: r.value.week, _nw: id, gov: it.region === "정부", global: it.region === "해외", press: it.region === "일간지" ? (it.press || it.category || "주요 일간지") : "" });
-  }));
-  state.nlItems = items; state.nlLoaded = id;
+  const base = [...new Set([isoWeekId(addDays(id, -6)), isoWeekId(id)])].filter(w => man.some(x => x.week === w));
+  const ww = state.ov.ww || {};
+  const want = new Set(Object.keys(ww).filter(k => ww[k] === id));   // 이 주차에 '올리기' 한 기사(수집일이 달라도 포함)
+  const got = new Map();
+  const take = f => (f.items || []).filter(keepItem).forEach(it => {
+    const k = it.originallink || it.link || it.title;
+    const w = ww[k] || (it.first_seen ? nlEnd(it.first_seen) : "");
+    if (w !== id || got.has(k)) return;
+    got.set(k, { ...it, _week: f.week, _nw: id, gov: it.region === "정부", global: it.region === "해외",
+      press: it.region === "일간지" ? (it.press || it.category || "주요 일간지") : "" });
+  });
+  const res = await Promise.allSettled(base.map(w => getJson(`data/weeks/${w}.json`)));
+  res.filter(r => r.status === "fulfilled").forEach(r => take(r.value));
+  // 다른 주에 수집된 기사를 이 주차에 올린 경우: 최근 주차 파일을 더 훑어 찾아온다
+  if ([...want].some(k => !got.has(k))) {
+    for (const w of man.slice(0, 8)) {
+      if (base.includes(w.week)) continue;
+      try { take(await getJson(`data/weeks/${w.week}.json`)); } catch (e) {}
+      if (![...want].some(k => !got.has(k))) break;
+    }
+  }
+  state.nlItems = [...got.values()]; state.nlLoaded = id;
 }
 
 async function loadPeriod() {
