@@ -1,56 +1,62 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-04T07:26:55.069785+09:00",
+ "generated_at": "2026-12-04T19:44:54.998531+09:00",
  "prev_month": "2026-11",
  "collected_days": 4,
  "first_day": "2026-12-01",
  "last_day": "2026-12-04",
- "total": 1143,
+ "total": 1364,
  "prev_total": 6006,
  "by_region": {
-  "국내": 753,
-  "해외": 208,
-  "일간지": 167,
-  "정부": 15
+  "국내": 898,
+  "일간지": 206,
+  "해외": 219,
+  "정부": 41
  },
  "weekly": {
   "2026-W49": {
-   "국내": 753,
-   "해외": 208,
-   "일간지": 167,
-   "정부": 15
+   "국내": 898,
+   "일간지": 206,
+   "해외": 219,
+   "정부": 41
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 235,
+   "count": 279,
    "prev": 1237,
-   "delta": -1002
+   "delta": -958
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 210,
+   "count": 243,
    "prev": 1103,
-   "delta": -893
+   "delta": -860
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 95,
+   "count": 113,
    "prev": 717,
-   "delta": -622
+   "delta": -604
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 95,
+   "count": 113,
    "prev": 551,
-   "delta": -456
+   "delta": -438
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 86,
+   "count": 92,
    "prev": 400,
-   "delta": -314
+   "delta": -308
+  },
+  {
+   "name": "국내 · 학술·연구·행사",
+   "count": 78,
+   "prev": 439,
+   "delta": -361
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -59,70 +65,70 @@
    "delta": -163
   },
   {
-   "name": "국내 · 학술·연구·행사",
-   "count": 61,
-   "prev": 439,
-   "delta": -378
-  },
-  {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 56,
+   "count": 69,
    "prev": 407,
-   "delta": -351
-  },
-  {
-   "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 32,
-   "prev": 87,
-   "delta": -55
-  },
-  {
-   "name": "일간지 · 중앙일보",
-   "count": 29,
-   "prev": 96,
-   "delta": -67
-  },
-  {
-   "name": "일간지 · 조선일보",
-   "count": 24,
-   "prev": 111,
-   "delta": -87
-  },
-  {
-   "name": "일간지 · 동아일보",
-   "count": 23,
-   "prev": 116,
-   "delta": -93
-  },
-  {
-   "name": "일간지 · 한국일보",
-   "count": 20,
-   "prev": 96,
-   "delta": -76
+   "delta": -338
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 17,
+   "count": 35,
    "prev": 0,
-   "delta": 17
+   "delta": 35
   },
   {
-   "name": "일간지 · 경향신문",
-   "count": 16,
-   "prev": 68,
-   "delta": -52
+   "name": "일간지 · 중앙일보",
+   "count": 33,
+   "prev": 96,
+   "delta": -63
+  },
+  {
+   "name": "해외 · 해외 정책·규제 (유럽·영국)",
+   "count": 33,
+   "prev": 87,
+   "delta": -54
+  },
+  {
+   "name": "일간지 · 조선일보",
+   "count": 26,
+   "prev": 111,
+   "delta": -85
+  },
+  {
+   "name": "일간지 · 동아일보",
+   "count": 26,
+   "prev": 116,
+   "delta": -90
+  },
+  {
+   "name": "일간지 · 한국일보",
+   "count": 26,
+   "prev": 96,
+   "delta": -70
+  },
+  {
+   "name": "정부 · 보건복지부",
+   "count": 23,
+   "prev": 12,
+   "delta": 11
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 15,
+   "count": 19,
    "prev": 117,
-   "delta": -102
+   "delta": -98
+  },
+  {
+   "name": "일간지 · 경향신문",
+   "count": 18,
+   "prev": 68,
+   "delta": -50
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 13,
+   "count": 15,
    "prev": 87,
-   "delta": -74
+   "delta": -72
   },
   {
    "name": "일간지 · KBS",
@@ -132,27 +138,27 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 7,
+   "count": 8,
    "prev": 52,
-   "delta": -45
+   "delta": -44
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
-   "count": 6,
+   "count": 8,
    "prev": 6,
-   "delta": 0
+   "delta": 2
   },
   {
-   "name": "정부 · 보건복지부",
-   "count": 5,
-   "prev": 12,
-   "delta": -7
+   "name": "정부 · 식품의약품안전처",
+   "count": 7,
+   "prev": 8,
+   "delta": -1
   },
   {
    "name": "일간지 · SBS",
-   "count": 3,
+   "count": 4,
    "prev": 0,
-   "delta": 3
+   "delta": 4
   },
   {
    "name": "일간지 · MBC",
@@ -161,22 +167,22 @@
    "delta": 3
   },
   {
+   "name": "국내 · 정부 발표",
+   "count": 2,
+   "prev": 1,
+   "delta": 1
+  },
+  {
    "name": "정부 · 과학기술정보통신부",
    "count": 2,
    "prev": 10,
    "delta": -8
   },
   {
-   "name": "국내 · 정부 발표",
+   "name": "국내 · 기타 (의료 AI·병원 AI 키워드)",
    "count": 1,
-   "prev": 1,
-   "delta": 0
-  },
-  {
-   "name": "정부 · 식품의약품안전처",
-   "count": 1,
-   "prev": 8,
-   "delta": -7
+   "prev": 17,
+   "delta": -16
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -187,15 +193,27 @@
  ],
  "keywords": [
   {
+   "word": "보건복지부",
+   "count": 49,
+   "prev": 118,
+   "status": ""
+  },
+  {
    "word": "식약처",
-   "count": 37,
+   "count": 47,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 33,
+   "count": 37,
    "prev": 208,
+   "status": ""
+  },
+  {
+   "word": "국회",
+   "count": 31,
+   "prev": 100,
    "status": ""
   },
   {
@@ -205,75 +223,81 @@
    "status": ""
   },
   {
-   "word": "국회",
-   "count": 29,
-   "prev": 100,
-   "status": ""
-  },
-  {
-   "word": "보건복지부",
-   "count": 22,
-   "prev": 118,
-   "status": ""
-  },
-  {
    "word": "학술대회",
-   "count": 20,
+   "count": 23,
    "prev": 117,
    "status": ""
   },
   {
-   "word": "루닛",
-   "count": 15,
-   "prev": 105,
-   "status": ""
-  },
-  {
-   "word": "포럼",
-   "count": 13,
-   "prev": 97,
-   "status": ""
-  },
-  {
    "word": "아산병원",
-   "count": 13,
+   "count": 21,
    "prev": 106,
    "status": ""
   },
   {
-   "word": "상급종합병원",
-   "count": 12,
-   "prev": 38,
-   "status": ""
-  },
-  {
    "word": "세미나",
-   "count": 12,
+   "count": 20,
    "prev": 68,
    "status": ""
   },
   {
-   "word": "AWS",
-   "count": 12,
-   "prev": 19,
+   "word": "상급종합병원",
+   "count": 16,
+   "prev": 38,
+   "status": ""
+  },
+  {
+   "word": "포럼",
+   "count": 16,
+   "prev": 97,
+   "status": ""
+  },
+  {
+   "word": "루닛",
+   "count": 16,
+   "prev": 105,
+   "status": ""
+  },
+  {
+   "word": "구글",
+   "count": 15,
+   "prev": 54,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 11,
+   "count": 14,
    "prev": 112,
    "status": ""
   },
   {
    "word": "심평원",
-   "count": 11,
+   "count": 13,
    "prev": 58,
    "status": ""
   },
   {
    "word": "분당서울대",
-   "count": 11,
+   "count": 13,
    "prev": 81,
+   "status": ""
+  },
+  {
+   "word": "AWS",
+   "count": 13,
+   "prev": 19,
+   "status": ""
+  },
+  {
+   "word": "질병관리청",
+   "count": 12,
+   "prev": 18,
+   "status": ""
+  },
+  {
+   "word": "심포지엄",
+   "count": 11,
+   "prev": 63,
    "status": ""
   },
   {
@@ -283,27 +307,9 @@
    "status": ""
   },
   {
-   "word": "질병관리청",
+   "word": "국가인공지능전략위원회",
    "count": 10,
-   "prev": 18,
-   "status": ""
-  },
-  {
-   "word": "제이엘케이",
-   "count": 8,
-   "prev": 37,
-   "status": ""
-  },
-  {
-   "word": "코어라인",
-   "count": 8,
-   "prev": 39,
-   "status": ""
-  },
-  {
-   "word": "심포지엄",
-   "count": 8,
-   "prev": 63,
+   "prev": 6,
    "status": ""
   }
  ],
@@ -331,15 +337,15 @@
    "importance": 61
   },
   {
-   "title": "\"2차 공공기관 이전, 대구로\" 대구시-23개 기관·단체 '한 목소리'",
-   "link": "https://www.news1.kr/local/daegu-gyeongbuk/6375234",
-   "date": "2026-12-03",
+   "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
+   "link": "https://sports.donga.com/region/article/all/20261204/135141969/1",
+   "date": "2026-12-04",
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 4,
-   "similar_count": 25,
-   "source": "news1.kr",
-   "importance": 57
+   "similar_count": 26,
+   "source": "sports.donga.com",
+   "importance": 59
   },
   {
    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
@@ -351,6 +357,28 @@
    "similar_count": 24,
    "source": "donga.com",
    "importance": 59
+  },
+  {
+   "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
+   "link": "https://www.newsis.com/view/NISX20261204_0003895828",
+   "date": "2026-12-04",
+   "category": "AI 거버넌스·보안",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 24,
+   "source": "newsis.com",
+   "importance": 56
+  },
+  {
+   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
+   "link": "https://www.yna.co.kr/view/AKR20261203170900017?input=1195m",
+   "date": "2026-12-03",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 16,
+   "similar_count": 23,
+   "source": "yna.co.kr",
+   "importance": 65
   },
   {
    "title": "HLB바이오스텝, 자회사 HLB바이오코드 흡수합병 의결… 내년 2월 2일 합...",
@@ -395,28 +423,6 @@
    "similar_count": 17,
    "source": "yna.co.kr",
    "importance": 42
-  },
-  {
-   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
-   "link": "https://www.yna.co.kr/view/AKR20261203170900017?input=1195m",
-   "date": "2026-12-03",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 16,
-   "similar_count": 16,
-   "source": "yna.co.kr",
-   "importance": 51
-  },
-  {
-   "title": "대웅제약, 버팀병원에 AI 병상 모니터링 시스템 공급",
-   "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120301159.html",
-   "date": "2026-12-03",
-   "category": "AI 거버넌스·보안",
-   "region": "국내",
-   "score": 8,
-   "similar_count": 15,
-   "source": "health.chosun.com",
-   "importance": 41
   }
  ],
  "issues_global": [
@@ -489,6 +495,17 @@
    "importance": 0
   },
   {
+   "title": "제8차 국민연금기금운용위원회 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492754&act=view",
+   "date": "2026-12-01",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "화장품 수출 시장 동향·규제·평가 정보 AI 기반 플랫폼에서 한눈에 확인",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492748&act=view",
    "date": "2026-12-01",
@@ -498,9 +515,152 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
+  },
+  {
+   "title": "[보도참고] 식약처, ‘혁신의료제품 신속심사 4년-GIFT 성과브리프’ 발간",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50559",
+   "date": "2026-12-01",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
+   "title": "「포괄 2차 종합병원 지원사업」지침 일부개정",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492728&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "보건복지부",
+   "importance": 2
+  },
+  {
+   "title": "제1기 3차 급성기 정신질환 집중치료병원 지정 공고",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492727&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "「중증근육성희귀질환 전문요양병원 건강보험 시범사업」 참여기관 선정 결과 및 지침",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492726&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "보건복지부",
+   "importance": 2
+  },
+  {
+   "title": "오늘부터 136만명 희귀·중증난치질환자와 4.7만명 중증당뇨병환자 의료비 확 낮아진다",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492711&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "「본인일부부담금 산정특례에 관한 기준」일부개정",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492709&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 10,
+   "source": "보건복지부",
+   "importance": 20
   }
  ],
  "government_other": [
+  {
+   "title": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492800&act=view",
+   "date": "2026-12-04",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "국회 입법조사처, 국회 인공지능 전환·활용 협력 논의",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wenUxXzFhWmtwOXE5c0hlMVJJNnVBS21rX0owaktuMXVnUk1hMUt0ZkZud29tSnZqdFE1b3c5QTZyNVJNRXRvSFVWa19GdEFrQV9qNlVzRjNVZW9CdDZkaGhwNjlGUFU?oc=5",
+   "date": "2026-12-04",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
+  {
+   "title": "의료서비스 이용 기록 없는 6세 이하 아동 61,701명 조사 완료",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492795&act=view",
+   "date": "2026-12-04",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "캄보디아 재활의료서비스 기반 강화 위한 국내 역량 전수, 작업·언어재활까지 영역 넓혔다",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492794&act=view",
+   "date": "2026-12-04",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "정신응급 상황에 제때 치료받도록 급성기 집중치료병상 1,115개로 확대",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492790&act=view",
+   "date": "2026-12-04",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492789&act=view",
+   "date": "2026-12-04",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "노동 현장의 AI 전환과 일자리의 구조 변화 진단",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZ3NJRWhVNVo4RFZQb3UxOU9kdVMzdVV5SGtTNGp5Z2FBWkItMmxMUVlqbXpWc2phYUx4V3Mxc3hEXzlORnhpbEdfWWZ3emt3TnYwMHhMNWNoeDBIRGVqLUtGUmNzbnc?oc=5",
+   "date": "2026-12-04",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
   {
    "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492782&act=view",
@@ -546,6 +706,17 @@
    "importance": 0
   },
   {
+   "title": "식약처, 프로포폴 주 1회 이상 투약 의료쇼핑 투약자 43명 수사의뢰",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50569",
+   "date": "2026-12-03",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
    "title": "국가AI전략위원회, ‘해커 울리는 AI시대를 연다’ 『동형암호 기반 LLM과 AI데이터 보호』 세미나",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zcjVDR2htaE0zSFUxVUROc3RCVTRpZjNzYlNSeENvSl9lY0d3eWlyQXV5dUJRM1QycU5pUTBVZUpNVDM0US0zYV9jVVltUVVYMGpyYklWOTdrZjdjSy1IUDhaaDhMZUU?oc=5",
    "date": "2026-12-03",
@@ -577,6 +748,72 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
+  },
+  {
+   "title": "“의료현장에서 쌓은 연륜, 지역의료의 힘이 되다” 시니어의사 지원사업 심포지엄 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492759&act=view",
+   "date": "2026-12-02",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "장애인 통합돌봄, 성공적 지역 사례 공유해 지역별 안정적인 안착 이끈다",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492758&act=view",
+   "date": "2026-12-02",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "보건복지부",
+   "importance": 2
+  },
+  {
+   "title": "[보도참고] 마약 제로 대한민국, 예방과 재활의 현장에서 답을 찾다",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50566",
+   "date": "2026-12-02",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
+   "title": "정신응급 대응부터 퇴원 후 관리까지, 정신건강 관리체계 강화",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492742&act=view",
+   "date": "2026-12-01",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "거동 불편한 중증장애인 집에서 재활치료 받도록 ‘방문재활 서비스’ 신규 도입",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492739&act=view",
+   "date": "2026-12-01",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "[보도참고] 식약처, ‘초기 알츠하이머병 치료제의 임상시험 시 고려사항(민원인안내서)’ 마련",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50556",
+   "date": "2026-12-01",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "식품의약품안전처",
+   "importance": 2
   },
   {
    "title": "인공지능 시대, 단순한 지식 전달을 넘어 혁신으로··· 미래 과학자를 길러내는 과학교사 30명 선정",
@@ -612,6 +849,28 @@
    "importance": 0
   },
   {
+   "title": "규제외교가 만든 변화… K-의료제품, 우즈베키스탄 진출 빨라진다",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50553",
+   "date": "2026-11-30",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
+   "title": "OTT 콘텐츠 고르듯 내게 맞는 금연 방법 ‘구독’",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492712&act=view",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "공정위 · 소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50QWFNZUhOVmlCVEJJMzVrYmJyTVllbEVYYmxnZTVGY1NtWHRSMF9za29tM3UyX0Q5YlVYNmEyR2RIZUtlaEduNGp4aVhRTkhtRVlIUWJkeUR2NjQxWDdpVlE3a3Z6c1ZPTncwLWlfcjJ5U3VIY0M0?oc=5",
    "date": "2026-11-30",
@@ -620,6 +879,28 @@
    "score": 0,
    "similar_count": 0,
    "source": "정부 보도자료 (검색)",
+   "importance": 0
+  },
+  {
+   "title": "국립나주병원 공무원(간호조무직) 경력경쟁채용시험 공고",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0JNd2VDOVBMX0NzRWFETm1za1lrak5NYTN2UFJkbzhDYk10dFAyRlZqQjFfZEZUY25oMlBQSTV3NUdncmRUTTZKTjBqUkpCWFloNHllYVVnTXFVZGZhbUNTdUphS1JZT2xnQ3V1cEROc2tiM2s5NWU2b25KNVQxeFJGT0E1QVVWaF9fU2d3Um1GMnQ0Z3lrMXlnRQ?oc=5",
+   "date": "2026-11-30",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 4,
+   "source": "보건복지부",
+   "importance": 8
+  },
+  {
+   "title": "[보도참고] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50551",
+   "date": "2026-11-30",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
    "importance": 0
   },
   {
@@ -632,20 +913,20 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
-  },
-  {
-   "title": "[하이-라이트] 이제 문송합니다는 옛말?!",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZFRHdnhGemtndFNsZjZjemdmZjF0OGZGdm9MZW5BZGl5LVBTZVd0TWc2c0NjMUlIR3I5Um5GVS01Qzk0eDBlUldWVHhlczlpR0pQc211cnFqVE5Kd1RiQ1lEMGtmbnpS?oc=5",
-   "date": "2026-11-26",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 11,
-   "source": "국가인공지능전략위원회",
-   "importance": 22
   }
  ],
  "important_domestic": [
+  {
+   "title": "샌더스 \"AI는 국가 비상사태\"…첨단 AI 개발 일시 중단 촉구 - 머니투데이",
+   "link": "https://www.mt.co.kr/world/2026/12/03/2026120308193638842",
+   "date": "2026-12-03",
+   "category": "기타 (의료 AI·병원 AI 키워드)",
+   "region": "국내",
+   "score": 99,
+   "similar_count": 0,
+   "source": "mt.co.kr",
+   "importance": 102
+  },
   {
    "title": "의료 AI와 인간의 공존하려면…\"윤리적 검증·규제 필요\" | 연합뉴스",
    "link": "https://www.yna.co.kr/view/AKR20261202122300530",
@@ -691,6 +972,17 @@
    "importance": 102
   },
   {
+   "title": "의료질평가 13년 만에 전면 개편, 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할 강화 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
+   "date": "2026-12-04",
+   "category": "정부 발표",
+   "region": "국내",
+   "score": 99,
+   "similar_count": 0,
+   "source": "mohw.go.kr",
+   "importance": 99
+  },
+  {
    "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492761&tag=&nPage=1",
    "date": "2026-12-03",
@@ -711,6 +1003,17 @@
    "similar_count": 29,
    "source": "donga.com",
    "importance": 68
+  },
+  {
+   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
+   "link": "https://www.yna.co.kr/view/AKR20261203170900017?input=1195m",
+   "date": "2026-12-03",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 16,
+   "similar_count": 23,
+   "source": "yna.co.kr",
+   "importance": 65
   },
   {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
@@ -735,26 +1038,26 @@
    "importance": 59
   },
   {
-   "title": "\"2차 공공기관 이전, 대구로\" 대구시-23개 기관·단체 '한 목소리'",
-   "link": "https://www.news1.kr/local/daegu-gyeongbuk/6375234",
-   "date": "2026-12-03",
+   "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
+   "link": "https://sports.donga.com/region/article/all/20261204/135141969/1",
+   "date": "2026-12-04",
    "category": "국내 의료 AI 기업",
    "region": "국내",
    "score": 4,
-   "similar_count": 25,
-   "source": "news1.kr",
-   "importance": 57
+   "similar_count": 26,
+   "source": "sports.donga.com",
+   "importance": 59
   },
   {
-   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
-   "link": "https://www.yna.co.kr/view/AKR20261203170900017?input=1195m",
-   "date": "2026-12-03",
-   "category": "국내 정책·규제",
+   "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
+   "link": "https://www.newsis.com/view/NISX20261204_0003895828",
+   "date": "2026-12-04",
+   "category": "AI 거버넌스·보안",
    "region": "국내",
-   "score": 16,
-   "similar_count": 16,
-   "source": "yna.co.kr",
-   "importance": 51
+   "score": 5,
+   "similar_count": 24,
+   "source": "newsis.com",
+   "importance": 56
   },
   {
    "title": "[바이오스냅] 식약처, 마약류 감시 공무원 역량 강화 교육",
@@ -832,39 +1135,6 @@
    "similar_count": 15,
    "source": "health.chosun.com",
    "importance": 41
-  },
-  {
-   "title": "씨어스, 아이알엠과 손잡고 의료데이터 통합…멀티모달 AI 사업 확대",
-   "link": "https://www.news1.kr/bio/healthcare/6371893",
-   "date": "2026-12-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 12,
-   "similar_count": 11,
-   "source": "news1.kr",
-   "importance": 37
-  },
-  {
-   "title": "제이엘케이·인이지 대표 은탑산업훈장…SW 산업 발전 유공자 포상",
-   "link": "https://www.newsis.com/view/NISX20261130_0003888317",
-   "date": "2026-11-30",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 10,
-   "similar_count": 12,
-   "source": "newsis.com",
-   "importance": 37
-  },
-  {
-   "title": "\"유럽 확대\"…코어라인, 폴란드 공급 조건 합의",
-   "link": "https://www.newsis.com/view/NISX20261201_0003890143",
-   "date": "2026-12-01",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 9,
-   "similar_count": 12,
-   "source": "newsis.com",
-   "importance": 36
   }
  ],
  "important_global": [
@@ -1035,6 +1305,19 @@
   }
  ],
  "top_by_category": {
+  "국내 · 기타 (의료 AI·병원 AI 키워드)": [
+   {
+    "title": "샌더스 \"AI는 국가 비상사태\"…첨단 AI 개발 일시 중단 촉구 - 머니투데이",
+    "link": "https://www.mt.co.kr/world/2026/12/03/2026120308193638842",
+    "date": "2026-12-03",
+    "category": "기타 (의료 AI·병원 AI 키워드)",
+    "region": "국내",
+    "score": 99,
+    "similar_count": 0,
+    "source": "mt.co.kr",
+    "importance": 102
+   }
+  ],
   "국내 · 국내 정책·규제": [
    {
     "title": "의료 AI와 인간의 공존하려면…\"윤리적 검증·규제 필요\" | 연합뉴스",
@@ -1072,6 +1355,17 @@
   ],
   "국내 · 정부 발표": [
    {
+    "title": "의료질평가 13년 만에 전면 개편, 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할 강화 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
+    "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
+    "date": "2026-12-04",
+    "category": "정부 발표",
+    "region": "국내",
+    "score": 99,
+    "similar_count": 0,
+    "source": "mohw.go.kr",
+    "importance": 99
+   },
+   {
     "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
     "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492761&tag=&nPage=1",
     "date": "2026-12-03",
@@ -1107,15 +1401,15 @@
     "importance": 61
    },
    {
-    "title": "\"2차 공공기관 이전, 대구로\" 대구시-23개 기관·단체 '한 목소리'",
-    "link": "https://www.news1.kr/local/daegu-gyeongbuk/6375234",
-    "date": "2026-12-03",
+    "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
+    "link": "https://sports.donga.com/region/article/all/20261204/135141969/1",
+    "date": "2026-12-04",
     "category": "국내 의료 AI 기업",
     "region": "국내",
     "score": 4,
-    "similar_count": 25,
-    "source": "news1.kr",
-    "importance": 57
+    "similar_count": 26,
+    "source": "sports.donga.com",
+    "importance": 59
    }
   ],
   "국내 · AI 거버넌스·보안": [
@@ -1131,6 +1425,17 @@
     "importance": 59
    },
    {
+    "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
+    "link": "https://www.newsis.com/view/NISX20261204_0003895828",
+    "date": "2026-12-04",
+    "category": "AI 거버넌스·보안",
+    "region": "국내",
+    "score": 5,
+    "similar_count": 24,
+    "source": "newsis.com",
+    "importance": 56
+   },
+   {
     "title": "대웅제약, 버팀병원에 AI 병상 모니터링 시스템 공급",
     "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120301159.html",
     "date": "2026-12-03",
@@ -1140,17 +1445,41 @@
     "similar_count": 15,
     "source": "health.chosun.com",
     "importance": 41
+   }
+  ],
+  "국내 · 국내 의료기관": [
+   {
+    "title": "흉부 엑스레이 한 장으로 골다공증 골절 위험 예측",
+    "link": "https://health.chosun.com/site/data/html_dir/2026/12/04/2026120402433.html",
+    "date": "2026-12-04",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 7,
+    "similar_count": 15,
+    "source": "health.chosun.com",
+    "importance": 40
    },
    {
-    "title": "의료데이터 중심병원 성과교류회…의료AI 활용 활성화 방안 논의",
-    "link": "https://www.yna.co.kr/view/AKR20261130162200530?input=1195m",
-    "date": "2026-12-01",
-    "category": "AI 거버넌스·보안",
+    "title": "12월5일 인사",
+    "link": "https://www.hani.co.kr/arti/society/internalmove/1290597.html",
+    "date": "2026-12-04",
+    "category": "국내 의료기관",
     "region": "국내",
-    "score": 13,
-    "similar_count": 2,
-    "source": "yna.co.kr",
-    "importance": 20
+    "score": 8,
+    "similar_count": 9,
+    "source": "hani.co.kr",
+    "importance": 29
+   },
+   {
+    "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
+    "link": "https://www.joongang.co.kr/article/25483567",
+    "date": "2026-12-01",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 16,
+    "similar_count": 4,
+    "source": "joongang.co.kr",
+    "importance": 27
    }
   ],
   "국내 · 해외 의료기관·정책·규제": [
@@ -1177,15 +1506,15 @@
     "importance": 25
    },
    {
-    "title": "'답하는 AI' 넘어 '일하는 AI'…AWS 리인벤트에 빅테크 총출동",
-    "link": "https://www.yna.co.kr/view/AKR20261201005100017?input=1195m",
-    "date": "2026-12-01",
+    "title": "구글, 실시간 음성·번역부터 암 연구까지…AI 모델 4종 공개",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/04/WWPMH3ACNRGZBNYFB66XWGCOVI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026-12-04",
     "category": "해외 의료기관·정책·규제",
     "region": "국내",
     "score": 10,
-    "similar_count": 1,
-    "source": "yna.co.kr",
-    "importance": 15
+    "similar_count": 4,
+    "source": "biz.chosun.com",
+    "importance": 21
    }
   ],
   "국내 · 학술·연구·행사": [
@@ -1223,39 +1552,39 @@
     "importance": 23
    }
   ],
-  "국내 · 국내 의료기관": [
+  "일간지 · 조선일보": [
    {
-    "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
-    "link": "https://www.joongang.co.kr/article/25483567",
-    "date": "2026-12-01",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 16,
-    "similar_count": 4,
-    "source": "joongang.co.kr",
-    "importance": 27
+    "title": "큰 병원은 중증환자·지역 병원은 필수진료…공공의료 역할 나눈다",
+    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/M7L4B6L5WFFPNLS55V3L27PQQ4/",
+    "date": "2026-12-04",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 7,
+    "similar_count": 0,
+    "source": "biz.chosun.com",
+    "importance": 10
    },
    {
-    "title": "\"환자 진료회신서 초안 자동작성\"…의료AI 개발",
-    "link": "https://www.newsis.com/view/NISX20261201_0003890920",
-    "date": "2026-12-01",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 14,
-    "similar_count": 5,
-    "source": "newsis.com",
-    "importance": 27
+    "title": "르완다서 수술 기술 나눈 韓 의사들… 서울대 의대생도 국경 넘어 교류",
+    "link": "https://www.chosun.com/national/welfare-medical/2026/12/04/YWZCGPX6IZAOZIWL5MXTKUWM7E/",
+    "date": "2026-12-04",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "chosun.com",
+    "importance": 8
    },
    {
-    "title": "의료 AI와 인간의 공존하려면…\"윤리적 검증·규제 필요\"",
-    "link": "https://www.yna.co.kr/view/AKR20261202122300530?input=1195m",
-    "date": "2026-12-02",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 14,
-    "similar_count": 4,
-    "source": "yna.co.kr",
-    "importance": 25
+    "title": "의사·한의사 통합 논의 재개… 의학한림원 “내년 8월까지 밑그림”",
+    "link": "https://www.chosun.com/national/welfare-medical/2026/12/03/ULPZWV532FGHBGUEMABPJRBOWU/",
+    "date": "2026-12-03",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "chosun.com",
+    "importance": 8
    }
   ],
   "해외 · 해외 정책·규제 (미국)": [
@@ -1293,6 +1622,111 @@
     "importance": 7
    }
   ],
+  "일간지 · 연합뉴스": [
+   {
+    "title": "민간병원도 공공의료 맡는다…'공익의료법인' 도입 추진",
+    "link": "https://www.yna.co.kr/view/AKR20261204072100530",
+    "date": "2026-12-04",
+    "category": "연합뉴스",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "yna.co.kr",
+    "importance": 9
+   },
+   {
+    "title": "BTS 진, 생일 맞아 서울아산병원에 1억원 후원",
+    "link": "https://www.yna.co.kr/view/AKR20261204048000530",
+    "date": "2026-12-04",
+    "category": "연합뉴스",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "yna.co.kr",
+    "importance": 9
+   },
+   {
+    "title": "[인사] 서울아산병원·아산재단",
+    "link": "https://www.yna.co.kr/view/AKR20261204034700530",
+    "date": "2026-12-04",
+    "category": "연합뉴스",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "yna.co.kr",
+    "importance": 9
+   }
+  ],
+  "일간지 · 경향신문": [
+   {
+    "title": "강연부터 해외 의료진 실습까지…세란병원 척추센터, WSC 2026 9개 세션 이끌어",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YnFGZm1fM1c1R1RFZFhJbVd4djVXcEZIYXlhZlNXOUpTWGowcGhnOXg1V1Q5MEo3OHloZUdxcnFneFhDOVZ6ekl0d1R2U2N5cm1QYktGOGpjS0xkSUHSAWNBVV95cUxOUVRYN2RMT1RHLWJSaFRwTmNKS3RDbkIybXV3bmozaDJFWG1fT0NPZG5lM2VaMC1kX1BkckhlUDBKcFR6U1NnRTZwd1BLM25rVmJuV3RkT19rQTNvbUNBelZMV0k?oc=5",
+    "date": "2026-12-04",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "부산 무이재한방병원 개원…암 환자 회복관리·재활 진료",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
+    "date": "2026-12-02",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "병원 도착 전 일반인에게 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
+    "link": "https://www.khan.co.kr/article/202612032056025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "date": "2026-12-03",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "khan.co.kr",
+    "importance": 8
+   }
+  ],
+  "일간지 · 중앙일보": [
+   {
+    "title": "방탄소년단 진, 생일 맞아 서울아산병원 등 3곳에 3억원 기부",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50empibnV5aHNXTktZZlBSYUdOSThTdnNJOWlEQlUwa29jWmV6aGNCdFoxUXFHNC1RX3J4NTJwT2U1V3JxRFJoZlVBLUhiZ1hiWVlHOGZn?oc=5",
+    "date": "2026-12-04",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "[단독] “국립대병원 의사 충원 절반 미달”…신설 의대 3곳 인력난 우려",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
+    "date": "2026-12-03",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "착한의사 도입 병원 검진매출 43.7% 급증…검진뒤 유소견관리로",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLWZNVEN5dGlCVWNna2xWUWhaMkxOajBKUDJ2emNmQ3FpMWRSeFFYdEZjM0VKLVJHZncxR090ZUg5eVVzRUtQek43Nk5rblFpakZVZ0RB?oc=5",
+    "date": "2026-12-04",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   }
+  ],
   "일간지 · 동아일보": [
    {
     "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함",
@@ -1326,111 +1760,6 @@
     "similar_count": 0,
     "source": "donga.com",
     "importance": 9
-   }
-  ],
-  "일간지 · 연합뉴스": [
-   {
-    "title": "의료질평가 13년만에 개편…대형병원 중증 진료 집중 유도",
-    "link": "https://www.yna.co.kr/view/AKR20261202185800530",
-    "date": "2026-12-03",
-    "category": "연합뉴스",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "yna.co.kr",
-    "importance": 9
-   },
-   {
-    "title": "유신혜 서울대병원 교수, 서재필프런티어의사상…상금 전액 기부",
-    "link": "https://www.yna.co.kr/view/AKR20261203089700530",
-    "date": "2026-12-03",
-    "category": "연합뉴스",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "yna.co.kr",
-    "importance": 9
-   },
-   {
-    "title": "국립경국대 의대에 500병상 이상 대학병원…경북 의료지형 바꾼다",
-    "link": "https://www.yna.co.kr/view/AKR20261203059900053",
-    "date": "2026-12-03",
-    "category": "연합뉴스",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "yna.co.kr",
-    "importance": 9
-   }
-  ],
-  "일간지 · 중앙일보": [
-   {
-    "title": "[단독] “국립대병원 의사 충원 절반 미달”…신설 의대 3곳 인력난 우려",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15czJSc3libUF1VGkzMlp0enhPYll1RzYxcnl3WF9PbXUtWDdNRTRyU0xmY0NqT25pZXpKcUF3YVA3VG5NWW1NcUdueEpmQ2lZS0tNTmp3?oc=5",
-    "date": "2026-12-03",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "의사·한의사 면허 하나로 합쳐질까…의료일원화 논의 재점화",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvdGFiTE1xVHJHVDhqelpPb1VrU3FPUWtMZ3RHc29HUkthcVpxQmtRc1dhOEpWN29VNkN3TVlHYmdvOGtwdVE3TG1vT00yWUg2Ul9jcEtn?oc=5",
-    "date": "2026-12-03",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "서재필의학상 이승규 교수, 프런티어의사상에 유신혜 교수 수상",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oYzJLLWRySlRzalh4b191eWwwVlFXNmw4WmcxZ0dTd1YxQ3NGbnM0aXRJUjZORnd2aUVsSXZiV2dTX3ZKek01N0NwM1NBcl9EcWxPdjd3?oc=5",
-    "date": "2026-12-03",
-    "category": "중앙일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   }
-  ],
-  "일간지 · 경향신문": [
-   {
-    "title": "부산 무이재한방병원 개원…암 환자 회복관리·재활 진료",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
-    "date": "2026-12-02",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "병원 도착 전 일반인에게 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
-    "link": "https://www.khan.co.kr/article/202612032056025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-    "date": "2026-12-03",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "khan.co.kr",
-    "importance": 8
-   },
-   {
-    "title": "국제성모병원, 2026 대한민국 존경받는 의료대상 수상",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4eTR3U3ZiZFp5RFl2VGZDOV83QXlkZzBSaFBQbTVITTA1aVhvZXZfRENlYS1waTQzSUsxb0FORGxOdkJyRmhvdGF4b084ejdmZDRvVXR5SWNtaW5yMU9B0gFfQVVfeXFMUHh5NHdTdmJkWnlEWXZUZkM5XzdBeWRnMFJoUFBtNUhNMDVpWG9ldl9EQ2VhLXBpNDNJSzFvQU5EbE52QnJGaG90YXhvTzh6N2ZkNG9VdHlJY21pbnIxT0E?oc=5",
-    "date": "2026-12-02",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
    }
   ],
   "해외 · 해외 의료기관 AI 도입·운영": [
@@ -1481,9 +1810,9 @@
     "importance": 9
    },
    {
-    "title": "4세대 실손 의료비, 1세대 보다 59만 원↓… 4세대가 필수진료 이용 더 해",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlOW9pNjF2TzlmZ1pxYWE4NXRFeXZzaXNZaUlJUGZtVGwwNFZmVkVybWROcWtqTU5Icy1WZDhUMVV4Q2x3STFtWnRmOWVLb0I5YnFMS3ViTFVrQ1RxQkI5QlB1dWZfN1ZUSnIxb3Fn0gFzQVVfeXFMTm5pV1hMVlhHcWlPSUYwaThXVHJoQXY4bnNBOHF3UmJOa0JvRG1fMXFLYlQtVFhGRG1kZ2tGWFk5T2l5R0JMRTlUNEM3WVdmVTEtV0JZRS1McVZRb21PajFZMTBOcS12TkdmeHhWdUtkNko0Zw?oc=5",
-    "date": "2026-12-03",
+    "title": "10년 뒤에나 지역·필수 의사 확충… 전담팀 띄워 '의료 공백' 버틴다",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBucVFkbFA3Q0Z5bWVkZElOVGVXbDdQMjRNOWJBaklhdDBCUE9oVFl1MTdPdUJaSUlWdWJsdzdFMW1PZ2NJc2JSMnhvSlh1YW53T1BVbWVkbUFveGcxaU1xRTNkR1Q4cU5hY1FMdmZ30gFzQVVfeXFMUFhMMVEwSmNRNlpVZUcwREhHLWVPdUk4TzZST1ctSlFzLWtqN0gzY2JSaFQ0VktaVG5uYW1kREpRVXlFZWwyQkNLc2pVMU42RlpJVkJlTlp6VkwxLUVGNndHUUg3eDFPOGVhX2phYjZ3NDFQTQ?oc=5",
+    "date": "2026-12-04",
     "category": "한국일보",
     "region": "일간지",
     "score": 5,
@@ -1492,9 +1821,9 @@
     "importance": 8
    },
    {
-    "title": "중증 환자 많이 맡을수록 더 지원받는다… 병원 평가 13년 만에 개편",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwa1lRbGphNHl1YTBIMzk5MTZodkw3MGFJck1pUFl4ZjF4YV9oWThwOGlDOExFNk11bUFlZ0ZsMjJialhhWng4c0twSy1yN2NmeFRfN09lcTBJUVZjNlBtTzNIQXN2TlRhRzBMbEhB0gFzQVVfeXFMTkY3QVA1ZFJmNUlIZGE1Z3dLQjJST1Z3QzAzdklGU2xaRnN1RDkzRkotbS01OWFzR2Q1LXJnVkE2WXhzWVc0RU95c3g5eEdFeDhyWTgycEV5MlcwT0hLR1R4aGl1Y25IQUcxLUFFQXdqVlgySQ?oc=5",
-    "date": "2026-12-03",
+    "title": "의료급여 지원에 병원서 사는 사람들… 1년 이상 장기입원 3만2000명",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YOS1HX20xUTVhNzlXX0ZOT21oaGd5ZW1zclVfSUY1S1lkUmo0cUNRQUt0TVlManlQbDV0dUt3OEpCZloycE5kaFEwQ2ttanotZkZyc1gzS3lsWFotRmR0MFpPVEh6enlaY0lfQmV4VEl5Y2fSAXNBVV95cUxOWDktR19tMVE1YTc5V19GTk9taGhneWVtc3JVX0lGNUtZZFJqNHFDUUFLdE1ZTGp5UGw1dHVLdzhKQmZaMnBOZGhRMENrbWp6LWZGcnNYM0t5bFhaLUZkdDBaT1RIenp5WmNJX0JleFRJeWNn?oc=5",
+    "date": "2026-12-04",
     "category": "한국일보",
     "region": "일간지",
     "score": 5,
@@ -1527,8 +1856,8 @@
     "importance": 8
    },
    {
-    "title": "주사액에 '락스' 섞어 투약?…\"의사도 몰라\" 충격",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877015&plink=RSSLINK&cooper=RSSREADER",
+    "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932&plink=RSSLINK&cooper=RSSREADER",
     "date": "2026-12-04",
     "category": "SBS",
     "region": "일간지",
@@ -1573,41 +1902,6 @@
     "importance": 7
    }
   ],
-  "일간지 · 조선일보": [
-   {
-    "title": "의사·한의사 통합 논의 재개… 의학한림원 “내년 8월까지 밑그림”",
-    "link": "https://www.chosun.com/national/welfare-medical/2026/12/03/ULPZWV532FGHBGUEMABPJRBOWU/",
-    "date": "2026-12-03",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 8
-   },
-   {
-    "title": "‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출",
-    "link": "https://www.chosun.com/national/welfare-medical/2026/12/03/ECNSKCUWSRHZVOTBFXEBFYGTHQ/",
-    "date": "2026-12-03",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 8
-   },
-   {
-    "title": "IEEA 몽골국립의대 졸업생 2명, 의사 국시 실기 합격",
-    "link": "https://biz.chosun.com/industry/business_info/2026/12/01/SGKHTY5W5VCO3JV2T65OZXPCU4/",
-    "date": "2026-12-01",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "biz.chosun.com",
-    "importance": 8
-   }
-  ],
   "일간지 · JTBC": [
    {
     "title": "“병원 149곳 돌며 프로포폴 179회 투약”…'의료쇼핑' 의심 43명 수사 의뢰",
@@ -1632,9 +1926,9 @@
     "importance": 8
    },
    {
-    "title": "병원서 휠체어 탄 흉기범…법원 갈 땐 '두 발로' 걸었다",
-    "link": "https://news.jtbc.co.kr/article/NB12331073",
-    "date": "2026-12-03",
+    "title": "환자들 주사에 몰래…락스·주방세제 넣은 방사선사",
+    "link": "https://news.jtbc.co.kr/article/NB12331362",
+    "date": "2026-12-04",
     "category": "JTBC",
     "region": "일간지",
     "score": 4,
@@ -1691,8 +1985,8 @@
     "importance": 8
    },
    {
-    "title": "실손 자기부담 10%p 오르면 연간 의료비 3만9천원 감소",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMmVMX3JiaUJDa3pyQzY3V0ExdTdyTFpjdmFENGxwRkNnUy1kbjZxcGphb016Tjc5QUhycEIwYkRpVDdJZmxXZ1RCamNJdW9uUWNPMnEzcUd5YlVEWlZyWllmRnlWdDA?oc=5",
+    "title": "8개 국립대병원·41개 지역공공병원 육성…“주민 체감 구체 대책 부족”",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ONzFsM3lHLThld1RqTV9RSUhRaHJIN1h3NzBldXF5RHd1RGFEVGRxQUg2THFFRHpaNURqT3ZuaVNmU1g4cVhTSl9oNjFTSGhScmppU0NHZVcxVG1xMVpoWW9Fcko4UQ?oc=5",
     "date": "2026-12-04",
     "category": "한겨레",
     "region": "일간지",
@@ -1702,9 +1996,9 @@
     "importance": 7
    },
    {
-    "title": "영국 의사당서 ‘스마트 안경’ 사용 금지…“변태 안경 판매 제한해야” 주장도",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udE44MEJ2d0VCV2hMRzEyNFhkbGRNMmNFZ3hydDdNTjlEY2ZyRmJIWWVYenZJUkFGbjVQWlB5NXM3dkItR2stR0w1aElzbW9GQ1lRX2FXZUFMRnJoZWdjaEhZT3BhWWhDSHdPa0VB?oc=5",
-    "date": "2026-12-03",
+    "title": "환자 주사액에 락스·세제 섞어…방사선사 구속영장 신청",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yeVdfVnhGV0tjcnd0T0RSMFFTcFF4WEJRa3YtR1hONkVEWDhaVXBuZXV5Um5PVUEyeGt2ODN3OEtzeExLVTBmNHY0ZkFMTFpNekU0Q3hwUzlXUld4LW1ZRS16SlE5MENWRkRrUHA0MTZKdw?oc=5",
+    "date": "2026-12-04",
     "category": "한겨레",
     "region": "일간지",
     "score": 4,
@@ -1772,14 +2066,14 @@
     "importance": 3
    },
    {
-    "title": "Mayo Clinic to hand its London facility over to a European partner as part of an AI deal",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjZ3Ylh4U21TUXBBaFZNb05nZjQwMVNqRWZmUGpGNl9WODByeE51bjJZcFdZV2RJTXB1S0Vra2h3TEdtak9oYmtOSkMyMVpLdkJsU29DcXFScFl0dm14ZU0tLUFJRXBWRHhVcndKSGliZzdGclFqYTdGTzlTODUxdVZFbHJLT2xKR3pHUlpNU3Z2S0d1QUlEbUhzTm1KVXFKVFFmejEtLUZkelRPU0tkMVFUWlJLWHRGd1VVdjItRTMxUGFU?oc=5",
-    "date": "2026-12-03",
+    "title": "Nelson Advisors: This Week in European HealthTech, MedTech and Health AI: 4th December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOThwNUxXbkx6WkpsNG5pbGVfc1ZMVG9VVlFnM3h1czFKTFd1RVNReWs2cy0xTGhHVko5NHR6cTFsSzRVc0xYTk5pb1JFODZPWGVVOWRIOE9DYXhMRGZKQVk0UDc3OTBXM0JHejgwXzhyR0FYSkhKWDgxX0lXQnVRSGZoLVRNOUV1cmplZjZIcXRGQUIyR0ZFbnoxTzdXMklVeEM1UV9QVEdWdnhndzBFUEZwZFc3clhwTWFERjRLME9MaEVsNkhicmRWWQ?oc=5",
+    "date": "2026-12-04",
     "category": "해외 정책·규제 (유럽·영국)",
     "region": "해외",
     "score": 2,
     "similar_count": 0,
-    "source": "Post Bulletin",
+    "source": "https://www.healthcare.digital/",
     "importance": 2
    }
   ]
