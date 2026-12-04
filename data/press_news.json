@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T19:44:53.123529+09:00",
+  "generated_at": "2026-12-05T07:26:40.733160+09:00",
   "window_hours": 24,
   "count": 51,
-  "filtered_out": 1913,
+  "filtered_out": 1815,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -17,10 +17,6 @@
     "SBS"
   ],
   "errors": [
-    {
-      "query": "동아일보 RSS total.xml",
-      "error": "HTTPSConnectionPool(host='rss.donga.com', port=443): Read timed out. (read timeout=30) → 구글 뉴스 검색으로 대체"
-    },
     {
       "query": "KBS RSS rss-news.xml",
       "error": "404 Client Error: Not Found for url: https://news.kbs.co.kr/news/rss/rss-news.xml → 구글 뉴스 검색으로 대체"
@@ -40,22 +36,21 @@
   ],
   "items": [
     {
-      "title": "큰 병원은 중증환자·지역 병원은 필수진료…공공의료 역할 나눈다",
-      "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/M7L4B6L5WFFPNLS55V3L27PQQ4/",
-      "originallink": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/M7L4B6L5WFFPNLS55V3L27PQQ4/",
-      "summary": "",
-      "pubDate": "2026-12-04T18:08:26+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
+      "link": "https://www.yna.co.kr/view/AKR20261204124000530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261204124000530",
+      "summary": "(서울=연합뉴스) 김영신 기자 = 인공지능(AI)과 스마트기기를 활용한 신종 부정행위를 막기 위해 앞으로 간호사 등 보건의료인 국가시험에서 필기...",
+      "pubDate": "2026-12-05T06:01:01+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
       "queries": [
         "의료",
-        "병원",
-        "진료",
-        "환자"
+        "간호사",
+        "AI"
       ],
       "source_type": "major",
-      "score": 7
+      "score": 6
     },
     {
       "title": "민간병원도 공공의료 맡는다…'공익의료법인' 도입 추진",
@@ -70,23 +65,6 @@
         "의료",
         "병원",
         "의료법"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
-      "title": "강연부터 해외 의료진 실습까지…세란병원 척추센터, WSC 2026 9개 세션 이끌어",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YnFGZm1fM1c1R1RFZFhJbVd4djVXcEZIYXlhZlNXOUpTWGowcGhnOXg1V1Q5MEo3OHloZUdxcnFneFhDOVZ6ekl0d1R2U2N5cm1QYktGOGpjS0xkSUHSAWNBVV95cUxOUVRYN2RMT1RHLWJSaFRwTmNKS3RDbkIybXV3bmozaDJFWG1fT0NPZG5lM2VaMC1kX1BkckhlUDBKcFR6U1NnRTZwd1BLM25rVmJuV3RkT19rQTNvbUNBelZMV0k?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YnFGZm1fM1c1R1RFZFhJbVd4djVXcEZIYXlhZlNXOUpTWGowcGhnOXg1V1Q5MEo3OHloZUdxcnFneFhDOVZ6ekl0d1R2U2N5cm1QYktGOGpjS0xkSUHSAWNBVV95cUxOUVRYN2RMT1RHLWJSaFRwTmNKS3RDbkIybXV3bmozaDJFWG1fT0NPZG5lM2VaMC1kX1BkckhlUDBKcFR6U1NnRTZwd1BLM25rVmJuV3RkT19rQTNvbUNBelZMV0k?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T11:13:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "스포츠경향",
-      "queries": [
-        "의료",
-        "의료진",
-        "병원"
       ],
       "source_type": "major",
       "score": 6
@@ -160,11 +138,107 @@
       "score": 6
     },
     {
-      "title": "10년 뒤에나 지역·필수 의사 확충… 전담팀 띄워 '의료 공백' 버틴다",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBucVFkbFA3Q0Z5bWVkZElOVGVXbDdQMjRNOWJBaklhdDBCUE9oVFl1MTdPdUJaSUlWdWJsdzdFMW1PZ2NJc2JSMnhvSlh1YW53T1BVbWVkbUFveGcxaU1xRTNkR1Q4cU5hY1FMdmZ30gFzQVVfeXFMUFhMMVEwSmNRNlpVZUcwREhHLWVPdUk4TzZST1ctSlFzLWtqN0gzY2JSaFQ0VktaVG5uYW1kREpRVXlFZWwyQkNLc2pVMU42RlpJVkJlTlp6VkwxLUVGNndHUUg3eDFPOGVhX2phYjZ3NDFQTQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBucVFkbFA3Q0Z5bWVkZElOVGVXbDdQMjRNOWJBaklhdDBCUE9oVFl1MTdPdUJaSUlWdWJsdzdFMW1PZ2NJc2JSMnhvSlh1YW53T1BVbWVkbUFveGcxaU1xRTNkR1Q4cU5hY1FMdmZ30gFzQVVfeXFMUFhMMVEwSmNRNlpVZUcwREhHLWVPdUk4TzZST1ctSlFzLWtqN0gzY2JSaFQ0VktaVG5uYW1kREpRVXlFZWwyQkNLc2pVMU42RlpJVkJlTlp6VkwxLUVGNndHUUg3eDFPOGVhX2phYjZ3NDFQTQ?oc=5",
+      "title": "진료비 8억 챙기고 임금 체불…'사무장병원' 운영 부부 실형",
+      "link": "https://www.yna.co.kr/view/AKR20261204154000062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261204154000062",
+      "summary": "(춘천=연합뉴스) 박영서 기자 = 이른바 '사무장병원'을 운영하며 국민건강보험공단으로부터 진료비 명목으로 8억여원을 가로챈 부부가 나란히 실형을...",
+      "pubDate": "2026-12-05T07:08:01+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "‘의대 많이 보내는 학교’ 국어교사 “AI 시대, 마음 읽는 교육 중요”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQm5DNXNBNmZmV3pMSmFJZTRsQ2h2UnlVWXJxV1VvMF9uZjZyeEotMm9wRzlqVmNyVG9MY2RmMHA5cHNNWWRIZ256NkhZaUY0XzdlV25n?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQm5DNXNBNmZmV3pMSmFJZTRsQ2h2UnlVWXJxV1VvMF9uZjZyeEotMm9wRzlqVmNyVG9MY2RmMHA5cHNNWWRIZ256NkhZaUY0XzdlV25n?oc=5",
       "summary": "",
-      "pubDate": "2026-12-04T18:17:00+09:00",
+      "pubDate": "2026-12-05T07:00:00+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의대",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "경찰·보훈병원도 지역 필수 의료 병원으로 활용",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/05/OIDEIYNEGJFMDCSMD2OKWEZYVU/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/05/OIDEIYNEGJFMDCSMD2OKWEZYVU/",
+      "summary": "",
+      "pubDate": "2026-12-05T00:35:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
+      "link": "https://www.khan.co.kr/article/202612042250001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612042250001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "한국인터넷진흥원 인터넷침해대응센터 종합상황실에서 14일 감시요원들이 국제적인 랜섬웨어 공격에 대비해 전산망을 감시하고 있다. 경향신문 자료.화순전남대학교병원에서 랜섬웨어 공격으로 추정되는 전산 장애가 발생해 당국이 진상 파악에 나섰다.4일 화순전남대병원에 따르면 지난 2일 오후 2시쯤 내부 전산시스템 장애가 발행해 환자 정보 등을 조회할 수 없었다.병원측은···",
+      "pubDate": "2026-12-04T22:50:00+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "병원",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+      "link": "https://www.yna.co.kr/view/AKR20261204175200054",
+      "originallink": "https://www.yna.co.kr/view/AKR20261204175200054",
+      "summary": "(전남광주=연합뉴스) 정회성 기자 = 암 전문병원인 화순전남대학교병원에서 랜섬웨어 공격으로 추정되는 전산 장애가 발생해 당국이 진상 파악에 나섰...",
+      "pubDate": "2026-12-04T22:33:34+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원",
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "국공립병원 연계로 지역 필수의료 안전망 강화…‘제3차 공공보건의료 기본계획’ 의결",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcXpUQXBaQVQtZ3Rva08wRl9XNUpjYTdiaWFKQ2NNanFQcDBzVWhkVEpiUmVvZ3QtUWExSXlGR3VXRllPU0Z5dGhDQ0t4SG5SZ3dIaGhpcklsTWM?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcXpUQXBaQVQtZ3Rva08wRl9XNUpjYTdiaWFKQ2NNanFQcDBzVWhkVEpiUmVvZ3QtUWExSXlGR3VXRllPU0Z5dGhDQ0t4SG5SZ3dIaGhpcklsTWM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T18:44:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "10년 뒤에나 지역·필수 의사 확충… 전담팀 띄워 '의료 공백' 버틴다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tblFodVpyQkt6U2E0SzRGRUNISkRxRmFibkloN2lOWndmNDhVWWIxd0VzSHM2aUtzUzVLaTNTOFdYbXR5UzdtT0lNeDRKMVJqd2oyYUQyUHIwVVFWVHBydDRJNFVMMk9PbEpiNmpn0gFzQVVfeXFMTXRrQnR2dXB0OGJmMk5oVHFPY1E3R1ZMVm5rS2VYZVo4ZEtPcjllWUp5bEN3Q3JzNXphcVc2MEpGZXhxUzgwTmlLWjBDQkxGNTF5RjR4OGJQTEVmNC1UZ0pyQ0dyUjhFMGR3RUlQUkRYMmwzSQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tblFodVpyQkt6U2E0SzRGRUNISkRxRmFibkloN2lOWndmNDhVWWIxd0VzSHM2aUtzUzVLaTNTOFdYbXR5UzdtT0lNeDRKMVJqd2oyYUQyUHIwVVFWVHBydDRJNFVMMk9PbEpiNmpn0gFzQVVfeXFMTXRrQnR2dXB0OGJmMk5oVHFPY1E3R1ZMVm5rS2VYZVo4ZEtPcjllWUp5bEN3Q3JzNXphcVc2MEpGZXhxUzgwTmlLWjBDQkxGNTF5RjR4OGJQTEVmNC1UZ0pyQ0dyUjhFMGR3RUlQUkRYMmwzSQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T17:14:00+09:00",
       "category": "한국일보",
       "press": "한국일보",
       "source": "한국일보",
@@ -177,8 +251,8 @@
     },
     {
       "title": "의료급여 지원에 병원서 사는 사람들… 1년 이상 장기입원 3만2000명",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YOS1HX20xUTVhNzlXX0ZOT21oaGd5ZW1zclVfSUY1S1lkUmo0cUNRQUt0TVlManlQbDV0dUt3OEpCZloycE5kaFEwQ2ttanotZkZyc1gzS3lsWFotRmR0MFpPVEh6enlaY0lfQmV4VEl5Y2fSAXNBVV95cUxOWDktR19tMVE1YTc5V19GTk9taGhneWVtc3JVX0lGNUtZZFJqNHFDUUFLdE1ZTGp5UGw1dHVLdzhKQmZaMnBOZGhRMENrbWp6LWZGcnNYM0t5bFhaLUZkdDBaT1RIenp5WmNJX0JleFRJeWNn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YOS1HX20xUTVhNzlXX0ZOT21oaGd5ZW1zclVfSUY1S1lkUmo0cUNRQUt0TVlManlQbDV0dUt3OEpCZloycE5kaFEwQ2ttanotZkZyc1gzS3lsWFotRmR0MFpPVEh6enlaY0lfQmV4VEl5Y2fSAXNBVV95cUxOWDktR19tMVE1YTc5V19GTk9taGhneWVtc3JVX0lGNUtZZFJqNHFDUUFLdE1ZTGp5UGw1dHVLdzhKQmZaMnBOZGhRMENrbWp6LWZGcnNYM0t5bFhaLUZkdDBaT1RIenp5WmNJX0JleFRJeWNn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5feHp5OHdaRDhOWVpIbi1kcjd6QmRyQ1UtakNUbFZodDVucFJyRDZJTjEtaVI0VzNvVnpSZGhLSUZ0YXZrTV93X3Z1MlVmNFpwcUpMb09ZSEZGbkREMVhVRkFkMDRDa25mQnlWajh30gFzQVVfeXFMTlg5LUdfbTFRNWE3OVdfRk5PbWhoZ3llbXNyVV9JRjVLWWRSajRxQ1FBS3RNWUxqeVBsNXR1S3c4SkJmWjJwTmRoUTBDa21qei1mRnJzWDNLeWxYWi1GZHQwWk9USHp6eVpjSV9CZXhUSXljZw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5feHp5OHdaRDhOWVpIbi1kcjd6QmRyQ1UtakNUbFZodDVucFJyRDZJTjEtaVI0VzNvVnpSZGhLSUZ0YXZrTV93X3Z1MlVmNFpwcUpMb09ZSEZGbkREMVhVRkFkMDRDa25mQnlWajh30gFzQVVfeXFMTlg5LUdfbTFRNWE3OVdfRk5PbWhoZ3llbXNyVV9JRjVLWWRSajRxQ1FBS3RNWUxqeVBsNXR1S3c4SkJmWjJwTmRoUTBDa21qei1mRnJzWDNLeWxYWi1GZHQwWk9USHp6eVpjSV9CZXhUSXljZw?oc=5",
       "summary": "",
       "pubDate": "2026-12-04T14:54:00+09:00",
       "category": "한국일보",
@@ -272,36 +346,154 @@
       "score": 5
     },
     {
-      "title": "의료급여 수급자 요양병원비 2.1조…1년 이상 입원 3만2천명",
-      "link": "https://www.yna.co.kr/view/AKR20261203131600530",
-      "originallink": "https://www.yna.co.kr/view/AKR20261203131600530",
-      "summary": "(서울=연합뉴스) 서한기 기자 = 내년 의료급여 예산이 12조3천억원을 넘어선 가운데 지난해 의료급여 수급자의 요양병원 진료비는 2조원을 웃돌고...",
-      "pubDate": "2026-12-04T06:11:00+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
+      "title": "의사 말곤 할 수 없던 타투 노동…‘노동자의 벗’ 의사 덕에 인정받다 [.txt]",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleEFiVlJGQlF4MDB3QzNyM0FRYUVCbkJ5UzNKek93d0JSa2ZHSGlnVUZrLVl1MGszMnhDZjBtdXFPZFRBalVkdmZfSEExZmJ3bDl1ZGNPOFc1M1V1ZmZaTWdqSQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleEFiVlJGQlF4MDB3QzNyM0FRYUVCbkJ5UzNKek93d0JSa2ZHSGlnVUZrLVl1MGszMnhDZjBtdXFPZFRBalVkdmZfSEExZmJ3bDl1ZGNPOFc1M1V1ZmZaTWdqSQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-05T07:01:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
       "queries": [
-        "의료",
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "병원선 3만원, 온라인선 2000원… 검사비 부담에 ‘독감 키트’ 찾는 부모들",
+      "link": "https://biz.chosun.com/topics/topics_social/2026/12/05/QO2SQYLMR5CTJMVDZLUU6QYYZA/",
+      "originallink": "https://biz.chosun.com/topics/topics_social/2026/12/05/QO2SQYLMR5CTJMVDZLUU6QYYZA/",
+      "summary": "",
+      "pubDate": "2026-12-05T06:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
         "병원"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "병원 도착 전 일반인에게 심폐소생술 받은 급성심장정지 환자 생존율 2.5배",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SaTBFN1kwcDFHbzFhMjl6bVJLZWZLNERhNDlvU0k3Mmh2eDVvSVNpVGJ5U1lLVE1QeTZRVWJZa01xcTJ1c1B3bHdMaE5Ua2ZzQnEwS1lkS2k2d9IBX0FVX3lxTE5DUjdZN1JGMEZVTFFWbzYteWlINlFsUjFVR1dLV0FrRXBLMFNoeUIyZXFsRGtWNGkySDc0eUszQXg1bFYxamE3bk8wSnZFX09QMTdkTnFDc3hzblR5U0NJ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SaTBFN1kwcDFHbzFhMjl6bVJLZWZLNERhNDlvU0k3Mmh2eDVvSVNpVGJ5U1lLVE1QeTZRVWJZa01xcTJ1c1B3bHdMaE5Ua2ZzQnEwS1lkS2k2d9IBX0FVX3lxTE5DUjdZN1JGMEZVTFFWbzYteWlINlFsUjFVR1dLV0FrRXBLMFNoeUIyZXFsRGtWNGkySDc0eUszQXg1bFYxamE3bk8wSnZFX09QMTdkTnFDc3hzblR5U0NJ?oc=5",
+      "title": "완만한 비탈길도 숨차다? 나이 탓 말고 병원으로[베스트 닥터의 베스트 건강법]",
+      "link": "https://www.donga.com/news/It/article/all/20261204/135146542/2",
+      "originallink": "https://www.donga.com/news/It/article/all/20261204/135146542/2",
+      "summary": "박모 씨는 30년 넘게 담배를 피웠지만 크게 병치레한 적이 없어 건강을 자신했다. 60대 중반에 접어들며 마른기침이 잦아지고 가래가 늘기 시작했다. 뒤늦게 담배를 평소의 절반 가까이로 줄였지만 비탈길을 조금만 걸어도 숨이 찼다. 숨 가쁨이 심해져 병원을 찾은 박 씨는 폐 기능이 정상인의 58% 수준으로 떨어졌다는 진단을 받았다. 만성폐쇄성폐질환(COPD) 2기였다. COPD는 오랜 시간에 걸쳐 폐가 망가지고 기도가 좁아지는 병이다. 기관에서 시작해 나뭇가지처럼 폐로 뻗은 기관지 가운데 말단의 작은 기관지(세기관지)가 영구적으로 손상",
+      "pubDate": "2026-12-05T01:40:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "BTS 진, 고대안암병원 등 3억 기부",
+      "link": "https://www.donga.com/news/People/article/all/20261204/135147013/2",
+      "originallink": "https://www.donga.com/news/People/article/all/20261204/135147013/2",
+      "summary": "그룹 방탄소년단(BTS) 멤버 진(사진)이 4일 자신의 생일을 맞아 고려대 안암병원과 서울아산병원, 순천향대 서울병원에 각각 1억 원씩 3억 원을 기부했다. 기부금은 경제적 어려움을 겪는 환자들을 위한 의료비 지원 등에 사용될 예정이다. 진은 “생일을 맞아 뜻깊은 일에 동참하고 싶어 후원하게 됐다”며 “경제적 어려움을 겪는 환자분에게 도움이 되길 바란다”고 밝혔다.",
+      "pubDate": "2026-12-05T01:40:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "“우리 애도 걸렸어요” 노로바이러스 환자 작년보다 40% 늘어",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/05/D5AYHREZMRBMFJU5GVYBIOGPS4/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/05/D5AYHREZMRBMFJU5GVYBIOGPS4/",
       "summary": "",
-      "pubDate": "2026-12-03T20:56:00+09:00",
+      "pubDate": "2026-12-05T00:35:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[인사] 과학기술정보통신부 외",
+      "link": "https://www.chosun.com/national/obituary-personnel/2026/12/05/QGIAFG6B55C2VJIFZXUXFEM6UA/",
+      "originallink": "https://www.chosun.com/national/obituary-personnel/2026/12/05/QGIAFG6B55C2VJIFZXUXFEM6UA/",
+      "summary": "",
+      "pubDate": "2026-12-05T00:33:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "과학기술정보통신부"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "BTS 진, 34번째 생일 맞아 병원 3곳에 1억원씩 기부",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/05/T53UGHH5MJG2BIN2ZLJCD754XA/",
+      "summary": "",
+      "pubDate": "2026-12-05T00:33:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "“코로나 때만큼 아파요”…독감 환자 6주 연속 증가",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T3Y1VkZvWlUyN21NSTJILVc1SzIwbHBVMGd2NjJrSWVqbXVlYUhYRGdQR2lVaEtidHQweVNnVm5GSnkxelJrR0F5a01LUlRKbkZfc0VXOUtqdlk?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T3Y1VkZvWlUyN21NSTJILVc1SzIwbHBVMGd2NjJrSWVqbXVlYUhYRGdQR2lVaEtidHQweVNnVm5GSnkxelJrR0F5a01LUlRKbkZfc0VXOUtqdlk?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-04T21:37:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "노로바이러스 기승…환자 10명 중 4명 영유아",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878461&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878461&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "올겨울 노로바이러스 감염증 유행이 예년보다 두드러져 질병관리청이 주의를 당부했습니다.11월 4주차 병원 210곳 표본감시 결과 노로바이러스 환자…",
+      "pubDate": "2026-12-04T21:32:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "환자는 왜 밤중에 양압기 마스크를 벗었나",
+      "link": "https://www.khan.co.kr/article/202612042100001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612042100001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "양압기를 처음 쓰는 밤에는 평소 의식하지 않던 것들이 잠을 방해한다. 몸을 옆으로 돌리자 마스크 틈으로 바람이 샌다. 마스크 끈을 조이면 이번엔 얼굴이 눌린다. 잠이 들 만하면 공기 압력이 달라지는 게 느껴진다. 다음 날 아침 기기에는 사용 시간이 기록된다. 밤중에 왜 마스크를 벗었는지는 환자에게 물어야 알 수 있다.2018년 수면다원검사와 양압기 치료에 ···",
+      "pubDate": "2026-12-04T21:00:00+09:00",
       "category": "경향신문",
       "press": "경향신문",
       "source": "경향신문",
       "queries": [
-        "병원",
         "환자"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
       "title": "8개 국립대병원·41개 지역공공병원 육성…“주민 체감 구체 대책 부족”",
@@ -312,21 +504,6 @@
       "category": "한겨레",
       "press": "한겨레",
       "source": "한겨레",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "(주)테라젝아시아·(주)제이와이팜, 베트남 19-8공안병원에 마이크로니들 패치 생산 시설 소개",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02a01QdUtSZFlJZm11S295MjE2TV9lWmdPaW85bFZjcm5vZ1JqSDRMUGlGQTl1T1pVamtQN2k1LUNqVnFzcVJrS3BZRlZLR1NNQ2M1Z1M1cHpKQTFUZWIzZjBPUdIBY0FVX3lxTE02a01QdUtSZFlJZm11S295MjE2TV9lWmdPaW85bFZjcm5vZ1JqSDRMUGlGQTl1T1pVamtQN2k1LUNqVnFzcVJrS3BZRlZLR1NNQ2M1Z1M1cHpKQTFUZWIzZjBPUQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02a01QdUtSZFlJZm11S295MjE2TV9lWmdPaW85bFZjcm5vZ1JqSDRMUGlGQTl1T1pVamtQN2k1LUNqVnFzcVJrS3BZRlZLR1NNQ2M1Z1M1cHpKQTFUZWIzZjBPUdIBY0FVX3lxTE02a01QdUtSZFlJZm11S295MjE2TV9lWmdPaW85bFZjcm5vZ1JqSDRMUGlGQTl1T1pVamtQN2k1LUNqVnFzcVJrS3BZRlZLR1NNQ2M1Z1M1cHpKQTFUZWIzZjBPUQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T18:12:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "스포츠경향",
       "queries": [
         "병원"
       ],
@@ -359,36 +536,6 @@
       "source": "한국일보",
       "queries": [
         "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "BTS 진, 생일 맞아 3억 기부…아산·고대·순천향병원에 각 1억씩",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932&plink=RSSLINK&cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877932&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ BTS 진그룹 방탄소년단 자신의 생일을 맞아 서울아산병원, 고대안암병원, 순천향대서울병원에 각 1억 원씩 총 3억 원을 기부했습니…",
-      "pubDate": "2026-12-04T17:01:26+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[부산소식] 문일장학재단, 동의대에 발전기금 800만원",
-      "link": "https://www.yna.co.kr/view/AKR20261204144800051",
-      "originallink": "https://www.yna.co.kr/view/AKR20261204144800051",
-      "summary": "(부산=연합뉴스) 동의대는 지난 1일 문일장학재단이 대학발전기금 800만원을 기탁했다고 4일 밝혔다.",
-      "pubDate": "2026-12-04T17:00:53+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의대"
       ],
       "source_type": "major",
       "score": 4
@@ -524,21 +671,6 @@
       "source": "연합뉴스",
       "queries": [
         "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "라이프 | 건강·의학",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RYVlMMXNTNS1ZSEFJTE9DNHhOcU9fU0xwb0xyX2hISC03dDllUlprbVJDV2E0cXFsTnh1SUVkdHRVLWZVR1RxRl9aMy12bHEySHhOcHJR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RYVlMMXNTNS1ZSEFJTE9DNHhOcU9fU0xwb0xyX2hISC03dDllUlprbVJDV2E0cXFsTnh1SUVkdHRVLWZVR1RxRl9aMy12bHEySHhOcHJR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T11:04:02+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "의학"
       ],
       "source_type": "major",
       "score": 4
@@ -689,141 +821,6 @@
       "source": "연합뉴스",
       "queries": [
         "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "병원예약 플랫폼 ‘굿닥’ 이용자 9만명 정보유출",
-      "link": "https://www.donga.com/news/Society/article/all/20261204/135140814/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261204/135140814/2",
-      "summary": "병원 예약·접수 및 비대면 진료 플랫폼 ‘굿닥’에서 이용자 9만여 명의 개인정보가 유출됐다. 이달 24일부터 비대면 진료가 정식으로 시행되는 가운데 헬스케어 플랫폼들의 보안 체계에 대한 우려가 커지고 있다. 3일 굿닥에 따르면 지난달 27일 오전 11시 17분경 외부에서 굿닥의 예약관리 시스템에 무단으로 침입하는 사고가 발생했다. 프로그램 간 데이터를 주고받는 통로인 응용프로그램 인터페이스(API)의 인증 단계에 보안상 허점이 있었던 것으로 알려졌다. 이 과정에서 굿닥을 통해 병원에 접수시킨 이용자 9만3332명의 개인정보가 빠져나",
-      "pubDate": "2026-12-04T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "실손 자기부담 10%p 오르면 연간 의료비 3만9천원 감소",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMmVMX3JiaUJDa3pyQzY3V0ExdTdyTFpjdmFENGxwRkNnUy1kbjZxcGphb016Tjc5QUhycEIwYkRpVDdJZmxXZ1RCamNJdW9uUWNPMnEzcUd5YlVEWlZyWllmRnlWdDA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMmVMX3JiaUJDa3pyQzY3V0ExdTdyTFpjdmFENGxwRkNnUy1kbjZxcGphb016Tjc5QUhycEIwYkRpVDdJZmxXZ1RCamNJdW9uUWNPMnEzcUd5YlVEWlZyWllmRnlWdDA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T01:02:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "영국 의사당 ‘스마트 안경’ 금지…“변태 안경 판매 제한” 주장도",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udE44MEJ2d0VCV2hMRzEyNFhkbGRNMmNFZ3hydDdNTjlEY2ZyRmJIWWVYenZJUkFGbjVQWlB5NXM3dkItR2stR0w1aElzbW9GQ1lRX2FXZUFMRnJoZWdjaEhZT3BhWWhDSHdPa0VB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9udE44MEJ2d0VCV2hMRzEyNFhkbGRNMmNFZ3hydDdNTjlEY2ZyRmJIWWVYenZJUkFGbjVQWlB5NXM3dkItR2stR0w1aElzbW9GQ1lRX2FXZUFMRnJoZWdjaEhZT3BhWWhDSHdPa0VB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T00:59:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "이승규 ‘서재필 의학상’",
-      "link": "https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/",
-      "originallink": "https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/",
-      "summary": "",
-      "pubDate": "2026-12-04T00:39:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의학"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "심정지 상태로 병원 이송된 생후 6개월 여아…경찰 ‘학대 의심’ 수사",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZktTVXpuQ29FVm9ENlZmX1VBdHA3engxOVpYUWUwU1RuTmI1bzJjUjlNQ0c1R0VHSE5xclVmNlA2d1dMMl94OHg3TU1zRkYzVks1ejhn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZktTVXpuQ29FVm9ENlZmX1VBdHA3engxOVpYUWUwU1RuTmI1bzJjUjlNQ0c1R0VHSE5xclVmNlA2d1dMMl94OHg3TU1zRkYzVks1ejhn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T00:12:57+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[사랑방] 이승규 교수, 서재필의학상 수상",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM2tFNUcySFRnU3ZFdUdyaDR2MXVpSThCbWVMV0RBVVYzTzFmbjZEWmlCYkhybFJGdzBfaFNpY1dndTlHMGg0YTV2ZE1RaG1BVUZYcXhn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM2tFNUcySFRnU3ZFdUdyaDR2MXVpSThCbWVMV0RBVVYzTzFmbjZEWmlCYkhybFJGdzBfaFNpY1dndTlHMGg0YTV2ZE1RaG1BVUZYcXhn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-04T00:08:19+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의학"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "포항 해병대 사격장서 총기 안전 점검 중 총상···장교 병원 후송",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMekVPVC05WHJJRW9XVmMxWERncko1d1lRSjZjM3dXMVZ0bUNxREZnRUFCOUFCU2dCTkxKQk9wZlM4Nml6VW9GNWNuMFdEaXpkRDcyZnJjSFEyUdIBX0FVX3lxTE91RFBBVnUtQkdLMGhTenVwWE00NGoyN2c1b2owaTM3NlpWTXRPLVJtdzEteVItZzNnUWFxQ0VtTWdtLXRiRnFxajVWb0ROMFBJRlpXazlrSzhqVXFKTmsw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMekVPVC05WHJJRW9XVmMxWERncko1d1lRSjZjM3dXMVZ0bUNxREZnRUFCOUFCU2dCTkxKQk9wZlM4Nml6VW9GNWNuMFdEaXpkRDcyZnJjSFEyUdIBX0FVX3lxTE91RFBBVnUtQkdLMGhTenVwWE00NGoyN2c1b2owaTM3NlpWTXRPLVJtdzEteVItZzNnUWFxQ0VtTWdtLXRiRnFxajVWb0ROMFBJRlpXazlrSzhqVXFKTmsw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-03T22:01:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "해병대 사격장서 총기 안전점검하던 장교 총상…병원 후송",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU0lTMGFHblVacEhuY0RKZDJaXy1FckotLXI3bE1Id3hoRHo2SFBQbG9Zb1JlRnFEQVZ6MG9UOFE4cXA0NUdWQ1ZEQllIcnhXbTZGdC1n?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zU0lTMGFHblVacEhuY0RKZDJaXy1FckotLXI3bE1Id3hoRHo2SFBQbG9Zb1JlRnFEQVZ6MG9UOFE4cXA0NUdWQ1ZEQllIcnhXbTZGdC1n?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-03T21:16:48+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "사격장서 총기 안전점검하던 해병대 장교 총상…병원 후송",
-      "link": "https://www.yna.co.kr/view/AKR20261203193900053",
-      "originallink": "https://www.yna.co.kr/view/AKR20261203193900053",
-      "summary": "(포항=연합뉴스) 손대성 기자 = 해병대 위관 장교가 사격장에서 총기 안전 점검 도중 총상을 입어 병원으로 후송됐다.",
-      "pubDate": "2026-12-03T20:58:31+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
       ],
       "source_type": "major",
       "score": 4
