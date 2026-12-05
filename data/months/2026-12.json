@@ -1,86 +1,92 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-05T11:56:51.751165+09:00",
+ "generated_at": "2026-12-06T07:26:50.660314+09:00",
  "prev_month": "2026-11",
- "collected_days": 5,
+ "collected_days": 6,
  "first_day": "2026-12-01",
- "last_day": "2026-12-05",
- "total": 1472,
+ "last_day": "2026-12-06",
+ "total": 1546,
  "prev_total": 6006,
  "by_region": {
-  "국내": 936,
-  "일간지": 237,
-  "해외": 257,
+  "국내": 983,
+  "일간지": 256,
+  "해외": 265,
   "정부": 42
  },
  "weekly": {
   "2026-W49": {
-   "국내": 936,
-   "일간지": 237,
-   "해외": 257,
+   "국내": 983,
+   "일간지": 256,
+   "해외": 265,
    "정부": 42
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 290,
+   "count": 301,
    "prev": 1237,
-   "delta": -947
+   "delta": -936
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 250,
+   "count": 260,
    "prev": 1103,
-   "delta": -853
-  },
-  {
-   "name": "국내 · 국내 의료기관",
-   "count": 121,
-   "prev": 717,
-   "delta": -596
+   "delta": -843
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 118,
+   "count": 128,
    "prev": 551,
-   "delta": -433
+   "delta": -423
+  },
+  {
+   "name": "국내 · 국내 의료기관",
+   "count": 126,
+   "prev": 717,
+   "delta": -591
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 106,
+   "count": 110,
    "prev": 400,
-   "delta": -294
+   "delta": -290
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 89,
+   "count": 92,
    "prev": 238,
-   "delta": -149
+   "delta": -146
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 82,
+   "count": 87,
    "prev": 439,
-   "delta": -357
+   "delta": -352
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 72,
+   "count": 78,
    "prev": 407,
-   "delta": -335
+   "delta": -329
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 40,
+   "count": 43,
    "prev": 0,
-   "delta": 40
+   "delta": 43
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 37,
+   "count": 38,
    "prev": 87,
-   "delta": -50
+   "delta": -49
+  },
+  {
+   "name": "일간지 · 조선일보",
+   "count": 36,
+   "prev": 111,
+   "delta": -75
   },
   {
    "name": "일간지 · 중앙일보",
@@ -89,22 +95,16 @@
    "delta": -61
   },
   {
-   "name": "일간지 · 조선일보",
-   "count": 33,
-   "prev": 111,
-   "delta": -78
-  },
-  {
    "name": "일간지 · 동아일보",
-   "count": 29,
+   "count": 31,
    "prev": 116,
-   "delta": -87
+   "delta": -85
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 26,
+   "count": 27,
    "prev": 96,
-   "delta": -70
+   "delta": -69
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -120,39 +120,39 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 21,
+   "count": 22,
    "prev": 68,
-   "delta": -47
+   "delta": -46
   },
   {
    "name": "일간지 · KBS",
-   "count": 17,
+   "count": 19,
    "prev": 0,
-   "delta": 17
+   "delta": 19
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 17,
+   "count": 18,
    "prev": 87,
-   "delta": -70
+   "delta": -69
+  },
+  {
+   "name": "일간지 · JTBC",
+   "count": 11,
+   "prev": 52,
+   "delta": -41
+  },
+  {
+   "name": "일간지 · SBS",
+   "count": 9,
+   "prev": 0,
+   "delta": 9
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
    "count": 9,
    "prev": 6,
    "delta": 3
-  },
-  {
-   "name": "일간지 · JTBC",
-   "count": 8,
-   "prev": 52,
-   "delta": -44
-  },
-  {
-   "name": "일간지 · SBS",
-   "count": 7,
-   "prev": 0,
-   "delta": 7
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -162,9 +162,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 4,
+   "count": 5,
    "prev": 0,
-   "delta": 4
+   "delta": 5
   },
   {
    "name": "국내 · 정부 발표",
@@ -194,19 +194,19 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 49,
+   "count": 50,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 49,
+   "count": 50,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 40,
+   "count": 41,
    "prev": 208,
    "status": ""
   },
@@ -224,26 +224,32 @@
   },
   {
    "word": "학술대회",
-   "count": 26,
+   "count": 27,
    "prev": 117,
    "status": ""
   },
   {
    "word": "아산병원",
-   "count": 22,
+   "count": 24,
    "prev": 106,
    "status": ""
   },
   {
    "word": "세미나",
-   "count": 21,
+   "count": 22,
    "prev": 68,
    "status": ""
   },
   {
    "word": "포럼",
-   "count": 17,
+   "count": 18,
    "prev": 97,
+   "status": ""
+  },
+  {
+   "word": "상급종합병원",
+   "count": 17,
+   "prev": 38,
    "status": ""
   },
   {
@@ -259,27 +265,21 @@
    "status": ""
   },
   {
-   "word": "상급종합병원",
-   "count": 16,
-   "prev": 38,
-   "status": ""
-  },
-  {
    "word": "루닛",
    "count": 16,
    "prev": 105,
    "status": ""
   },
   {
-   "word": "심평원",
-   "count": 15,
-   "prev": 58,
+   "word": "분당서울대",
+   "count": 16,
+   "prev": 81,
    "status": ""
   },
   {
-   "word": "분당서울대",
+   "word": "심평원",
    "count": 15,
-   "prev": 81,
+   "prev": 58,
    "status": ""
   },
   {
@@ -295,21 +295,21 @@
    "status": ""
   },
   {
-   "word": "국가인공지능전략위원회",
-   "count": 11,
-   "prev": 6,
-   "status": ""
-  },
-  {
    "word": "심포지엄",
-   "count": 11,
+   "count": 12,
    "prev": 63,
    "status": ""
   },
   {
    "word": "NHS",
-   "count": 11,
+   "count": 12,
    "prev": 39,
+   "status": ""
+  },
+  {
+   "word": "국가인공지능전략위원회",
+   "count": 11,
+   "prev": 6,
    "status": ""
   }
  ],
@@ -1172,6 +1172,17 @@
    "importance": 9
   },
   {
+   "title": "Responsible use of AI in clinical practice course",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWkVyTVg4RUZ4Zk9fQUd3dTNvN2dsN1R0N1lfUmRsWk1aX3Y2VllZSU5xWEhfVERRcWJGcmd1djlkUzJRbVJNZ0thOFI5N3RrSmRQcXdXQTJEcFZySkxJNVJHMm1vVGs3T0kyYU5hTzhlX2ZESTloOTRVTQ?oc=5",
+   "date": "2026-12-04",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 5,
+   "similar_count": 0,
+   "source": "BMJ Group",
+   "importance": 8
+  },
+  {
    "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
    "date": "2026-12-03",
@@ -1224,17 +1235,6 @@
    "score": 3,
    "similar_count": 0,
    "source": "MedCity News",
-   "importance": 6
-  },
-  {
-   "title": "Responsible use of AI in clinical practice course",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWkVyTVg4RUZ4Zk9fQUd3dTNvN2dsN1R0N1lfUmRsWk1aX3Y2VllZSU5xWEhfVERRcWJGcmd1djlkUzJRbVJNZ0thOFI5N3RrSmRQcXdXQTJEcFZySkxJNVJHMm1vVGs3T0kyYU5hTzhlX2ZESTloOTRVTQ?oc=5",
-   "date": "2026-12-04",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "BMJ Group",
    "importance": 6
   },
   {
@@ -1786,6 +1786,17 @@
     "importance": 9
    },
    {
+    "title": "Responsible use of AI in clinical practice course",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWkVyTVg4RUZ4Zk9fQUd3dTNvN2dsN1R0N1lfUmRsWk1aX3Y2VllZSU5xWEhfVERRcWJGcmd1djlkUzJRbVJNZ0thOFI5N3RrSmRQcXdXQTJEcFZySkxJNVJHMm1vVGs3T0kyYU5hTzhlX2ZESTloOTRVTQ?oc=5",
+    "date": "2026-12-04",
+    "category": "해외 의료기관 AI 도입·운영",
+    "region": "해외",
+    "score": 5,
+    "similar_count": 0,
+    "source": "BMJ Group",
+    "importance": 8
+   },
+   {
     "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
     "date": "2026-11-30",
@@ -1795,17 +1806,6 @@
     "similar_count": 0,
     "source": "Fierce Healthcare",
     "importance": 7
-   },
-   {
-    "title": "Unlocking Patient Insights With Predictive AI",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3hfSFItWmlIbXZXMVBSRFZJR0FxYThDdTFtQnluNEt5ZDRpS0xrSTQ0NTlqXzNzV1RzOGtieGRUbm85c3YxZ01zRHRtYm1pSUdLNFNQOEJDLUhVZF9VNzRkME41OFdRTm56Zk1fdjIteVhfbFdBWTFNdlFsUzA0UExfRTc?oc=5",
-    "date": "2026-12-04",
-    "category": "해외 의료기관 AI 도입·운영",
-    "region": "해외",
-    "score": 3,
-    "similar_count": 0,
-    "source": "MedCity News",
-    "importance": 6
    }
   ],
   "일간지 · 한국일보": [
@@ -1937,8 +1937,8 @@
     "importance": 8
    },
    {
-    "title": "마운자로 제조사, '한국인 원정구매'에 \"일본 당뇨환자 공급부담 우려\"",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xWjdHZjRQUUp4OGpsTW1BU2ZsUUZyclNnYUxlWXctcG1WSlEzLTU3c1JIdUdxMERxNVVFN3dQTlNna0VONk9JTkIyU3cxbzk3dElUQUk1aHQwX1NyejZsUGJEZ1prbEpUdkNvdTVTVHVUbGlX0gF0QVVfeXFMTnI3S2Zuamh3MjJURlB3YnB3OWhEemw4Q3ZPVnpYYTc4dTF0LTlKZTlwUmt3V3FMb2IwX3JNUG1rS1pILUpva2lHajJWQTM1RHBYc1dyZVpKdmRQdXY0M1VrTWZJWEFSV1h4RTUyMDdndC14b2k?oc=5",
+    "title": "'스시자로' 열풍‥\"日 당뇨환자 공급 우려\"",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVUR4cF9xaDZFcEJWU2RGX21ObWZqd3U4YzlfQ0ZyM0FGQjdrQTZyWFdHTDZPWjlEemhaWjRtMzJBeGo5dmRqeTNYQkxjWTRZZXJKN184cHN1SGVHUmYtWi1JQVFSZ0VCNElrWXAtTUFCblNXNUlDYdIBeEFVX3lxTFBEbkRuNVFQWC1jcFNDWWo2S2xiSTJtSjFVWnRDWTVXZElRN053LVJfd1N1SmlIbWJJV2J5VEhtUVc0U2IwSTVOLTd1TlpzOXVQa1NTZG1ZVHcwMGFHMGNvaEg5TXdqYmhwWXJRUnlsaXlfSmV6M0Q1RQ?oc=5",
     "date": "2026-12-05",
     "category": "MBC",
     "region": "일간지",
@@ -1972,14 +1972,14 @@
     "importance": 8
    },
    {
-    "title": "환자들 주사에 몰래…락스·주방세제 넣은 방사선사",
-    "link": "https://news.jtbc.co.kr/article/NB12331362",
-    "date": "2026-12-04",
+    "title": "‘스시자로’ 원정구매 논란 여파…일본 병원서 심상찮은 기류 [이슈가 머니]",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zdWItcHRLeHdGVHEzMktqOE1VSjZjUmlZWEJKc05WRnE1OFd0TGU1T0RkR3hEbXdBYUwwa2IyRW9LR19OeThWRGNNT3JFUWZhd1E?oc=5",
+    "date": "2026-12-05",
     "category": "JTBC",
     "region": "일간지",
     "score": 4,
     "similar_count": 0,
-    "source": "news.jtbc.co.kr",
+    "source": "news.google.com",
     "importance": 7
    }
   ],
@@ -1996,8 +1996,8 @@
     "importance": 8
    },
    {
-    "title": "의사 말곤 할 수 없던 타투 노동…‘노동자의 벗’ 의사 덕에 인정받다 [.txt]",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleEFiVlJGQlF4MDB3QzNyM0FRYUVCbkJ5UzNKek93d0JSa2ZHSGlnVUZrLVl1MGszMnhDZjBtdXFPZFRBalVkdmZfSEExZmJ3bDl1ZGNPOFc1M1V1ZmZaTWdqSQ?oc=5",
+    "title": "‘스시자로’ 원정 열풍에…일본 당뇨 환자들 ‘약 부족’ 우려",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFTlM4TGs2bkREN3R0T0NhM3lhbDZXVTJIWm5Xb1VRY0FWcm5LNHItM3k0QXd2SmF6bl9SRGV0YW04U2tEN25scDd1TzV3X0N0bzRXSW9HcUMtai1OOGFTWU9FR1I2LVUxMHc4SUF4bzROZw?oc=5",
     "date": "2026-12-05",
     "category": "한겨레",
     "region": "일간지",
@@ -2007,9 +2007,9 @@
     "importance": 7
    },
    {
-    "title": "8개 국립대병원·41개 지역공공병원 육성…“주민 체감 구체 대책 부족”",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ONzFsM3lHLThld1RqTV9RSUhRaHJIN1h3NzBldXF5RHd1RGFEVGRxQUg2THFFRHpaNURqT3ZuaVNmU1g4cVhTSl9oNjFTSGhScmppU0NHZVcxVG1xMVpoWW9Fcko4UQ?oc=5",
-    "date": "2026-12-04",
+    "title": "의사 말곤 할 수 없던 타투 노동…‘노동자의 벗’ 의사 덕에 인정받다 [.txt]",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleEFiVlJGQlF4MDB3QzNyM0FRYUVCbkJ5UzNKek93d0JSa2ZHSGlnVUZrLVl1MGszMnhDZjBtdXFPZFRBalVkdmZfSEExZmJ3bDl1ZGNPOFc1M1V1ZmZaTWdqSQ?oc=5",
+    "date": "2026-12-05",
     "category": "한겨레",
     "region": "일간지",
     "score": 4,
