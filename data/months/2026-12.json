@@ -1,38 +1,38 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-05T09:58:15.801842+09:00",
+ "generated_at": "2026-12-05T10:48:41.739183+09:00",
  "prev_month": "2026-11",
  "collected_days": 5,
  "first_day": "2026-12-01",
  "last_day": "2026-12-05",
- "total": 1458,
+ "total": 1469,
  "prev_total": 6006,
  "by_region": {
-  "국내": 932,
-  "일간지": 232,
-  "해외": 253,
-  "정부": 41
+  "국내": 935,
+  "일간지": 235,
+  "해외": 257,
+  "정부": 42
  },
  "weekly": {
   "2026-W49": {
-   "국내": 932,
-   "일간지": 232,
-   "해외": 253,
-   "정부": 41
+   "국내": 935,
+   "일간지": 235,
+   "해외": 257,
+   "정부": 42
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 289,
+   "count": 290,
    "prev": 1237,
-   "delta": -948
+   "delta": -947
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 249,
+   "count": 250,
    "prev": 1103,
-   "delta": -854
+   "delta": -853
   },
   {
    "name": "국내 · 국내 의료기관",
@@ -48,15 +48,15 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 103,
+   "count": 106,
    "prev": 400,
-   "delta": -297
+   "delta": -294
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 88,
+   "count": 89,
    "prev": 238,
-   "delta": -150
+   "delta": -149
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -66,15 +66,15 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 71,
+   "count": 72,
    "prev": 407,
-   "delta": -336
+   "delta": -335
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 39,
+   "count": 40,
    "prev": 0,
-   "delta": 39
+   "delta": 40
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -125,28 +125,28 @@
    "delta": -47
   },
   {
+   "name": "일간지 · KBS",
+   "count": 16,
+   "prev": 0,
+   "delta": 16
+  },
+  {
    "name": "일간지 · 한겨레",
    "count": 16,
    "prev": 87,
    "delta": -71
   },
   {
-   "name": "일간지 · KBS",
-   "count": 15,
-   "prev": 0,
-   "delta": 15
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 9,
+   "prev": 6,
+   "delta": 3
   },
   {
    "name": "일간지 · JTBC",
    "count": 8,
    "prev": 52,
    "delta": -44
-  },
-  {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 8,
-   "prev": 6,
-   "delta": 2
   },
   {
    "name": "일간지 · SBS",
@@ -162,9 +162,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 3,
+   "count": 4,
    "prev": 0,
-   "delta": 3
+   "delta": 4
   },
   {
    "name": "국내 · 정부 발표",
@@ -200,7 +200,7 @@
   },
   {
    "word": "식약처",
-   "count": 48,
+   "count": 49,
    "prev": 202,
    "status": ""
   },
@@ -295,6 +295,12 @@
    "status": ""
   },
   {
+   "word": "국가인공지능전략위원회",
+   "count": 11,
+   "prev": 6,
+   "status": ""
+  },
+  {
    "word": "심포지엄",
    "count": 11,
    "prev": 63,
@@ -304,12 +310,6 @@
    "word": "NHS",
    "count": 11,
    "prev": 39,
-   "status": ""
-  },
-  {
-   "word": "국가인공지능전략위원회",
-   "count": 10,
-   "prev": 6,
    "status": ""
   }
  ],
@@ -595,6 +595,17 @@
   }
  ],
  "government_other": [
+  {
+   "title": "국가인공지능전략위원회 전문임기제공무원(나급, 대외협력·홍보) 경력경쟁시험 서류전형 합격자 및 면접시험 일정 공고",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xV01qWXZkSnR2emliNGtaSlZSbXpXM24wSHk1OUd0RFh0NUpYRWdxYTVrcng1MGdJOUJxUTI1c3c3RWg1UzBTdEVnWTdWd1A3OW40dFpKNGN5a2NBbjhjdl96MTRKZw?oc=5",
+   "date": "2026-12-05",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
   {
    "title": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492800&act=view",
@@ -913,17 +924,6 @@
    "similar_count": 0,
    "source": "식품의약품안전처",
    "importance": 0
-  },
-  {
-   "title": "('26. 11. 30.) 국가AI전략위, 충북서 ‘제조 AX·첨단 연구인프라’ 정책현장 방문",
-   "link": "https://www.aikorea.go.kr/web/board/brdDetail.do?menu_cd=000012&num=1170",
-   "date": "2026-11-30",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "국가인공지능전략위원회",
-   "importance": 2
   }
  ],
  "important_domestic": [
@@ -1843,6 +1843,41 @@
     "importance": 8
    }
   ],
+  "일간지 · KBS": [
+   {
+    "title": "보건의료 국시 문제지 회수…“의사 시험은 전신 가리개”",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNHltNzBrZV9mLUNwWXUyMG1MZFJDOXp2eDlEYi05a3puZkE5cmlzZmNkQ25HYm10VDlVZkhzaTFSa21FM2JxZUc5dmg5eTdPMlBXMkwyRGQyeFE?oc=5",
+    "date": "2026-12-05",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   },
+   {
+    "title": "국공립병원 연계로 지역 필수의료 안전망 강화…‘제3차 공공보건의료 기본계획’ 의결",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcXpUQXBaQVQtZ3Rva08wRl9XNUpjYTdiaWFKQ2NNanFQcDBzVWhkVEpiUmVvZ3QtUWExSXlGR3VXRllPU0Z5dGhDQ0t4SG5SZ3dIaGhpcklsTWM?oc=5",
+    "date": "2026-12-04",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   },
+   {
+    "title": "고성에서도 야생조류 ‘고병원성 AI’ 바이러스 검출",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
+    "date": "2026-12-03",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   }
+  ],
   "일간지 · SBS": [
    {
     "title": "진료비 8억 챙기고 월급·톼직금 체불…'사무장 병원' 운영한 부부 실형",
@@ -1878,41 +1913,6 @@
     "importance": 8
    }
   ],
-  "일간지 · KBS": [
-   {
-    "title": "국공립병원 연계로 지역 필수의료 안전망 강화…‘제3차 공공보건의료 기본계획’ 의결",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcXpUQXBaQVQtZ3Rva08wRl9XNUpjYTdiaWFKQ2NNanFQcDBzVWhkVEpiUmVvZ3QtUWExSXlGR3VXRllPU0Z5dGhDQ0t4SG5SZ3dIaGhpcklsTWM?oc=5",
-    "date": "2026-12-04",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "고성에서도 야생조류 ‘고병원성 AI’ 바이러스 검출",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzVjN0Vy0tTUxDNy11QlZncENOVU1TYWhjWjF4U0s2a2RkYU5uTXJFSV9oU1RiSGNZVzlWYV82VEJxaW52dWowOUlkc05nTmsyQkRsZmY1MWEzVnZaQnJxcFBTVmJwRXZB?oc=5",
-    "date": "2026-12-03",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "\"여기가 편할 것 같지?\" 영화 '신병 더 무비: 군병원에 귀신이 산다'",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad3R6Q1Z5VW0wdFdZSDF6VDQ0WllQbkZkM2VONVF5RjhwdllMaWZRdVg5WmE5OFBZRk9YQl9lbXB2Y2FiOUpaZkxneHp1elRZdlpTQnZTV3k3ZVRibGc?oc=5",
-    "date": "2026-12-05",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   }
-  ],
   "일간지 · MBC": [
    {
     "title": "식약처, 병원 돌며 '프로포폴 쇼핑' 43명 수사 의뢰‥케타민 투약도 확인",
@@ -1937,9 +1937,9 @@
     "importance": 8
    },
    {
-    "title": "내년 1∼6월 출생아도 '아동기본수당' 받는다‥복지부 예산 153조원 확정",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Smg2cU54dVd2cFJsckxIQW1MTnpvQWJxX1JtZnhIUk0xQ0tXZlcxWjZSelJhVUtGdDFOYmNsaWVCZWdFTTZuQXVpdFcySmk5VG0xUHVxcER3NDJ3R1RJdU4xcUg2QWIxM0FjZ1BBUmNOd2lBZjFj0gF3QVVfeXFMUDl3TDBCc3J5SXdIbWhKRTh2NHp1LTRKdWs5TnZNT0xlWmlCNC1zQ3czcXBBYUhMeVpfS3pWQXI5bTV5Nmp4czRYTUgwQThLTnVEbVkxNi1odFdQOEoyZ3hCTGE2M2t6aTU0bzFiTW9rY3FGa3pjNjA?oc=5",
-    "date": "2026-12-03",
+    "title": "마운자로 제조사, '한국인 원정구매'에 \"일본 당뇨환자 공급부담 우려\"",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xWjdHZjRQUUp4OGpsTW1BU2ZsUUZyclNnYUxlWXctcG1WSlEzLTU3c1JIdUdxMERxNVVFN3dQTlNna0VONk9JTkIyU3cxbzk3dElUQUk1aHQwX1NyejZsUGJEZ1prbEpUdkNvdTVTVHVUbGlX0gF0QVVfeXFMTnI3S2Zuamh3MjJURlB3YnB3OWhEemw4Q3ZPVnpYYTc4dTF0LTlKZTlwUmt3V3FMb2IwX3JNUG1rS1pILUpva2lHajJWQTM1RHBYc1dyZVpKdmRQdXY0M1VrTWZJWEFSV1h4RTUyMDdndC14b2k?oc=5",
+    "date": "2026-12-05",
     "category": "MBC",
     "region": "일간지",
     "score": 4,
