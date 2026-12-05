@@ -1,32 +1,32 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-05T08:55:19.996968+09:00",
+ "generated_at": "2026-12-05T09:58:15.801842+09:00",
  "prev_month": "2026-11",
  "collected_days": 5,
  "first_day": "2026-12-01",
  "last_day": "2026-12-05",
- "total": 1449,
+ "total": 1458,
  "prev_total": 6006,
  "by_region": {
-  "국내": 929,
-  "일간지": 229,
-  "해외": 250,
+  "국내": 932,
+  "일간지": 232,
+  "해외": 253,
   "정부": 41
  },
  "weekly": {
   "2026-W49": {
-   "국내": 929,
-   "일간지": 229,
-   "해외": 250,
+   "국내": 932,
+   "일간지": 232,
+   "해외": 253,
    "정부": 41
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 287,
+   "count": 289,
    "prev": 1237,
-   "delta": -950
+   "delta": -948
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -36,9 +36,9 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 120,
+   "count": 121,
    "prev": 717,
-   "delta": -597
+   "delta": -596
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -54,9 +54,9 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 86,
+   "count": 88,
    "prev": 238,
-   "delta": -152
+   "delta": -150
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -78,9 +78,9 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 36,
+   "count": 37,
    "prev": 87,
-   "delta": -51
+   "delta": -50
   },
   {
    "name": "일간지 · 중앙일보",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 32,
+   "count": 33,
    "prev": 111,
-   "delta": -79
+   "delta": -78
   },
   {
    "name": "일간지 · 동아일보",
@@ -120,9 +120,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 20,
+   "count": 21,
    "prev": 68,
-   "delta": -48
+   "delta": -47
   },
   {
    "name": "일간지 · 한겨레",
@@ -149,16 +149,16 @@
    "delta": 2
   },
   {
+   "name": "일간지 · SBS",
+   "count": 7,
+   "prev": 0,
+   "delta": 7
+  },
+  {
    "name": "정부 · 식품의약품안전처",
    "count": 7,
    "prev": 8,
    "delta": -1
-  },
-  {
-   "name": "일간지 · SBS",
-   "count": 6,
-   "prev": 0,
-   "delta": 6
   },
   {
    "name": "일간지 · MBC",
@@ -206,13 +206,13 @@
   },
   {
    "word": "서울대병원",
-   "count": 39,
+   "count": 40,
    "prev": 208,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 34,
+   "count": 35,
    "prev": 114,
    "status": ""
   },
@@ -241,6 +241,18 @@
    "status": ""
   },
   {
+   "word": "포럼",
+   "count": 17,
+   "prev": 97,
+   "status": ""
+  },
+  {
+   "word": "세브란스",
+   "count": 17,
+   "prev": 112,
+   "status": ""
+  },
+  {
    "word": "구글",
    "count": 17,
    "prev": 54,
@@ -253,21 +265,15 @@
    "status": ""
   },
   {
-   "word": "포럼",
-   "count": 16,
-   "prev": 97,
-   "status": ""
-  },
-  {
-   "word": "세브란스",
-   "count": 16,
-   "prev": 112,
-   "status": ""
-  },
-  {
    "word": "루닛",
    "count": 16,
    "prev": 105,
+   "status": ""
+  },
+  {
+   "word": "심평원",
+   "count": 15,
+   "prev": 58,
    "status": ""
   },
   {
@@ -277,21 +283,15 @@
    "status": ""
   },
   {
-   "word": "심평원",
+   "word": "AWS",
    "count": 14,
-   "prev": 58,
+   "prev": 19,
    "status": ""
   },
   {
    "word": "질병관리청",
    "count": 14,
    "prev": 18,
-   "status": ""
-  },
-  {
-   "word": "AWS",
-   "count": 13,
-   "prev": 19,
    "status": ""
   },
   {
@@ -1633,6 +1633,41 @@
     "importance": 7
    }
   ],
+  "일간지 · 경향신문": [
+   {
+    "title": "감염병병원 문 열어도 중증·소아 환자 돌볼 의사가 없다",
+    "link": "https://www.khan.co.kr/article/202612050900025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "date": "2026-12-05",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "khan.co.kr",
+    "importance": 9
+   },
+   {
+    "title": "강연부터 해외 의료진 실습까지…세란병원 척추센터, WSC 2026 9개 세션 이끌어",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YnFGZm1fM1c1R1RFZFhJbVd4djVXcEZIYXlhZlNXOUpTWGowcGhnOXg1V1Q5MEo3OHloZUdxcnFneFhDOVZ6ekl0d1R2U2N5cm1QYktGOGpjS0xkSUHSAWNBVV95cUxOUVRYN2RMT1RHLWJSaFRwTmNKS3RDbkIybXV3bmozaDJFWG1fT0NPZG5lM2VaMC1kX1BkckhlUDBKcFR6U1NnRTZwd1BLM25rVmJuV3RkT19rQTNvbUNBelZMV0k?oc=5",
+    "date": "2026-12-04",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "부산 무이재한방병원 개원…암 환자 회복관리·재활 진료",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
+    "date": "2026-12-02",
+    "category": "경향신문",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   }
+  ],
   "일간지 · 연합뉴스": [
    {
     "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
@@ -1666,41 +1701,6 @@
     "similar_count": 0,
     "source": "yna.co.kr",
     "importance": 9
-   }
-  ],
-  "일간지 · 경향신문": [
-   {
-    "title": "강연부터 해외 의료진 실습까지…세란병원 척추센터, WSC 2026 9개 세션 이끌어",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55YnFGZm1fM1c1R1RFZFhJbVd4djVXcEZIYXlhZlNXOUpTWGowcGhnOXg1V1Q5MEo3OHloZUdxcnFneFhDOVZ6ekl0d1R2U2N5cm1QYktGOGpjS0xkSUHSAWNBVV95cUxOUVRYN2RMT1RHLWJSaFRwTmNKS3RDbkIybXV3bmozaDJFWG1fT0NPZG5lM2VaMC1kX1BkckhlUDBKcFR6U1NnRTZwd1BLM25rVmJuV3RkT19rQTNvbUNBelZMV0k?oc=5",
-    "date": "2026-12-04",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "부산 무이재한방병원 개원…암 환자 회복관리·재활 진료",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMNIBY0FVX3lxTE4yNTFGbmRwdGhMSVRtMlcwWnp3bHp1VHQ1UjMtU3hab3hINk5RNU16STgtdHpFaURIWmdlcnZqU0pueWQ5dWZ1ZEhyd0ozcG44UUhjTTJDSklqcEhuYnZ2S1dQMA?oc=5",
-    "date": "2026-12-02",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
-    "link": "https://www.khan.co.kr/article/202612042250001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-    "date": "2026-12-04",
-    "category": "경향신문",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "khan.co.kr",
-    "importance": 8
    }
   ],
   "일간지 · 중앙일보": [
@@ -1843,6 +1843,41 @@
     "importance": 8
    }
   ],
+  "일간지 · SBS": [
+   {
+    "title": "진료비 8억 챙기고 월급·톼직금 체불…'사무장 병원' 운영한 부부 실형",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878860&plink=RSSLINK&cooper=RSSREADER",
+    "date": "2026-12-05",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.sbs.co.kr",
+    "importance": 8
+   },
+   {
+    "title": "내년 과기정통부 예산 29.7조…'AI 대전환' 확대",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743&plink=RSSLINK&cooper=RSSREADER",
+    "date": "2026-12-03",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.sbs.co.kr",
+    "importance": 8
+   },
+   {
+    "title": "병원 149곳 돌며 179차례 프로포폴…의료쇼핑 43명 수사 의뢰",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876644&plink=RSSLINK&cooper=RSSREADER",
+    "date": "2026-12-03",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.sbs.co.kr",
+    "importance": 8
+   }
+  ],
   "일간지 · KBS": [
    {
     "title": "국공립병원 연계로 지역 필수의료 안전망 강화…‘제3차 공공보건의료 기본계획’ 의결",
@@ -1875,41 +1910,6 @@
     "score": 4,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 7
-   }
-  ],
-  "일간지 · SBS": [
-   {
-    "title": "내년 과기정통부 예산 29.7조…'AI 대전환' 확대",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743&plink=RSSLINK&cooper=RSSREADER",
-    "date": "2026-12-03",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.sbs.co.kr",
-    "importance": 8
-   },
-   {
-    "title": "병원 149곳 돌며 179차례 프로포폴…의료쇼핑 43명 수사 의뢰",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876644&plink=RSSLINK&cooper=RSSREADER",
-    "date": "2026-12-03",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.sbs.co.kr",
-    "importance": 8
-   },
-   {
-    "title": "마운자로 제조사, '스시자로' 열풍에 \"일본 당뇨환자 공급 부담 우려\"",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878820&plink=RSSLINK&cooper=RSSREADER",
-    "date": "2026-12-05",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.sbs.co.kr",
     "importance": 7
    }
   ],
