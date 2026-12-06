@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-07T07:49:00.650542+09:00",
+ "generated_at": "2026-12-07T08:20:56.097934+09:00",
  "prev_month": "2026-11",
  "collected_days": 7,
  "first_day": "2026-12-01",
  "last_day": "2026-12-07",
- "total": 1673,
+ "total": 1678,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1072,
+  "국내": 1076,
   "일간지": 277,
   "해외": 274,
-  "정부": 50
+  "정부": 51
  },
  "weekly": {
   "2026-W49": {
@@ -21,24 +21,24 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 78,
+   "국내": 82,
    "일간지": 19,
    "해외": 6,
-   "정부": 8
+   "정부": 9
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 339,
+   "count": 340,
    "prev": 1237,
-   "delta": -898
+   "delta": -897
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 279,
+   "count": 281,
    "prev": 1103,
-   "delta": -824
+   "delta": -822
   },
   {
    "name": "국내 · 국내 의료기관",
@@ -72,9 +72,9 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 80,
+   "count": 81,
    "prev": 407,
-   "delta": -327
+   "delta": -326
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -162,9 +162,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 8,
+   "count": 9,
    "prev": 8,
-   "delta": 0
+   "delta": 1
   },
   {
    "name": "일간지 · MBC",
@@ -247,15 +247,15 @@
    "status": ""
   },
   {
-   "word": "세브란스",
-   "count": 20,
-   "prev": 112,
+   "word": "구글",
+   "count": 21,
+   "prev": 54,
    "status": ""
   },
   {
-   "word": "구글",
+   "word": "세브란스",
    "count": 20,
-   "prev": 54,
+   "prev": 112,
    "status": ""
   },
   {
@@ -278,7 +278,7 @@
   },
   {
    "word": "루닛",
-   "count": 17,
+   "count": 18,
    "prev": 105,
    "status": ""
   },
@@ -657,6 +657,17 @@
  ],
  "government_other": [
   {
+   "title": "[보도참고] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50580",
+   "date": "2026-12-07",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
    "title": "국가인공지능전략위원회 전문임기제공무원(나급, 대외협력·홍보) 경력경쟁시험 서류전형 합격자 및 면접시험 일정 공고",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xV01qWXZkSnR2emliNGtaSlZSbXpXM24wSHk1OUd0RFh0NUpYRWdxYTVrcng1MGdJOUJxUTI1c3c3RWg1UzBTdEVnWTdWd1A3OW40dFpKNGN5a2NBbjhjdl96MTRKZw?oc=5",
    "date": "2026-12-05",
@@ -973,17 +984,6 @@
    "score": 0,
    "similar_count": 0,
    "source": "식품의약품안전처",
-   "importance": 0
-  },
-  {
-   "title": "OTT 콘텐츠 고르듯 내게 맞는 금연 방법 ‘구독’",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492712&act=view",
-   "date": "2026-11-30",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
    "importance": 0
   }
  ],
