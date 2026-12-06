@@ -639,7 +639,7 @@ function fbInit() {
   try {
     firebase.initializeApp(FIREBASE_CONFIG);
     fbDb = firebase.firestore(); fbAuth = firebase.auth();
-    fbReady = new Promise(res => { const un = fbAuth.onAuthStateChanged(u => { un(); res(u); }); });
+    fbReady = new Promise(res => { let un; un = fbAuth.onAuthStateChanged(u => { if (un) un(); res(u); }); });
   } catch (e) { fbDb = null; fbStatus("공유 저장 설정 오류: " + e.message); return; }
   fbStatus("공유 저장: 연결 중…");
   const done = snap => {
@@ -682,15 +682,26 @@ function saveWarn(msg) {   // 저장 실패를 화면 위쪽에 크게 알린다
 }
 function fbWrite(coll, key, data) {
   if (!fbDb) return;
-  fbEnsureAuth().then(() => fbDb.collection(coll).doc(hash53(key)).set({ ...data, t: Date.now() }, { merge: true }))
-    .catch(e => {
-      if (e.message === "cancel") return;
-      const code = e.code || e.message;
-      fbStatus("저장 실패: " + code);
-      saveWarn(code === "permission-denied"
-        ? "변경 내용이 저장되지 않았습니다(권한 거부). Firebase 콘솔 → Firestore Database → 규칙에 최신 규칙(firestore.rules)을 다시 게시해야 합니다. 새로고침하면 지금 바꾼 내용은 사라집니다."
-        : "변경 내용이 저장되지 않았습니다: " + code);
-    });
+  const put = d => fbEnsureAuth().then(() => fbDb.collection(coll).doc(hash53(key)).set({ ...d, t: Date.now() }, { merge: true }));
+  put(data).catch(e => {
+    if (e.message === "cancel") return;
+    const code = e.code || e.message;
+    // 규칙이 아직 최신이 아니면 새 항목(ww) 때문에 저장 전체가 거부된다 → 그 항목만 빼고 한 번 더 시도
+    if (code === "permission-denied" && "ww" in data) {
+      const { ww, ...rest } = data;
+      return put(rest).then(() => {
+        fbStatus("저장됨(올린 주차는 저장 안 됨)");
+        saveWarn("기사 등록은 저장됐지만 '올린 주차' 정보는 저장되지 않았습니다. Firebase 콘솔 → Firestore Database → 규칙에 최신 firestore.rules 를 게시하면 해결됩니다. 그때까지는 기사 수집일 기준 주차에 표시됩니다.");
+      }).catch(() => failed(code));
+    }
+    failed(code);
+  });
+  function failed(code) {
+    fbStatus("저장 실패: " + code);
+    saveWarn(code === "permission-denied"
+      ? "변경 내용이 저장되지 않았습니다(권한 거부). Firebase 콘솔 → Firestore Database → 규칙에 최신 규칙(firestore.rules)을 다시 게시해야 합니다. 새로고침하면 지금 바꾼 내용은 사라집니다."
+      : "변경 내용이 저장되지 않았습니다: " + code);
+  }
 }
 const curWeekId = () => nlEnd(todayKST());   // 지금이 속한 뉴스레터 주차(화~다음 월)
 function markSet(k, f, v, ti) {
