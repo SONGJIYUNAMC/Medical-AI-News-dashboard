@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-07T09:13:50.351330+09:00",
+ "generated_at": "2026-12-07T10:12:31.956801+09:00",
  "prev_month": "2026-11",
  "collected_days": 7,
  "first_day": "2026-12-01",
  "last_day": "2026-12-07",
- "total": 1695,
+ "total": 1728,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1091,
-  "일간지": 278,
-  "해외": 275,
-  "정부": 51
+  "국내": 1112,
+  "일간지": 286,
+  "해외": 276,
+  "정부": 54
  },
  "weekly": {
   "2026-W49": {
@@ -21,36 +21,36 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 97,
-   "일간지": 20,
-   "해외": 7,
-   "정부": 9
+   "국내": 118,
+   "일간지": 28,
+   "해외": 8,
+   "정부": 12
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 342,
+   "count": 348,
    "prev": 1237,
-   "delta": -895
+   "delta": -889
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 286,
+   "count": 296,
    "prev": 1103,
-   "delta": -817
+   "delta": -807
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 142,
+   "count": 143,
    "prev": 717,
-   "delta": -575
+   "delta": -574
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 139,
+   "count": 141,
    "prev": 551,
-   "delta": -412
+   "delta": -410
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,45 +60,45 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 97,
+   "count": 98,
    "prev": 439,
-   "delta": -342
+   "delta": -341
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 94,
+   "count": 95,
    "prev": 238,
-   "delta": -144
+   "delta": -143
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 82,
+   "count": 83,
    "prev": 407,
-   "delta": -325
+   "delta": -324
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 46,
+   "count": 52,
    "prev": 0,
-   "delta": 46
+   "delta": 52
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 39,
+   "count": 40,
    "prev": 96,
-   "delta": -57
+   "delta": -56
+  },
+  {
+   "name": "일간지 · 조선일보",
+   "count": 39,
+   "prev": 111,
+   "delta": -72
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
    "count": 39,
    "prev": 87,
    "delta": -48
-  },
-  {
-   "name": "일간지 · 조선일보",
-   "count": 38,
-   "prev": 111,
-   "delta": -73
   },
   {
    "name": "일간지 · 동아일보",
@@ -108,9 +108,9 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 29,
+   "count": 32,
    "prev": 12,
-   "delta": 17
+   "delta": 20
   },
   {
    "name": "일간지 · 한국일보",
@@ -199,20 +199,20 @@
  ],
  "keywords": [
   {
+   "word": "보건복지부",
+   "count": 60,
+   "prev": 118,
+   "status": ""
+  },
+  {
    "word": "식약처",
    "count": 58,
    "prev": 202,
    "status": ""
   },
   {
-   "word": "보건복지부",
-   "count": 56,
-   "prev": 118,
-   "status": ""
-  },
-  {
    "word": "서울대병원",
-   "count": 49,
+   "count": 50,
    "prev": 208,
    "status": ""
   },
@@ -254,8 +254,14 @@
   },
   {
    "word": "분당서울대",
-   "count": 22,
+   "count": 23,
    "prev": 81,
+   "status": ""
+  },
+  {
+   "word": "포럼",
+   "count": 20,
+   "prev": 97,
    "status": ""
   },
   {
@@ -265,21 +271,15 @@
    "status": ""
   },
   {
+   "word": "루닛",
+   "count": 20,
+   "prev": 105,
+   "status": ""
+  },
+  {
    "word": "상급종합병원",
    "count": 19,
    "prev": 38,
-   "status": ""
-  },
-  {
-   "word": "포럼",
-   "count": 19,
-   "prev": 97,
-   "status": ""
-  },
-  {
-   "word": "루닛",
-   "count": 19,
-   "prev": 105,
    "status": ""
   },
   {
@@ -290,7 +290,7 @@
   },
   {
    "word": "AWS",
-   "count": 15,
+   "count": 16,
    "prev": 19,
    "status": ""
   },
@@ -298,6 +298,12 @@
    "word": "질병관리청",
    "count": 15,
    "prev": 18,
+   "status": ""
+  },
+  {
+   "word": "딥노이드",
+   "count": 13,
+   "prev": 30,
    "status": ""
   },
   {
@@ -311,12 +317,6 @@
    "count": 12,
    "prev": 6,
    "status": "급증"
-  },
-  {
-   "word": "NHS",
-   "count": 12,
-   "prev": 39,
-   "status": ""
   }
  ],
  "issues_domestic": [
@@ -657,6 +657,39 @@
  ],
  "government_other": [
   {
+   "title": "K-보건의료 빅데이터 정책 노하우 아세안 10개국으로 확산",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492810&act=view",
+   "date": "2026-12-07",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "거동 불편 장기요양 어르신, 집에서 ‘자립훈련’ 받고 건강한 일상 생활하세요",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492809&act=view",
+   "date": "2026-12-07",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "2027년 성인 암생존자통함지지사업 수행기관 신규 선정 공모",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492807&act=view",
+   "date": "2026-12-07",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "[보도참고] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설",
    "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50580",
    "date": "2026-12-07",
@@ -952,39 +985,6 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
-  },
-  {
-   "title": "보건복지부 전문임기제 다급 공무원(첨단재생의료사무국) 경력경쟁채용시험 공고",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZndXeHNDd0pfT1hOQUo3VHJHZEdHVWVuSS1jVE9zSnJ0RE5XTXhRbG1XUC1VWkt1MG1LMHJjaGt3d1NkejNrVHlBRmxubGtFd25Hc2Q2aWpWX19IT0E5RzhUMTd1bHR0anRGYmJscy0yOHpxWXluWTdCWVJ3VXJCbkc0Mmx5Q3RDNHViTVJUOTRJV0dLajd1YWFOSQ?oc=5",
-   "date": "2026-11-30",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 2,
-   "source": "보건복지부",
-   "importance": 4
-  },
-  {
-   "title": "“청년 장애인에게 필요한 변화, 직접 제안한다” 제3차 청년 장애인정책 포럼 개최",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492719&act=view",
-   "date": "2026-11-30",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "규제외교가 만든 변화… K-의료제품, 우즈베키스탄 진출 빨라진다",
-   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50553",
-   "date": "2026-11-30",
-   "category": "식품의약품안전처",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "식품의약품안전처",
-   "importance": 0
   }
  ],
  "important_domestic": [
@@ -1567,6 +1567,17 @@
     "importance": 30
    },
    {
+    "title": "SK바이오팜 “글로벌 파트너·뇌전증 전문가와 세노바메이트 성장 전략...",
+    "link": "https://view.asiae.co.kr/article/2026120709110070182",
+    "date": "2026-12-07",
+    "category": "해외 의료기관·정책·규제",
+    "region": "국내",
+    "score": 5,
+    "similar_count": 9,
+    "source": "view.asiae.co.kr",
+    "importance": 26
+   },
+   {
     "title": "아크릴, 의료 AI 평가서 오픈AI·구글·앤트로픽 추월…병원 라이선스 공...",
     "link": "https://www.etoday.co.kr/news/view/2656345",
     "date": "2026-12-03",
@@ -1576,17 +1587,6 @@
     "similar_count": 1,
     "source": "etoday.co.kr",
     "importance": 25
-   },
-   {
-    "title": "구글, 실시간 음성·번역부터 암 연구까지…AI 모델 4종 공개",
-    "link": "https://biz.chosun.com/it-science/ict/2026/12/04/WWPMH3ACNRGZBNYFB66XWGCOVI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026-12-04",
-    "category": "해외 의료기관·정책·규제",
-    "region": "국내",
-    "score": 10,
-    "similar_count": 4,
-    "source": "biz.chosun.com",
-    "importance": 21
    }
   ],
   "국내 · 학술·연구·행사": [
