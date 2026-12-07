@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-07T10:12:31.956801+09:00",
+ "generated_at": "2026-12-07T11:35:02.337102+09:00",
  "prev_month": "2026-11",
  "collected_days": 7,
  "first_day": "2026-12-01",
  "last_day": "2026-12-07",
- "total": 1728,
+ "total": 1767,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1112,
-  "일간지": 286,
+  "국내": 1143,
+  "일간지": 294,
   "해외": 276,
   "정부": 54
  },
@@ -21,8 +21,8 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 118,
-   "일간지": 28,
+   "국내": 149,
+   "일간지": 36,
    "해외": 8,
    "정부": 12
   }
@@ -30,27 +30,27 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 348,
+   "count": 357,
    "prev": 1237,
-   "delta": -889
+   "delta": -880
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 296,
+   "count": 303,
    "prev": 1103,
-   "delta": -807
-  },
-  {
-   "name": "국내 · 국내 의료기관",
-   "count": 143,
-   "prev": 717,
-   "delta": -574
+   "delta": -800
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 141,
+   "count": 148,
    "prev": 551,
-   "delta": -410
+   "delta": -403
+  },
+  {
+   "name": "국내 · 국내 의료기관",
+   "count": 147,
+   "prev": 717,
+   "delta": -570
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,9 +60,9 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 98,
+   "count": 101,
    "prev": 439,
-   "delta": -341
+   "delta": -338
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -72,27 +72,27 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 83,
+   "count": 84,
    "prev": 407,
-   "delta": -324
+   "delta": -323
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 52,
+   "count": 56,
    "prev": 0,
-   "delta": 52
+   "delta": 56
+  },
+  {
+   "name": "일간지 · 조선일보",
+   "count": 41,
+   "prev": 111,
+   "delta": -70
   },
   {
    "name": "일간지 · 중앙일보",
    "count": 40,
    "prev": 96,
    "delta": -56
-  },
-  {
-   "name": "일간지 · 조선일보",
-   "count": 39,
-   "prev": 111,
-   "delta": -72
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -102,9 +102,9 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 34,
+   "count": 35,
    "prev": 116,
-   "delta": -82
+   "delta": -81
   },
   {
    "name": "정부 · 보건복지부",
@@ -144,9 +144,9 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 15,
+   "count": 16,
    "prev": 52,
-   "delta": -37
+   "delta": -36
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -200,7 +200,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 60,
+   "count": 62,
    "prev": 118,
    "status": ""
   },
@@ -212,7 +212,7 @@
   },
   {
    "word": "서울대병원",
-   "count": 50,
+   "count": 52,
    "prev": 208,
    "status": ""
   },
@@ -224,20 +224,20 @@
   },
   {
    "word": "국회",
-   "count": 35,
+   "count": 34,
    "prev": 100,
+   "status": ""
+  },
+  {
+   "word": "학술대회",
+   "count": 28,
+   "prev": 117,
    "status": ""
   },
   {
    "word": "아산병원",
    "count": 28,
    "prev": 106,
-   "status": ""
-  },
-  {
-   "word": "학술대회",
-   "count": 27,
-   "prev": 117,
    "status": ""
   },
   {
@@ -254,13 +254,13 @@
   },
   {
    "word": "분당서울대",
-   "count": 23,
+   "count": 24,
    "prev": 81,
    "status": ""
   },
   {
    "word": "포럼",
-   "count": 20,
+   "count": 21,
    "prev": 97,
    "status": ""
   },
@@ -290,7 +290,7 @@
   },
   {
    "word": "AWS",
-   "count": 16,
+   "count": 17,
    "prev": 19,
    "status": ""
   },
@@ -301,15 +301,15 @@
    "status": ""
   },
   {
-   "word": "딥노이드",
-   "count": 13,
-   "prev": 30,
+   "word": "심포지엄",
+   "count": 14,
+   "prev": 63,
    "status": ""
   },
   {
-   "word": "심포지엄",
+   "word": "딥노이드",
    "count": 13,
-   "prev": 63,
+   "prev": 30,
    "status": ""
   },
   {
@@ -1556,6 +1556,17 @@
   ],
   "국내 · 해외 의료기관·정책·규제": [
    {
+    "title": "SK바이오팜 “글로벌 파트너·뇌전증 전문가와 세노바메이트 성장 전략...",
+    "link": "https://view.asiae.co.kr/article/2026120709110070182",
+    "date": "2026-12-07",
+    "category": "해외 의료기관·정책·규제",
+    "region": "국내",
+    "score": 5,
+    "similar_count": 12,
+    "source": "view.asiae.co.kr",
+    "importance": 32
+   },
+   {
     "title": "바디프랜드 \"갖고 싶은 가전 1위는 헬스케어로봇·마사지체어\"",
     "link": "https://www.news1.kr/industry/general-industry/6374805",
     "date": "2026-12-03",
@@ -1565,17 +1576,6 @@
     "similar_count": 12,
     "source": "news1.kr",
     "importance": 30
-   },
-   {
-    "title": "SK바이오팜 “글로벌 파트너·뇌전증 전문가와 세노바메이트 성장 전략...",
-    "link": "https://view.asiae.co.kr/article/2026120709110070182",
-    "date": "2026-12-07",
-    "category": "해외 의료기관·정책·규제",
-    "region": "국내",
-    "score": 5,
-    "similar_count": 9,
-    "source": "view.asiae.co.kr",
-    "importance": 26
    },
    {
     "title": "아크릴, 의료 AI 평가서 오픈AI·구글·앤트로픽 추월…병원 라이선스 공...",
