@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-07T08:40:52.091059+09:00",
+ "generated_at": "2026-12-07T09:13:50.351330+09:00",
  "prev_month": "2026-11",
  "collected_days": 7,
  "first_day": "2026-12-01",
  "last_day": "2026-12-07",
- "total": 1679,
+ "total": 1695,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1077,
-  "일간지": 277,
-  "해외": 274,
+  "국내": 1091,
+  "일간지": 278,
+  "해외": 275,
   "정부": 51
  },
  "weekly": {
@@ -21,48 +21,48 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 83,
-   "일간지": 19,
-   "해외": 6,
+   "국내": 97,
+   "일간지": 20,
+   "해외": 7,
    "정부": 9
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 340,
+   "count": 342,
    "prev": 1237,
-   "delta": -897
+   "delta": -895
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 282,
+   "count": 286,
    "prev": 1103,
-   "delta": -821
+   "delta": -817
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 139,
+   "count": 142,
    "prev": 717,
-   "delta": -578
+   "delta": -575
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 138,
+   "count": 139,
    "prev": 551,
-   "delta": -413
+   "delta": -412
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 115,
+   "count": 116,
    "prev": 400,
-   "delta": -285
+   "delta": -284
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 94,
+   "count": 97,
    "prev": 439,
-   "delta": -345
+   "delta": -342
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -72,9 +72,9 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 81,
+   "count": 82,
    "prev": 407,
-   "delta": -326
+   "delta": -325
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -168,9 +168,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 5,
+   "count": 6,
    "prev": 0,
-   "delta": 5
+   "delta": 6
   },
   {
    "name": "국내 · 정부 발표",
@@ -200,7 +200,7 @@
  "keywords": [
   {
    "word": "식약처",
-   "count": 57,
+   "count": 58,
    "prev": 202,
    "status": ""
   },
@@ -212,7 +212,7 @@
   },
   {
    "word": "서울대병원",
-   "count": 46,
+   "count": 49,
    "prev": 208,
    "status": ""
   },
@@ -241,15 +241,21 @@
    "status": ""
   },
   {
+   "word": "구글",
+   "count": 24,
+   "prev": 54,
+   "status": ""
+  },
+  {
    "word": "세미나",
    "count": 24,
    "prev": 68,
    "status": ""
   },
   {
-   "word": "구글",
+   "word": "분당서울대",
    "count": 22,
-   "prev": 54,
+   "prev": 81,
    "status": ""
   },
   {
@@ -271,14 +277,8 @@
    "status": ""
   },
   {
-   "word": "분당서울대",
-   "count": 19,
-   "prev": 81,
-   "status": ""
-  },
-  {
    "word": "루닛",
-   "count": 18,
+   "count": 19,
    "prev": 105,
    "status": ""
   },
@@ -301,16 +301,16 @@
    "status": ""
   },
   {
+   "word": "심포지엄",
+   "count": 13,
+   "prev": 63,
+   "status": ""
+  },
+  {
    "word": "국가인공지능전략위원회",
    "count": 12,
    "prev": 6,
    "status": "급증"
-  },
-  {
-   "word": "심포지엄",
-   "count": 12,
-   "prev": 63,
-   "status": ""
   },
   {
    "word": "NHS",
@@ -1044,6 +1044,17 @@
    "importance": 102
   },
   {
+   "title": "AI 시대, 사이버보안 패러다임을 바꿔야",
+   "link": "https://www.sedaily.com/article/20123269",
+   "date": "2026-12-07",
+   "category": "AI 거버넌스·보안",
+   "region": "국내",
+   "score": 99,
+   "similar_count": 0,
+   "source": "sedaily.com",
+   "importance": 102
+  },
+  {
    "title": "의료질평가 13년 만에 전면 개편, 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할 강화 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1492780&tag=&nPage=1",
    "date": "2026-12-04",
@@ -1195,17 +1206,6 @@
    "score": 10,
    "similar_count": 14,
    "source": "seoul.co.kr",
-   "importance": 41
-  },
-  {
-   "title": "대웅제약, 버팀병원에 AI 병상 모니터링 시스템 공급",
-   "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120301159.html",
-   "date": "2026-12-03",
-   "category": "AI 거버넌스·보안",
-   "region": "국내",
-   "score": 8,
-   "similar_count": 15,
-   "source": "health.chosun.com",
    "importance": 41
   }
  ],
@@ -1425,6 +1425,41 @@
     "importance": 102
    }
   ],
+  "국내 · AI 거버넌스·보안": [
+   {
+    "title": "AI 시대, 사이버보안 패러다임을 바꿔야",
+    "link": "https://www.sedaily.com/article/20123269",
+    "date": "2026-12-07",
+    "category": "AI 거버넌스·보안",
+    "region": "국내",
+    "score": 99,
+    "similar_count": 0,
+    "source": "sedaily.com",
+    "importance": 102
+   },
+   {
+    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
+    "link": "https://www.donga.com/news/Health/article/all/20261202/135133064/1",
+    "date": "2026-12-02",
+    "category": "AI 거버넌스·보안",
+    "region": "국내",
+    "score": 8,
+    "similar_count": 24,
+    "source": "donga.com",
+    "importance": 59
+   },
+   {
+    "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
+    "link": "https://www.newsis.com/view/NISX20261204_0003895828",
+    "date": "2026-12-04",
+    "category": "AI 거버넌스·보안",
+    "region": "국내",
+    "score": 5,
+    "similar_count": 24,
+    "source": "newsis.com",
+    "importance": 56
+   }
+  ],
   "국내 · 정부 발표": [
    {
     "title": "의료질평가 13년 만에 전면 개편, 상급종합병원은 중증 진료, 종합병원은 지역 거점 역할 강화 < 전체 < 보도자료 < 알림 : 보건복지부 대표홈페이지",
@@ -1482,41 +1517,6 @@
     "similar_count": 26,
     "source": "sports.donga.com",
     "importance": 59
-   }
-  ],
-  "국내 · AI 거버넌스·보안": [
-   {
-    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
-    "link": "https://www.donga.com/news/Health/article/all/20261202/135133064/1",
-    "date": "2026-12-02",
-    "category": "AI 거버넌스·보안",
-    "region": "국내",
-    "score": 8,
-    "similar_count": 24,
-    "source": "donga.com",
-    "importance": 59
-   },
-   {
-    "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
-    "link": "https://www.newsis.com/view/NISX20261204_0003895828",
-    "date": "2026-12-04",
-    "category": "AI 거버넌스·보안",
-    "region": "국내",
-    "score": 5,
-    "similar_count": 24,
-    "source": "newsis.com",
-    "importance": 56
-   },
-   {
-    "title": "대웅제약, 버팀병원에 AI 병상 모니터링 시스템 공급",
-    "link": "https://health.chosun.com/site/data/html_dir/2026/12/03/2026120301159.html",
-    "date": "2026-12-03",
-    "category": "AI 거버넌스·보안",
-    "region": "국내",
-    "score": 8,
-    "similar_count": 15,
-    "source": "health.chosun.com",
-    "importance": 41
    }
   ],
   "국내 · 국내 의료기관": [
