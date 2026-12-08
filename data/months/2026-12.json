@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-08T14:02:47.660213+09:00",
+ "generated_at": "2026-12-08T14:43:41.397466+09:00",
  "prev_month": "2026-11",
  "collected_days": 8,
  "first_day": "2026-12-01",
  "last_day": "2026-12-08",
- "total": 2098,
+ "total": 2123,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1362,
-  "일간지": 363,
+  "국내": 1375,
+  "일간지": 373,
   "해외": 315,
-  "정부": 58
+  "정부": 60
  },
  "weekly": {
   "2026-W49": {
@@ -21,36 +21,36 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 368,
-   "일간지": 105,
+   "국내": 381,
+   "일간지": 115,
    "해외": 47,
-   "정부": 16
+   "정부": 18
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 428,
+   "count": 434,
    "prev": 1237,
-   "delta": -809
+   "delta": -803
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 348,
+   "count": 349,
    "prev": 1103,
-   "delta": -755
+   "delta": -754
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 186,
+   "count": 188,
    "prev": 551,
-   "delta": -365
+   "delta": -363
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 174,
+   "count": 175,
    "prev": 717,
-   "delta": -543
+   "delta": -542
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,9 +60,15 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 121,
+   "count": 123,
    "prev": 439,
-   "delta": -318
+   "delta": -316
+  },
+  {
+   "name": "국내 · 해외 의료기관·정책·규제",
+   "count": 103,
+   "prev": 407,
+   "delta": -304
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -71,16 +77,16 @@
    "delta": -135
   },
   {
-   "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 102,
-   "prev": 407,
-   "delta": -305
+   "name": "일간지 · 연합뉴스",
+   "count": 78,
+   "prev": 0,
+   "delta": 78
   },
   {
-   "name": "일간지 · 연합뉴스",
-   "count": 76,
-   "prev": 0,
-   "delta": 76
+   "name": "일간지 · 조선일보",
+   "count": 49,
+   "prev": 111,
+   "delta": -62
   },
   {
    "name": "일간지 · 중앙일보",
@@ -95,16 +101,16 @@
    "delta": -39
   },
   {
-   "name": "일간지 · 조선일보",
-   "count": 46,
-   "prev": 111,
-   "delta": -65
-  },
-  {
    "name": "일간지 · 동아일보",
    "count": 40,
    "prev": 116,
    "delta": -76
+  },
+  {
+   "name": "정부 · 보건복지부",
+   "count": 36,
+   "prev": 12,
+   "delta": 24
   },
   {
    "name": "일간지 · 한국일보",
@@ -113,16 +119,16 @@
    "delta": -61
   },
   {
-   "name": "정부 · 보건복지부",
-   "count": 34,
-   "prev": 12,
-   "delta": 22
-  },
-  {
    "name": "해외 · 해외 연구·학술",
    "count": 31,
    "prev": 117,
    "delta": -86
+  },
+  {
+   "name": "일간지 · 한겨레",
+   "count": 29,
+   "prev": 87,
+   "delta": -58
   },
   {
    "name": "일간지 · KBS",
@@ -137,16 +143,10 @@
    "delta": -42
   },
   {
-   "name": "일간지 · 한겨레",
-   "count": 26,
-   "prev": 87,
-   "delta": -61
-  },
-  {
    "name": "일간지 · JTBC",
-   "count": 20,
+   "count": 22,
    "prev": 52,
-   "delta": -32
+   "delta": -30
   },
   {
    "name": "일간지 · SBS",
@@ -200,7 +200,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 69,
+   "count": 72,
    "prev": 118,
    "status": ""
   },
@@ -218,7 +218,7 @@
   },
   {
    "word": "국회",
-   "count": 41,
+   "count": 43,
    "prev": 100,
    "status": ""
   },
@@ -230,7 +230,7 @@
   },
   {
    "word": "학술대회",
-   "count": 33,
+   "count": 34,
    "prev": 117,
    "status": ""
   },
@@ -278,13 +278,13 @@
   },
   {
    "word": "심평원",
-   "count": 20,
+   "count": 22,
    "prev": 58,
    "status": ""
   },
   {
    "word": "상급종합병원",
-   "count": 19,
+   "count": 20,
    "prev": 38,
    "status": ""
   },
@@ -501,6 +501,17 @@
  ],
  "policy_announcements": [
   {
+   "title": "“지역의 우수 아동정책, 전국으로 확산한다” 2026년 아동정책성과보고회 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492829&act=view",
+   "date": "2026-12-08",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "「중앙지역의사지원센터」 수탁기관 지정 결과 공고",
    "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492824&act=view",
    "date": "2026-12-08",
@@ -678,6 +689,17 @@
   }
  ],
  "government_other": [
+  {
+   "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492831&act=view",
+   "date": "2026-12-08",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
    "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188061",
@@ -996,17 +1018,6 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
-  },
-  {
-   "title": "[보도참고] 식약처, ‘초기 알츠하이머병 치료제의 임상시험 시 고려사항(민원인안내서)’ 마련",
-   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50556",
-   "date": "2026-12-01",
-   "category": "식품의약품안전처",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "식품의약품안전처",
-   "importance": 2
   }
  ],
  "important_domestic": [
@@ -1571,9 +1582,9 @@
     "category": "해외 의료기관·정책·규제",
     "region": "국내",
     "score": 7,
-    "similar_count": 8,
+    "similar_count": 9,
     "source": "hankyung.com",
-    "importance": 26
+    "importance": 28
    }
   ],
   "국내 · 국내 의료기관": [
@@ -1635,14 +1646,14 @@
     "importance": 27
    },
    {
-    "title": "순천향대천안병원, 전공의 대상 AI 워크숍…진료현장 적용 소개",
-    "link": "https://www.yna.co.kr/view/AKR20261207030000063?input=1195m",
-    "date": "2026-12-07",
+    "title": "인하대, 이미지 복원 AI에 검증 더했다…정확도·메모리 효율 높여",
+    "link": "https://www.kmib.co.kr/article/20261208500583",
+    "date": "2026-12-08",
     "category": "학술·연구·행사",
     "region": "국내",
     "score": 11,
     "similar_count": 6,
-    "source": "yna.co.kr",
+    "source": "kmib.co.kr",
     "importance": 26
    }
   ],
@@ -1740,8 +1751,8 @@
     "importance": 8
    },
    {
-    "title": "고병원성 AI 검출된 ‘서산 삵’, 철새 먹은 듯…“포유류 간 전파 가능성 낮아”",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FM3VxRVJ1YWZpaFFxdG1ySjZYckhDcldncXFyYkhCdVNwVkI3NVpsUy13dmtkdldyTlRzaE1OdVJCN0lIM1gyWDFXMGl5ZzVEVC1OOU5PYTFfemw3UHdXeHFra1dWSV83OTRNaVo3alczT1U?oc=5",
+    "title": "HD현대아너상·나눔상, ‘의료 취약계층 헌신’ 성가복지병원·김인권씨 수상",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xUElkeGpSY2xNcWRNT09HSnB0eHEzVXpvRFNqS09td2F4dnlhX2h2STNEOHVsNHFSUldJZG1VMy0wY0dEcjZncWthVEcxc0pWeUltMGdxZnVfSEo5Uk8zcml6UUQyMlVmc2pkeEZVOURJZw?oc=5",
     "date": "2026-12-08",
     "category": "한겨레",
     "region": "일간지",
