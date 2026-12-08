@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-08T14:43:41.397466+09:00",
+ "generated_at": "2026-12-08T15:09:14.783011+09:00",
  "prev_month": "2026-11",
  "collected_days": 8,
  "first_day": "2026-12-01",
  "last_day": "2026-12-08",
- "total": 2123,
+ "total": 2143,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1375,
-  "일간지": 373,
+  "국내": 1390,
+  "일간지": 377,
   "해외": 315,
-  "정부": 60
+  "정부": 61
  },
  "weekly": {
   "2026-W49": {
@@ -21,36 +21,36 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 381,
-   "일간지": 115,
+   "국내": 396,
+   "일간지": 119,
    "해외": 47,
-   "정부": 18
+   "정부": 19
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 434,
+   "count": 441,
    "prev": 1237,
-   "delta": -803
+   "delta": -796
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 349,
+   "count": 353,
    "prev": 1103,
-   "delta": -754
+   "delta": -750
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 188,
+   "count": 190,
    "prev": 551,
-   "delta": -363
+   "delta": -361
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 175,
+   "count": 176,
    "prev": 717,
-   "delta": -542
+   "delta": -541
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,9 +60,9 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 123,
+   "count": 124,
    "prev": 439,
-   "delta": -316
+   "delta": -315
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -78,9 +78,9 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 78,
+   "count": 79,
    "prev": 0,
-   "delta": 78
+   "delta": 79
   },
   {
    "name": "일간지 · 조선일보",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 48,
+   "count": 49,
    "prev": 96,
-   "delta": -48
+   "delta": -47
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -108,9 +108,9 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 36,
+   "count": 37,
    "prev": 12,
-   "delta": 24
+   "delta": 25
   },
   {
    "name": "일간지 · 한국일보",
@@ -138,15 +138,15 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 26,
+   "count": 27,
    "prev": 68,
-   "delta": -42
+   "delta": -41
   },
   {
    "name": "일간지 · JTBC",
-   "count": 22,
+   "count": 23,
    "prev": 52,
-   "delta": -30
+   "delta": -29
   },
   {
    "name": "일간지 · SBS",
@@ -200,13 +200,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 72,
+   "count": 74,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 66,
+   "count": 67,
    "prev": 202,
    "status": ""
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "심평원",
-   "count": 22,
+   "count": 23,
    "prev": 58,
    "status": ""
   },
@@ -690,6 +690,17 @@
  ],
  "government_other": [
   {
+   "title": "지역의사 선발부터 정착까지 체계적 지원, 지역의사지원센터 내년 1월 출범",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492832&act=view",
+   "date": "2026-12-08",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492831&act=view",
    "date": "2026-12-08",
@@ -1000,17 +1011,6 @@
   {
    "title": "거동 불편한 중증장애인 집에서 재활치료 받도록 ‘방문재활 서비스’ 신규 도입",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492739&act=view",
-   "date": "2026-12-01",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "미래 의료환경 대비, 의료 AI·의료데이터 활용 성과 공유 및 활성화 위한 협력 방안 논의",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492736&act=view",
    "date": "2026-12-01",
    "category": "보건복지부",
    "region": "정부",
@@ -1856,15 +1856,15 @@
     "importance": 9
    },
    {
-    "title": "‘의대 많이 보내는 학교’ 국어교사 “AI 시대, 마음 읽는 교육 중요”",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQm5DNXNBNmZmV3pMSmFJZTRsQ2h2UnlVWXJxV1VvMF9uZjZyeEotMm9wRzlqVmNyVG9MY2RmMHA5cHNNWWRIZ256NkhZaUY0XzdlV25n?oc=5",
-    "date": "2026-12-05",
+    "title": "“살릴 수 있는 환자, 놓치고 싶지 않았다” 정경원 아주대병원 외상센터장에 김우중 의료인상",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vUGE0VDlzbDVCVUR3R1dSWTQtT2JlQmJHZHdXb3l2S3d6OEk3M212RHdJTmNVX3REaFZiT0FKZlZIVllxZWRXbXVvVFA3aXNpWVRadm13?oc=5",
+    "date": "2026-12-08",
     "category": "중앙일보",
     "region": "일간지",
-    "score": 5,
+    "score": 6,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 8
+    "importance": 9
    }
   ],
   "일간지 · 동아일보": [
