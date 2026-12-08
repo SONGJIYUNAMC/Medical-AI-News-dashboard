@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-08T15:28:48.456161+09:00",
+ "generated_at": "2026-12-08T16:09:54.632641+09:00",
  "prev_month": "2026-11",
  "collected_days": 8,
  "first_day": "2026-12-01",
  "last_day": "2026-12-08",
- "total": 2152,
+ "total": 2177,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1394,
-  "일간지": 382,
-  "해외": 315,
+  "국내": 1405,
+  "일간지": 394,
+  "해외": 317,
   "정부": 61
  },
  "weekly": {
@@ -21,30 +21,30 @@
    "정부": 42
   },
   "2026-W50": {
-   "국내": 400,
-   "일간지": 124,
-   "해외": 47,
+   "국내": 411,
+   "일간지": 136,
+   "해외": 49,
    "정부": 19
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 443,
+   "count": 446,
    "prev": 1237,
-   "delta": -794
+   "delta": -791
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 355,
+   "count": 359,
    "prev": 1103,
-   "delta": -748
+   "delta": -744
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 189,
+   "count": 192,
    "prev": 551,
-   "delta": -362
+   "delta": -359
   },
   {
    "name": "국내 · 국내 의료기관",
@@ -66,33 +66,33 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 103,
+   "count": 104,
    "prev": 407,
-   "delta": -304
+   "delta": -303
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 103,
+   "count": 104,
    "prev": 238,
-   "delta": -135
+   "delta": -134
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 80,
+   "count": 85,
    "prev": 0,
-   "delta": 80
+   "delta": 85
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 50,
+   "count": 52,
    "prev": 111,
-   "delta": -61
+   "delta": -59
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 50,
+   "count": 51,
    "prev": 96,
-   "delta": -46
+   "delta": -45
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -102,9 +102,15 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 40,
+   "count": 41,
    "prev": 116,
-   "delta": -76
+   "delta": -75
+  },
+  {
+   "name": "일간지 · 한국일보",
+   "count": 37,
+   "prev": 96,
+   "delta": -59
   },
   {
    "name": "정부 · 보건복지부",
@@ -113,16 +119,10 @@
    "delta": 25
   },
   {
-   "name": "일간지 · 한국일보",
-   "count": 36,
-   "prev": 96,
-   "delta": -60
-  },
-  {
    "name": "해외 · 해외 연구·학술",
-   "count": 31,
+   "count": 32,
    "prev": 117,
-   "delta": -86
+   "delta": -85
   },
   {
    "name": "일간지 · KBS",
@@ -138,9 +138,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 27,
+   "count": 28,
    "prev": 68,
-   "delta": -41
+   "delta": -40
   },
   {
    "name": "일간지 · JTBC",
@@ -168,9 +168,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 8,
+   "count": 9,
    "prev": 0,
-   "delta": 8
+   "delta": 9
   },
   {
    "name": "정부 · 과학기술정보통신부",
@@ -200,7 +200,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 74,
+   "count": 76,
    "prev": 118,
    "status": ""
   },
@@ -224,7 +224,7 @@
   },
   {
    "word": "FDA",
-   "count": 41,
+   "count": 42,
    "prev": 114,
    "status": ""
   },
@@ -272,7 +272,7 @@
   },
   {
    "word": "심평원",
-   "count": 24,
+   "count": 26,
    "prev": 58,
    "status": ""
   },
@@ -284,13 +284,13 @@
   },
   {
    "word": "상급종합병원",
-   "count": 20,
+   "count": 21,
    "prev": 38,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 18,
+   "count": 19,
    "prev": 42,
    "status": ""
   },
@@ -301,15 +301,15 @@
    "status": ""
   },
   {
-   "word": "심포지엄",
-   "count": 16,
-   "prev": 63,
+   "word": "질병관리청",
+   "count": 17,
+   "prev": 18,
    "status": ""
   },
   {
-   "word": "질병관리청",
+   "word": "심포지엄",
    "count": 16,
-   "prev": 18,
+   "prev": 63,
    "status": ""
   },
   {
@@ -327,9 +327,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 7,
-   "similar_count": 34,
+   "similar_count": 35,
    "source": "yna.co.kr",
-   "importance": 78
+   "importance": 80
   },
   {
    "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
@@ -1116,9 +1116,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 7,
-   "similar_count": 34,
+   "similar_count": 35,
    "source": "yna.co.kr",
-   "importance": 78
+   "importance": 80
   },
   {
    "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
@@ -2101,15 +2101,15 @@
     "importance": 8
    },
    {
-    "title": "'스시자로' 열풍‥\"日 당뇨환자 공급 우려\"",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVUR4cF9xaDZFcEJWU2RGX21ObWZqd3U4YzlfQ0ZyM0FGQjdrQTZyWFdHTDZPWjlEemhaWjRtMzJBeGo5dmRqeTNYQkxjWTRZZXJKN184cHN1SGVHUmYtWi1JQVFSZ0VCNElrWXAtTUFCblNXNUlDYdIBeEFVX3lxTFBEbkRuNVFQWC1jcFNDWWo2S2xiSTJtSjFVWnRDWTVXZElRN053LVJfd1N1SmlIbWJJV2J5VEhtUVc0U2IwSTVOLTd1TlpzOXVQa1NTZG1ZVHcwMGFHMGNvaEg5TXdqYmhwWXJRUnlsaXlfSmV6M0Q1RQ?oc=5",
-    "date": "2026-12-05",
+    "title": "충남 서산 삵에서 검출된 고병원성 AI‥\"포유류 전파 가능성 낮아\"",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZjY3dG9xZERxUXp6Tk15Q0Z2bm4tSWFiQS1JUXl1YkhUVDFJbmdjNnNQVF8zek5CeDlOX3EzNy1HNDVQd0V1elc0eXZSRkRLREtBY1VqZFIyRU9fcldreDUyQjhrYWV6RU91a1R1b2lNams1RWJJ0gF3QVVfeXFMUGdmM0I0aXNzaWpGUHU1amdHVHVpa2VpR2IyZF9Ud3NuRURhdm1CTzhvOE5mdkI4U1BnS1JoUG9kZlN5QnVTM01UTWt6RnNZNTBxeklUUExTZDlPZDFZb0owVVRJUDkxU3gzYldaeUtTZGV4OGRMajA?oc=5",
+    "date": "2026-12-08",
     "category": "MBC",
     "region": "일간지",
-    "score": 4,
+    "score": 5,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 7
+    "importance": 8
    }
   ],
   "해외 · 해외 연구·학술": [
