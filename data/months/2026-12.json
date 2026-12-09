@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-09T13:08:01.497817+09:00",
+ "generated_at": "2026-12-09T14:44:15.411450+09:00",
  "prev_month": "2026-11",
  "collected_days": 9,
  "first_day": "2026-12-01",
  "last_day": "2026-12-09",
- "total": 2474,
+ "total": 2517,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1563,
-  "일간지": 477,
-  "해외": 364,
-  "정부": 70
+  "국내": 1584,
+  "일간지": 495,
+  "해외": 365,
+  "정부": 73
  },
  "weekly": {
   "2026-W49": {
@@ -21,36 +21,36 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 96,
-   "국내": 569,
-   "일간지": 219,
-   "정부": 28
+   "해외": 97,
+   "국내": 590,
+   "일간지": 237,
+   "정부": 31
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 493,
+   "count": 500,
    "prev": 1237,
-   "delta": -744
+   "delta": -737
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 407,
+   "count": 412,
    "prev": 1103,
-   "delta": -696
+   "delta": -691
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 216,
+   "count": 220,
    "prev": 551,
-   "delta": -335
+   "delta": -331
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 196,
+   "count": 197,
    "prev": 717,
-   "delta": -521
+   "delta": -520
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,33 +60,33 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 133,
+   "count": 136,
    "prev": 439,
-   "delta": -306
+   "delta": -303
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 115,
+   "count": 116,
    "prev": 407,
-   "delta": -292
+   "delta": -291
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 114,
+   "count": 115,
    "prev": 238,
-   "delta": -124
+   "delta": -123
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 105,
+   "count": 114,
    "prev": 0,
-   "delta": 105
+   "delta": 114
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 64,
+   "count": 65,
    "prev": 111,
-   "delta": -47
+   "delta": -46
   },
   {
    "name": "일간지 · 중앙일보",
@@ -96,9 +96,9 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 52,
+   "count": 55,
    "prev": 116,
-   "delta": -64
+   "delta": -61
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -107,28 +107,28 @@
    "delta": -36
   },
   {
+   "name": "정부 · 보건복지부",
+   "count": 45,
+   "prev": 12,
+   "delta": 33
+  },
+  {
    "name": "해외 · 해외 연구·학술",
    "count": 43,
    "prev": 117,
    "delta": -74
   },
   {
-   "name": "정부 · 보건복지부",
-   "count": 42,
-   "prev": 12,
-   "delta": 30
-  },
-  {
    "name": "일간지 · KBS",
-   "count": 39,
+   "count": 40,
    "prev": 0,
-   "delta": 39
+   "delta": 40
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 38,
+   "count": 39,
    "prev": 96,
-   "delta": -58
+   "delta": -57
   },
   {
    "name": "일간지 · 경향신문",
@@ -144,9 +144,9 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 23,
+   "count": 26,
    "prev": 52,
-   "delta": -29
+   "delta": -26
   },
   {
    "name": "일간지 · MBC",
@@ -206,13 +206,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 89,
+   "count": 96,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 87,
+   "count": 89,
    "prev": 202,
    "status": ""
   },
@@ -224,7 +224,7 @@
   },
   {
    "word": "국회",
-   "count": 47,
+   "count": 48,
    "prev": 100,
    "status": ""
   },
@@ -241,15 +241,15 @@
    "status": ""
   },
   {
-   "word": "포럼",
-   "count": 33,
-   "prev": 97,
+   "word": "아산병원",
+   "count": 35,
+   "prev": 106,
    "status": ""
   },
   {
-   "word": "아산병원",
-   "count": 33,
-   "prev": 106,
+   "word": "포럼",
+   "count": 34,
+   "prev": 97,
    "status": ""
   },
   {
@@ -271,21 +271,27 @@
    "status": ""
   },
   {
+   "word": "세미나",
+   "count": 29,
+   "prev": 68,
+   "status": ""
+  },
+  {
    "word": "분당서울대",
    "count": 29,
    "prev": 81,
    "status": ""
   },
   {
-   "word": "세미나",
-   "count": 28,
-   "prev": 68,
+   "word": "루닛",
+   "count": 26,
+   "prev": 105,
    "status": ""
   },
   {
-   "word": "루닛",
-   "count": 25,
-   "prev": 105,
+   "word": "과기정통부",
+   "count": 23,
+   "prev": 42,
    "status": ""
   },
   {
@@ -295,9 +301,9 @@
    "status": ""
   },
   {
-   "word": "과기정통부",
-   "count": 22,
-   "prev": 42,
+   "word": "건보공단",
+   "count": 20,
+   "prev": 38,
    "status": ""
   },
   {
@@ -307,21 +313,15 @@
    "status": ""
   },
   {
-   "word": "건보공단",
-   "count": 18,
-   "prev": 38,
-   "status": ""
-  },
-  {
    "word": "랜섬웨어",
    "count": 18,
    "prev": 4,
    "status": "급증"
   },
   {
-   "word": "AWS",
+   "word": "심포지엄",
    "count": 17,
-   "prev": 19,
+   "prev": 63,
    "status": ""
   }
  ],
@@ -528,6 +528,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492850&act=view",
+   "date": "2026-12-09",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "식약처, 임신중지의약품 품목허가",
    "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50591",
@@ -761,6 +772,28 @@
   }
  ],
  "government_other": [
+  {
+   "title": "아이들의 든든한 울타리 아동보호 우수 지방정부 9곳 선정",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492851&act=view",
+   "date": "2026-12-09",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492849&act=view",
+   "date": "2026-12-09",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "어린이재활의료기관 전국 66개소로 확대, 전문재활치료 접근성 높인다",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492844&act=view",
@@ -1067,28 +1100,6 @@
    "score": 0,
    "similar_count": 0,
    "source": "과학기술정보통신부",
-   "importance": 0
-  },
-  {
-   "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
-   "date": "2026-12-02",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "“의료현장에서 쌓은 연륜, 지역의료의 힘이 되다” 시니어의사 지원사업 심포지엄 개최",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492759&act=view",
-   "date": "2026-12-02",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
    "importance": 0
   }
  ],
@@ -1696,15 +1707,15 @@
     "importance": 29
    },
    {
-    "title": "경복대 정수정 교수 연합팀, ‘의료AI 직무교육’ 보건복지인재원장상",
-    "link": "https://www.joongang.co.kr/article/25483567",
-    "date": "2026-12-01",
+    "title": "의정부성모병원, 생성형 AI 도입해 전사 업무혁신",
+    "link": "https://www.kmib.co.kr/article/20261209500689",
+    "date": "2026-12-09",
     "category": "국내 의료기관",
     "region": "국내",
-    "score": 16,
-    "similar_count": 4,
-    "source": "joongang.co.kr",
-    "importance": 27
+    "score": 11,
+    "similar_count": 7,
+    "source": "kmib.co.kr",
+    "importance": 28
    }
   ],
   "국내 · 학술·연구·행사": [
@@ -1810,6 +1821,41 @@
     "similar_count": 0,
     "source": "STAT",
     "importance": 7
+   }
+  ],
+  "일간지 · JTBC": [
+   {
+    "title": "\"환자 앞에서도\"…서울아산병원 교수, 전공의 성추행 의혹",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZcVlzb1VFRk9UTFc0SnNpVEN6c01oZ05BRVgtS1dMUXBHb1NvZkJOd0Y5SUtfQk9zM2R6b0s5ZWlWcTlqMUtrUkN4VF9EODFsWkNTbQ?oc=5",
+    "date": "2026-12-09",
+    "category": "JTBC",
+    "region": "일간지",
+    "score": 7,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 10
+   },
+   {
+    "title": "빅5도 산부인과·응급의학과 등 필수의료 ‘전공의 미달’…피부과·성형외과 인기 여전",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RR0NVRndibjdCSTBNcklKNXFhV0k2MGxlLU1FUHd1T2ZXTHRPc1FHSUlwYXBHYW9FM1pEemdZT0EtV0JBamVkdlZIZ1dWZGpTbDNF?oc=5",
+    "date": "2026-12-07",
+    "category": "JTBC",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "“병원 149곳 돌며 프로포폴 179회 투약”…'의료쇼핑' 의심 43명 수사 의뢰",
+    "link": "https://news.jtbc.co.kr/article/NB12331149",
+    "date": "2026-12-03",
+    "category": "JTBC",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.jtbc.co.kr",
+    "importance": 8
    }
   ],
   "일간지 · 한겨레": [
@@ -2054,41 +2100,6 @@
     "score": 5,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 8
-   }
-  ],
-  "일간지 · JTBC": [
-   {
-    "title": "빅5도 산부인과·응급의학과 등 필수의료 ‘전공의 미달’…피부과·성형외과 인기 여전",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RR0NVRndibjdCSTBNcklKNXFhV0k2MGxlLU1FUHd1T2ZXTHRPc1FHSUlwYXBHYW9FM1pEemdZT0EtV0JBamVkdlZIZ1dWZGpTbDNF?oc=5",
-    "date": "2026-12-07",
-    "category": "JTBC",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "“병원 149곳 돌며 프로포폴 179회 투약”…'의료쇼핑' 의심 43명 수사 의뢰",
-    "link": "https://news.jtbc.co.kr/article/NB12331149",
-    "date": "2026-12-03",
-    "category": "JTBC",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.jtbc.co.kr",
-    "importance": 8
-   },
-   {
-    "title": "[단독] 의대 시험서 'AI 부정'…10일 근신 처분에 \"솜방망이냐\"",
-    "link": "https://news.jtbc.co.kr/article/NB12330808",
-    "date": "2026-12-01",
-    "category": "JTBC",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.jtbc.co.kr",
     "importance": 8
    }
   ],
