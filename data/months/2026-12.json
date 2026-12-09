@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-09T11:36:57.990164+09:00",
+ "generated_at": "2026-12-09T12:47:24.119185+09:00",
  "prev_month": "2026-11",
  "collected_days": 9,
  "first_day": "2026-12-01",
  "last_day": "2026-12-09",
- "total": 2447,
+ "total": 2469,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1543,
-  "일간지": 472,
-  "해외": 362,
+  "국내": 1559,
+  "일간지": 476,
+  "해외": 364,
   "정부": 70
  },
  "weekly": {
@@ -21,60 +21,60 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 94,
-   "국내": 549,
-   "일간지": 214,
+   "해외": 96,
+   "국내": 565,
+   "일간지": 218,
    "정부": 28
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 484,
+   "count": 491,
    "prev": 1237,
-   "delta": -753
+   "delta": -746
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 403,
+   "count": 406,
    "prev": 1103,
-   "delta": -700
+   "delta": -697
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 213,
+   "count": 216,
    "prev": 551,
-   "delta": -338
+   "delta": -335
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 195,
+   "count": 196,
    "prev": 717,
-   "delta": -522
+   "delta": -521
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 153,
+   "count": 155,
    "prev": 400,
-   "delta": -247
+   "delta": -245
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 132,
+   "count": 133,
    "prev": 439,
-   "delta": -307
+   "delta": -306
+  },
+  {
+   "name": "국내 · 해외 의료기관·정책·규제",
+   "count": 114,
+   "prev": 407,
+   "delta": -293
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
    "count": 114,
    "prev": 238,
    "delta": -124
-  },
-  {
-   "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 113,
-   "prev": 407,
-   "delta": -294
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 57,
+   "count": 59,
    "prev": 96,
-   "delta": -39
+   "delta": -37
   },
   {
    "name": "일간지 · 동아일보",
@@ -119,22 +119,22 @@
    "delta": 30
   },
   {
+   "name": "일간지 · KBS",
+   "count": 39,
+   "prev": 0,
+   "delta": 39
+  },
+  {
    "name": "일간지 · 한국일보",
    "count": 38,
    "prev": 96,
    "delta": -58
   },
   {
-   "name": "일간지 · KBS",
-   "count": 38,
-   "prev": 0,
-   "delta": 38
-  },
-  {
    "name": "일간지 · 경향신문",
-   "count": 34,
+   "count": 35,
    "prev": 68,
-   "delta": -34
+   "delta": -33
   },
   {
    "name": "일간지 · 한겨레",
@@ -206,13 +206,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 88,
+   "count": 89,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 81,
+   "count": 87,
    "prev": 202,
    "status": ""
   },
@@ -241,20 +241,20 @@
    "status": ""
   },
   {
+   "word": "포럼",
+   "count": 33,
+   "prev": 97,
+   "status": ""
+  },
+  {
    "word": "아산병원",
    "count": 33,
    "prev": 106,
    "status": ""
   },
   {
-   "word": "포럼",
-   "count": 32,
-   "prev": 97,
-   "status": ""
-  },
-  {
    "word": "세브란스",
-   "count": 31,
+   "count": 32,
    "prev": 112,
    "status": ""
   },
@@ -911,9 +911,9 @@
    "category": "보건복지부",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "보건복지부",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "국회 입법조사처, 국회 인공지능 전환·활용 협력 논의",
