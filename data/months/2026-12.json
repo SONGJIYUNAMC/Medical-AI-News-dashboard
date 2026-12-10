@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-10T18:36:08.426872+09:00",
+ "generated_at": "2026-12-11T07:27:03.336078+09:00",
  "prev_month": "2026-11",
- "collected_days": 10,
+ "collected_days": 11,
  "first_day": "2026-12-01",
- "last_day": "2026-12-10",
- "total": 2975,
+ "last_day": "2026-12-11",
+ "total": 3054,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1855,
-  "일간지": 627,
-  "해외": 410,
+  "국내": 1881,
+  "일간지": 653,
+  "해외": 437,
   "정부": 83
  },
  "weekly": {
@@ -21,54 +21,60 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 142,
-   "국내": 861,
-   "일간지": 369,
+   "해외": 169,
+   "국내": 887,
+   "일간지": 395,
    "정부": 41
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 580,
+   "count": 587,
    "prev": 1237,
-   "delta": -657
+   "delta": -650
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 496,
+   "count": 503,
    "prev": 1103,
-   "delta": -607
+   "delta": -600
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 245,
+   "count": 251,
    "prev": 551,
-   "delta": -306
+   "delta": -300
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 234,
+   "count": 237,
    "prev": 717,
-   "delta": -483
+   "delta": -480
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 171,
+   "count": 182,
    "prev": 400,
-   "delta": -229
+   "delta": -218
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 153,
+   "count": 156,
    "prev": 439,
-   "delta": -286
+   "delta": -283
+  },
+  {
+   "name": "해외 · 해외 정책·규제 (미국)",
+   "count": 147,
+   "prev": 238,
+   "delta": -91
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 145,
+   "count": 147,
    "prev": 0,
-   "delta": 145
+   "delta": 147
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -77,46 +83,46 @@
    "delta": -263
   },
   {
-   "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 138,
-   "prev": 238,
-   "delta": -100
-  },
-  {
    "name": "일간지 · 조선일보",
-   "count": 73,
+   "count": 75,
    "prev": 111,
-   "delta": -38
+   "delta": -36
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 73,
+   "count": 74,
    "prev": 96,
-   "delta": -23
+   "delta": -22
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 72,
+   "count": 73,
    "prev": 116,
-   "delta": -44
+   "delta": -43
   },
   {
    "name": "일간지 · KBS",
-   "count": 56,
+   "count": 62,
    "prev": 0,
-   "delta": 56
+   "delta": 62
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 53,
+   "count": 56,
    "prev": 87,
-   "delta": -34
+   "delta": -31
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 49,
+   "count": 52,
    "prev": 87,
-   "delta": -38
+   "delta": -35
+  },
+  {
+   "name": "해외 · 해외 연구·학술",
+   "count": 50,
+   "prev": 117,
+   "delta": -67
   },
   {
    "name": "정부 · 보건복지부",
@@ -125,22 +131,16 @@
    "delta": 37
   },
   {
-   "name": "해외 · 해외 연구·학술",
-   "count": 46,
-   "prev": 117,
-   "delta": -71
+   "name": "일간지 · 경향신문",
+   "count": 47,
+   "prev": 68,
+   "delta": -21
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 45,
+   "count": 46,
    "prev": 96,
-   "delta": -51
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 42,
-   "prev": 68,
-   "delta": -26
+   "delta": -50
   },
   {
    "name": "일간지 · JTBC",
@@ -150,15 +150,15 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 22,
+   "count": 25,
    "prev": 0,
-   "delta": 22
+   "delta": 25
   },
   {
    "name": "일간지 · MBC",
-   "count": 17,
+   "count": 19,
    "prev": 0,
-   "delta": 17
+   "delta": 19
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -218,19 +218,19 @@
   },
   {
    "word": "서울대병원",
-   "count": 81,
+   "count": 82,
    "prev": 208,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 58,
+   "count": 60,
    "prev": 100,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 54,
+   "count": 57,
    "prev": 114,
    "status": ""
   },
@@ -242,14 +242,20 @@
   },
   {
    "word": "아산병원",
-   "count": 41,
+   "count": 42,
    "prev": 106,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 39,
+   "count": 40,
    "prev": 112,
+   "status": ""
+  },
+  {
+   "word": "포럼",
+   "count": 37,
+   "prev": 97,
    "status": ""
   },
   {
@@ -259,9 +265,9 @@
    "status": ""
   },
   {
-   "word": "포럼",
-   "count": 35,
-   "prev": 97,
+   "word": "과기정통부",
+   "count": 34,
+   "prev": 42,
    "status": ""
   },
   {
@@ -277,20 +283,14 @@
    "status": ""
   },
   {
-   "word": "과기정통부",
-   "count": 33,
-   "prev": 42,
-   "status": ""
-  },
-  {
    "word": "세미나",
-   "count": 33,
+   "count": 34,
    "prev": 68,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 32,
+   "count": 33,
    "prev": 105,
    "status": ""
   },
@@ -314,7 +314,7 @@
   },
   {
    "word": "랜섬웨어",
-   "count": 21,
+   "count": 22,
    "prev": 4,
    "status": "급증"
   },
@@ -1426,6 +1426,17 @@
    "importance": 8
   },
   {
+   "title": "Multimodal clinical AI needs traceable evidence",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbmI4SW44bXpzOUVTM3ZqWnV6TkdxSTB3ckVIZVlLYnlkN2Jfcy11V2M5VUIySGxtS0U3X2hJdUNXeHVxLTctS21LVl9jd0RFTUJZVkxPWGRRTExBREhJ?oc=5",
+   "date": "2026-12-10",
+   "category": "해외 연구·학술",
+   "region": "해외",
+   "score": 5,
+   "similar_count": 0,
+   "source": "Nature",
+   "importance": 8
+  },
+  {
    "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTF5dnNvRldaWjZFVEhLMC03c2xxT25MSl8zcmotZFZQQVVZTTFITmRPMWpXbHlXSjBodEE0Qm1PMWc2LXQ4LTNnWWVXVFZ1VmFZRDdKTlpsVHJDbnRZWHB5LUVURERnbFM1MWdJT3EtUUR6bkQ5cE4xakZDOVR0dnlHcjJsb20xbjRxLU9sZm5pUnUtWDFORDJQSVhnM2hnQi1Z?oc=5",
    "date": "2026-12-10",
@@ -1492,8 +1503,19 @@
    "importance": 7
   },
   {
-   "title": "The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5",
+   "title": "An academic perspective on the hidden risks of hospital AI",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
+   "date": "2026-12-11",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "Healthcare IT News",
+   "importance": 7
+  },
+  {
+   "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
    "date": "2026-12-10",
    "category": "해외 정책·규제 (미국)",
    "region": "해외",
@@ -1503,37 +1525,15 @@
    "importance": 7
   },
   {
-   "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEw4YV84TlNiUWV5VlpEUlR3a2t0SFN2NVBreXlIdlhHSGhSekdRdVVEUXpNMnJmbzZZLVhCUTJTb3pSeUt5WTRJejFZMUd2WmZQcTI0YVZrWjlyc3FfSmlTX2k1OE9qR0ZpaTYzR0Z3aXpCNzAzNUdWZHZRRk84X0ZXQ0U4TlpHU1E?oc=5",
-   "date": "2026-12-09",
+   "title": "The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5",
+   "date": "2026-12-10",
    "category": "해외 정책·규제 (미국)",
    "region": "해외",
    "score": 4,
    "similar_count": 0,
    "source": "STAT",
    "importance": 7
-  },
-  {
-   "title": "Who should bear liability when clinical AI goes wrong?",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejJINGlPTmU0OXU1OElLV2hZUi1zSG1QRlpLQzVmQnduRmhKRUFiQ2Z6di1EcmRkcmMzYTYwcHJmZDhOWURDZVJncldCbENJanpqeEVzZWdnZUp3MFktWkNGeHp1c3dZZHc4U2l6cUE4SFlDelg2elpTYWZPQ2ExUlFfT1BBTTdXbE1Od0liME1UcHpULXc?oc=5",
-   "date": "2026-12-08",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "Healthcare IT News",
-   "importance": 7
-  },
-  {
-   "title": "Unlocking Patient Insights With Predictive AI",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3hfSFItWmlIbXZXMVBSRFZJR0FxYThDdTFtQnluNEt5ZDRpS0xrSTQ0NTlqXzNzV1RzOGtieGRUbm85c3YxZ01zRHRtYm1pSUdLNFNQOEJDLUhVZF9VNzRkME41OFdRTm56Zk1fdjIteVhfbFdBWTFNdlFsUzA0UExfRTc?oc=5",
-   "date": "2026-12-04",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "MedCity News",
-   "importance": 6
   }
  ],
  "top_by_category": {
@@ -2160,6 +2160,17 @@
   ],
   "일간지 · KBS": [
    {
+    "title": "빗길 교통사고 환자…현장 의료진이 응급처치",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2U3FaQmFRY0tLcTdiaDduNE1kdElVN2ViUVVsblFUN1lpV2FjUkR2cEtPVUt0cmhUR01tSFV2LU96bFNRc09ES1NjVTVRbVZ0UXNMX1gzRXpvTWM?oc=5",
+    "date": "2026-12-10",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
     "title": "보건의료 국시 문제지 회수…“의사 시험은 전신 가리개”",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNHltNzBrZV9mLUNwWXUyMG1MZFJDOXp2eDlEYi05a3puZkE5cmlzZmNkQ25HYm10VDlVZkhzaTFSa21FM2JxZUc5dmg5eTdPMlBXMkwyRGQyeFE?oc=5",
     "date": "2026-12-05",
@@ -2173,17 +2184,6 @@
    {
     "title": "창원경상국립대병원 의사 충원율 45.5%…전국 최저",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PT2ZveGk2LXdTWjRJT1hXcHhmNEpKaGxKQlVYRFpFUkhEdTMwWGZXZXljeUFCaTlzRDI5aTMwUHBEUVpHMkxuMzhhTFFPUURnOTh2VC1wQXNiMlVUMlhfM3FwczV3QQ?oc=5",
-    "date": "2026-12-04",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "국공립병원 연계로 지역 필수의료 안전망 강화…‘제3차 공공보건의료 기본계획’ 의결",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcXpUQXBaQVQtZ3Rva08wRl9XNUpjYTdiaWFKQ2NNanFQcDBzVWhkVEpiUmVvZ3QtUWExSXlGR3VXRllPU0Z5dGhDQ0t4SG5SZ3dIaGhpcklsTWM?oc=5",
     "date": "2026-12-04",
     "category": "KBS",
     "region": "일간지",
@@ -2265,6 +2265,17 @@
   ],
   "해외 · 해외 연구·학술": [
    {
+    "title": "Multimodal clinical AI needs traceable evidence",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbmI4SW44bXpzOUVTM3ZqWnV6TkdxSTB3ckVIZVlLYnlkN2Jfcy11V2M5VUIySGxtS0U3X2hJdUNXeHVxLTctS21LVl9jd0RFTUJZVkxPWGRRTExBREhJ?oc=5",
+    "date": "2026-12-10",
+    "category": "해외 연구·학술",
+    "region": "해외",
+    "score": 5,
+    "similar_count": 0,
+    "source": "Nature",
+    "importance": 8
+   },
+   {
     "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0taS1tVUY4NWVsb3VhQVAyb3VMcTJhclgyQWpPeFdhVGt3bVVSRERKbFdDd2xQN0xoYWItNTNjNHNoMm9LZnVPU2p0SmY5WnY4bmRaYnpOVEVQb3ZCQVY0?oc=5",
     "date": "2026-12-09",
@@ -2285,17 +2296,6 @@
     "similar_count": 0,
     "source": "Nature",
     "importance": 7
-   },
-   {
-    "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm1KYlR2TUFrdjFDVWUwOW1qZ3RYeXY3WFRfZU5zZk9hRFJ4QjYwN0pBMzJGSnU1b1hEYTNCbnVXNWpCdmpRNTY0UFFZdzZUS1lqdl9BVTVLTThrQVFzRi1kMS1zUU5QUGRWYjgzdGxDYkpTYkdDeDJmLV9QcGxxYi1JVm5ieXBsVzg0enRfNkNaUm9TV3FxNHREMWsweG9xV3lfWkxMbC1FM3d0MFo2YXI2VjZrci1wZnBJY2tsZkR3M3ZvM3FwdA?oc=5",
-    "date": "2026-12-04",
-    "category": "해외 연구·학술",
-    "region": "해외",
-    "score": 3,
-    "similar_count": 0,
-    "source": "Fierce Healthcare",
-    "importance": 6
    }
   ],
   "해외 · 해외 정책·규제 (유럽·영국)": [
