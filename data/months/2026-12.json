@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-10T16:40:04.146463+09:00",
+ "generated_at": "2026-12-10T17:23:34.137433+09:00",
  "prev_month": "2026-11",
  "collected_days": 10,
  "first_day": "2026-12-01",
  "last_day": "2026-12-10",
- "total": 2932,
+ "total": 2946,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1837,
-  "일간지": 606,
-  "해외": 407,
-  "정부": 82
+  "국내": 1843,
+  "일간지": 611,
+  "해외": 409,
+  "정부": 83
  },
  "weekly": {
   "2026-W49": {
@@ -21,36 +21,36 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 139,
-   "국내": 843,
-   "일간지": 348,
-   "정부": 40
+   "해외": 141,
+   "국내": 849,
+   "일간지": 353,
+   "정부": 41
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 577,
+   "count": 576,
    "prev": 1237,
-   "delta": -660
+   "delta": -661
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 490,
+   "count": 493,
    "prev": 1103,
-   "delta": -613
+   "delta": -610
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 243,
+   "count": 245,
    "prev": 551,
-   "delta": -308
+   "delta": -306
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 231,
+   "count": 232,
    "prev": 717,
-   "delta": -486
+   "delta": -485
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,9 +60,15 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 152,
+   "count": 153,
    "prev": 439,
-   "delta": -287
+   "delta": -286
+  },
+  {
+   "name": "일간지 · 연합뉴스",
+   "count": 142,
+   "prev": 0,
+   "delta": 142
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -71,16 +77,10 @@
    "delta": -266
   },
   {
-   "name": "일간지 · 연합뉴스",
-   "count": 141,
-   "prev": 0,
-   "delta": 141
-  },
-  {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 137,
+   "count": 138,
    "prev": 238,
-   "delta": -101
+   "delta": -100
   },
   {
    "name": "일간지 · 조선일보",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 70,
+   "count": 72,
    "prev": 96,
-   "delta": -26
+   "delta": -24
   },
   {
    "name": "일간지 · 동아일보",
@@ -102,27 +102,27 @@
   },
   {
    "name": "일간지 · KBS",
-   "count": 54,
+   "count": 55,
    "prev": 0,
-   "delta": 54
+   "delta": 55
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 52,
+   "count": 53,
    "prev": 87,
-   "delta": -35
+   "delta": -34
+  },
+  {
+   "name": "일간지 · 한겨레",
+   "count": 49,
+   "prev": 87,
+   "delta": -38
   },
   {
    "name": "정부 · 보건복지부",
    "count": 49,
    "prev": 12,
    "delta": 37
-  },
-  {
-   "name": "일간지 · 한겨레",
-   "count": 48,
-   "prev": 87,
-   "delta": -39
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -162,9 +162,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 13,
+   "count": 14,
    "prev": 8,
-   "delta": 5
+   "delta": 6
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -212,25 +212,25 @@
   },
   {
    "word": "식약처",
-   "count": 110,
+   "count": 111,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 78,
+   "count": 79,
    "prev": 208,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 58,
+   "count": 57,
    "prev": 100,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 51,
+   "count": 53,
    "prev": 114,
    "status": ""
   },
@@ -260,7 +260,7 @@
   },
   {
    "word": "포럼",
-   "count": 34,
+   "count": 35,
    "prev": 97,
    "status": ""
   },
@@ -277,21 +277,21 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 32,
-   "prev": 54,
-   "status": ""
-  },
-  {
    "word": "세미나",
-   "count": 32,
+   "count": 33,
    "prev": 68,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 31,
+   "count": 32,
    "prev": 105,
+   "status": ""
+  },
+  {
+   "word": "구글",
+   "count": 32,
+   "prev": 54,
    "status": ""
   },
   {
@@ -307,6 +307,12 @@
    "status": ""
   },
   {
+   "word": "랜섬웨어",
+   "count": 21,
+   "prev": 4,
+   "status": "급증"
+  },
+  {
    "word": "딥노이드",
    "count": 20,
    "prev": 30,
@@ -316,12 +322,6 @@
    "word": "건보공단",
    "count": 20,
    "prev": 38,
-   "status": ""
-  },
-  {
-   "word": "심포지엄",
-   "count": 19,
-   "prev": 63,
    "status": ""
   }
  ],
@@ -839,6 +839,17 @@
    "importance": 0
   },
   {
+   "title": "카드뉴스",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdENOV2hPc1QxS0FINkVpbFJvWEFnaVdpbHE3ZGRyTEZ5dE1zS3g3UFZnVTFyN0ljbkRMZW01UmZhTlJHM0lMcW9GeEVkTThjUVFRTk15RUhfNnJrYTBrU19DaF9wc29NR0daOHUwMGR0X0ZMZmhhc1Z6aFowWDd4NnVTXzdQUi1QLTR4eFNSblRlYWZneXMyRkZ1dHhIWE4yV0ljWWprY3Y0aGdEc3JFdDg0bTNyUlF5bENPVDNCU1FGNTFLS3Z5OUlNRmZycGtQMWFNUGhBVW51NFd1NndxVkF6cHZSdTl0?oc=5",
+   "date": "2026-12-09",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
    "title": "어르신 곁 지킨 돌봄 현장 격려, 퇴원 후 단기집중 돌봄 등 더 촘촘해진 민관협력 ‘2026년 사랑 나눔의 장’ 개최",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492852&act=view",
    "date": "2026-12-09",
@@ -1134,17 +1145,6 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
-  },
-  {
-   "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492782&act=view",
-   "date": "2026-12-03",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
   }
  ],
  "important_domestic": [
