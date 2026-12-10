@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-10T15:52:23.205825+09:00",
+ "generated_at": "2026-12-10T16:40:04.146463+09:00",
  "prev_month": "2026-11",
  "collected_days": 10,
  "first_day": "2026-12-01",
  "last_day": "2026-12-10",
- "total": 2908,
+ "total": 2932,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1822,
-  "일간지": 598,
+  "국내": 1837,
+  "일간지": 606,
   "해외": 407,
-  "정부": 81
+  "정부": 82
  },
  "weekly": {
   "2026-W49": {
@@ -22,35 +22,35 @@
   },
   "2026-W50": {
    "해외": 139,
-   "국내": 828,
-   "일간지": 340,
-   "정부": 39
+   "국내": 843,
+   "일간지": 348,
+   "정부": 40
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 574,
+   "count": 577,
    "prev": 1237,
-   "delta": -663
+   "delta": -660
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 482,
+   "count": 490,
    "prev": 1103,
-   "delta": -621
+   "delta": -613
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 242,
+   "count": 243,
    "prev": 551,
-   "delta": -309
+   "delta": -308
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 230,
+   "count": 231,
    "prev": 717,
-   "delta": -487
+   "delta": -486
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -60,21 +60,21 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 151,
+   "count": 152,
    "prev": 439,
-   "delta": -288
+   "delta": -287
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 140,
+   "count": 141,
    "prev": 407,
-   "delta": -267
+   "delta": -266
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 138,
+   "count": 141,
    "prev": 0,
-   "delta": 138
+   "delta": 141
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -84,15 +84,15 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 72,
+   "count": 73,
    "prev": 111,
-   "delta": -39
+   "delta": -38
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 69,
+   "count": 70,
    "prev": 96,
-   "delta": -27
+   "delta": -26
   },
   {
    "name": "일간지 · 동아일보",
@@ -132,15 +132,15 @@
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 44,
+   "count": 45,
    "prev": 96,
-   "delta": -52
+   "delta": -51
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 41,
+   "count": 42,
    "prev": 68,
-   "delta": -27
+   "delta": -26
   },
   {
    "name": "일간지 · JTBC",
@@ -150,9 +150,9 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 21,
+   "count": 22,
    "prev": 0,
-   "delta": 21
+   "delta": 22
   },
   {
    "name": "일간지 · MBC",
@@ -161,16 +161,16 @@
    "delta": 16
   },
   {
+   "name": "정부 · 식품의약품안전처",
+   "count": 13,
+   "prev": 8,
+   "delta": 5
+  },
+  {
    "name": "정부 · 국가인공지능전략위원회",
    "count": 12,
    "prev": 6,
    "delta": 6
-  },
-  {
-   "name": "정부 · 식품의약품안전처",
-   "count": 12,
-   "prev": 8,
-   "delta": 4
   },
   {
    "name": "정부 · 과학기술정보통신부",
@@ -212,7 +212,7 @@
   },
   {
    "word": "식약처",
-   "count": 106,
+   "count": 110,
    "prev": 202,
    "status": ""
   },
@@ -242,13 +242,13 @@
   },
   {
    "word": "아산병원",
-   "count": 39,
+   "count": 40,
    "prev": 106,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 38,
+   "count": 39,
    "prev": 112,
    "status": ""
   },
@@ -307,15 +307,15 @@
    "status": ""
   },
   {
-   "word": "건보공단",
+   "word": "딥노이드",
    "count": 20,
-   "prev": 38,
+   "prev": 30,
    "status": ""
   },
   {
-   "word": "딥노이드",
-   "count": 19,
-   "prev": 30,
+   "word": "건보공단",
+   "count": 20,
+   "prev": 38,
    "status": ""
   },
   {
@@ -539,6 +539,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "[보도참고] 식약처, 체외진단의료기기 허가심사 규제개선",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50594",
+   "date": "2026-12-10",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
   {
    "title": "Burr, Saw등 절삭기류 치료재료 비용 산정 가능 행위 목록",
    "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492860&act=view",

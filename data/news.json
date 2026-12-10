@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T15:50:04.699720+09:00",
+  "generated_at": "2026-12-10T16:37:50.128348+09:00",
   "window_hours": 26,
-  "count": 271,
-  "filtered_out": 1511,
-  "filtered_off_topic": 141,
-  "merged_similar": 216,
+  "count": 275,
+  "filtered_out": 1537,
+  "filtered_off_topic": 145,
+  "merged_similar": 222,
   "category_order": [
     "국내 정책·규제",
     "국내 의료기관",
@@ -80,7 +80,7 @@
       "score": 17,
       "query": "신의료기술평가 AI",
       "source_type": "major",
-      "similar_count": 7,
+      "similar_count": 8,
       "similar_sources": [
         "biotimes.co.kr",
         "bokuennews.com",
@@ -194,7 +194,7 @@
       "score": 13,
       "query": "디지털의료제품",
       "source_type": "major",
-      "similar_count": 10,
+      "similar_count": 11,
       "similar_sources": [
         "biz.chosun.com",
         "biz.sbs.co.kr",
@@ -246,6 +246,26 @@
       "similar_sources": []
     },
     {
+      "title": "세브란스병원, 암 치료 돕는 AI '콤마' 개발",
+      "summary": "의대·연세암병원·하버드대 의대 공동연구팀이 암 환자의 치료방침 결정을 돕는 인공지능(AI) 모델 '콤마... 서울아산병원은 85점으로 2위, 고려대학교 안암병원은 84점으로 3위를 기록했다. 이강영 세브란스병원장은...",
+      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306156",
+      "originallink": "https://www.financialpost.co.kr/news/articleView.html?idxno=306156",
+      "pubDate": "2026-12-10T15:58:00+09:00",
+      "queries": [
+        "서울아산병원 AI",
+        "세브란스 AI",
+        "의료 AI 논문",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 12,
+      "query": "서울아산병원 AI",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "암 환자 다학제 진료도 AI가 한다…치료전략 예측 정확도 79.5%",
       "summary": "인공지능(AI) 에이전트가 마치 다학제 진료를 하는 의료진처럼 각각 정보를 분석하고 협력해 암 환자 치료방침 결정을 돕는 기술이 구현됐다. 세브란스병원은 연세대 의대 의생명시스템정보학교실 오유진 교수...",
       "link": "https://n.news.naver.com/mnews/article/001/0016490761?sid=102",
@@ -261,11 +281,37 @@
       "score": 12,
       "query": "세브란스 AI",
       "source_type": "major",
-      "similar_count": 3,
+      "similar_count": 4,
       "similar_sources": [
         "apsk.co.kr",
         "joongangenews.com",
+        "sentv.co.kr",
         "whosaeng.com"
+      ]
+    },
+    {
+      "title": "\"엔비디아보다 빨랐다\"…딥노이드, 퓨리오사AI 실증",
+      "summary": "딥노이드는 과학기술정보통신부와 정보통신산업진흥원(NIPA)의 'AI반도체 응용실증 지원사업' 2차년도 과제로, 퓨리오사AI의 래니게이드(RNGD)를 활용한 흉부 컴퓨터 단층촬영(CT) AI 'M4CT' 실증을 6개 의료기관에서...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014374260?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261210_0003902919",
+      "pubDate": "2026-12-10T09:01:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "병원 생성형 AI",
+        "딥노이드",
+        "의료 AI 기업",
+        "의료 AI 환자안전",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 12,
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "medicaltimes.com",
+        "widedaily.com"
       ]
     },
     {
@@ -289,28 +335,6 @@
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
-    },
-    {
-      "title": "강원 AI 헬스케어 특구, 전국 7곳 중 유일 '우수'…투자 유치 322억",
-      "summary": "강원특별자치도는 앞으로 원주세브란스기독병원·강릉아산병원 등과 연계한 분산형 임상시험 실증을 통해 차세대 임상 환경을 조성하기로 했다. 이를 바탕으로 AI 헬스케어 기술 산업 생태계를 활성화할 계획이다....",
-      "link": "https://n.news.naver.com/mnews/article/002/0002469692?sid=102",
-      "originallink": "https://www.pressian.com/pages/articles/2026120913034587012?utm_source=naver&utm_medium=search",
-      "pubDate": "2026-12-09T15:45:00+09:00",
-      "queries": [
-        "세브란스 AI",
-        "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료기관",
-      "score": 12,
-      "query": "세브란스 AI",
-      "source_type": "other",
-      "similar_count": 2,
-      "similar_sources": [
-        "ekn.kr",
-        "weeklytoday.com"
-      ]
     },
     {
       "title": "의료AI 시장 안착 하세월…평가 지연에 매출·자금조달 '비상'",
@@ -405,30 +429,6 @@
       "similar_sources": []
     },
     {
-      "title": "\"엔비디아보다 빨랐다\"…딥노이드, 퓨리오사AI 실증",
-      "summary": "딥노이드는 과학기술정보통신부와 정보통신산업진흥원(NIPA)의 'AI반도체 응용실증 지원사업' 2차년도 과제로, 퓨리오사AI의 래니게이드(RNGD)를 활용한 흉부 컴퓨터 단층촬영(CT) AI 'M4CT' 실증을 6개 의료기관에서...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014374260?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261210_0003902919",
-      "pubDate": "2026-12-10T09:01:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "병원 생성형 AI",
-        "딥노이드",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 11,
-      "query": "의료 AI 지원사업",
-      "source_type": "major",
-      "similar_count": 1,
-      "similar_sources": [
-        "medicaltimes.com"
-      ]
-    },
-    {
       "title": "긴급도입 의료기기 공급체계 손본다…AI 가짜 전문가 광고도 제재",
       "summary": "정비하고, AI로 만든 가짜 전문가의 의료기기 추천 광고에 대한 제재 기준을 마련했다. 의료기기 해당 여부와 등급을 허가 전에 확인할 수 있도록 사전검토 대상도 확대한다. 식약처는 이 같은 내용을 담은 '의료기기법...",
       "link": "https://n.news.naver.com/mnews/article/421/0009336689?sid=105",
@@ -443,8 +443,9 @@
       "score": 11,
       "query": "식약처 AI 의료기기",
       "source_type": "major",
-      "similar_count": 4,
+      "similar_count": 5,
       "similar_sources": [
+        "fnnews.com",
         "k-health.com",
         "medicaltimes.com",
         "newsclaim.co.kr",
@@ -469,6 +470,27 @@
       "similar_count": 1,
       "similar_sources": [
         "dailymedi.com"
+      ]
+    },
+    {
+      "title": "강원 AI 헬스케어 특구, 전국 7곳 중 유일 '우수'…투자 유치 322억",
+      "summary": "강원특별자치도는 앞으로 원주세브란스기독병원·강릉아산병원 등과 연계한 분산형 임상시험 실증을 통해 차세대 임상 환경을 조성하기로 했다. 이를 바탕으로 AI 헬스케어 기술 산업 생태계를 활성화할 계획이다....",
+      "link": "https://n.news.naver.com/mnews/article/002/0002469692?sid=102",
+      "originallink": "https://www.pressian.com/pages/articles/2026120913034587012?utm_source=naver&utm_medium=search",
+      "pubDate": "2026-12-09T15:45:00+09:00",
+      "queries": [
+        "세브란스 AI",
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 11,
+      "query": "세브란스 AI",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "ekn.kr"
       ]
     },
     {
@@ -639,26 +661,38 @@
       ]
     },
     {
-      "title": "AI 진단·모니터링에 데이터 날개 달까?...루닛·씨어스 헬스케어 기술...",
-      "summary": "의료·진단 분야에서 사업 기반을 확보하고 있는 만큼 신규 서비스와 제품이 실제 매출로 연결되는지가 향후... 의료기관의 전산 시스템 구축과 운영, 정보 관리 수요가 이어지는 가운데 디지털 의료 환경 확대에 따른 사업...",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512511",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512511",
-      "pubDate": "2026-12-09T13:54:00+09:00",
+      "title": "\"건강검진 AI, 질(質) 관리로 활용 확대 가능\"",
+      "summary": "이번 행사에서 웨이센은 대장내시경 병변 분류 AI 확증임상 결과를, 딥노이드는 KMI 검진 결과지 검수에 AI를... 딥노이드, 검진 결과 해석에 의료 특화 AI 활용 추진 전성원 딥노이드 연구기획팀장은 의료 특화...",
+      "link": "https://dailymedi.com/news/news_view.php?wr_id=943482",
+      "originallink": "https://dailymedi.com/news/news_view.php?wr_id=943482",
+      "pubDate": "2026-12-10T16:18:00+09:00",
       "queries": [
-        "디지털의료제품",
-        "의료 AI 수가",
-        "루닛",
-        "뷰노",
-        "제이엘케이",
-        "코어라인소프트",
-        "뉴로핏",
-        "의료 AI 기업",
-        "의료 AI 보안",
+        "딥노이드",
+        "구글 의료 AI",
+        "의료 AI",
         "병원 AI"
       ],
       "category": "국내 의료 AI 기업",
-      "score": 10,
-      "query": "디지털의료제품",
+      "score": 9,
+      "query": "딥노이드",
+      "source_type": "medical",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "\"다학제 진료 방식 AI로 구현\"…연세의대, 암 치료지원 모델 개발",
+      "summary": "스포트라이트 논문(Spotlight Paper)으로 선정됐다. 올해 유효 투고 논문 3만여편 가운데 스포트라이트... 연구팀은 향후 의료영상 분석, 치료계획 수립, 환자 예후 예측 등 다양한 의료 AI 기술을 연계하고 다기관·대규모...",
+      "link": "https://n.news.naver.com/mnews/article/119/0003165048?sid=103",
+      "originallink": "https://www.dailian.co.kr/news/view/1725833/?sc=Naver",
+      "pubDate": "2026-12-10T16:01:00+09:00",
+      "queries": [
+        "의료 AI 논문",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "학술·연구·행사",
+      "score": 9,
+      "query": "의료 AI 논문",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
@@ -844,28 +878,6 @@
       "similar_sources": []
     },
     {
-      "title": "질병관리청, 감염병 진단분석 미래 전략 발표…팬데믹 대비 전국 검사망...",
-      "summary": "장비(AI-DMS) 운영을 도심 등으로 확대하고, 중증열성혈소판감소증후군 환자 다발생 지역의 매개체 감시도... 더욱 안전하게 지키고, 국가가 보유한 높은 역량이 의료 및 방역현장에서 더 유용하게 활용될 수 있도록...",
-      "link": "https://www.ikunkang.com/news/articleView.html?idxno=51990",
-      "originallink": "https://www.ikunkang.com/news/articleView.html?idxno=51990",
-      "pubDate": "2026-12-10T08:08:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 9,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 3,
-      "similar_sources": [
-        "chungnamilbo.co.kr",
-        "idsn.co.kr",
-        "newsian.co.kr"
-      ]
-    },
-    {
       "title": "아크릴 “EMR을 바꾸지 않고, 병원을 바꾼다”…17개 병원·1만 병상 AI ...",
       "summary": "기존 전자의무기록(EMR) 시스템을 유지하면서 의료진이 인공지능(AI)을 통해 필요한 데이터를 활용할 수 있도록 하는 것이 아크릴의 의료 AI 사업 전략이다.인공지능 전환(AX) 인프라 전문기업 아크릴은 9일 서울...",
       "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336409",
@@ -930,28 +942,6 @@
       "similar_sources": []
     },
     {
-      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…전력 등 애로 해소 나선다",
-      "summary": "민간투자사업도 심의·인허가 절차를 공백 없이 진행해 소요 기간을 최소화하도록 지원한다. 아울러 국산 바이오의약품 원료물질의 품질 신뢰도를 높이기 위한 정부 인증체계를 마련한다. 진료 이력 등 의료 마이데이터...",
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219914",
-      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=219914",
-      "pubDate": "2026-12-09T18:28:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "의료 AI 기업",
-        "의료 데이터 개인정보",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 9,
-      "query": "의료 AI 지원사업",
-      "source_type": "other",
-      "similar_count": 2,
-      "similar_sources": [
-        "kbsm.net",
-        "newsway.co.kr"
-      ]
-    },
-    {
       "title": "'AI 메신저' 채널코퍼레이션, 300억 프리IPO 투자 유치 [VC 브리핑]",
       "summary": "코넥티브는 2021년 서울대병원 정형외과 교수 출신의 노두현 대표가 설립한 근골격계 특화 의료 AI·로보틱스 기업입니다. 회사는 향후 피지컬 AI 기반의 자율수술 기술 확보에 투자를 확대할 계획입니다. AI...",
       "link": "https://n.news.naver.com/mnews/article/015/0005363917?sid=101",
@@ -972,29 +962,6 @@
       "similar_sources": []
     },
     {
-      "title": "연세의료원, ‘2026 한국의경영대상’ 초격차경영혁신 부문 대상",
-      "summary": "인공지능(AI)을 활용한 의료서비스 혁신과 환자안전 강화, 입원 환자 생체신호를 24시간 모니터링하는 환자안전 시스템 운영, 국제학술지 ‘뉴잉글랜드 저널 오브 메디슨(NEJM)’ 등 세계적 수준의 학술지에 연구 성과가...",
-      "link": "https://n.news.naver.com/mnews/article/032/0003487970?sid=103",
-      "originallink": "https://www.khan.co.kr/article/202612091605001",
-      "pubDate": "2026-12-09T16:05:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "NEJM AI",
-        "의료 AI 논문",
-        "의료 AI"
-      ],
-      "category": "학술·연구·행사",
-      "score": 9,
-      "query": "의료 AI 환자안전",
-      "source_type": "major",
-      "similar_count": 3,
-      "similar_sources": [
-        "k-health.com",
-        "medipana.com",
-        "sentv.co.kr"
-      ]
-    },
-    {
       "title": "드위치, 의료데이터 가명처리 원스톱 솔루션 시제품으로 과기정통부 장...",
       "summary": "인공지능(AI) 기반 개인정보처리 전문기업 드위치는 의료데이터 가명처리 원스톱 솔루션 시제품 ‘FORTE(포르테)’ 개발 성과를 인정받아 과학기술정보통신부 장관상을 수상했다고 9일 밝혔다. 시상은 지난 1일...",
       "link": "https://n.news.naver.com/mnews/article/018/0006422865?sid=105",
@@ -1002,6 +969,7 @@
       "pubDate": "2026-12-09T15:58:00+09:00",
       "queries": [
         "의료 데이터 가명정보",
+        "의료 AI 지원사업",
         "의료 AI 기업",
         "의료 AI 보안",
         "의료 데이터 개인정보",
@@ -1038,25 +1006,6 @@
       "similar_sources": []
     },
     {
-      "title": "넥스트투자포럼, 반려동물 AI 기업 십일리터에 첫 투자",
-      "summary": "십일리터는 스마트폰으로 촬영한 사진을 AI로 분석해 반려동물의 질환을 파악하는 서비스 '라이펫(Lifet)'을 운영하는 기업이다. 라이펫은 슬개골 탈구 진단 보조 소프트웨어로 국내 최초 동물용 의료기기 품목 허가를...",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329294",
-      "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329294",
-      "pubDate": "2026-12-09T13:50:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI 책임"
-      ],
-      "category": "학술·연구·행사",
-      "score": 9,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "lawissue.co.kr"
-      ]
-    },
-    {
       "title": "한지원 서울성모 교수 '차세대 리더연구자'…암 치료 지표 개발",
       "summary": "장기적으로는 영상·병리·임상·면역 데이터를 결합한 AI 정밀의료 예측 플랫폼 구축을 목표로 한다. 한편 서울성모병원의 차세대 리더연구 지원사업은 역량을 갖춘 젊은 연구자의 독립적인 연구 기반 마련을 위해...",
       "link": "https://n.news.naver.com/mnews/article/421/0009338077?sid=105",
@@ -1073,12 +1022,13 @@
       "score": 8,
       "query": "의료 AI 지원사업",
       "source_type": "major",
-      "similar_count": 4,
+      "similar_count": 6,
       "similar_sources": [
+        "doctorstimes.com",
         "etoday.co.kr",
         "k-health.com",
-        "thepowernews.co.kr",
-        "whosaeng.com"
+        "sentv.co.kr",
+        "thepowernews.co.kr"
       ]
     },
     {
@@ -1139,6 +1089,26 @@
       "similar_count": 1,
       "similar_sources": [
         "sportschosun.com"
+      ]
+    },
+    {
+      "title": "선메디컬센터 선병원, 흉부 CT 폐결절 AI 분석 프로그램 도입",
+      "summary": "선메디컬센터 선병원이 대전선병원과 유성선병원에 흉부 CT 폐결절 분석 인공지능(AI) 프로그램을 도입했다고 10일 밝혔다. 이번에 도입한 신의료기술 'AVIEW LCS'는 흉부 CT 영상에서 폐결절로 의심되는 부위를 자동으로...",
+      "link": "https://www.medigatenews.com/news/2239634676",
+      "originallink": "https://www.medigatenews.com/news/2239634676",
+      "pubDate": "2026-12-10T11:20:00+09:00",
+      "queries": [
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 8,
+      "query": "의료 AI",
+      "source_type": "medical",
+      "similar_count": 2,
+      "similar_sources": [
+        "ccnnews.co.kr",
+        "doctorstimes.com"
       ]
     },
     {
@@ -1231,6 +1201,27 @@
       "similar_sources": []
     },
     {
+      "title": "질병관리청, 감염병 진단분석 미래 전략 발표…팬데믹 대비 전국 검사망...",
+      "summary": "장비(AI-DMS) 운영을 도심 등으로 확대하고, 중증열성혈소판감소증후군 환자 다발생 지역의 매개체 감시도... 더욱 안전하게 지키고, 국가가 보유한 높은 역량이 의료 및 방역현장에서 더 유용하게 활용될 수 있도록...",
+      "link": "https://www.ikunkang.com/news/articleView.html?idxno=51990",
+      "originallink": "https://www.ikunkang.com/news/articleView.html?idxno=51990",
+      "pubDate": "2026-12-10T08:08:00+09:00",
+      "queries": [
+        "의료 AI 환자안전",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 8,
+      "query": "의료 AI 환자안전",
+      "source_type": "other",
+      "similar_count": 2,
+      "similar_sources": [
+        "chungnamilbo.co.kr",
+        "newsian.co.kr"
+      ]
+    },
+    {
       "title": "의사 71%, 생성형 AI 활용…책임 인식 변화",
       "summary": "질환 및 증상 관련 정보 검색은 물론 의료기관에서 받은 검사 결과 해석, 병원 방문 여부 판단 등에도 생성형 AI를 활용하고 있었다. 반면 의료진 소견과 다른 정보를 제공받거나 존재하지 않는 의약품을 추천받는 등...",
       "link": "https://dailymedi.com/news/news_view.php?wr_id=943525",
@@ -1252,28 +1243,6 @@
       "similar_sources": []
     },
     {
-      "title": "AI인프라 주도권 잡기 나선 삼성, 美 ‘모덱서스’ 145억달러에 인수",
-      "summary": "클라우드 AI 기업)의 까다로운 인증과 납품 실적이 없으면 수주 자체가 어렵다. 삼성전자는 이에 검증된... 의료기술(메드텍) 분야에서도 2024년 프랑스 소니오(삼성메디슨), 2025년 미국 젤스를 인수했고 올해 6월엔...",
-      "link": "https://n.news.naver.com/mnews/article/020/0003768681?sid=101",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261210/135173292/2",
-      "pubDate": "2026-12-10T04:33:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 8,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 4,
-      "similar_sources": [
-        "betanews.net",
-        "biztribune.co.kr",
-        "fnnews.com",
-        "news.bbsi.co.kr"
-      ]
-    },
-    {
       "title": "[병원 GEO TIP] Q. 어린이병원에서 AI GEO가 필요한가요?",
       "summary": "‘병원 GEO 마케팅 팁’은 생성형 AI 시대에 병원이 주목해야 할 마케팅 전략과 실무 노하우를 Q&A 형식으로 쉽게 풀어보는 코너다. AI 에이전트 전문기업 베이컨 주식회사(Bay of CONtents)의 조언을 얻어 병원 GEO...",
       "link": "https://www.ibabynews.com/news/articleView.html?idxno=157998",
@@ -1291,6 +1260,27 @@
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…전력 등 애로 해소 나선다",
+      "summary": "민간투자사업도 심의·인허가 절차를 공백 없이 진행해 소요 기간을 최소화하도록 지원한다. 아울러 국산 바이오의약품 원료물질의 품질 신뢰도를 높이기 위한 정부 인증체계를 마련한다. 진료 이력 등 의료 마이데이터...",
+      "link": "http://www.srtimes.kr/news/articleView.html?idxno=219914",
+      "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=219914",
+      "pubDate": "2026-12-09T18:28:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "의료 AI 기업",
+        "의료 데이터 개인정보",
+        "의료 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 8,
+      "query": "의료 AI 지원사업",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "kbsm.net"
+      ]
     },
     {
       "title": "안양대, 안양산업진흥원·㈜바루션과 헬스케어·웰니스 AI+X 협력",
@@ -1395,62 +1385,26 @@
       "similar_sources": []
     },
     {
-      "title": "의료 영상 기술 기업 뷰웍스, ‘RSNA 2026’서 시제품 선보여",
-      "summary": "올해로 112회째를 맞은 RSNA는 700여 개 기업이 참가하는 세계 최대 규모의 영상 의학 학술대회 겸 전시회다. 이번 전시에서 뷰웍스는 엑스레이 디텍터 20종, 의료 영상 처리 소프트웨어 3종, AI 솔루션 4종을...",
-      "link": "https://n.news.naver.com/mnews/article/346/0000120137?sid=103",
-      "originallink": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802743.html",
-      "pubDate": "2026-12-09T15:37:00+09:00",
+      "title": "연세의료원, ‘2026 한국의경영대상’ 초격차경영혁신 부문 대상",
+      "summary": "인공지능(AI)을 활용한 의료서비스 혁신과 환자안전 강화, 입원 환자 생체신호를 24시간 모니터링하는 환자안전 시스템 운영, 국제학술지 ‘뉴잉글랜드 저널 오브 메디슨(NEJM)’ 등 세계적 수준의 학술지에 연구 성과가...",
+      "link": "https://n.news.naver.com/mnews/article/032/0003487970?sid=103",
+      "originallink": "https://www.khan.co.kr/article/202612091605001",
+      "pubDate": "2026-12-09T16:05:00+09:00",
       "queries": [
-        "의료 AI 기업",
-        "FDA AI 의료기기",
+        "의료 AI 환자안전",
+        "NEJM AI",
+        "의료 AI 논문",
         "의료 AI"
       ],
       "category": "학술·연구·행사",
       "score": 8,
-      "query": "의료 AI 기업",
+      "query": "의료 AI 환자안전",
       "source_type": "major",
-      "similar_count": 5,
+      "similar_count": 2,
       "similar_sources": [
-        "bokuennews.com",
-        "docdocdoc.co.kr",
-        "etnews.com",
-        "greened.kr",
-        "medigatenews.com"
+        "k-health.com",
+        "medipana.com"
       ]
-    },
-    {
-      "title": "의정부성모병원, 생성형 AI 도입해 전사 업무혁신",
-      "summary": "가톨릭대학교 의정부성모병원이 생성형 AI를 병원 전사 업무로 끌어들이며 경기북부 스마트병원의 새 표준 만들기에 나섰다. 진료 지원과 행정 업무 전반에 구글의 AI를 깔아 교직원이 환자에게 쓸 시간을...",
-      "link": "https://n.news.naver.com/mnews/article/005/0001890178?sid=102",
-      "originallink": "https://www.kmib.co.kr/article/20261209500689",
-      "pubDate": "2026-12-09T14:19:00+09:00",
-      "queries": [
-        "병원 생성형 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료기관",
-      "score": 8,
-      "query": "병원 생성형 AI",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "보험연수원, AI 스타트업 발굴 지원… '넥스트투자포럼' 1호 투자 확정",
-      "summary": "반려동물 AI 헬스케어 기업 십일리터를 확정했다고 8일 밝혔다. 넥스트투자포럼은 AI 기반 신금융·신경제... 라이펫은 슬개골 탈구 진단 보조 소프트웨어로 국내 1호 동물용 의료기기 품목 허가를 받았다. 삼성전자...",
-      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94313",
-      "originallink": "https://www.insnews.co.kr/news/articleView.html?idxno=94313",
-      "pubDate": "2026-12-09T13:52:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI 책임"
-      ],
-      "category": "학술·연구·행사",
-      "score": 8,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
     },
     {
       "title": "\"AI도 못 뺏는 손기술\"…전공의 외과 지원 반등",
@@ -1559,25 +1513,6 @@
       "source_type": "medical",
       "similar_count": 0,
       "similar_sources": []
-    },
-    {
-      "title": "선메디컬센터 선병원, 흉부 CT 폐결절 AI 분석 프로그램 도입",
-      "summary": "선메디컬센터 선병원이 대전선병원과 유성선병원에 흉부 CT 폐결절 분석 인공지능(AI) 프로그램을 도입했다고 10일 밝혔다. 이번에 도입한 신의료기술 'AVIEW LCS'는 흉부 CT 영상에서 폐결절로 의심되는 부위를 자동으로...",
-      "link": "https://www.medigatenews.com/news/2239634676",
-      "originallink": "https://www.medigatenews.com/news/2239634676",
-      "pubDate": "2026-12-10T11:20:00+09:00",
-      "queries": [
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI",
-      "source_type": "medical",
-      "similar_count": 1,
-      "similar_sources": [
-        "ccnnews.co.kr"
-      ]
     },
     {
       "title": "데노수맙 발치 적기 찾았다…'5~7개월 안전 창'",
@@ -1715,6 +1650,26 @@
       "similar_sources": []
     },
     {
+      "title": "AI인프라 주도권 잡기 나선 삼성, 美 ‘모덱서스’ 145억달러에 인수",
+      "summary": "클라우드 AI 기업)의 까다로운 인증과 납품 실적이 없으면 수주 자체가 어렵다. 삼성전자는 이에 검증된... 의료기술(메드텍) 분야에서도 2024년 프랑스 소니오(삼성메디슨), 2025년 미국 젤스를 인수했고 올해 6월엔...",
+      "link": "https://n.news.naver.com/mnews/article/020/0003768681?sid=101",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261210/135173292/2",
+      "pubDate": "2026-12-10T04:33:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 7,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "biztribune.co.kr",
+        "fnnews.com"
+      ]
+    },
+    {
       "title": "로봇·메디테크·AI 데이터센터…삼성, B2B 중심 신사업 확장 속도낸다",
       "summary": "최근 AI 산업이 생성형 AI에서 자율적으로 업무를 수행하는 에이전틱 AI로 진화하면서 AI 데이터센터 냉각... 갤럭시와 삼성헬스를 통해 확보한 디지털 헬스케어 역량을 병원과 의료기기, 유전자 분석 시장으로...",
       "link": "https://n.news.naver.com/mnews/article/011/0004691178?sid=101",
@@ -1801,11 +1756,12 @@
     },
     {
       "title": "[병원계 소식] 12월 9일",
-      "summary": "■치료가 끝나도 돌봄은 계속되어야···보라매병원, 시민공감응급실 심포지엄 개최 서울대병원운영... ■고려대 의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상 수상 고려대 의대 학생들이 주축이...",
+      "summary": "■고려대 의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상 수상 고려대 의대 학생들이... 등 의료 소외계층을 대상으로 건강검진 지원 사업을 펼치고 있다. ■순천향대 천안병원, 보건복지부 '어린이...",
       "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241491",
       "originallink": "http://www.doctorstimes.com/news/articleView.html?idxno=241491",
       "pubDate": "2026-12-09T16:38:00+09:00",
       "queries": [
+        "의료 AI 지원사업",
         "서울대병원 AI",
         "서울성모병원 AI",
         "의료 AI 기업",
@@ -1816,9 +1772,9 @@
         "의료 AI",
         "병원 AI"
       ],
-      "category": "국내 의료기관",
+      "category": "국내 정책·규제",
       "score": 7,
-      "query": "서울대병원 AI",
+      "query": "의료 AI 지원사업",
       "source_type": "medical",
       "similar_count": 2,
       "similar_sources": [
@@ -1844,22 +1800,49 @@
       "similar_sources": []
     },
     {
-      "title": "AI, 뇌전증 환자 발작 전 공통 뇌파 패턴 포착",
-      "summary": "의료센터 등이 참여한 그레이엄 존슨 연구팀은 이 같은 결과를 12월 3일 국제학술지 '커뮤니케이션스 AI 앤드... 이 검사는 뇌에 삽입한 전극으로 전기 신호를 기록하며, 환자마다 전극을 설치한 위치와 기록 채널 수가...",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630456",
-      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630456",
-      "pubDate": "2026-12-09T15:24:00+09:00",
+      "title": "의료 영상 기술 기업 뷰웍스, ‘RSNA 2026’서 시제품 선보여",
+      "summary": "올해로 112회째를 맞은 RSNA는 700여 개 기업이 참가하는 세계 최대 규모의 영상 의학 학술대회 겸 전시회다. 이번 전시에서 뷰웍스는 엑스레이 디텍터 20종, 의료 영상 처리 소프트웨어 3종, AI 솔루션 4종을...",
+      "link": "https://n.news.naver.com/mnews/article/346/0000120137?sid=103",
+      "originallink": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802743.html",
+      "pubDate": "2026-12-09T15:37:00+09:00",
       "queries": [
-        "의료 AI 수가",
-        "메이요클리닉 AI",
-        "의료 AI"
+        "의료 AI 기업",
+        "FDA AI 의료기기"
       ],
       "category": "학술·연구·행사",
       "score": 7,
-      "query": "의료 AI 수가",
-      "source_type": "medical",
-      "similar_count": 0,
-      "similar_sources": []
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 5,
+      "similar_sources": [
+        "bokuennews.com",
+        "docdocdoc.co.kr",
+        "etnews.com",
+        "greened.kr",
+        "medigatenews.com"
+      ]
+    },
+    {
+      "title": "[위클리오늘] 강원도, 지역·필수·공공의료 논의",
+      "summary": "2024년 6월 지정된 강원 AI 헬스케어 글로벌 혁신 규제자유특구(주관 강원테크노파크, 이하 강원TP)는 기존의 국내 중심의 규제특례·실증 지원을 넘어, 해외 공동 R&D·현지실증·해외 인허가 및 사업화까지 글로벌 진출 전...",
+      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805125",
+      "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=805125",
+      "pubDate": "2026-12-09T15:10:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "세브란스 AI",
+        "의료 AI 기업",
+        "의료 AI 세미나",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 7,
+      "query": "의료 AI 지원사업",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "news.mtn.co.kr"
+      ]
     },
     {
       "title": "19조 원 쏟는 삼성전자…AI 데이터센터 '열' 잡는다",
@@ -1880,22 +1863,84 @@
       "similar_sources": []
     },
     {
-      "title": "AI에 지갑 열게 하려면…의료·돌봄에 주목해야",
-      "summary": "사람들이 인공지능(AI)에 기꺼이 돈을 쓰려면 의료·돌봄처럼 국민이 효과를 체감할 수 있는 분야에서 AI의... 그는 정인이 사건을 언급하며 국민건강보험공단과 한국사회보장정보원의 데이터를 연계하면 위기에 놓인...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006422780?sid=102",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03434166645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "pubDate": "2026-12-09T14:34:00+09:00",
+      "title": "AI가 질병 단서 찾고 치료 가설까지 제안…의학 연구 영역 확대",
+      "summary": "AI가 제안한 장 상피 장벽 복원 가설 세포 실험으로 검증 과학 초지능(Scientific Superintelligence) AI 기업... AI 진단 시스템 고난도 임상 사례 평가서 정확도 83% AI는 적합한 의료 검사를 제안해 질병 원인을 찾아내는...",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243509",
+      "originallink": "https://www.rapportian.com/news/articleView.html?idxno=243509",
+      "pubDate": "2026-12-10T16:24:00+09:00",
       "queries": [
-        "의료 데이터 가명정보",
         "의료 AI 기업",
-        "의료 데이터 개인정보"
+        "구글 의료 AI",
+        "마이크로소프트 의료 AI",
+        "NEJM AI",
+        "의료 AI 논문",
+        "의료 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 데이터 가명정보",
+      "category": "국내 의료 AI 기업",
+      "score": 6,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "\"AI가 놓친 단어에 치매 단서가\"…원광대, AI 음성 연구 주목",
+      "summary": "오픈AI의 음성인식 모델 '위스퍼'(Whisper)를 활용해 문장 낭독 과정에서 나타나는 단어 삽입과 반복 등 오류... 한편 이번 연구 논문은 지난 11월 노화 및 디지털 헬스케어 분야 국제학술지 'JMIR Aging'에 게재됐다. 해당...",
+      "link": "https://n.news.naver.com/mnews/article/008/0005453708?sid=102",
+      "originallink": "https://www.mt.co.kr/policy/2026/12/10/2026121016040555624",
+      "pubDate": "2026-12-10T16:14:00+09:00",
+      "queries": [
+        "오픈AI 헬스케어",
+        "병원 AI"
+      ],
+      "category": "해외 의료기관·정책·규제",
+      "score": 6,
+      "query": "오픈AI 헬스케어",
       "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "[CEO와칭]유규태 삼성메디슨 대표, 연구원에서 의료기기 수장으로…AI 혁...",
+      "summary": "유 대표는 지난 2024년 6월 국내외 영업조직을 권역별로 재정비한 데 이어 같은 해 8월 AI 전담 연구개발 조직인 AI비전그룹을 AI&인포매틱스그룹으로 확대 개편했다. 그룹 총괄에는 글로벌 의료기기 기업 필립스 출신의...",
+      "link": "https://www.metroseoul.co.kr/article/20261210500830",
+      "originallink": "https://www.metroseoul.co.kr/article/20261210500830",
+      "pubDate": "2026-12-10T15:50:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "메이요클리닉 AI",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 6,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "논문 넘어 기술사업화…인하대병원의 '자립형 연구중심병원'",
+      "summary": "빅스스프링트리는 비접촉식 동작 측정과 가상현실(VR) 기반 재활 콘텐츠, 대화형 AI를 결합한 디지털 재활 솔루션의 시제품 개발을 완료했다. 향후 인하대병원 의료진과 협력해 고관절 수술 및 무릎 인공관절 수술 환자...",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423887",
+      "originallink": "https://www.medipana.com/news/articleView.html?idxno=423887",
+      "pubDate": "2026-12-10T15:46:00+09:00",
+      "queries": [
+        "디지털의료제품",
+        "의료 AI 기업",
+        "의료 AI 환자안전",
+        "의료 AI 논문",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "학술·연구·행사",
+      "score": 6,
+      "query": "디지털의료제품",
+      "source_type": "medical",
+      "similar_count": 1,
+      "similar_sources": [
+        "doctorstimes.com"
+      ]
     },
     {
       "title": "비앤빛안과 류익희 대표원장, 아이얼 국제 굴절수술 심포지엄 개막 세션...",
@@ -2367,6 +2412,7 @@
       "pubDate": "2026-12-09T18:00:00+09:00",
       "queries": [
         "디지털의료제품",
+        "의료 AI 지원사업",
         "의료 AI 기업",
         "의료 AI",
         "병원 AI"
@@ -2419,83 +2465,80 @@
       "similar_sources": []
     },
     {
-      "title": "인사이터, ISO 13485·ISO 27799 인증 연이어 획득",
-      "summary": "인공지능(AI) 기반 심리 서비스 기업 인사이터는 의료기기 품질경영시스템 국제표준인 ISO 13485:2016과 보건의료정보보호경영시스템 국제표준인 ISO 27799:2025 인증을 잇달아 획득했다고 9일 밝혔다. 인사이터가 개발 중인...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006422820?sid=101",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03594886645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "pubDate": "2026-12-09T15:21:00+09:00",
+      "title": "AI, 뇌전증 환자 발작 전 공통 뇌파 패턴 포착",
+      "summary": "의료센터 등이 참여한 그레이엄 존슨 연구팀은 이 같은 결과를 12월 3일 국제학술지 '커뮤니케이션스 AI 앤드... 이 검사는 뇌에 삽입한 전극으로 전기 신호를 기록하며, 환자마다 전극을 설치한 위치와 기록 채널 수가...",
+      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630456",
+      "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630456",
+      "pubDate": "2026-12-09T15:24:00+09:00",
       "queries": [
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI",
-        "병원 AI"
+        "의료 AI 수가",
+        "메이요클리닉 AI"
       ],
-      "category": "국내 의료 AI 기업",
+      "category": "학술·연구·행사",
       "score": 6,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 4,
-      "similar_sources": [
-        "businesskorea.co.kr",
-        "enetnews.co.kr",
-        "sentv.co.kr",
-        "thevaluenews.co.kr"
-      ]
-    },
-    {
-      "title": "삼성, 반도체서 DC까지…AI 인프라 사업 경쟁력 구축",
-      "summary": "공기냉각·액체냉각 제품군과 생산 역량을 갖춘 데다 글로벌 빅테크 등 북미 주요 데이터센터 사업자를... 2024년 프랑스 의료 AI 업체 소니오를 인수한 데 이어 지난해 7월 미국 디지털 헬스케어 플랫폼 업체 젤스...",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323558&inflow=N",
-      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1323558&inflow=N",
-      "pubDate": "2026-12-09T14:52:00+09:00",
-      "queries": [
-        "디지털의료제품",
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 6,
-      "query": "디지털의료제품",
-      "source_type": "other",
+      "query": "의료 AI 수가",
+      "source_type": "medical",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "대구가톨릭대의료원 김광렬·곽상규 교수, 척추수술 후 감염 예측 AI 연...",
-      "summary": "대구가톨릭대학교의료원은 9일 의과대학 신경외과학교실 김광렬 교수와 의학통계학교실 곽상규 교수의 공동연구 논문이 국제학술지 'Journal of Clinical Medicine(JCM)'의'2026년 추천 우수 논문(Recommended Feature Papers of...",
-      "link": "https://www.hidomin.com/news/articleView.html?idxno=733021",
-      "originallink": "https://www.hidomin.com/news/articleView.html?idxno=733021",
-      "pubDate": "2026-12-09T14:16:00+09:00",
+      "title": "﻿단국대병원, 지역·필수의료 협의체 개최",
+      "summary": "충남권역책임의료기관인 단국대학교병원(병원장 김재일)이 지난 9일 천안 오엔시티호텔에서 ‘2026년 하반기... 보건의료 인력 확보 협력 방안 등에 대해 의견을 나눴다. 특히 구상 충청남도 AI기본사회보건복지실장은 지역...",
+      "link": "https://dailymedi.com/news/news_view.php?wr_id=943564",
+      "originallink": "https://dailymedi.com/news/news_view.php?wr_id=943564",
+      "pubDate": "2026-12-10T16:18:00+09:00",
       "queries": [
-        "의료 AI 논문"
-      ],
-      "category": "학술·연구·행사",
-      "score": 6,
-      "query": "의료 AI 논문",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "idaegu.co.kr"
-      ]
-    },
-    {
-      "title": "논문 넘어 기술사업화…인하대병원의 '자립형 연구중심병원'",
-      "summary": "빅스스프링트리는 비접촉식 동작 측정과 가상현실(VR) 기반 재활 콘텐츠, 대화형 AI를 결합한 디지털 재활 솔루션의 시제품 개발을 완료했다. 향후 인하대병원 의료진과 협력해 고관절 수술 및 무릎 인공관절 수술 환자...",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423887",
-      "originallink": "https://www.medipana.com/news/articleView.html?idxno=423887",
-      "pubDate": "2026-12-10T15:46:00+09:00",
-      "queries": [
-        "디지털의료제품",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 논문",
+        "의료 AI 책임",
         "의료 AI",
         "병원 AI"
       ],
-      "category": "학술·연구·행사",
+      "category": "AI 거버넌스·보안",
       "score": 5,
-      "query": "디지털의료제품",
+      "query": "의료 AI 책임",
       "source_type": "medical",
+      "similar_count": 4,
+      "similar_sources": [
+        "ccdn.co.kr",
+        "dtnews24.com",
+        "jbnews.com",
+        "viva100.com"
+      ]
+    },
+    {
+      "title": "외국인 환자 3만명 유치…메디시티 대구 글로벌 의료 특구 재지정",
+      "summary": "대구시는 '메디시티대구 글로벌 의료특구'가 중소벤처기업부 지역특화발전특구 심사를 통과해... 대구시는 기존 운영기관 해산에 따라 지난해 11월 재구성된 사단법인 AI·바이오 메디시티대구협의회로 운영 주체를...",
+      "link": "https://n.news.naver.com/mnews/article/088/0001045208?sid=101",
+      "originallink": "https://www.imaeil.com/page/view/2026121015490214619",
+      "pubDate": "2026-12-10T16:11:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 3,
+      "similar_sources": [
+        "hidomin.com",
+        "kbmaeil.com",
+        "nocutnews.co.kr"
+      ]
+    },
+    {
+      "title": "[단독] 삼성전자 美 연구소, 유전체 AI 분석 전담팀 꾸린다⋯디지털 헬...",
+      "summary": "이투데이=변효선 기자 | 실리콘밸리서 유전체 전문 AI 연구인력 채용 DNA로 ‘생물학적 나이’ 분석 추진... 정밀의료 사업에 속도를 내는 것으로 풀이된다. 10일 본지 취재를 종합하면 SRA 산하 디지털 헬스팀은 최근...",
+      "link": "https://www.etoday.co.kr/news/view/2659481",
+      "originallink": "https://www.etoday.co.kr/news/view/2659481",
+      "pubDate": "2026-12-10T15:50:00+09:00",
+      "queries": [
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI",
+      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -2564,8 +2607,7 @@
         "제이엘케이",
         "의료 AI 기업",
         "의료 AI 보안",
-        "의료 AI",
-        "병원 AI"
+        "의료 AI"
       ],
       "category": "국내 의료 AI 기업",
       "score": 5,
@@ -2625,6 +2667,26 @@
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "중국 장쑤성 경제사절단 대구·경산 방문, 지역기업 중국 진출 모색",
+      "summary": "참여한다.기업 측에서는 장멍(张孟) 솽성의료과학기술 동사장과 차오서우쥔(乔守军) 미윈과학기술 총경리... 지역 ICT·인공지능(AI) 스타트업의 중국 시장 진출과 중국 벤처캐피털의 투자 유치, 기술 협력 등이 주요...",
+      "link": "https://www.kbsm.net/news/view.php?idx=545426",
+      "originallink": "https://www.kbsm.net/news/view.php?idx=545426",
+      "pubDate": "2026-12-10T12:14:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "해외 의료기관·정책·규제",
+      "score": 5,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "kbmaeil.com"
+      ]
     },
     {
       "title": "인하대병원, 중증환자 진료협력 강화...핫라인·원격협진 확대",
@@ -2855,28 +2917,6 @@
       ]
     },
     {
-      "title": "단국대병원, 충남 지역·필수의료 공백 해소 ‘머리 맞대'",
-      "summary": "권역·지역책임의료기관 간 인력 교류 및 공동 교육체계 구축, 안정적 인력 수급을 위한 제도적 공조 방안을 심도 있게 다뤘다. 구상 도 AI기본사회보건복지실장은 지역 보건의료 인력 양성을 위한 광역 지자체 차원의...",
-      "link": "https://www.viva100.com/article/20261210500245",
-      "originallink": "https://www.viva100.com/article/20261210500245",
-      "pubDate": "2026-12-10T09:30:00+09:00",
-      "queries": [
-        "의료 AI 책임",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 5,
-      "query": "의료 AI 책임",
-      "source_type": "other",
-      "similar_count": 3,
-      "similar_sources": [
-        "ccdn.co.kr",
-        "dtnews24.com",
-        "jbnews.com"
-      ]
-    },
-    {
       "title": "듀켐바이오, 내년 ‘키순라’ 국내 출시 기대…PET 진단제 수혜 전망-밸...",
       "summary": "듀켐바이오는 해당 제품의 글로벌 판권을 보유하고 있으며 뉴로핏, 서울아산병원과 인공지능(AI) 기반 조기 영상화 기술을 공동 개발하고 있다. 내년 상반기에는 미국 식품의약국(FDA)과 임상시험계획 신청 전 사전미팅...",
       "link": "https://n.news.naver.com/mnews/article/018/0006423166?sid=101",
@@ -2969,6 +3009,23 @@
       "similar_sources": []
     },
     {
+      "title": "척추수술 후 감염 위험 인공지능으로 미리 예측",
+      "summary": "인공지능(AI)을 활용해 수술 후 감염 발생 위험을 사전에 예측할 수 있는 가능성을 제시한 지역 의료... 의료원 의과대학 신경외과학교실 김광렬 교수와 의학통계학교실 곽상규 교수의 공동연구 논문이 SCIE...",
+      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=567888",
+      "originallink": "https://www.idaegu.co.kr/news/articleView.html?idxno=567888",
+      "pubDate": "2026-12-09T21:34:00+09:00",
+      "queries": [
+        "의료 AI 논문",
+        "의료 AI"
+      ],
+      "category": "학술·연구·행사",
+      "score": 5,
+      "query": "의료 AI 논문",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "\"AI 뇌 건강 선별 서비스로 지역의료 접근성 강화\" [2026 사회공헌대상...",
       "summary": "파이낸셜뉴스가 9일 서울 중구 웨스틴조선호텔에서 개최한 '2026 사회공헌대상'에서 인공지능(AI) 헬스케어 기업 SHMD가 벤처기업협회 회장상을 수상했다. SHMD는 지방의료원과 보건소에 뇌 건강 선별 서비스를 무상으로...",
       "link": "https://n.news.naver.com/mnews/article/014/0005616880?sid=101",
@@ -2985,6 +3042,47 @@
       "similar_count": 1,
       "similar_sources": [
         "fnnews.com"
+      ]
+    },
+    {
+      "title": "넥스트투자조합, 반려동물 AI 헬스케어 기업 십일리터에 첫 투자",
+      "summary": "십일리터는 스마트폰으로 촬영한 반려동물 사진을 AI로 분석하는 헬스케어 서비스 ‘라이펫’을 운영하는 기업이다. 라이펫은 슬개골 탈구 진단 보조 소프트웨어로 국내 최초 동물용 의료기기 품목 허가를 받았다....",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612091743593381204ead0791_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612091743593381204ead0791_12",
+      "pubDate": "2026-12-09T17:46:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 책임",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "고양특례시, 경제자유구역 신청 앞두고 제6차 사전자문",
+      "summary": "역량을 기업 투자와 연결해 산업 생태계를 조성한다는 계획이다. 정밀의료는 개인의 유전 정보와 진료 기록, 생활습관을 종합 분석해 질병을 예측하고 환자에게 맞는 진단과 치료법을 찾는 분야로, 인공지능(AI)과 데이터...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091033350840578",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091033350840578",
+      "pubDate": "2026-12-09T17:02:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 환자안전",
+        "의료 데이터 개인정보",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 2,
+      "similar_sources": [
+        "cnbnews.com",
+        "thepublic.kr"
       ]
     },
     {
@@ -3082,27 +3180,6 @@
       "similar_sources": []
     },
     {
-      "title": "인천대, 재도전 창업기업 간 사업 연계 지원… 병·의원 인력 확보·마케...",
-      "summary": "자체 개발 서비스인 ‘메디체크 AI’를 활용해 의료광고 소재의 심의 통과 가능성을 분석하고 대체 문구를... 간호관리료 등급 관리를 위한 수가 시뮬레이터와 간호사 재교육 프로그램도 운영한다. 이번 협약을 통해 병...",
-      "link": "https://www.lawissue.co.kr/view.php?ud=20261209140818842d94aa4ada6_12",
-      "originallink": "https://www.lawissue.co.kr/view.php?ud=20261209140818842d94aa4ada6_12",
-      "pubDate": "2026-12-09T15:44:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 5,
-      "query": "의료 AI 수가",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "livesnews.com"
-      ]
-    },
-    {
       "title": "[주간스타트업동향] 이노디테크, AI 치아교정 SW로 ‘소프트웨어 산업인...",
       "summary": "관련 특허 5건을 확보하고 2건을 추가 출원 중이며, 서울대학교병원, 국방신속획득기술연구원, DB자산운용, 롯데물산 등 공공·금융·의료·민간 분야에 솔루션을 공급하고 있다. 민승정 대표는 “AI와 로봇 시대에는...",
       "link": "https://it.donga.com/110102/",
@@ -3119,37 +3196,64 @@
       "similar_sources": []
     },
     {
-      "title": "[광명소식]통합돌봄 우수사례 공모 복지부장관상 2관왕 등",
-      "summary": "시는 인공지능(AI)·스마트 기술과 전문인력, 마을공동체 활동을 결합한 점을 높게 평가받았다고 설명했다. ◇보건소 통합돌봄 공모 재가의료부문 복지부 장관상…경기도 유일 경기 광명시는 보건복지부 주관 '2026년...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014373162?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261209_0003902169",
-      "pubDate": "2026-12-09T15:30:00+09:00",
+      "title": "인사이터, ISO 13485·ISO 27799 인증 연이어 획득",
+      "summary": "인공지능(AI) 기반 심리 서비스 기업 인사이터는 의료기기 품질경영시스템 국제표준인 ISO 13485:2016과 보건의료정보보호경영시스템 국제표준인 ISO 27799:2025 인증을 잇달아 획득했다고 9일 밝혔다. 인사이터가 개발 중인...",
+      "link": "https://n.news.naver.com/mnews/article/018/0006422820?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=03594886645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "pubDate": "2026-12-09T15:21:00+09:00",
       "queries": [
-        "의료 AI",
+        "의료 AI 기업",
+        "의료 AI 환자안전",
         "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 3,
+      "similar_sources": [
+        "businesskorea.co.kr",
+        "sentv.co.kr",
+        "thevaluenews.co.kr"
+      ]
+    },
+    {
+      "title": "삼성, 반도체서 DC까지…AI 인프라 사업 경쟁력 구축",
+      "summary": "공기냉각·액체냉각 제품군과 생산 역량을 갖춘 데다 글로벌 빅테크 등 북미 주요 데이터센터 사업자를... 2024년 프랑스 의료 AI 업체 소니오를 인수한 데 이어 지난해 7월 미국 디지털 헬스케어 플랫폼 업체 젤스...",
+      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323558&inflow=N",
+      "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1323558&inflow=N",
+      "pubDate": "2026-12-09T14:52:00+09:00",
+      "queries": [
+        "디지털의료제품",
+        "의료 AI 기업"
       ],
       "category": "국내 정책·규제",
       "score": 5,
-      "query": "의료 AI",
-      "source_type": "major",
+      "query": "디지털의료제품",
+      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "더마드라이 코리아, 대학생 AI 광고 공모전 개최",
-      "summary": "개인용 의료기기로, 전 세계 100여 개 국가에 판매되고 있다. 국내에서는 ㈜트루석세스헬스앤메디컬이 공식 독점 공급원으로 제품을 공급하고 있다. 더마드라이 코리아 관계자는 \"AI 기술의 발전으로 누구나 자신의...",
-      "link": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403057",
-      "originallink": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403057",
-      "pubDate": "2026-12-09T15:14:00+09:00",
+      "title": "대구광역시, 대구 의료특구 운영 3년 연장...2028년 12월까지 지정",
+      "summary": "대구시는 중소벤처기업부와의 지속적인 협의를 통해 의료특구 연장의 필요성을 강조해 왔다. 의료특구는... 특구 운영기관은 기존 '(사)메디시티대구협의회'가 해산됨에 따라, 2025년 11월부터 '(사)AI·바이오...",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778297",
+      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3778297",
+      "pubDate": "2026-12-10T16:20:00+09:00",
       "queries": [
-        "의료 AI"
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 5,
-      "query": "의료 AI",
+      "category": "국내 의료 AI 기업",
+      "score": 4,
+      "query": "의료 AI 기업",
       "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
+      "similar_count": 2,
+      "similar_sources": [
+        "newsclaim.co.kr",
+        "wikitree.co.kr"
+      ]
     },
     {
       "title": "루킷, 태아 초음파·유전자검사 결합한 AI 산전진단 플랫폼 개발",
@@ -3182,12 +3286,34 @@
       "score": 4,
       "query": "의료 AI 기업",
       "source_type": "major",
-      "similar_count": 4,
+      "similar_count": 5,
       "similar_sources": [
         "ceoscoredaily.com",
         "g-enews.com",
         "metroseoul.co.kr",
-        "mt.co.kr"
+        "mt.co.kr",
+        "queen.co.kr"
+      ]
+    },
+    {
+      "title": "‘15년째 표류’ 서비스발전법…재계가 연내 제정 요구하는 이유",
+      "summary": "보건·의료 5개 법률 적용 제외한 대안 마련 재계가 10일 서비스산업 육성 체계를 구축하는... 제조기업이 제품 생산·판매뿐 아니라 인공지능(AI)과 소프트웨어를 활용한 유지·보수 서비스로 사업 영역을 확대하는 게...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001210789?sid=101",
+      "originallink": "https://biz.chosun.com/industry/company/2026/12/10/VIOCESTHU5DEJPSK2ASU5Z65GY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "pubDate": "2026-12-10T14:29:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 4,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "fnnews.com",
+        "sedaily.com"
       ]
     },
     {
@@ -3242,24 +3368,6 @@
       "category": "국내 정책·규제",
       "score": 4,
       "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "중국 장쑤성 경제사절단 대구·경산 방문, 지역기업 중국 진출 모색",
-      "summary": "참여한다.기업 측에서는 장멍(张孟) 솽성의료과학기술 동사장과 차오서우쥔(乔守军) 미윈과학기술 총경리... 지역 ICT·인공지능(AI) 스타트업의 중국 시장 진출과 중국 벤처캐피털의 투자 유치, 기술 협력 등이 주요...",
-      "link": "https://www.kbsm.net/news/view.php?idx=545426",
-      "originallink": "https://www.kbsm.net/news/view.php?idx=545426",
-      "pubDate": "2026-12-10T12:14:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "해외 의료기관·정책·규제",
-      "score": 4,
-      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
@@ -3478,6 +3586,46 @@
       ]
     },
     {
+      "title": "민경선 고양시장, 정밀의료·K-컬처 앞세워 경제자유구역 지정 추진",
+      "summary": "시는 국립암센터의 국가 암데이터와 인공지능(AI)을 결합하면 암 발생 위험과 치료 결과, 환자별 약물 반응을... 정밀의료 전용 클러스터를 조성해 연구와 임상, 창업을 잇고 새 진단·치료 기술의 사업화를 지원할...",
+      "link": "https://www.ajunews.com/view/20261209172155957",
+      "originallink": "https://www.ajunews.com/view/20261209172155957",
+      "pubDate": "2026-12-09T17:38:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "의료 AI 기업",
+        "의료 AI 환자안전",
+        "의료 데이터 개인정보",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI 지원사업",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "globalepic.co.kr"
+      ]
+    },
+    {
+      "title": "\"전남광주시, AI 산업 성과 환원·기본서비스 확대해야\"",
+      "summary": "결과 AI 정책과 기본사회 정책의 연계가 아직 초기 단계에 머물러 있다고 진단했다. 돌봄·의료·교육 등... 내년부터 시민 공공 AI 서비스 제공, 읍면동 AI 배움·이용 거점 조성, 일터 AI 전환 지원 등 시민 체감형 사업을...",
+      "link": "https://n.news.naver.com/mnews/article/001/0016489883?sid=105",
+      "originallink": "https://www.yna.co.kr/view/AKR20261209162800054?input=1195m",
+      "pubDate": "2026-12-09T17:31:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "의료 AI 책임"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "[오늘의 특징주] 현대약품 상한가…국내 첫 임신중지약 허가에 급등",
       "summary": "식약처는 이르면 2027년 1분기부터 의료현장에서 해당 의약품이 사용될 것으로 예상하고 있다. 다만... 새로운 AI 보안 플랫폼 출시 계획에 강세를 나타냈다. 에스투더블유는 이날 인공지능 기반 자율형 모의해킹 플랫폼...",
       "link": "https://www.ppss.kr/news/articleView.html?idxno=325747",
@@ -3529,178 +3677,136 @@
       "similar_sources": []
     },
     {
+      "title": "\"의료영상을 3D로\"…딥디멘션, '2026 청년 딥테크 창업경진대회' 전시 부...",
+      "summary": "우수사례 기업으로 초청돼 회사의 성장 과정과 핵심 기술, 사업 전략을 발표했다. 딥디멘션이 개발 중인 기술은 X-ray, CT, 초음파 등 병원에서 널리 쓰이는 의료영상을 AI로 분석해 환자의 해부학적 구조를 3차원으로...",
+      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69217",
+      "originallink": "http://www.newsroad.co.kr/news/articleView.html?idxno=69217",
+      "pubDate": "2026-12-09T16:20:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 4,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 2,
+      "similar_sources": [
+        "geconomy.co.kr",
+        "sisunnews.co.kr"
+      ]
+    },
+    {
+      "title": "인천대, 재도전 창업기업 간 사업 연계 지원… 병·의원 인력 확보·마케...",
+      "summary": "자체 개발 서비스인 ‘메디체크 AI’를 활용해 의료광고 소재의 심의 통과 가능성을 분석하고 대체 문구를... 간호관리료 등급 관리를 위한 수가 시뮬레이터와 간호사 재교육 프로그램도 운영한다. 이번 협약을 통해 병...",
+      "link": "https://www.lawissue.co.kr/view.php?ud=20261209140818842d94aa4ada6_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=20261209140818842d94aa4ada6_12",
+      "pubDate": "2026-12-09T15:44:00+09:00",
+      "queries": [
+        "의료 AI 수가",
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI 수가",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "시력교정 넘어 AI 눈 건강 진단까지…대구 안광학산업 진화",
       "summary": "앞으로 해외 전시회와 수출상담회 참가, 해외 인증 획득, 국제 협력망 구축 등을 지원해 지역기업의 실질적인 해외시장 진출을 확대할 계획이다. 강문경 대구시 의료산업과장은 “첨단 기능성 소재와 AI 기술은 전통...",
       "link": "https://www.kbmaeil.com/article/20261209500437",
       "originallink": "https://www.kbmaeil.com/article/20261209500437",
       "pubDate": "2026-12-09T15:34:00+09:00",
       "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 4,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "복지 사각지대 선제 발굴 통했다… 기장군, 보건복지부 지역복지평가 전...",
-      "summary": "도입, 의료비·간병비·위기 해소 비용을 신속히 지원하며 공적 복지의 틈새를 메웠다. 여기에 상담·의료... 디지털 기반의 'AI 자동 안부확인 시스템'으로 위기 징후를 상시 감지하고, '찾아가는 이동복지상담소'를 현장에...",
-      "link": "https://www.bzeronews.com/news/articleView.html?idxno=826529",
-      "originallink": "https://www.bzeronews.com/news/articleView.html?idxno=826529",
-      "pubDate": "2026-12-09T15:32:00+09:00",
-      "queries": [
-        "의료 AI"
+        "의료 AI 지원사업",
+        "의료 AI 기업"
       ],
       "category": "국내 정책·규제",
       "score": 4,
-      "query": "의료 AI",
+      "query": "의료 AI 지원사업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "딥디멘션, '2026 청년 딥테크 창업경진대회' 전시 부문 최우수상…의료...",
-      "summary": "우수사례 기업으로 참여해 회사의 성장 과정과 기술을 발표했다. 딥디멘션은 X-ray와 CT, 초음파 등 병원에서 쓰는 의료영상을 AI로 분석해 환자의 해부학 구조를 3차원으로 재구성하는 기술을 개발하고 있다. 적은...",
-      "link": "https://www.geconomy.co.kr/news/article.html?no=326775",
-      "originallink": "https://www.geconomy.co.kr/news/article.html?no=326775",
-      "pubDate": "2026-12-09T15:32:00+09:00",
+      "title": "[광명소식]통합돌봄 우수사례 공모 복지부장관상 2관왕 등",
+      "summary": "사업은 19개 동 주민이 함께 정원을 가꾸며 이웃을 살피는 주민참여형 사업이다. 시는 인공지능(AI)·스마트... 방문의료 지원사업에 각각 58명, 81명을 등록·관리하며 의료서비스(628건), 복지서비스(239건), 재활서비스...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014373162?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261209_0003902169",
+      "pubDate": "2026-12-09T15:30:00+09:00",
       "queries": [
+        "의료 AI 지원사업",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "쓰리빌리언, 美 의료기관 13곳에 유전 진단 최대 300건 무상 지원",
+      "summary": "자체 비용으로 최대 300건의 유전 진단 검사를 무상 지원하고, 전체 지원 물량의 절반을 미국 사업 거점인 텍사스주에 배정해 현지 영업 기반을 넓힌다는 전략이다. 인공지능(AI) 유전 진단 기업 쓰리빌리언은 미국...",
+      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080170.html",
+      "originallink": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080170.html",
+      "pubDate": "2026-12-10T16:34:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
         "의료 AI 기업",
         "의료 AI",
         "병원 AI"
       ],
-      "category": "국내 의료 AI 기업",
-      "score": 4,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 2,
-      "similar_sources": [
-        "newsroad.co.kr",
-        "sisunnews.co.kr"
-      ]
-    },
-    {
-      "title": "민형배 시장 “공공기관 통합, 자율적 합의 존중”",
-      "summary": "중소기업 AI 도입 지원과 광양만권 저탄소 철강특구 지정 추진 상황도 소개했다. 광주테크노파크는 지역 의료데이터를 활용한 플랫폼 구축과 AI 의료 솔루션 보급 사업을 소개했다. 디지털헬스 기술을 지역에 적용하고...",
-      "link": "https://n.news.naver.com/mnews/article/277/0005854203?sid=102",
-      "originallink": "https://view.asiae.co.kr/article/2026120915025914654",
-      "pubDate": "2026-12-09T15:30:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI 책임",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 4,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 2,
-      "similar_sources": [
-        "ttlnews.com",
-        "viva100.com"
-      ]
-    },
-    {
-      "title": "세계 부채 ‘사상 최대’⋯정부·AI 기업 자금 조달 경쟁 격화",
-      "summary": "고금리 기조가 이어져 차입 비용이 커지는 가운데서도 각국 정부와 AI 관련 기업들이 자금 조달 경쟁을... IIF는 국방·보건의료·에너지 안보·AI 분야의 지출을 언급하며 “자금 조달 비용이 높아지는 시점에 자본...",
-      "link": "https://www.etoday.co.kr/news/view/2658799",
-      "originallink": "https://www.etoday.co.kr/news/view/2658799",
-      "pubDate": "2026-12-09T14:48:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 4,
-      "query": "의료 AI 기업",
+      "category": "국내 정책·규제",
+      "score": 3,
+      "query": "의료 AI 지원사업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "고양시, 경제자유구역 지정 향한 마지막 관문…2027년 승부수",
-      "summary": "시는 이러한 의료 기반을 활용해 연구기관과 병원, 기업이 협력하는 정밀의료 산업 생태계를 조성할 계획이다. 특히 국가 암데이터와 AI 분석기술을 연계해 신약 개발과 의료기술 연구, 디지털 헬스케어 등으로 산업...",
-      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723673",
-      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723673",
-      "pubDate": "2026-12-09T14:14:00+09:00",
+      "title": "24시사람앤동물메디컬센터 곽정민 원장, 한국경제TV '몸쓸이야기 건강인...",
+      "summary": "이어 정밀 영상검사의 대표 격인 CT와 MRI의 차이점과 마취 안전성에 대해서도 상세히 다뤘다. 뼈와 폐, 종양의... 환자의 상태에 따라 상호보완적으로 활용된다. 곽 원장은 전신마취에 대한 보호자들의 우려에 대해, 최근 AI...",
+      "link": "http://www.bokuennews.com/news/article.html?no=288510",
+      "originallink": "http://www.bokuennews.com/news/article.html?no=288510",
+      "pubDate": "2026-12-10T16:30:00+09:00",
       "queries": [
-        "의료 AI 기업",
         "의료 AI 환자안전",
-        "의료 데이터 개인정보",
-        "병원 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 4,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "ajunews.com"
-      ]
-    },
-    {
-      "title": "고양시, 경제자유구역 신청 앞두고 제6차 사전자문 진행",
-      "summary": "정밀의료는 개인의 유전 정보와 진료 기록, 생활습관을 종합 분석해 질병을 예측하고 맞춤형 진단·치료법을 찾는 분야다. 고양에는 앵커기관인 국립암센터가 있어 국가 암데이터에 인공지능(AI) 분석을 더하면 암 발생...",
-      "link": "https://n.news.naver.com/mnews/article/005/0001890175?sid=102",
-      "originallink": "https://www.kmib.co.kr/article/20261209500633",
-      "pubDate": "2026-12-09T14:05:00+09:00",
-      "queries": [
-        "의료 데이터 개인정보",
+        "의료 AI",
         "병원 AI"
       ],
       "category": "AI 거버넌스·보안",
-      "score": 4,
-      "query": "의료 데이터 개인정보",
-      "source_type": "major",
-      "similar_count": 5,
-      "similar_sources": [
-        "cnbnews.com",
-        "dnews.co.kr",
-        "globale.co.kr",
-        "globalepic.co.kr",
-        "thepublic.kr"
-      ]
-    },
-    {
-      "title": "벳아너스, 좋은병원실천캠페인 시작..진료 질·보호자 신뢰·직원 성장...",
-      "summary": "장경미 세계로동물의료센터 원장이 단장을 맡았고, 김관중(VIP동물의료센터 서초점), 노태현... 경영세미나, 브이캠프, 비저너리클럽을 이어갈 예정이다.또한, AI(인공지능) 네이티브 전자차트인 클레어 EMR을 본격...",
-      "link": "https://www.dailyvet.co.kr/news/industry/307481",
-      "originallink": "https://www.dailyvet.co.kr/news/industry/307481",
-      "pubDate": "2026-12-09T13:52:00+09:00",
-      "queries": [
-        "의료 AI 세미나",
-        "의료 AI 웨비나",
-        "병원 AI"
-      ],
-      "category": "학술·연구·행사",
-      "score": 4,
-      "query": "의료 AI 세미나",
+      "score": 3,
+      "query": "의료 AI 환자안전",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "‘15년째 표류’ 서비스발전법…재계가 연내 제정 요구하는 이유",
-      "summary": "보건·의료 5개 법률 적용 제외한 대안 마련 재계가 10일 서비스산업 육성 체계를 구축하는... 제조기업이 제품 생산·판매뿐 아니라 인공지능(AI)과 소프트웨어를 활용한 유지·보수 서비스로 사업 영역을 확대하는 게...",
-      "link": "https://n.news.naver.com/mnews/article/366/0001210789?sid=101",
-      "originallink": "https://biz.chosun.com/industry/company/2026/12/10/VIOCESTHU5DEJPSK2ASU5Z65GY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-      "pubDate": "2026-12-10T14:29:00+09:00",
+      "title": "[의료기기업계 소식] 12월 10일",
+      "summary": "이와 더불어 디지털 병리 분야의 스캔 영역 설정에도 AI를 활용하며 적용 분야를 넓히고 있다. 뷰웍스는... 바탕으로 의료진의 요구를 제품 개발에 더 빠르게 반영하겠다\"고 말했다. ■ 티앤알바이오팹, 블리스팩·美...",
+      "link": "http://www.doctorstimes.com/news/articleView.html?idxno=241533",
+      "originallink": "http://www.doctorstimes.com/news/articleView.html?idxno=241533",
+      "pubDate": "2026-12-10T16:08:00+09:00",
       "queries": [
+        "디지털의료제품",
+        "딥노이드",
         "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
+        "의료 AI 환자안전",
+        "FDA AI 의료기기",
+        "의료 AI"
       ],
-      "category": "국내 의료 AI 기업",
+      "category": "국내 정책·규제",
       "score": 3,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 1,
-      "similar_sources": [
-        "sedaily.com"
-      ]
+      "query": "디지털의료제품",
+      "source_type": "medical",
+      "similar_count": 0,
+      "similar_sources": []
     },
     {
       "title": "원내조제 묶인 미프지미소…약국 조제 확대까지 '산 넘어 산'",
@@ -3953,23 +4059,6 @@
       "similar_sources": []
     },
     {
-      "title": "[영상] 강원형 지역·필수·공공의료 강화 모색",
-      "summary": "누구나 거주 지역에 관계없이 제때 치료받을 수 있는 의료 사각지대 없는 강원을 만들겠다\"고 밝혔다.박시은 머니투데이방송 MTN 기자Copyright ⓒ MTN All Rights Reserved. 무단전재 및 수집, 복사, 재배포, AI 학습 이용 등 금지",
-      "link": "https://news.mtn.co.kr/article/2026120914362820550",
-      "originallink": "https://news.mtn.co.kr/article/2026120914362820550",
-      "pubDate": "2026-12-09T17:50:00+09:00",
-      "queries": [
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 3,
-      "query": "의료 AI",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "[삼성 역할추적]① 이재용 반도체 투자 현장 점검·노태문 美 모덱서스...",
       "summary": "스마트폰과 TV, 생활가전 등 완제품 사업의 운영 및 신규 사업 육성은 노 사장이 책임진다. 삼성전자는... 노 사장은 삼성전자가 보유한 AI와 의료기기, 디지털 헬스 관련 기술을 엘리먼트의 유전체 분석 기술과...",
       "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086081",
@@ -4002,22 +4091,6 @@
       "category": "국내 의료 AI 기업",
       "score": 3,
       "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "\"전남광주시, AI 산업 성과 환원·기본서비스 확대해야\"",
-      "summary": "황성웅 광주연구원 책임연구위원은 통합특별시와 27개 시군구의 올해 예산 사업을 분석한 결과 AI 정책과 기본사회 정책의 연계가 아직 초기 단계에 머물러 있다고 진단했다. 돌봄·의료·교육 등 기본서비스에 AI를...",
-      "link": "https://n.news.naver.com/mnews/article/001/0016489883?sid=105",
-      "originallink": "https://www.yna.co.kr/view/AKR20261209162800054?input=1195m",
-      "pubDate": "2026-12-09T17:31:00+09:00",
-      "queries": [
-        "의료 AI 책임"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 3,
-      "query": "의료 AI 책임",
       "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
@@ -4094,6 +4167,58 @@
       "similar_sources": []
     },
     {
+      "title": "민형배 시장 “공공기관 통합, 자율적 합의 존중”",
+      "summary": "중소기업 AI 도입 지원과 광양만권 저탄소 철강특구 지정 추진 상황도 소개했다. 광주테크노파크는 지역 의료데이터를 활용한 플랫폼 구축과 AI 의료 솔루션 보급 사업을 소개했다. 디지털헬스 기술을 지역에 적용하고...",
+      "link": "https://n.news.naver.com/mnews/article/277/0005854203?sid=102",
+      "originallink": "https://view.asiae.co.kr/article/2026120915025914654",
+      "pubDate": "2026-12-09T15:30:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 책임"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 3,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "ttlnews.com",
+        "viva100.com"
+      ]
+    },
+    {
+      "title": "세계 부채 ‘사상 최대’⋯정부·AI 기업 자금 조달 경쟁 격화",
+      "summary": "고금리 기조가 이어져 차입 비용이 커지는 가운데서도 각국 정부와 AI 관련 기업들이 자금 조달 경쟁을... IIF는 국방·보건의료·에너지 안보·AI 분야의 지출을 언급하며 “자금 조달 비용이 높아지는 시점에 자본...",
+      "link": "https://www.etoday.co.kr/news/view/2658799",
+      "originallink": "https://www.etoday.co.kr/news/view/2658799",
+      "pubDate": "2026-12-09T14:48:00+09:00",
+      "queries": [
+        "의료 AI 기업"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 3,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "\"스크래핑 사업자, 내년 2월부터 데이터 보유 기업과 사전협의 필수\"",
+      "summary": "올해 2월 시행령 개정으로 보건의료, 통신, 에너지 분야에만 적용하던 제도가 전 분야로 넓어졌고, 공공... 인공지능(AI) 에이전트도 대리인으로 봐야 하느냐고 묻자 관리 방안을 검토 중이라고 답했다. 개보위는 연내...",
+      "link": "https://n.news.naver.com/mnews/article/092/0002449082?sid=105",
+      "originallink": "https://zdnet.co.kr/view/?no=20261210142452",
+      "pubDate": "2026-12-10T15:54:00+09:00",
+      "queries": [
+        "의료 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 2,
+      "query": "의료 AI",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "뇌 표면에 칩 올리면...달아오르는 뇌-컴퓨터 인터페이스 시장",
       "summary": "일론 머스크의 뉴럴링크를 겨냥해 의사 출신 창업자와 오픈AI 공동창업자 진영이 잇따라 출사표를 던지며... 만일 뉴럴링크 같은 기업이 병원을 거치지 않고 소비자에게 직접 이식을 제공하려 할 경우 거센 규제...",
       "link": "https://n.news.naver.com/mnews/article/024/0000110218?sid=101",
@@ -4106,24 +4231,6 @@
       "score": 2,
       "query": "병원 AI",
       "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "대구광역시, 대구 의료특구 운영 3년 연장...2028년 12월까지 지정",
-      "summary": "대구시는 중소벤처기업부와의 지속적인 협의를 통해 의료특구 연장의 필요성을 강조해 왔다. 의료특구는... 특구 운영기관은 기존 '(사)메디시티대구협의회'가 해산됨에 따라, 2025년 11월부터 '(사)AI·바이오...",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778297",
-      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3778297",
-      "pubDate": "2026-12-10T15:30:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 2,
-      "query": "의료 AI 기업",
-      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -4382,6 +4489,25 @@
       "similar_sources": []
     },
     {
+      "title": "서울시교육청, 인바디 현장실습 점검…서울로봇고 학생 5명 취업",
+      "summary": "체성분 분석기 등 헬스케어 의료기기를 연구개발·제조하는 코스닥 상장 기업인 인바디에서는 올해 현장실습... 올해는 산업안전 전문가가 참여하는 '안전조치 지원단'을 새로 운영하며, 실습일지 AI 분석에서 위험 징후가...",
+      "link": "https://news.unn.net/news/articleView.html?idxno=602261",
+      "originallink": "https://news.unn.net/news/articleView.html?idxno=602261",
+      "pubDate": "2026-12-10T10:02:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 2,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 1,
+      "similar_sources": [
+        "kukinews.com"
+      ]
+    },
+    {
       "title": "[기업리스크 칼럼] 송년회 다음 날, 손님들이 아프다고 했다… 식당은 ...",
       "summary": "▲ AI 활용 제작 이미지 질병관리청에 따르면 11월 넷째 주 전국 병원급 표본감시기관 210곳에서 신고한 노로바이러스 감염증 환자는 176명으로, 지난해 같은 주 127명보다 많았다. 질병관리청은 12월 4일 이 결과를 발표하며...",
       "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405337",
@@ -4603,39 +4729,22 @@
       "similar_sources": []
     },
     {
-      "title": "군산시, 지역복지·외국인 계절근로자 운영 평가 잇단 우수상",
-      "summary": "군산시가 보건복지부 지역복지사업 평가 의료돌봄 통합지원 분야와 외국인 계절근로자 운영 우수사례... 시는 이번 수상을 계기로 2027년 AI 돌봄로봇 등 지역 맞춤형 돌봄서비스를 확대하고, 외국인 계절근로자 전용...",
-      "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451981",
-      "originallink": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451981",
-      "pubDate": "2026-12-09T15:28:00+09:00",
+      "title": "하만 뛰어넘은 '삼성의 빅딜'…다시 빨라진 M&A 시계",
+      "summary": "확보하며 의료기기에서 디지털 헬스케어·유전자 분석으로 투자 영역을 확대했다. 지난 9월에는 삼성 관계사들과 미국 AI 인프라 기업 헬릭스에 투자하기로 결정하며 데이터센터 사업자와의 협력 기반도 마련했다....",
+      "link": "https://n.news.naver.com/mnews/article/008/0005453061?sid=101",
+      "originallink": "https://www.mt.co.kr/industry/2026/12/10/2026120914570422720",
+      "pubDate": "2026-12-09T16:30:00+09:00",
       "queries": [
+        "의료 AI 지원사업",
+        "의료 AI 기업",
         "의료 AI"
       ],
       "category": "국내 정책·규제",
       "score": 2,
-      "query": "의료 AI",
-      "source_type": "other",
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
-    },
-    {
-      "title": "현장실습생에서 정규직 개발자로…직업계고 학생들이 연 취업의 문",
-      "summary": "서울로봇고 3학년인 백양은 현재 헬스케어 의료기기 기업 인바디에서 개발자로 일하고 있다. 지난 9월부터... 인공지능(AI)의 발전에 따른 일자리 변화도 그중 하나다. 웹 개발 업무를 맡은 유준영(19)군은 “원래 꿈이...",
-      "link": "https://www.kukinews.com/article/view/kuk202612090125?mtm_campaign=naver",
-      "originallink": "https://www.kukinews.com/article/view/kuk202612090125?mtm_campaign=naver",
-      "pubDate": "2026-12-09T15:22:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 2,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "news.unn.net"
-      ]
     },
     {
       "title": "삼성전자, 美 모덱서스에 19조 베팅...9년 만에 초대형 M&A",
@@ -4654,33 +4763,35 @@
       "similar_sources": []
     },
     {
-      "title": "[위클리오늘] 속초시, 재난관리 국무총리 표창",
-      "summary": "속초의료원에서 출산한 경우 이용료는 72만 8,000원으로 낮아진다. 둘째 자녀 이상 출산 가구와 다문화가족... 개인정보 보호와 정보보안 유의사항도 함께 안내해 직원들이 AI를 안전하게 활용할 수 있도록 했다. 9일에는...",
-      "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805065",
-      "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=805065",
-      "pubDate": "2026-12-09T14:22:00+09:00",
+      "title": "[현장] 170원 '행복탕'에 춤추는 로봇까지, 청주서 막 오른 지방시대 엑...",
+      "summary": "충북관 인공지능(AI) 포토부스와 특산물 퀴즈 등을 돌며 도장을 모으는 스탬프투어도 운영된다.... 혁신도시 투자유치 활성화 방안과 기업지원 우수사례를 나누는 자리로, 음성군은 국립소방병원과 연계한 첨단소방 의료...",
+      "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/10/2026121050279.html",
+      "originallink": "https://cc.newdaily.co.kr/site/data/html/2026/12/10/2026121050279.html",
+      "pubDate": "2026-12-10T16:22:00+09:00",
       "queries": [
-        "의료 AI 보안"
+        "의료 AI 기업",
+        "병원 AI"
       ],
-      "category": "AI 거버넌스·보안",
-      "score": 2,
-      "query": "의료 AI 보안",
+      "category": "국내 의료 AI 기업",
+      "score": 1,
+      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
     {
-      "title": "먹는 임신중지약 내년 상반기부터 처방...투약 전후 유의사항은?",
-      "summary": "먹는 임신중지약 사용 유의사항 [자료=식품의약품안전처 / 그래픽=AI. 스트레이트뉴스] ◇ 도입 후 2년간 원내 처방·조제…불법 유통 상시 점검 도입 후 2년간은 의료기관 안에서 처방·조제한다. 제품은 의료진이 전문가...",
-      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317297",
-      "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=317297",
-      "pubDate": "2026-12-09T14:12:00+09:00",
+      "title": "[ET시론] 미래 의료의 경쟁력, 바이오헬스 소재",
+      "summary": "정밀 의료 시장은 2026년 약 200조원에서 2033년 약 600조원 규모로 성장할 전망이다. 글로벌 선도기업들은 이미... 인공지능(AI) 기반 소재 연구에 주목하고 있다. 의료 현장에서 필요한 기능을 먼저 정의한 뒤 그 기능을...",
+      "link": "https://n.news.naver.com/mnews/article/030/0003495676?sid=102",
+      "originallink": "https://www.etnews.com/20261210000125",
+      "pubDate": "2026-12-10T16:01:00+09:00",
       "queries": [
-        "의료 AI 환자안전"
+        "의료 AI 기업",
+        "의료 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 2,
-      "query": "의료 AI 환자안전",
+      "category": "국내 의료 AI 기업",
+      "score": 1,
+      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
@@ -5009,91 +5120,6 @@
       "similar_sources": []
     },
     {
-      "title": "하만 뛰어넘은 '삼성의 빅딜'…다시 빨라진 M&A 시계",
-      "summary": "확보하며 의료기기에서 디지털 헬스케어·유전자 분석으로 투자 영역을 확대했다. 지난 9월에는 삼성 관계사들과 미국 AI 인프라 기업 헬릭스에 투자하기로 결정하며 데이터센터 사업자와의 협력 기반도 마련했다....",
-      "link": "https://n.news.naver.com/mnews/article/008/0005453061?sid=101",
-      "originallink": "https://www.mt.co.kr/industry/2026/12/10/2026120914570422720",
-      "pubDate": "2026-12-09T16:30:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 1,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[현장] 전차의 시대, 다음은 '유무인 복합전'…K-DEX에 모인 미래 전력",
-      "summary": "국내외 방산기업들이 참가해 지상무기체계뿐 아니라 항공·우주와 AI를 결합한 미래 전장 기술을 선보였다.... 험지와 악천후에서도 환자를 이송하고, 후송 중 의료진이 차내에서 처치할 수 있도록 설계한 차량이다....",
-      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425787",
-      "originallink": "https://www.economytalk.kr/news/articleView.html?idxno=425787",
-      "pubDate": "2026-12-09T15:30:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 1,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "온누리 구매한도 200만원으로...경유보조금 내년 3월까지 연장",
-      "summary": "민생 안정과 함께 총 16조 4000억 원 규모의 기업 투자 활성화에도 속도를 낸다. 7조 원 규모 AI 데이터센터... 의료 마이데이터를 활용하는 민간 기관의 진료이력 제공 범위는 기존 1년에서 5년으로 확대하고, 가전·타이어...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004691076?sid=101",
-      "originallink": "https://www.sedaily.com/article/20124684?ref=naver",
-      "pubDate": "2026-12-09T15:21:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 1,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[패트롤]경산시-대구시의회-칠곡군-대구남구-대구북구-대구시교육청",
-      "summary": "소상공인과 의료기관 등 민간자원을 활용해 치매환자와 가족이 안심하고 생활할 수 있는 지역사회 안전망... 대구=에너지경제신문 손중모기자 대구시교육청이 인공지능(AI) 기반 다기능 조리로봇을 도입해 학교급식...",
-      "link": "https://www.ekn.kr/web/view.php?key=20261209025580906",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261209025580906",
-      "pubDate": "2026-12-09T14:58:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "의료 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 1,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "해남군, 광역 교통망 확충 속도…SOC 투자 확대",
-      "summary": "광주 인공지능(AI) 산업 거점과 해남의 기업도시·관광자원을 연결해 산업 및 관광 분야의 연계 효과도... 광역 의료시설 접근성 개선을 통한 응급환자 이송 여건 향상도 기대하고 있다. 해남군 관계자는 \"광역 교통망이...",
-      "link": "https://www.econovill.com/news/articleView.html?idxno=760177",
-      "originallink": "https://www.econovill.com/news/articleView.html?idxno=760177",
-      "pubDate": "2026-12-09T14:46:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 1,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "노인복지 관련주 혼조세…코오롱티슈진 상한가, 메디포스트 상승",
       "summary": "고령화 관련 산업의 중장기 성장 변수로는 퇴행성 질환 치료제 개발과 만성질환 관리, 의료기기 수요... [본 기사는 작성 과정에서 AI의 조력이 일부 활용됐다. 투자 판단과 책임은 투자자 본인에게 있다.]...",
       "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635127",
@@ -5137,6 +5163,70 @@
       "category": "AI 거버넌스·보안",
       "score": 0,
       "query": "의료 AI 책임",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[현장] 전차의 시대, 다음은 '유무인 복합전'…K-DEX에 모인 미래 전력",
+      "summary": "국내외 방산기업들이 참가해 지상무기체계뿐 아니라 항공·우주와 AI를 결합한 미래 전장 기술을 선보였다.... 험지와 악천후에서도 환자를 이송하고, 후송 중 의료진이 차내에서 처치할 수 있도록 설계한 차량이다....",
+      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425787",
+      "originallink": "https://www.economytalk.kr/news/articleView.html?idxno=425787",
+      "pubDate": "2026-12-09T15:30:00+09:00",
+      "queries": [
+        "의료 AI 기업"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 0,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "온누리 구매한도 200만원으로...경유보조금 내년 3월까지 연장",
+      "summary": "민생 안정과 함께 총 16조 4000억 원 규모의 기업 투자 활성화에도 속도를 낸다. 7조 원 규모 AI 데이터센터... 의료 마이데이터를 활용하는 민간 기관의 진료이력 제공 범위는 기존 1년에서 5년으로 확대하고, 가전·타이어...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004691076?sid=101",
+      "originallink": "https://www.sedaily.com/article/20124684?ref=naver",
+      "pubDate": "2026-12-09T15:21:00+09:00",
+      "queries": [
+        "의료 AI 기업"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 0,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[패트롤]경산시-대구시의회-칠곡군-대구남구-대구북구-대구시교육청",
+      "summary": "소상공인과 의료기관 등 민간자원을 활용해 치매환자와 가족이 안심하고 생활할 수 있는 지역사회 안전망... 대구=에너지경제신문 손중모기자 대구시교육청이 인공지능(AI) 기반 다기능 조리로봇을 도입해 학교급식...",
+      "link": "https://www.ekn.kr/web/view.php?key=20261209025580906",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261209025580906",
+      "pubDate": "2026-12-09T14:58:00+09:00",
+      "queries": [
+        "의료 AI 환자안전"
+      ],
+      "category": "AI 거버넌스·보안",
+      "score": 0,
+      "query": "의료 AI 환자안전",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "해남군, 광역 교통망 확충 속도…SOC 투자 확대",
+      "summary": "광주 인공지능(AI) 산업 거점과 해남의 기업도시·관광자원을 연결해 산업 및 관광 분야의 연계 효과도... 광역 의료시설 접근성 개선을 통한 응급환자 이송 여건 향상도 기대하고 있다. 해남군 관계자는 \"광역 교통망이...",
+      "link": "https://www.econovill.com/news/articleView.html?idxno=760177",
+      "originallink": "https://www.econovill.com/news/articleView.html?idxno=760177",
+      "pubDate": "2026-12-09T14:46:00+09:00",
+      "queries": [
+        "의료 AI 기업"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 0,
+      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
