@@ -1,61 +1,77 @@
 {
-  "generated_at": "2026-12-10T17:22:27.179444+09:00",
+  "generated_at": "2026-12-10T18:35:01.317579+09:00",
   "window_hours": 168,
-  "count": 27,
-  "filtered_out": 333,
+  "count": 52,
+  "filtered_out": 443,
   "category_order": [
-    "정부 보도자료 (검색)",
     "식품의약품안전처",
     "보건복지부",
+    "과학기술정보통신부",
+    "정부 보도자료 (검색)",
     "국가인공지능전략위원회"
   ],
-  "errors": [
-    {
-      "query": "과학기술정보통신부 보도자료(공식 API) (공공데이터포털 API)",
-      "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1721000/msitpressreleaseinfo/pres"
-    },
-    {
-      "query": "과학기술정보통신부 보도자료 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94)",
-      "error": "HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=94 (Cause"
-    },
-    {
-      "query": "과학기술정보통신부 보도설명 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=86)",
-      "error": "HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=86 (Cause"
-    },
-    {
-      "query": "과학기술정보통신부 주간동향 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=81)",
-      "error": "HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=81 (Cause"
-    },
-    {
-      "query": "보건복지부 보도자료 (https://www.mohw.go.kr/rss/board.es?mid=a10503000000&bid=0027&info)",
-      "error": "HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10503000000&bid= → 사이트 검색으로 대체"
-    },
-    {
-      "query": "보건복지부 보도자료(목록 주소) (https://www.mohw.go.kr/rss/board.es?mid=a10503010100&bid=0027)",
-      "error": "HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10503010100&bid= → 사이트 검색으로 대체"
-    },
-    {
-      "query": "보건복지부 공지사항 (https://www.mohw.go.kr/rss/board.es?mid=a10501010000&bid=0003&cg_code=C01&info)",
-      "error": "HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10501010000&bid= → 사이트 검색으로 대체"
-    },
-    {
-      "query": "보건복지부 훈령·예규·고시·지침 (https://www.mohw.go.kr/rss/board.es?mid=a10409020000&update=&cg_code=&bid=0026)",
-      "error": "HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10409020000&upda → 사이트 검색으로 대체"
-    },
-    {
-      "query": "식품의약품안전처 보도자료 (https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021)",
-      "error": "HTTPSConnectionPool(host='www.mfds.go.kr', port=443): Max retries exceeded with url: /www/rss/brd.do?brdId=ntc0021 (Caus → 사이트 검색으로 대체"
-    },
-    {
-      "query": "국가데이터처 보도자료 (https://mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss)",
-      "error": "HTTPSConnectionPool(host='mods.go.kr', port=443): Max retries exceeded with url: /board.es?mid=a10301010000&bid=a1030101"
-    },
-    {
-      "query": "국가데이터처 공지사항 (https://mods.go.kr/board.es?mid=a10306020000&bid=a103060100&act=rss)",
-      "error": "HTTPSConnectionPool(host='mods.go.kr', port=443): Max retries exceeded with url: /board.es?mid=a10306020000&bid=a1030601"
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "title": "[보도참고] 식약처, 체외진단의료기기 허가심사 규제개선",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50594",
+      "summary": "",
+      "pubDate": "2026-12-10T16:07:33+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "복지부, ‘김의성의 빌런 3부작’, 「2026 대한민국 디지털광고대상」에서 대상 수상",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492862&act=view",
+      "summary": "복지부, ‘김의성의 빌런 3부작’, 「2026 대한민국 디지털광고대상」에서 대상 수상 - 국민이 먼저 찾아본 정책 영상, 디지털 광고 분야에서도 의미를 인정받아 - - DA&E 콘텐츠 어워드 금상 이어 디지털광고대상 대상까지… 학계·산업계 시상 2관왕 - - \"영화처럼 보고 정책까지 이해...국민 공감이 이끈 성과\" - 보건복지부(장관 정은경)는 ‘그냥드림’, ‘지역사회 통합돌봄’등 국민 삶에 꼭 필요한 복지부의 주요 정책을 국민 눈높이에서 쉽고 재밌게 풀어낸 「김의성의 빌런 3부작」(https://vo.la/BbT70Gx) 디지털",
+      "pubDate": "2026-12-10T11:24:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "Burr, Saw등 절삭기류 치료재료 비용 산정 가능 행위 목록",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492860&act=view",
+      "summary": "보건복지부 공고 제2026 - 978호 「건강보험 행위 급여？비급여 목록표 및 급여 상대가치점수」일부개정 (보건복지부 고시 제2026-252호(2026.12.4., 2027.1.1.시행))과 관련하여, 제1편 제2부 제9장 제1절 처치 및 수술료 (별표 14)에 ‘상급종합병원·종합병원 코드’로 열거된 항목에도 기존 수술 행위 적용과 동일하게 산정토록 공지하오니, 관련 업무에 참고하시기 바랍니다. 2026년 12월 10일 보 건 복 지 부 장 관",
+      "pubDate": "2026-12-10T11:03:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "2027년 공용윤리위원회 신규 지정 신청 안내",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492857&act=view",
+      "summary": "⊙ 보건복지부공고 제 2026 - 970 호 2027년 공용윤리위원회 신규 지정 신청 안내 「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률」 제14조제6항에 따라 2027년도 공용윤리위원회 신규 지정 계획을 다음과 같이 공고합니다. 2026년 12월 10일 보건복지부장관",
+      "pubDate": "2026-12-10T09:33:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "[보도참고] 식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50592",
+      "summary": "",
+      "pubDate": "2026-12-10T07:59:01+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188071",
+      "summary": "담당부서: 인공지능안전신뢰지원과",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "지원사업·정책",
+      "via": "api",
+      "official": true
+    },
     {
       "title": "AI·반도체 등 16조 4000억 투자 신속 지원…규제·인프라 걸림돌 푼다",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wR25uN1ZsajllMENlREpCWlFpWnpvNFVncldsejFYaF9teG1oOEZtU19ZaVc0Mk9KSlBkM0hhcHFrY3JzTDBEb01VbXpkU09vZ1JtcFBXb2YtVDJTRFVrcFd6VEFneWc4Y2h4eA?oc=5",
@@ -67,63 +83,73 @@
       "official": true
     },
     {
-      "title": "카드뉴스",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdENOV2hPc1QxS0FINkVpbFJvWEFnaVdpbHE3ZGRyTEZ5dE1zS3g3UFZnVTFyN0ljbkRMZW01UmZhTlJHM0lMcW9GeEVkTThjUVFRTk15RUhfNnJrYTBrU19DaF9wc29NR0daOHUwMGR0X0ZMZmhhc1Z6aFowWDd4NnVTXzdQUi1QLTR4eFNSblRlYWZneXMyRkZ1dHhIWE4yV0ljWWprY3Y0aGdEc3JFdDg0bTNyUlF5bENPVDNCU1FGNTFLS3Z5OUlNRmZycGtQMWFNUGhBVW51NFd1NndxVkF6cHZSdTl0?oc=5",
-      "summary": "카드뉴스 식품의약품안전처",
-      "pubDate": "2026-12-09T18:05:59+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "title": "어르신 곁 지킨 돌봄 현장 격려, 퇴원 후 단기집중 돌봄 등 더 촘촘해진 민관협력 ‘2026년 사랑 나눔의 장’ 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492852&act=view",
+      "summary": "어르신 곁 지킨 돌봄 현장 격려, 퇴원 후 단기집중 돌봄 등 더 촘촘해진 민관협력 ‘2026년 사랑 나눔의 장’ 개최 - 취약노인 보호 유공자 포상 및 돌봄 우수사례 공유 - - 퇴원환자 돌봄공백 해소에 기여 수행기관 특별포상 - 독거노인사랑잇기사업 5개 기업·단체 신규 협약 통해 민관협력 확대 - 한 해 동안 혼자 사시는 어르신 등의 안전하고 건강한 일상을 위해 헌신한 돌봄 현장 종사자와 나눔을 실천한 기업 단체가 한자리에 모였다. 정부는 취약노인 보호에 기여한 유공자를 격려하고 돌봄 현장의 우수사례를 공유하는 한편 5개 기업 단",
+      "pubDate": "2026-12-09T17:26:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "'정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대' '2026 정보보호 산업인의 밤' 기념행사 개최",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4RmE0S0FaRGRsTHVaQks0VmMyUG9hc214WEtlc1NfMGZmVkFCcnFIUG9oMTdvRXR1UGVGcmF4SklkaFZ1VVJKamFrb2l6RmZWOVlCYnhYOUVKZ3JIRVdJZ2JTdXF6eVhKVEpDdzYtRktaYnNQ?oc=5",
-      "summary": "'정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대' '2026 정보보호 산업인의 밤' 기념행사 개최 정책브리핑",
-      "pubDate": "2026-12-09T18:00:00+09:00",
-      "agency": "정부 보도자료 (검색)",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "title": "아이들의 든든한 울타리 아동보호 우수 지방정부 9곳 선정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492851&act=view",
+      "summary": "아이들의 든든한 울타리 아동보호 우수 지방정부 9곳 선정 - 2026년 아동보호 성과 공유 및 유공 기관 수여식 개최 -- 아동보호 우수지방정부 인천광역시 나주시 대상 수여 및 우수사례 발표 - 보건복지부(장관 정은경)는 국가아동권리보장원(원장 김유임)과 12월 9일(수) 오후 2시 서울 중구 안중근의사기념관에서 2026년 아동보호 성과 공유 및 유공 기관 수여식 을 개최했다고 밝혔다. 이번 행사에는 지방정부 아동보호전담요원 등 아동보호 업무 담당자및 지역상담기관 종사자 등 130여 명이 참석했으며, 아동보호체계 구축 운영에 힘쓴 ",
+      "pubDate": "2026-12-09T14:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "기타 발표",
+      "via": "rss",
       "official": true
     },
     {
       "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1gzQ3psSHhDVnBLT2Zrbnh0UzI2UWFzYUU0bzB2OUU3akJaZDhjZkx1RjBDbVZXaXZGUDFGSjdCUm5oVXZfcmp6SnpxWUZENmtaVENtTS1oVHF2dk5wXzIzQ2RScDRHbjNIaUJsRV9kUC1pRWo2ckdXUmNmc1VER2xkSHpFODF4NXU5cUpObzVTY0prQURYWGE2WQ?oc=5",
-      "summary": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492849&act=view",
+      "summary": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유 - ‘보건소 통합돌봄 우수사례 공유회’ 개최, 통합돌봄 종합 재가의료 두 부문 우수 보건소 30개소 포상 - 보건복지부(장관 정은경)와 한국건강증진개발원(원장 김헌주)은 12월 9일(수) 오후 1시 30분부터 서울 용산구 피스앤파크컨벤션에서 「2026년 보건소 통합돌봄 우수사례 공유회」를 개최했다. 이번 공유회에서는 인공지능(AI)을 활용한 의료 연결과 민관 협력 모델 등 지역 특성에 맞춘 우수사례를 소개하고, 앞으로 보건소가 지역사회 통합돌봄의 핵심 거점으로서 수행해",
       "pubDate": "2026-12-09T13:35:00+09:00",
       "agency": "보건복지부",
       "kind": "기타 발표",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
       "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXZnNUF0ZGpKeDNoOHhSZklPb0NhcDdlakJ4N3ZvLVlLU19mamgyNGw0WWdFLWtBNUdSczZfVkF1eXNka3RvWGhCZ2txd1JjT1Rpd0x3NG1EdDBCLUdOOXNJTUhyUFJoQkN5VFJSZllTTXotVWZmOUhfNmZvaWhBZWI4WXM1NzZwQVJpcllOVC04MHpDOUZzeTdMMA?oc=5",
-      "summary": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492850&act=view",
+      "summary": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최 - 요양병원 선정기준 등 세부 추진계획 공개 및 의료계, 학계, 환자단체 등 의견수렴 -- 2027년 상반기 시범사업 참여기관 공모 및 간병급여 시행 - 보건복지부(장관 정은경)는 12월 9일(수) 13시 30분 상연재 별관(서울 중구 소재)에서 「요양병원 간병서비스 제도화 시범사업 추진계획」 공청회를 열어 요양병원 간병서비스의 질을 높이고 국민의 간병비 부담을 줄이기 위한 세부 추진계획(안)’을 공개하고 각계 의견을 들었다고 밝혔다. 복지부는 지난해 9월 ",
       "pubDate": "2026-12-09T13:35:00+09:00",
       "agency": "보건복지부",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "kind": "가이드라인·기준",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "식약처, 임신중지의약품 품목허가",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50591",
+      "summary": "",
+      "pubDate": "2026-12-09T11:05:39+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
       "official": true
     },
     {
       "title": "복지도 이제는 AI 시대, ‘복지분야 디지털 전환’ 성과 공유하고 확산 방안 논의",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzFJSUgyNDc3bW1waGI4ZjN2LXJyS2lmQnVtUjlSbU0tc3ZUNkx2ZkJRSGMwU2M0YUM4TFlBMGR1S1p2TEJJbWJKUWo2cHoyc2ZTTDRjTExJemdDY0RSa2NEVEk5MnZoV2cxcWR3bVdQZFphVjJnTlFUaU5TeXRhMUNYUnJ3YktUbHV6RXdoN2ktS01NaWNQYi1ORQ?oc=5",
-      "summary": "복지도 이제는 AI 시대, ‘복지분야 디지털 전환’ 성과 공유하고 확산 방안 논의 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492846&act=view",
+      "summary": "복지도 이제는 AI 시대, ‘복지분야 디지털 전환’ 성과 공유하고 확산 방안 논의 - 사회보장 AI 심포지엄 및 AX 스프린트 성과공유회 개최(12.9.~10.) - - AI와 데이터 기술 활용한 복지·돌봄 혁신 방향 모색 - - 심리케어 AI·지역특화 복지안내 AI 등 7개 사업 성과 공유 - 보건복지부(장관 정은경)와 한국사회보장정보원(원장 김현준)은 12월 9일(수)부터 10일(목)까지 이틀간 서울 코리아나호텔에서 ‘2026 사회보장 AI 심포지엄 및 복지분야 AX 스프린트 사업 성과공유회’를 개최했다고 밝혔다. 이번 행사는 ",
       "pubDate": "2026-12-09T10:35:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
       "title": "어린이재활의료기관 전국 66개소로 확대, 전문재활치료 접근성 높인다",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnBTdVo3Tjg5SEdyM3ZnSzRrYi1BQkFBbjNBamlwZ01NZEZaeGNHcHhjV0FZTEFXZWtkQVVtd3R2Yl9BdS1yRGc5dXR2VXFZc1VQYndERk1vSTVnbl8zOFF5dlRFTTJTYzlmV2YzZmstUVNFR0hnRk5xRVBOTEdic1pxSWRySXFYam8ycTVSYndVUHFNcTVzMHZPMA?oc=5",
-      "summary": "어린이재활의료기관 전국 66개소로 확대, 전문재활치료 접근성 높인다 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492844&act=view",
+      "summary": "어린이재활의료기관 전국 66개소로 확대, 전문재활치료 접근성 높인다 2027년 1월, 어린이재활의료기관 시범사업 기관 39개소 → 54개소로 확대 - - 내년까지 공공어린이재활의료병원센터 운영기관 10개소 → 13개소로 확대 - 【관련 국정과제】 79-3 장애인 개별 맞춤형 서비스 강화와 건강권 보장 보건복지부(장관 정은경)는 제3기(2027년 1월~2029년 12월) 어린이 재활의료기관 시범사업 기관을 54개소 지정했다고 밝혔다. 제2기보다 15곳(수도권 10곳, 비수도권 5곳) 늘어난 것으로, 공공어린이재활의료기관(13곳)을 더",
       "pubDate": "2026-12-09T10:12:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
@@ -138,12 +164,12 @@
     },
     {
       "title": "제3기 어린이 재활의료기관 지정·운영 시범사업 참여기관 지정 공고",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVhVUWZOT0VlOEp3NTlVZ2FBdzM4czJJOHhhTnJsUms5UlZvakNxTlpicWpOQjJZd1JvZ1RxSHdvTE5PcmpxZm9YNkowd0tIUWhsYnZpZzZ4VUdXRFN2UlY1Q3JzYXpwcXVHZmx4WnBrckNNaDlXMDhhTjFxVVI5ZG5XZDM1LXMybFBOT1R5LXdNMVFPRThKODY2bw?oc=5",
-      "summary": "제3기 어린이 재활의료기관 지정·운영 시범사업 참여기관 지정 공고 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492841&act=view",
+      "summary": "보건복지부 공고 제2026-962호 『제3기 어린이 재활의료기관 지정·운영 시범사업 참여기관 지정 공고』 「장애인 건강권 및 의료접근성 보장에 관한 법률」제18조의2(어린이 재활의료기관의 지정 등) 규정에 따라 제3기 어린이 재활의료기관을 지정하여 공고합니다. 2026년 12월 9일 보 건 복 지 부 장 관",
       "pubDate": "2026-12-09T09:30:00+09:00",
       "agency": "보건복지부",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
@@ -157,13 +183,83 @@
       "official": true
     },
     {
+      "title": "[보도참고] 식약처, 영유아 호흡기세포융합바이러스(RSV) 예방 항체의약품 개발 안내서 마련",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50590",
+      "summary": "",
+      "pubDate": "2026-12-09T08:12:30+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "기타 발표",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "[보도참고] 식약처, 의료기기 산업계와 현장심사 소통의 장 마련",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50586",
+      "summary": "",
+      "pubDate": "2026-12-09T08:04:01+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "‘정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대’ ‘2026 정보보호 산업인의 밤’ 기념행사 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188066",
+      "summary": "담당부서: 정보보호산업과",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "기타 발표",
+      "via": "api",
+      "official": true
+    },
+    {
+      "title": "「요양급여의 적용기준 및 방법에 관한 세부사항」 일부개정(수정)",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492837&act=view",
+      "summary": "보건복지부 고시 제2026 - 254호 「국민건강보험법」제41조제3항 및 제4항, 「국민건강보험법 시행령」 제19조제1항 관련 별표2 및 「국민건강보험 요양급여의 기준에 관한 규칙」제5조제2항에 의한 「요양급여의 적용기준 및 방법에 관한 세부사항을 다음과 같이 개정·발령합니다. 2026년 12월 8일 보건복지부장관 요양급여의 적용기준 및 방법에 관한 세부사항 일부개정고시 □ 주요내용 ○ 자658 경피적 대동맥판삽입 급여기준 개정 * (수정) 별지 제39호 서식 본문 고시 제2026-00호, 2026. 00. 00. → 제2026-2",
+      "pubDate": "2026-12-08T17:24:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492835&act=view",
+      "summary": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의 - 복지부 제1차관 주재, 의료정보보호 협의체 제1차 회의(12.8.) 개최 - - 의료기관 보안관제 확대, 의료정보시스템 복원력 강화 방안 모색 - 보건복지부는 12월 8일(화) 16시 현수엽 제1차관 주재로 서울성모병원에서 의료정보보호 협의체(이하 ‘협의체’) 제1차 회의를 개최해 갈수록 정교화되는 사이버 위협으로부터 국민의 소중한 의료정보를 보호하고, 안전한 의료서비스 환경을 조성하기 위한 방안을 논의하였다. 이번 회의는 지난 11월 12일 열린",
+      "pubDate": "2026-12-08T16:24:00+09:00",
+      "agency": "보건복지부",
+      "kind": "기타 발표",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "지역의사 선발부터 정착까지 체계적 지원, 지역의사지원센터 내년 1월 출범",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492832&act=view",
+      "summary": "지역의사 선발부터 정착까지 체계적 지원, 지역의사지원센터 내년 1월 출범 - 내년 1월부터 중앙지원센터 1개소, 권역지원센터 8개소 운영 - - 중앙지원센터 수탁기관으로 국립중앙의료원(NMC)·의대협회(KAMC) 컨소시엄 지정 -- 지역의사지원센터 간담회 개최해 개소 준비 상황 점검 - 【관련 국정과제】 84-3. 지역·필수·공공의료 인력 양성 및 확보 보건복지부(장관 정은경)는 12월 8일(화) 15시 서울 중구 비즈허브 서울센터에서 「지역의사지원센터 간담회」를 개최해 2027학년도 지역의사선발전형 첫 입학생 맞이에 앞서, 내년 ",
+      "pubDate": "2026-12-08T15:02:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
       "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXNZOXFwMHVTZnFjZzZtaFVteDZIWkdiY0FtTWxYTEZYaVdJcDE1dmJhNDQ4cEhidklwcElkX20xYmZKWmhwbXB3RTRzdjlpcUFDdlpuaFktWlVHQzNhVHJPWC05TVF3T2ZRcy1BMWUyd3hKWm5GNHUtbUI2MGJUUDRPMm9uRl9NazQ3VWVsaDBMSXR5bkIwanhTZw?oc=5",
-      "summary": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492831&act=view",
+      "summary": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승 - 2027년도 상반기 전공의(레지던트 1년차) 전기모집 지원 결과 발표 - - 3,182명 모집에 3,242명 지원(101.9%) - 보건복지부(장관 정은경)는 12월 2일(수)부터 12월 4일(금)까지 진행한 2027년도 상반기 전공의(레지던트 1년차) 전기모집* 지원 결과를 발표하였다. 총 142개 수련병원에서 진행한 전기모집 결과, 모집 정원 3,182명 중 지원 인원 3,242명으로 101.9%의 지원율을 기록하였다. * 레지던트 1년차 모집은 전",
       "pubDate": "2026-12-08T14:13:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "“지역의 우수 아동정책, 전국으로 확산한다” 2026년 아동정책성과보고회 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492829&act=view",
+      "summary": "“지역의 우수 아동정책, 전국으로 확산한다” 2026년 아동정책성과보고회 개최 - 아동정책시행계획 및 영향평가 우수 지방정부 시상 - - 전남광주통합특별시, 강원특별자치도, 부산광역시 최우수 지방정부 선정 - - 지역 맞춤형 양육·돌봄 정책부터 아동 참여권·디지털 권리 보장까지 우수사례 공유·확산 - 보건복지부(장관 정은경)와 국가아동권리보장원(원장 김유임)은 12월 8일(화) 14시 국가아동권리보장원 대회의실(서울시 중구)에서 ‘2026년 아동정책성과보고회’를 개최한다고 밝혔다. 이번 성과보고회에서는 아동정책시행계획 및 아동정책영",
+      "pubDate": "2026-12-08T14:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "가이드라인·기준",
+      "via": "rss",
       "official": true
     },
     {
@@ -178,12 +274,12 @@
     },
     {
       "title": "「중앙지역의사지원센터」 수탁기관 지정 결과 공고",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUpmeWdvaE0xMGhpTFZmQlFYRjNyTWNPWVJ2NkwxbV9FalBXZGpkZkJPOFRxMjdaWUFzMjVSdVFYZ3QyVVhTYmlrZWpXWXRScVNTN090YzRxVUVOanJNcENaRUxBQ0toRmFxajRVTWJrWWNrYUw0NnI3Q2w3R2t5bnRqclZRUjFDeDJXd2pEU1E5WmZxa21LM0NhSQ?oc=5",
-      "summary": "「중앙지역의사지원센터」 수탁기관 지정 결과 공고 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492824&act=view",
+      "summary": "보건복지부 공고 제2026–957호 「지역의사의 양성 및 지원 등에 관한 법률」 제14조제2항, 같은 법 시행령 제11조 및 「지역의사 지원 등에 관한 고시」 제13조제2항·제6항에 의거, 보건복지부 공고 제2026-890호(2026.11.19.)와 관련하여 ‘중앙지역의사지원센터’ 수탁기관 지정 결과를 아래와 같이 공고합니다. 2026년 12월 8일 보건복지부장관 □ 수탁기관 지정 결과 구분 지정기관 중앙지역의사지원센터 국립중앙의료원(NMC)· (사)한국의과대학·의학전문대학원협회(KAMC) 컨소시엄(공동 수탁) * 위탁기간: 위탁협",
       "pubDate": "2026-12-08T10:57:00+09:00",
       "agency": "보건복지부",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
@@ -197,13 +293,13 @@
       "official": true
     },
     {
-      "title": "K-보건의료 빅데이터 정책 노하우 아세안 10개국으로 확산",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JSTdjSjBwanV1eEtzeklCcVVTNXlkOHh1ajFteVk0Y1JBZWJZTnNMczVvVmlIakw5Xzd0TmF4emMxT2tNdTlsamZNOXhRSzBJNGRUSm9DdEZ5Q2QyV0lVZndpWUxOejNSRGZaNEFXRWd1Q0ZPYkE?oc=5",
-      "summary": "K-보건의료 빅데이터 정책 노하우 아세안 10개국으로 확산 대한민국 정책브리핑",
-      "pubDate": "2026-12-08T05:15:43+09:00",
-      "agency": "정부 보도자료 (검색)",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "title": "K-문샷 인공지능 신약 임무, 핵심기술·연구역량 결집 본격화",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188061",
+      "summary": "담당부서: 첨단바이오기술과",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "기타 발표",
+      "via": "api",
       "official": true
     },
     {
@@ -227,23 +323,73 @@
       "official": true
     },
     {
-      "title": "2027년 성인 암생존자통함지지사업 수행기관 신규 선정 공모",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlNXU3pVa1lsbjFPN1BoZ3V2SHFyRzh0SzJMbWtQQ1VWaEtwdl84ZEtPOE5oa2ZtY0FsUHdGb0U3Y25lbmxmM2IxVnhTbWlRZHZOd0JWXzNlU0pQMk1nNlgzMlVJZmNob29CMHBBVnc3N3FSSE9Ka2hOemQ3LWdwRWh2QVl6T1d6Q1E?oc=5",
-      "summary": "2027년 성인 암생존자통함지지사업 수행기관 신규 선정 공모 보건복지부 대표홈페이지",
-      "pubDate": "2026-12-07T17:00:00+09:00",
+      "title": "[보도참고] 식약처, ‘NEXT-G, 의약품 심사의 미래를 설계하다’ 주제로 워크숍 개최",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50581",
+      "summary": "",
+      "pubDate": "2026-12-07T16:12:39+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "변화하는 자살 위험에 선제 대응, 지역 중심 자살예방사업 발전 방향 모색",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492814&act=view",
+      "summary": "변화하는 자살 위험에 선제 대응, 지역 중심 자살예방사업 발전 방향 모색 - 보건복지부·한국생명존중희망재단, 「2026년 자살예방 콘퍼런스」 개최 - - 경남·충북 옥천 등 지역별 우수사례 공유, 현장 중심 자살예방망 강화 - 【관련 국정과제】85-4 지역사회 정신건강 관리체계 확립 보건복지부(장관 정은경)와 한국생명존중희망재단(이사장 정윤순, 이하 재단)은 오는 12월 7일(월)부터 8일(화)까지 이틀간 부산 아스티호텔에서 ‘현장을 잇고, 내일을 준비하다’를 주제로 「2026년 자살예방 콘퍼런스」를 개최했다. 이번 행사는 빠르게 ",
+      "pubDate": "2026-12-07T14:33:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492812&act=view",
+      "summary": "보건복지부 고시 제2026 - 253호 「국민건강보험법 시행령」 제21조제2항·3항 및 「국민건강보험 요양급여의 기준에 관한 규칙」 제8조제2항부터 제5항까지, 제9조제1항, 제11조제1항, 제12조제2항 및 제13조 제1항·제3항에 의한 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」를 다음과 같이 개정·발령합니다. 2026년 12월 7일 보건복지부장관 건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수 일부개정고시 □ 주요내용 ○ 스캐노그램 단일수가 신설 ○ 복강경·흉강경·관절경하 수술 상대가치점수 조정 ○ 조영 ",
+      "pubDate": "2026-12-07T11:35:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "K-보건의료 빅데이터 정책 노하우 아세안 10개국으로 확산",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492810&act=view",
+      "summary": "K-보건의료 빅데이터 정책 노하우 아세안 10개국으로 확산 - 보건복지부·한국보건복지인재원, 한-아세안협력기금(AKCF)으로 아세안 10개국 공무원 초청 연수 개최 - - 2028년까지 3단계 추진, 기초역량 강화부터 글로벌 정책포럼까지 협력 확대 - 보건복지부(장관 정은경)와 한국보건복지인재원(원장 은민수)은 12월 7일(월) 충북 오송 한국보건복지인재원에서 「공공 보건의료 빅데이터 정책 역량 강화 사업」의 첫 국내 초청 연수 입교식을 개최하였다. 이번 연수는 한국의 데이터 기반 보건행정 노하우를 공유함으로써 아세안의 디지털 헬스",
+      "pubDate": "2026-12-07T10:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
       "title": "거동 불편 장기요양 어르신, 집에서 ‘자립훈련’ 받고 건강한 일상 생활하세요",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmNXdzhmQVFkTkhRUkU0empaV1N3ZWlnYmJuVDBwY04tZEhadEtwb0JoOXBHbXVWaUxsX3BmaGo4b2RzOXg0Tmcxa2lRSC1TWEo5VEpNb2dtYWp3X0Q2ZGgwa3NybVJiNXVPdzJDSmZNZTRlc2hDTl9qTHhiTHJicmtCZU5CT3Y3ZjdualM3TU9jaVR1bE9qMjRsdw?oc=5",
-      "summary": "거동 불편 장기요양 어르신, 집에서 ‘자립훈련’ 받고 건강한 일상 생활하세요 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492809&act=view",
+      "summary": "거동 불편 장기요양 어르신, 집에서 ‘자립훈련’ 받고 건강한 일상 생활하세요 - 장기요양 재택자립훈련 시범사업 참여 재택의료센터 62개소 선정, 12월 7일부터 서비스 시작 -- 물리·작업치료사가 어르신 댁 방문해 일상생활 동작 훈련 등 제공 - 【관련 국정과제】78-2. 지역사회통합돌봄 대상자 및 장기요양, 돌봄, 의료, 주거 등 서비스 확대 보건복지부(장관 정은경)는 12월 7일(월)부터 「장기요양 재택자립훈련 시범사업」을 실시한다고 밝혔다. 이번 시범사업은 거동이 불편한 장기요양 어르신이 집에서 건강하게 생활하실 수 있도록 일",
       "pubDate": "2026-12-07T10:03:00+09:00",
       "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "2027년 성인 암생존자통함지지사업 수행기관 신규 선정 공모",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492807&act=view",
+      "summary": "보건복지부 공고 제2026-951호 「성인 암생존자통합지지사업 수행기관」을 다음과 같이 공모하니, 관련 기관의 적극적인 참여를 바랍니다. 2026년 12월 7일 보건복지부장관",
+      "pubDate": "2026-12-07T09:19:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "[보도참고] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50580",
+      "summary": "",
+      "pubDate": "2026-12-07T07:58:42+09:00",
+      "agency": "식품의약품안전처",
       "kind": "기타 발표",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
@@ -278,12 +424,12 @@
     },
     {
       "title": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHNCcnBNTU5XeHRfUWJCUWNPN2RNbnljS0ZTeXM5Q3AyRE4ybkdCdFg2N1laSEpYTHRYTHMweUs3VlFGUmNkZXNuRjFrM0tqbWhjYzdIXzBTZEp0RGhNS3drZFNseDc4cS1qczlkYmpwbDBkQTBxeW1SdW1BUGx1NWxtR2htOWlXajZrYVYzRnRuY1FoNjNsd2NuQQ?oc=5",
-      "summary": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492800&act=view",
+      "summary": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립 - 제1차 공공보건의료정책심의위원회에서 제3차 공공보건의료 기본계획 심의·의결 -- 공공의료 거버넌스 전환 공공의료기관 기능 및 역할 강화 공공의료 인력 및 기반 강화 3대 추진전략 및 11개 중점과제 추진 - 보건복지부(장관 정은경)는 12월 4일(금) 오후 4시 제1차 공공보건의료정책심의위원회(위원장 : 정은경 보건복지부 장관)를 개최하여, 제3차 공공보건의료 기본계획(2026∼2030)을 심의·의결하였다. 이번 계획은 중앙과 지역의 공공의료 거버넌스 체계화",
       "pubDate": "2026-12-04T18:11:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
@@ -297,6 +443,16 @@
       "official": true
     },
     {
+      "title": "건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수 정정고시",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492796&act=view",
+      "summary": "보건복지부 고시 제2026 - 251호 「국민건강보험법 시행령」 제21조제2항·3항 및 「국민건강보험 요양급여의 기준에 관한 규칙」 제8조제2항부터 제5항까지, 제9조제1항, 제11조제1항, 제12조제2항 및 제13조 제1항·제3항에 의한 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」(보건복지부 고시 제2026-238호, 2026.11.23.)를 다음과 같이 정정 고시합니다. 2026년 12월 4일 보건복지부장관 건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수 정정고시 □ 주요내용 ○ 보건복지부 고시 제2026-",
+      "pubDate": "2026-12-04T14:26:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
       "title": "국회 입법조사처, 국회 인공지능 전환·활용 협력 논의",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wenUxXzFhWmtwOXE5c0hlMVJJNnVBS21rX0owaktuMXVnUk1hMUt0ZkZud29tSnZqdFE1b3c5QTZyNVJNRXRvSFVWa19GdEFrQV9qNlVzRjNVZW9CdDZkaGhwNjlGUFU?oc=5",
       "summary": "국회 입법조사처, 국회 인공지능 전환·활용 협력 논의 국가인공지능전략위원회",
@@ -307,13 +463,53 @@
       "official": true
     },
     {
+      "title": "의료서비스 이용 기록 없는 6세 이하 아동 61,701명 조사 완료",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492795&act=view",
+      "summary": "의료서비스 이용 기록 없는 6세 이하 아동 61,701명 조사 완료 - 의료기관 미진료예방접종 미접종영유아 건강검진 미검진한 6세 이하 아동 조사 완료, 17,786명에게 복지 서비스 연계 -- 내년부터 의료미이용 아동 대상 소재·안전 조사 정례화 - 복지 서비스 연계 사례 (사례1) A아동(1세)은 생후 12개월 동안 건강검진이나 예방접종을 받은 기록이 없어 조사 대상자로 선정되었다. 읍면동에서 아동의 가정을 방문한 결과 아동의 영양상태가 불량했고, 보호자의 정신건강 문제로 가정환경이 지저분하고 정리되지 않은 상태였다. 읍면동에서",
+      "pubDate": "2026-12-04T13:30:00+09:00",
+      "agency": "보건복지부",
+      "kind": "기타 발표",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "캄보디아 재활의료서비스 기반 강화 위한 국내 역량 전수, 작업·언어재활까지 영역 넓혔다",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492794&act=view",
+      "summary": "캄보디아 재활의료서비스 기반 강화 위한 국내 역량 전수, 작업·언어재활까지 영역 넓혔다 - 국립재활원, 캄보디아 의료진 14명 대상 4주간 전문 교육 및 임상실습 실시 -- 작업치료·언어재활 전문인력 양성 및 다학제적 재활서비스 제공 위한 현지 전문인력 역량 강화 - 국립재활원(원장 김동아)은 캄보디아 재활의료인력을 대상으로 실시한 4주간(11월 9일~12월 4일)의 초청연수를 마무리하고, 12월 4일 코리아나 호텔에서 수료식을 개최했다고 밝혔다. 이번 초청연수는 한국국제보건의료재단(KOFIH)이 주관하는 「캄보디아 재활의료서비스 ",
+      "pubDate": "2026-12-04T13:29:00+09:00",
+      "agency": "보건복지부",
+      "kind": "기타 발표",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "정신응급 상황에 제때 치료받도록 급성기 집중치료병상 1,115개로 확대",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492790&act=view",
+      "summary": "정신응급 상황에 제때 치료받도록 급성기 집중치료병상 1,115개로 확대 - 328개 병상 추가 확보로 지역별 치료 역량 강화, 2030년까지 2,000개 확보 계획 - 보건복지부(장관 정은경)는 정신질환이 처음 발병하거나 증상이 갑자기 악화된 환자가 가까운 지역에서 제때 치료받을 수 있도록 급성기 정신질환 집중치료병상 328개를 추가 확보하여 전국 50개 의료기관에서 총 1,115병상을 운영한다고 밝혔다. 정신질환은 발병 초기나 증상이 급격히 악화되는 시기에 신속하고 집중적인 치료를 받는 것이 환자의 회복과 일상 복귀에 중요하나, ",
+      "pubDate": "2026-12-04T10:33:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492789&act=view",
+      "summary": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의 - 복지부, 중국 국가위생건강위원회 주최 ‘제19차 한·중·일 보건장관회의(12.4)’ 참석 - - 디지털·AI시대 환자중심 의료, 치매 돌봄 및 감염병 감시 관련 사례공유·협력 모색 - 보건복지부(장관 정은경)는 12월 4일(금), 오전 10시 30분 화상으로 개최된 「제19차 한·중·일 보건장관회의」에 참석하여 중국·일본 및 세계보건기구 서태평양지역사무처와 함께 아시아·태평양 지역의 보건의료 및 건강한 노화를 위한 주요 현안과 정책 사례를 공유하고, 협력 방안을 ",
+      "pubDate": "2026-12-04T10:32:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
       "title": "보건복지부 국립대병원정책과 파견근무자 모집 안내(지방자치단체 공무원 대상)",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3FYa2JQUUVEWTdiMktFVXNDcW5GOEg1QmZiQzFRbUlDZ2V6cll6SmZyV1Z1bXplUGNPcnZ2Y1dqRENQY2g3UVh3U2NFTldkdlhpcTJ2MWotWkpzcEhZWWJXZmpBWm9IWVA4Ynh2d0dFMzdpOFhzSjdrSTdsZDBXdndrOGRGLVF4ZjM1YkI1dVZSVWVRcGdfNW05dw?oc=5",
-      "summary": "보건복지부 국립대병원정책과 파견근무자 모집 안내(지방자치단체 공무원 대상) 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492788&act=view",
+      "summary": "보건복지부 공고 2026-948호 ○ 모집인원 : 지자체 행정직, 보건직 또는 시설직 6～8급 공무원 1명 ○ 근무형태 : 파견근무 (「지방공무원임용령」 제27조의2에 의함) ○ 근무기간 : ‘27. 1월 중, 파견일로부터 1년 (필요시 연장 가능) ○ 근 무 처 : 보건복지부 지역필수공공의료실 국립대병원정책과 * 소재지 : 세종특별자치시 도움4로, 정부세종청사 10동 7층 ○ 업무내용 : 지역 국립대병원 설립관련 지원 업무 및 권역책임의료기관 지원 관련 업무 * 업무분장에 따라 업무 내용은 달라질 수 있음 ○ 추진일정 - 공고 및",
       "pubDate": "2026-12-04T09:32:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
@@ -324,6 +520,16 @@
       "agency": "국가인공지능전략위원회",
       "kind": "지원사업·정책",
       "via": "gnews",
+      "official": true
+    },
+    {
+      "title": "[관계부처 합동] 모두가 인공지능의 혜택을 누리고 있는가? 제2회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188039",
+      "summary": "담당부서: 인공지능안전신뢰지원과",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "지원사업·정책",
+      "via": "api",
       "official": true
     }
   ]

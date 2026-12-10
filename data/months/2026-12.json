@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-10T17:23:34.137433+09:00",
+ "generated_at": "2026-12-10T18:36:08.426872+09:00",
  "prev_month": "2026-11",
  "collected_days": 10,
  "first_day": "2026-12-01",
  "last_day": "2026-12-10",
- "total": 2946,
+ "total": 2975,
  "prev_total": 6006,
  "by_region": {
-  "국내": 1843,
-  "일간지": 611,
-  "해외": 409,
+  "국내": 1855,
+  "일간지": 627,
+  "해외": 410,
   "정부": 83
  },
  "weekly": {
@@ -21,24 +21,24 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 141,
-   "국내": 849,
-   "일간지": 353,
+   "해외": 142,
+   "국내": 861,
+   "일간지": 369,
    "정부": 41
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 576,
+   "count": 580,
    "prev": 1237,
-   "delta": -661
+   "delta": -657
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 493,
+   "count": 496,
    "prev": 1103,
-   "delta": -610
+   "delta": -607
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -48,15 +48,15 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 232,
+   "count": 234,
    "prev": 717,
-   "delta": -485
+   "delta": -483
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 170,
+   "count": 171,
    "prev": 400,
-   "delta": -230
+   "delta": -229
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -66,15 +66,15 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 142,
+   "count": 145,
    "prev": 0,
-   "delta": 142
+   "delta": 145
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 141,
+   "count": 144,
    "prev": 407,
-   "delta": -266
+   "delta": -263
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -90,21 +90,21 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 72,
+   "count": 73,
    "prev": 96,
-   "delta": -24
+   "delta": -23
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 62,
+   "count": 72,
    "prev": 116,
-   "delta": -54
+   "delta": -44
   },
   {
    "name": "일간지 · KBS",
-   "count": 55,
+   "count": 56,
    "prev": 0,
-   "delta": 55
+   "delta": 56
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -156,9 +156,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 16,
+   "count": 17,
    "prev": 0,
-   "delta": 16
+   "delta": 17
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -206,7 +206,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 111,
+   "count": 117,
    "prev": 118,
    "status": ""
   },
@@ -218,19 +218,19 @@
   },
   {
    "word": "서울대병원",
-   "count": 79,
+   "count": 81,
    "prev": 208,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 57,
+   "count": 58,
    "prev": 100,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 53,
+   "count": 54,
    "prev": 114,
    "status": ""
   },
@@ -242,7 +242,7 @@
   },
   {
    "word": "아산병원",
-   "count": 40,
+   "count": 41,
    "prev": 106,
    "status": ""
   },
@@ -262,6 +262,12 @@
    "word": "포럼",
    "count": 35,
    "prev": 97,
+   "status": ""
+  },
+  {
+   "word": "구글",
+   "count": 34,
+   "prev": 54,
    "status": ""
   },
   {
@@ -289,12 +295,6 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 32,
-   "prev": 54,
-   "status": ""
-  },
-  {
    "word": "상급종합병원",
    "count": 28,
    "prev": 38,
@@ -302,8 +302,14 @@
   },
   {
    "word": "질병관리청",
-   "count": 22,
+   "count": 27,
    "prev": 18,
+   "status": ""
+  },
+  {
+   "word": "건보공단",
+   "count": 25,
+   "prev": 38,
    "status": ""
   },
   {
@@ -316,12 +322,6 @@
    "word": "딥노이드",
    "count": 20,
    "prev": 30,
-   "status": ""
-  },
-  {
-   "word": "건보공단",
-   "count": 20,
-   "prev": 38,
    "status": ""
   }
  ],
@@ -1503,6 +1503,17 @@
    "importance": 7
   },
   {
+   "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEw4YV84TlNiUWV5VlpEUlR3a2t0SFN2NVBreXlIdlhHSGhSekdRdVVEUXpNMnJmbzZZLVhCUTJTb3pSeUt5WTRJejFZMUd2WmZQcTI0YVZrWjlyc3FfSmlTX2k1OE9qR0ZpaTYzR0Z3aXpCNzAzNUdWZHZRRk84X0ZXQ0U4TlpHU1E?oc=5",
+   "date": "2026-12-09",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "STAT",
+   "importance": 7
+  },
+  {
    "title": "Who should bear liability when clinical AI goes wrong?",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejJINGlPTmU0OXU1OElLV2hZUi1zSG1QRlpLQzVmQnduRmhKRUFiQ2Z6di1EcmRkcmMzYTYwcHJmZDhOWURDZVJncldCbENJanpqeEVzZWdnZUp3MFktWkNGeHp1c3dZZHc4U2l6cUE4SFlDelg2elpTYWZPQ2ExUlFfT1BBTTdXbE1Od0liME1UcHpULXc?oc=5",
    "date": "2026-12-08",
@@ -1522,17 +1533,6 @@
    "score": 3,
    "similar_count": 0,
    "source": "MedCity News",
-   "importance": 6
-  },
-  {
-   "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm1KYlR2TUFrdjFDVWUwOW1qZ3RYeXY3WFRfZU5zZk9hRFJ4QjYwN0pBMzJGSnU1b1hEYTNCbnVXNWpCdmpRNTY0UFFZdzZUS1lqdl9BVTVLTThrQVFzRi1kMS1zUU5QUGRWYjgzdGxDYkpTYkdDeDJmLV9QcGxxYi1JVm5ieXBsVzg0enRfNkNaUm9TV3FxNHREMWsweG9xV3lfWkxMbC1FM3d0MFo2YXI2VjZrci1wZnBJY2tsZkR3M3ZvM3FwdA?oc=5",
-   "date": "2026-12-04",
-   "category": "해외 연구·학술",
-   "region": "해외",
-   "score": 3,
-   "similar_count": 0,
-   "source": "Fierce Healthcare",
    "importance": 6
   }
  ],
@@ -1808,6 +1808,41 @@
     "importance": 26
    }
   ],
+  "일간지 · 동아일보": [
+   {
+    "title": "서울아산병원, ‘2026 대한민국 존경받는 의료대상’ 환자만족도 최우수 병원 부문 대상 수상",
+    "link": "https://www.donga.com/news/Economy/article/all/20261210/135176122/1",
+    "date": "2026-12-10",
+    "category": "동아일보",
+    "region": "일간지",
+    "score": 8,
+    "similar_count": 0,
+    "source": "donga.com",
+    "importance": 11
+   },
+   {
+    "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함",
+    "link": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
+    "date": "2026-12-03",
+    "category": "동아일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "donga.com",
+    "importance": 9
+   },
+   {
+    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’ 척추·관절병원으로 확대",
+    "link": "https://www.donga.com/news/Economy/article/all/20261202/135133064/1",
+    "date": "2026-12-02",
+    "category": "동아일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "donga.com",
+    "importance": 9
+   }
+  ],
   "일간지 · 조선일보": [
    {
     "title": "큰 병원은 중증환자·지역 병원은 필수진료…공공의료 역할 나눈다",
@@ -2050,41 +2085,6 @@
     "score": 6,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 9
-   }
-  ],
-  "일간지 · 동아일보": [
-   {
-    "title": "비대면 진료 플랫폼 ‘굿닥’, 9만여 명 개인정보 유출… 병원 접수 내역도 포함",
-    "link": "https://www.donga.com/news/Society/article/all/20261203/135138125/1",
-    "date": "2026-12-03",
-    "category": "동아일보",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "donga.com",
-    "importance": 9
-   },
-   {
-    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’ 척추·관절병원으로 확대",
-    "link": "https://www.donga.com/news/Economy/article/all/20261202/135133064/1",
-    "date": "2026-12-02",
-    "category": "동아일보",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "donga.com",
-    "importance": 9
-   },
-   {
-    "title": "건강검진서 고혈압 의심돼도 병원 진료 22.7%…AI가 사후관리 돕는다",
-    "link": "https://www.donga.com/news/It/article/all/20261202/135127886/2",
-    "date": "2026-12-02",
-    "category": "동아일보",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "donga.com",
     "importance": 9
    }
   ],

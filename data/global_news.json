@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T17:16:31.245916+09:00",
+  "generated_at": "2026-12-10T18:34:17.258106+09:00",
   "window_hours": 48,
-  "count": 80,
-  "filtered_out": 553,
+  "count": 78,
+  "filtered_out": 538,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
@@ -57,6 +57,23 @@
       "queries": [
         "FDA artificial intelligence guidance medical",
         "CMS artificial intelligence health"
+      ],
+      "sources": [
+        "STAT"
+      ],
+      "preferred": true,
+      "score": 4
+    },
+    {
+      "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEw4YV84TlNiUWV5VlpEUlR3a2t0SFN2NVBreXlIdlhHSGhSekdRdVVEUXpNMnJmbzZZLVhCUTJTb3pSeUt5WTRJejFZMUd2WmZQcTI0YVZrWjlyc3FfSmlTX2k1OE9qR0ZpaTYzR0Z3aXpCNzAzNUdWZHZRRk84X0ZXQ0U4TlpHU1E?oc=5",
+      "source": "STAT",
+      "source_url": "https://www.statnews.com",
+      "pubDate": "2026-12-09T19:18:43+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA AI-enabled medical devices",
+        "FDA artificial intelligence guidance medical"
       ],
       "sources": [
         "STAT"
@@ -187,22 +204,6 @@
         "Building Better Healthcare"
       ],
       "preferred": false,
-      "score": 3
-    },
-    {
-      "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEw4YV84TlNiUWV5VlpEUlR3a2t0SFN2NVBreXlIdlhHSGhSekdRdVVEUXpNMnJmbzZZLVhCUTJTb3pSeUt5WTRJejFZMUd2WmZQcTI0YVZrWjlyc3FfSmlTX2k1OE9qR0ZpaTYzR0Z3aXpCNzAzNUdWZHZRRk84X0ZXQ0U4TlpHU1E?oc=5",
-      "source": "STAT",
-      "source_url": "https://www.statnews.com",
-      "pubDate": "2026-12-09T19:18:43+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA AI-enabled medical devices"
-      ],
-      "sources": [
-        "STAT"
-      ],
-      "preferred": true,
       "score": 3
     },
     {
@@ -496,21 +497,20 @@
       "score": 2
     },
     {
-      "title": "AI could be working alongside doctors across Europe by 2030",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQREVRYVg5TmxEUFZXdzBabHJ6MzlxbDVvNHJnWEVSaDB4TjZPWHVacUk3cEhSb1ljNFk3Q3ZHNWhRTTZHTzdYa21NM2FvSW1kZnc4ZW93MGxHUms4cU9ueDFxbGdfMjJzME9fS3lCODlfSFl3MnRGeVlsYks5RGVrUVB0cEdFMEgtX0ctZnhGeS04VW8xVTV1cVBn?oc=5",
-      "source": "EU Perspectives",
-      "source_url": "https://euperspectives.eu",
-      "pubDate": "2026-12-08T17:21:22+09:00",
-      "category": "해외 정책·규제 (유럽·영국)",
+      "title": "Medibank (ASX:MPL): How Do Health Programs, Cyber Security and AI Governance Shape Its Sustainability Approach?",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYXgwZ1l2d215X1FpVXlDUmVrbTlsNkUzZUE2MUhkdWxJV3R2Uk9oT291NEJ3ZVlFQXMxT0RfQ1IyeTB0bm15YlhValJMS1VkbWhPa0NoZmxERThZdTJHMk9Dd0Fma0I4NnV5ZjRtTzI2RXI3QVduVndYOUd4bGprMnFoZmdKOV96MktnVnRwLUV2Vi1xZ0I1Z0kzTTR3RC16WHRMS2VUNTRodThqblNUb2VpbDhDVDRzNjNMZ2lYTlRGMndjVXh0SHE5OEF2MENXR242Z01XSlhGZTF2?oc=5",
+      "source": "Kalkine",
+      "source_url": "https://kalkine.com.au",
+      "pubDate": "2026-12-10T18:11:00+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "EU AI Act medical devices",
-        "European Health Data Space AI"
+        "health system AI governance"
       ],
       "sources": [
-        "EU Perspectives"
+        "Kalkine"
       ],
       "preferred": false,
-      "score": 2
+      "score": 1
     },
     {
       "title": "How Mayo Clinic is using AI to improve healthcare",
@@ -1292,38 +1292,6 @@
       ],
       "sources": [
         "TMX Newsfile"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Google MedGemma 2 Medical AI Models Can Run Fully Offline",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDVXY4bTR3dkkzc1ozbm9lQTdaNTFaZkJGS0hEVEs5cE1QenVYYkNOYnFoNnR0M0RiNkk2TnE4cGRpaFJRazZjU3ZJdXRnSHlIUEx3Z1hPYURBSXA4N0pOa3dKYW0ySklhdWgyOUdtdFA?oc=5",
-      "source": "ShiftDelete.Net",
-      "source_url": "https://shiftdelete.net",
-      "pubDate": "2026-12-08T18:16:57+09:00",
-      "category": "해외 정책·규제 (유럽·영국)",
-      "queries": [
-        "European Health Data Space AI"
-      ],
-      "sources": [
-        "ShiftDelete.Net"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Rare diseases in Ghana: Can AI help close the diagnostic gap?",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR1daS01DT2VDbm9VTXlTZXlsQ2tLUUR4Ni1KTjQ0NlYwUENxY2dnd1BOUzl6NmRzc1FaYmMwYTNaNHkzejlOOXpYcVFlZGpRelNRMXhtSE40d2pyeFZaLWZDamNRWEtTNHNiNC1FVVl2c3lOSXpVekZLeVdtdGJhVk5FSWY5ZDJFMG9ESQ?oc=5",
-      "source": "Asaase Radio",
-      "source_url": "https://asaaseradio.com",
-      "pubDate": "2026-12-08T17:41:50+09:00",
-      "category": "해외 연구·학술",
-      "queries": [
-        "Nature Medicine artificial intelligence"
-      ],
-      "sources": [
-        "Asaase Radio"
       ],
       "preferred": false,
       "score": 1
