@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-11T18:45:27.816881+09:00",
+ "generated_at": "2026-12-11T19:57:36.346637+09:00",
  "prev_month": "2026-11",
  "collected_days": 11,
  "first_day": "2026-12-01",
  "last_day": "2026-12-11",
- "total": 3258,
+ "total": 3271,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2001,
-  "일간지": 712,
-  "해외": 449,
+  "국내": 2005,
+  "일간지": 715,
+  "해외": 455,
   "정부": 96
  },
  "weekly": {
@@ -21,24 +21,24 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 181,
-   "국내": 1007,
-   "일간지": 454,
+   "해외": 187,
+   "국내": 1011,
+   "일간지": 457,
    "정부": 54
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 623,
+   "count": 625,
    "prev": 1237,
-   "delta": -614
+   "delta": -612
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 534,
+   "count": 536,
    "prev": 1103,
-   "delta": -569
+   "delta": -567
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -66,15 +66,15 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 161,
+   "count": 162,
    "prev": 0,
-   "delta": 161
+   "delta": 162
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 150,
+   "count": 153,
    "prev": 238,
-   "delta": -88
+   "delta": -85
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -107,28 +107,28 @@
    "delta": 67
   },
   {
+   "name": "해외 · 해외 정책·규제 (유럽·영국)",
+   "count": 59,
+   "prev": 87,
+   "delta": -28
+  },
+  {
    "name": "정부 · 보건복지부",
    "count": 59,
    "prev": 12,
    "delta": 47
   },
   {
-   "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 57,
-   "prev": 87,
-   "delta": -30
-  },
-  {
    "name": "일간지 · 한겨레",
-   "count": 54,
+   "count": 55,
    "prev": 87,
-   "delta": -33
+   "delta": -32
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 53,
+   "count": 54,
    "prev": 117,
-   "delta": -64
+   "delta": -63
   },
   {
    "name": "일간지 · 한국일보",
@@ -138,9 +138,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 48,
+   "count": 49,
    "prev": 68,
-   "delta": -20
+   "delta": -19
   },
   {
    "name": "일간지 · JTBC",
@@ -224,7 +224,7 @@
   },
   {
    "word": "국회",
-   "count": 61,
+   "count": 62,
    "prev": 100,
    "status": ""
   },
@@ -1558,6 +1558,17 @@
    "importance": 7
   },
   {
+   "title": "State medical boards push for AI oversight",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbG9KV3NPMW1xYnRfdjcxb1BrRUN3SF92cW5TQk5sY0xkQUJLYUhhRXNhbjBaaTZMZmdrbDBBSVlBR1VJQWtoWXl3WWo1cnhyZjdCUU5fbmdRMHhwZVlfV3Y1UGh6bzhXczZZd0lBRW1kT25kNkkxUnEzd0pjZjVBX293?oc=5",
+   "date": "2026-12-11",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "Axios",
+   "importance": 7
+  },
+  {
    "title": "An academic perspective on the hidden risks of hospital AI",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
    "date": "2026-12-11",
@@ -1571,17 +1582,6 @@
   {
    "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
-   "date": "2026-12-10",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "STAT",
-   "importance": 7
-  },
-  {
-   "title": "The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5",
    "date": "2026-12-10",
    "category": "해외 정책·규제 (미국)",
    "region": "해외",
