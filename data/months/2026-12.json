@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-11T19:57:36.346637+09:00",
+ "generated_at": "2026-12-12T07:27:08.404884+09:00",
  "prev_month": "2026-11",
- "collected_days": 11,
+ "collected_days": 12,
  "first_day": "2026-12-01",
- "last_day": "2026-12-11",
- "total": 3271,
+ "last_day": "2026-12-12",
+ "total": 3326,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2005,
-  "일간지": 715,
-  "해외": 455,
+  "국내": 2021,
+  "일간지": 725,
+  "해외": 484,
   "정부": 96
  },
  "weekly": {
@@ -21,42 +21,42 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 187,
-   "국내": 1011,
-   "일간지": 457,
+   "해외": 216,
+   "국내": 1027,
+   "일간지": 467,
    "정부": 54
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 625,
+   "count": 632,
    "prev": 1237,
-   "delta": -612
+   "delta": -605
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 536,
+   "count": 539,
    "prev": 1103,
-   "delta": -567
+   "delta": -564
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 271,
+   "count": 272,
    "prev": 551,
-   "delta": -280
+   "delta": -279
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 253,
+   "count": 256,
    "prev": 717,
-   "delta": -464
+   "delta": -461
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 187,
+   "count": 196,
    "prev": 400,
-   "delta": -213
+   "delta": -204
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -66,27 +66,27 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 162,
+   "count": 163,
    "prev": 0,
-   "delta": 162
+   "delta": 163
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 153,
+   "count": 162,
    "prev": 238,
-   "delta": -85
+   "delta": -76
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 149,
+   "count": 151,
    "prev": 407,
-   "delta": -258
+   "delta": -256
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 89,
+   "count": 92,
    "prev": 116,
-   "delta": -27
+   "delta": -24
   },
   {
    "name": "일간지 · 조선일보",
@@ -96,21 +96,27 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 78,
+   "count": 79,
    "prev": 96,
-   "delta": -18
+   "delta": -17
   },
   {
    "name": "일간지 · KBS",
-   "count": 67,
+   "count": 68,
    "prev": 0,
-   "delta": 67
+   "delta": 68
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 59,
+   "count": 65,
    "prev": 87,
-   "delta": -28
+   "delta": -22
+  },
+  {
+   "name": "해외 · 해외 연구·학술",
+   "count": 59,
+   "prev": 117,
+   "delta": -58
   },
   {
    "name": "정부 · 보건복지부",
@@ -125,22 +131,16 @@
    "delta": -32
   },
   {
-   "name": "해외 · 해외 연구·학술",
-   "count": 54,
-   "prev": 117,
-   "delta": -63
-  },
-  {
    "name": "일간지 · 한국일보",
-   "count": 50,
+   "count": 51,
    "prev": 96,
-   "delta": -46
+   "delta": -45
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 49,
+   "count": 50,
    "prev": 68,
-   "delta": -19
+   "delta": -18
   },
   {
    "name": "일간지 · JTBC",
@@ -150,15 +150,15 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 27,
+   "count": 28,
    "prev": 0,
-   "delta": 27
+   "delta": 28
   },
   {
    "name": "일간지 · MBC",
-   "count": 22,
+   "count": 23,
    "prev": 0,
-   "delta": 22
+   "delta": 23
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -206,37 +206,37 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 136,
+   "count": 138,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 121,
+   "count": 122,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 84,
+   "count": 85,
    "prev": 208,
    "status": ""
   },
   {
-   "word": "국회",
-   "count": 62,
-   "prev": 100,
-   "status": ""
-  },
-  {
    "word": "FDA",
-   "count": 60,
+   "count": 64,
    "prev": 114,
    "status": ""
   },
   {
+   "word": "국회",
+   "count": 63,
+   "prev": 100,
+   "status": ""
+  },
+  {
    "word": "아산병원",
-   "count": 45,
+   "count": 46,
    "prev": 106,
    "status": ""
   },
@@ -259,6 +259,12 @@
    "status": ""
   },
   {
+   "word": "분당서울대",
+   "count": 39,
+   "prev": 81,
+   "status": ""
+  },
+  {
    "word": "과기정통부",
    "count": 38,
    "prev": 42,
@@ -271,27 +277,21 @@
    "status": ""
   },
   {
-   "word": "분당서울대",
-   "count": 38,
-   "prev": 81,
+   "word": "구글",
+   "count": 36,
+   "prev": 54,
    "status": ""
   },
   {
-   "word": "구글",
+   "word": "루닛",
    "count": 35,
-   "prev": 54,
+   "prev": 105,
    "status": ""
   },
   {
    "word": "심평원",
    "count": 35,
    "prev": 58,
-   "status": ""
-  },
-  {
-   "word": "루닛",
-   "count": 34,
-   "prev": 105,
    "status": ""
   },
   {
@@ -314,7 +314,7 @@
   },
   {
    "word": "의료법",
-   "count": 23,
+   "count": 24,
    "prev": 28,
    "status": ""
   },
@@ -399,9 +399,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 9,
-   "similar_count": 24,
+   "similar_count": 25,
    "source": "newsis.com",
-   "importance": 60
+   "importance": 62
   },
   {
    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
@@ -1358,6 +1358,17 @@
    "importance": 65
   },
   {
+   "title": "KB금융, 소비자생활협동조합 AI 전환에 10억 지원",
+   "link": "https://www.newsis.com/view/NISX20261211_0003905169",
+   "date": "2026-12-11",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 9,
+   "similar_count": 25,
+   "source": "newsis.com",
+   "importance": 62
+  },
+  {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
    "link": "https://www.donga.com/news/Health/article/all/20261201/135122712/1",
    "date": "2026-12-01",
@@ -1367,17 +1378,6 @@
    "similar_count": 26,
    "source": "donga.com",
    "importance": 61
-  },
-  {
-   "title": "KB금융, 소비자생활협동조합 AI 전환에 10억 지원",
-   "link": "https://www.newsis.com/view/NISX20261211_0003905169",
-   "date": "2026-12-11",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 9,
-   "similar_count": 24,
-   "source": "newsis.com",
-   "importance": 60
   },
   {
    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
@@ -1481,6 +1481,17 @@
    "importance": 8
   },
   {
+   "title": "AMC leaders make the case for tougher hospital AI oversight",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTF5SWUxZk9NbGNTVzlpWFlWbUEtMWFQOTVKQjJUN0RKck9GWlFUN0ZXNmNQaGZ6Vy1OQTlURU1vaDJsSm83RlhqNWxOelVpQjJxa0F1MGlpR0lDYS1BLWh5b3ZRNzFBOEIwbHhHZS12SE5LS2RIRnpiVTJaVVRZVzhXVjA5RXNERlRrQ0dkQkswT28?oc=5",
+   "date": "2026-12-12",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 5,
+   "similar_count": 0,
+   "source": "Healthcare IT News",
+   "importance": 8
+  },
+  {
    "title": "Multimodal clinical AI needs traceable evidence",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbmI4SW44bXpzOUVTM3ZqWnV6TkdxSTB3ckVIZVlLYnlkN2Jfcy11V2M5VUIySGxtS0U3X2hJdUNXeHVxLTctS21LVl9jd0RFTUJZVkxPWGRRTExBREhJ?oc=5",
    "date": "2026-12-10",
@@ -1577,17 +1588,6 @@
    "score": 4,
    "similar_count": 0,
    "source": "Healthcare IT News",
-   "importance": 7
-  },
-  {
-   "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
-   "date": "2026-12-10",
-   "category": "해외 정책·규제 (미국)",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "STAT",
    "importance": 7
   }
  ],
@@ -2167,15 +2167,15 @@
     "importance": 8
    },
    {
-    "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
-    "date": "2026-11-30",
+    "title": "AMC leaders make the case for tougher hospital AI oversight",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTF5SWUxZk9NbGNTVzlpWFlWbUEtMWFQOTVKQjJUN0RKck9GWlFUN0ZXNmNQaGZ6Vy1OQTlURU1vaDJsSm83RlhqNWxOelVpQjJxa0F1MGlpR0lDYS1BLWh5b3ZRNzFBOEIwbHhHZS12SE5LS2RIRnpiVTJaVVRZVzhXVjA5RXNERlRrQ0dkQkswT28?oc=5",
+    "date": "2026-12-12",
     "category": "해외 의료기관 AI 도입·운영",
     "region": "해외",
-    "score": 4,
+    "score": 5,
     "similar_count": 0,
-    "source": "Fierce Healthcare",
-    "importance": 7
+    "source": "Healthcare IT News",
+    "importance": 8
    }
   ],
   "일간지 · 한국일보": [
@@ -2183,6 +2183,17 @@
     "title": "충남 중증응급질환자 3명 중 1명 원정 진료… 상급병원 확대될까",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnYTUtUUFLaHlDQXZzT0ZtRm9rZWtrVi1vRkp5MHJ3Z2RDS2NDV2N3UGJXOXJWTTFQd3d3SmFaSW0yeDRfSDZkMko0Y0VmS0hFbWdqdTladjhkUlk3N3F3d0NIM0Iwb2ZYWm5leGp30gFzQVVfeXFMTVpDNEc1UE85X1BzODBzTUJsZWMxaTFWNVRKV3dueVZ3bDFvZThKb2s3dVQ2ek5jd3Y0Z1p6cFZSSTNIWjVpUXN0QVJ0YWtmTXktd01ONkRMb1kzSkZmbkQ1dmVUWS11UnlBeTJnWEJhNHlSOA?oc=5",
     "date": "2026-11-30",
+    "category": "한국일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "[분당서울대병원이 알려주는 의료상식] 초기 식도암, 내시경으로 발견하고 치료한다",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EeHFfdkhoaGFJay1tWEZZRmF0VHlRSHYyTjY3Y21ibUpMSk9HbmpfUFYzRG44UG0ycExnREJFZFZ1dEhzWDJLV1NkMThpWWRkdnpHMnE5TjRMWVVpWU44RDVSdlBIRkhLaGlVWVB30gFzQVVfeXFMTWtTSDhJcFRRTFlrT2ZrNnBwS2c4d2RoVWFrYXRiVGJpQkRKUjFNZFpLdmJscVRvcHNseng2S3Jlcm5pNnZkTm5oLXJ1b0ppMk5MTlE4dEZVTVNPMnEwZ0ZkbFpNa1VoWUpEM2gzc0NpS2lPZw?oc=5",
+    "date": "2026-12-12",
     "category": "한국일보",
     "region": "일간지",
     "score": 6,
@@ -2200,12 +2211,36 @@
     "similar_count": 0,
     "source": "news.google.com",
     "importance": 9
+   }
+  ],
+  "일간지 · KBS": [
+   {
+    "title": "중앙병원 일요일 소아과 진료 시작…주말 의료 공백 해소될까",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdTlEbV9vUnJCRmVyZ1d2cXFMOEJYM0lFcDZ6YTFsRjFHV3RTRTNOaEY2OGhrM0pEX2JMLWdKNlpzLVMxdlpnQW1pUDlBYmxCanIweFlhSmw3aGxQbk5TUTNjSlk2dw?oc=5",
+    "date": "2026-12-11",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
    },
    {
-    "title": "10년 뒤에나 지역·필수 의사 확충… 전담팀 띄워 '의료 공백' 버틴다",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBucVFkbFA3Q0Z5bWVkZElOVGVXbDdQMjRNOWJBaklhdDBCUE9oVFl1MTdPdUJaSUlWdWJsdzdFMW1PZ2NJc2JSMnhvSlh1YW53T1BVbWVkbUFveGcxaU1xRTNkR1Q4cU5hY1FMdmZ30gFzQVVfeXFMUFhMMVEwSmNRNlpVZUcwREhHLWVPdUk4TzZST1ctSlFzLWtqN0gzY2JSaFQ0VktaVG5uYW1kREpRVXlFZWwyQkNLc2pVMU42RlpJVkJlTlp6VkwxLUVGNndHUUg3eDFPOGVhX2phYjZ3NDFQTQ?oc=5",
-    "date": "2026-12-04",
-    "category": "한국일보",
+    "title": "빗길 교통사고 환자…현장 의료진이 응급처치",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2U3FaQmFRY0tLcTdiaDduNE1kdElVN2ViUVVsblFUN1lpV2FjUkR2cEtPVUt0cmhUR01tSFV2LU96bFNRc09ES1NjVTVRbVZ0UXNMX1gzRXpvTWM?oc=5",
+    "date": "2026-12-10",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "보건의료 국시 문제지 회수…“의사 시험은 전신 가리개”",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNHltNzBrZV9mLUNwWXUyMG1MZFJDOXp2eDlEYi05a3puZkE5cmlzZmNkQ25HYm10VDlVZkhzaTFSa21FM2JxZUc5dmg5eTdPMlBXMkwyRGQyeFE?oc=5",
+    "date": "2026-12-05",
+    "category": "KBS",
     "region": "일간지",
     "score": 5,
     "similar_count": 0,
@@ -2241,41 +2276,6 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CYWp5Z0xrWF9kcXJzbEZCYlRSQ0tQVWlrVjU5dTFONy05S2FmZTRGNXlmMWtzZE5XLXlYUW0yN21rMDNzRHROYks0Xzhmak1qMExtR2d0TDZaYzF5eDNTR2NjYmR3b3VNdWdsSWMyOUJwUVp0TDBz0gF3QVVfeXFMT0JhanlnTGtYX2RxcnNsRkJiVFJDS1BVaWtWNTl1MU43LTlLYWZlNEY1eWYxa3NkTlcteVhRbTI3bWswM3NEdE5iSzRfOGZqTWowTG1HZ3RMNlpjMXl4M1NHY2NiZHdvdU11Z2xJYzI5QnBRWnRMMHM?oc=5",
     "date": "2026-12-03",
     "category": "MBC",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   }
-  ],
-  "일간지 · KBS": [
-   {
-    "title": "빗길 교통사고 환자…현장 의료진이 응급처치",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2U3FaQmFRY0tLcTdiaDduNE1kdElVN2ViUVVsblFUN1lpV2FjUkR2cEtPVUt0cmhUR01tSFV2LU96bFNRc09ES1NjVTVRbVZ0UXNMX1gzRXpvTWM?oc=5",
-    "date": "2026-12-10",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "보건의료 국시 문제지 회수…“의사 시험은 전신 가리개”",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNHltNzBrZV9mLUNwWXUyMG1MZFJDOXp2eDlEYi05a3puZkE5cmlzZmNkQ25HYm10VDlVZkhzaTFSa21FM2JxZUc5dmg5eTdPMlBXMkwyRGQyeFE?oc=5",
-    "date": "2026-12-05",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "창원경상국립대병원 의사 충원율 45.5%…전국 최저",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PT2ZveGk2LXdTWjRJT1hXcHhmNEpKaGxKQlVYRFpFUkhEdTMwWGZXZXljeUFCaTlzRDI5aTMwUHBEUVpHMkxuMzhhTFFPUURnOTh2VC1wQXNiMlVUMlhfM3FwczV3QQ?oc=5",
-    "date": "2026-12-04",
-    "category": "KBS",
     "region": "일간지",
     "score": 5,
     "similar_count": 0,
