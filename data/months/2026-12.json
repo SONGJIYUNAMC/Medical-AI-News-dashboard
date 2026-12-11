@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-11T17:06:19.558487+09:00",
+ "generated_at": "2026-12-11T17:34:50.266519+09:00",
  "prev_month": "2026-11",
  "collected_days": 11,
  "first_day": "2026-12-01",
  "last_day": "2026-12-11",
- "total": 3228,
+ "total": 3239,
  "prev_total": 6006,
  "by_region": {
   "국내": 1996,
-  "일간지": 690,
-  "해외": 447,
-  "정부": 95
+  "일간지": 699,
+  "해외": 448,
+  "정부": 96
  },
  "weekly": {
   "2026-W49": {
@@ -21,24 +21,24 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 179,
+   "해외": 180,
    "국내": 1002,
-   "일간지": 432,
-   "정부": 53
+   "일간지": 441,
+   "정부": 54
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 625,
+   "count": 624,
    "prev": 1237,
-   "delta": -612
+   "delta": -613
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 532,
+   "count": 533,
    "prev": 1103,
-   "delta": -571
+   "delta": -570
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -54,9 +54,9 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 185,
+   "count": 186,
    "prev": 400,
-   "delta": -215
+   "delta": -214
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -83,6 +83,12 @@
    "delta": -259
   },
   {
+   "name": "일간지 · 동아일보",
+   "count": 85,
+   "prev": 116,
+   "delta": -31
+  },
+  {
    "name": "일간지 · 조선일보",
    "count": 79,
    "prev": 111,
@@ -95,16 +101,10 @@
    "delta": -19
   },
   {
-   "name": "일간지 · 동아일보",
-   "count": 77,
-   "prev": 116,
-   "delta": -39
-  },
-  {
    "name": "일간지 · KBS",
-   "count": 63,
+   "count": 64,
    "prev": 0,
-   "delta": 63
+   "delta": 64
   },
   {
    "name": "정부 · 보건복지부",
@@ -161,16 +161,16 @@
    "delta": 21
   },
   {
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 14,
+   "prev": 6,
+   "delta": 8
+  },
+  {
    "name": "정부 · 식품의약품안전처",
    "count": 14,
    "prev": 8,
    "delta": 6
-  },
-  {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 13,
-   "prev": 6,
-   "delta": 7
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -206,7 +206,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 132,
+   "count": 136,
    "prev": 118,
    "status": ""
   },
@@ -302,13 +302,13 @@
   },
   {
    "word": "질병관리청",
-   "count": 27,
+   "count": 31,
    "prev": 18,
    "status": ""
   },
   {
    "word": "건보공단",
-   "count": 26,
+   "count": 30,
    "prev": 38,
    "status": ""
   },
@@ -911,9 +911,9 @@
    "category": "국가인공지능전략위원회",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "국가인공지능전략위원회",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "사회보장 AI 심포지엄 및 AX 스프린트 성과공유회 개최",
@@ -1046,6 +1046,17 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
+  },
+  {
+   "title": "('26. 12. 08.) 국가인공지능전략위원회 『문화·콘텐츠 AI 혁신 TF』 킥오프 회의",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bW1HZXhfRGpfenVGZ2Y4YnUxenA1WTdSQ01abW9tSG5DeG5mSHA3cDRQMllrcE9zYmM2bFhlR0N6UGRBTDNyTlZHbFlCaW1UdDU3VjBjY3Zab0V5ZVdoUFdTYnljNjhD?oc=5",
+   "date": "2026-12-08",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "국가인공지능전략위원회",
+   "importance": 2
   },
   {
    "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
@@ -1189,17 +1200,6 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
-  },
-  {
-   "title": "2026년 국립부곡병원 의무직 공무원 경력경쟁채용시험 상시공고",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmZNdmFaeUpOSHU2OFl0SlRmdzZ2d1VsRnNUbjhGTXRYUjNkNFlFMmctU09KRlhQNEZRQzZKUEhCNXFSR3hlUl85TzNEelgwanJGXzd1andDZU81aUt1VXNqdXgtT0ZWcjV1M1ZteU9fYkhmanZrTGhMZWtUZ2JqTm92U2dOSFFleVRmNVNnbzM?oc=5",
-   "date": "2026-12-04",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "보건복지부",
-   "importance": 2
   }
  ],
  "important_domestic": [
@@ -1419,9 +1419,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 9,
-   "similar_count": 20,
+   "similar_count": 21,
    "source": "newsis.com",
-   "importance": 52
+   "importance": 54
   }
  ],
  "important_global": [
