@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-12T07:27:08.404884+09:00",
+ "generated_at": "2026-12-12T17:15:31.691722+09:00",
  "prev_month": "2026-11",
  "collected_days": 12,
  "first_day": "2026-12-01",
  "last_day": "2026-12-12",
- "total": 3326,
+ "total": 3364,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2021,
-  "일간지": 725,
-  "해외": 484,
+  "국내": 2042,
+  "일간지": 734,
+  "해외": 492,
   "정부": 96
  },
  "weekly": {
@@ -21,48 +21,54 @@
    "정부": 42
   },
   "2026-W50": {
-   "해외": 216,
-   "국내": 1027,
-   "일간지": 467,
+   "해외": 224,
+   "국내": 1048,
+   "일간지": 476,
    "정부": 54
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 632,
+   "count": 637,
    "prev": 1237,
-   "delta": -605
+   "delta": -600
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 539,
+   "count": 541,
    "prev": 1103,
-   "delta": -564
+   "delta": -562
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 272,
+   "count": 280,
    "prev": 551,
-   "delta": -279
+   "delta": -271
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 256,
+   "count": 259,
    "prev": 717,
-   "delta": -461
+   "delta": -458
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 196,
+   "count": 198,
    "prev": 400,
-   "delta": -204
+   "delta": -202
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 168,
+   "count": 170,
    "prev": 439,
-   "delta": -271
+   "delta": -269
+  },
+  {
+   "name": "해외 · 해외 정책·규제 (미국)",
+   "count": 167,
+   "prev": 238,
+   "delta": -71
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -71,40 +77,34 @@
    "delta": 163
   },
   {
-   "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 162,
-   "prev": 238,
-   "delta": -76
-  },
-  {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 151,
+   "count": 152,
    "prev": 407,
-   "delta": -256
+   "delta": -255
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 92,
+   "count": 93,
    "prev": 116,
-   "delta": -24
+   "delta": -23
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 79,
+   "count": 81,
    "prev": 111,
-   "delta": -32
+   "delta": -30
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 79,
+   "count": 80,
    "prev": 96,
-   "delta": -17
+   "delta": -16
   },
   {
    "name": "일간지 · KBS",
-   "count": 68,
+   "count": 69,
    "prev": 0,
-   "delta": 68
+   "delta": 69
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -114,9 +114,9 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 59,
+   "count": 60,
    "prev": 117,
-   "delta": -58
+   "delta": -57
   },
   {
    "name": "정부 · 보건복지부",
@@ -126,21 +126,21 @@
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 55,
+   "count": 56,
    "prev": 87,
-   "delta": -32
+   "delta": -31
+  },
+  {
+   "name": "일간지 · 경향신문",
+   "count": 52,
+   "prev": 68,
+   "delta": -16
   },
   {
    "name": "일간지 · 한국일보",
    "count": 51,
    "prev": 96,
    "delta": -45
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 50,
-   "prev": 68,
-   "delta": -18
   },
   {
    "name": "일간지 · JTBC",
@@ -150,9 +150,9 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 28,
+   "count": 29,
    "prev": 0,
-   "delta": 28
+   "delta": 29
   },
   {
    "name": "일간지 · MBC",
@@ -206,7 +206,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 138,
+   "count": 139,
    "prev": 118,
    "status": ""
   },
@@ -218,13 +218,13 @@
   },
   {
    "word": "서울대병원",
-   "count": 85,
+   "count": 87,
    "prev": 208,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 64,
+   "count": 66,
    "prev": 114,
    "status": ""
   },
@@ -236,19 +236,19 @@
   },
   {
    "word": "아산병원",
-   "count": 46,
+   "count": 47,
    "prev": 106,
    "status": ""
   },
   {
    "word": "학술대회",
-   "count": 44,
+   "count": 45,
    "prev": 117,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 42,
+   "count": 43,
    "prev": 112,
    "status": ""
   },
@@ -260,13 +260,13 @@
   },
   {
    "word": "분당서울대",
-   "count": 39,
+   "count": 41,
    "prev": 81,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 38,
+   "count": 39,
    "prev": 42,
    "status": ""
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "구글",
-   "count": 36,
+   "count": 37,
    "prev": 54,
    "status": ""
   },
@@ -320,7 +320,7 @@
   },
   {
    "word": "랜섬웨어",
-   "count": 22,
+   "count": 23,
    "prev": 4,
    "status": "급증"
   }
@@ -535,6 +535,17 @@
    "score": 2,
    "similar_count": 0,
    "source": "The Guardian, Patient Safety Learning - the hub",
+   "importance": 2
+  },
+  {
+   "title": "Video. ‘They are not your doctor’ – GP warns against relying on AI for medica",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWFQNjVPZFlwa3lxelJES2JZZzVib3c2eEhBaVNCZjN4YjhzTmFmWVNZbUVzNFlNMDVvcTRFTEZ6d2dqSlpZbnV6SkVSQmFXOVJ4VkNRZnlxbGpOTUFkUDJjUWJET055dndvZjcwXzd2QUh1WEtJdGYxUzl2cXVHdTJQUGt0X1c2cE1ndlJ6akZnREk3TGdaZEJ6dWJfZzFUQ2lLcC1vYkJNalN6T01ua2VHa3BwdWM?oc=5",
+   "date": "2026-12-11",
+   "category": "해외 연구·학술",
+   "region": "해외",
+   "score": 2,
+   "similar_count": 0,
+   "source": "Euronews.com, Yahoo News UK",
    "importance": 2
   }
  ],
@@ -1492,6 +1503,17 @@
    "importance": 8
   },
   {
+   "title": "An academic perspective on the hidden risks of hospital AI",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
+   "date": "2026-12-11",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 5,
+   "similar_count": 0,
+   "source": "Healthcare IT News",
+   "importance": 8
+  },
+  {
    "title": "Multimodal clinical AI needs traceable evidence",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nbmI4SW44bXpzOUVTM3ZqWnV6TkdxSTB3ckVIZVlLYnlkN2Jfcy11V2M5VUIySGxtS0U3X2hJdUNXeHVxLTctS21LVl9jd0RFTUJZVkxPWGRRTExBREhJ?oc=5",
    "date": "2026-12-10",
@@ -1577,17 +1599,6 @@
    "score": 4,
    "similar_count": 0,
    "source": "Axios",
-   "importance": 7
-  },
-  {
-   "title": "An academic perspective on the hidden risks of hospital AI",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
-   "date": "2026-12-11",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "Healthcare IT News",
    "importance": 7
   }
  ],
@@ -2062,9 +2073,9 @@
     "importance": 8
    },
    {
-    "title": "진료실 밖 일터에서도 난임 치료 환경을 살피다 [제1회 대한민국 환자중심 대상]",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ETUw4cldHSzJ0ajBYM2FSbnNTblUwdzFTOGtKNFNxNlhGdnA2d0FQRmd2bVdValBGUWZqV1hoVFc1WW5NQW9aQTNrWDEwbWI4d2ZxaUNuZUhNWnQyT011cUQ0Qng2WXl2?oc=5",
-    "date": "2026-12-10",
+    "title": "임신중지약 먹으려면 병원에 최소 세 번…건강보험도 안 돼",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jVlFSOXo5aWJQSE1aLU5vQlN2dTUwel9TbVNUSWF1TUpiTDNsbkJBR1VZV3FocmlMWVNpYWFrNFBNdjdYNDh4cHdBTVRTUDNkc1B5WVJTZzdMa3diTWVfaVVkLURLZw?oc=5",
+    "date": "2026-12-12",
     "category": "한겨레",
     "region": "일간지",
     "score": 5,
