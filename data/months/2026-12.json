@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-14T16:05:11.955432+09:00",
+ "generated_at": "2026-12-14T16:52:50.028296+09:00",
  "prev_month": "2026-11",
  "collected_days": 14,
  "first_day": "2026-12-01",
  "last_day": "2026-12-14",
- "total": 3778,
+ "total": 3801,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2303,
-  "일간지": 822,
-  "해외": 536,
+  "국내": 2316,
+  "일간지": 830,
+  "해외": 538,
   "정부": 117
  },
  "weekly": {
@@ -27,54 +27,54 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 207,
-   "일간지": 49,
-   "해외": 18,
+   "국내": 220,
+   "일간지": 57,
+   "해외": 20,
    "정부": 20
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 720,
+   "count": 724,
    "prev": 1237,
-   "delta": -517
+   "delta": -513
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 618,
+   "count": 619,
    "prev": 1103,
-   "delta": -485
+   "delta": -484
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 313,
+   "count": 314,
    "prev": 551,
-   "delta": -238
+   "delta": -237
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 287,
+   "count": 289,
    "prev": 717,
-   "delta": -430
+   "delta": -428
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 218,
+   "count": 219,
    "prev": 400,
-   "delta": -182
+   "delta": -181
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 189,
+   "count": 195,
    "prev": 0,
-   "delta": 189
+   "delta": 195
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 187,
+   "count": 190,
    "prev": 439,
-   "delta": -252
+   "delta": -249
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -84,9 +84,9 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 174,
+   "count": 176,
    "prev": 407,
-   "delta": -233
+   "delta": -231
   },
   {
    "name": "일간지 · 동아일보",
@@ -96,9 +96,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 90,
+   "count": 92,
    "prev": 111,
-   "delta": -21
+   "delta": -19
   },
   {
    "name": "일간지 · 중앙일보",
@@ -114,9 +114,9 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 73,
+   "count": 74,
    "prev": 87,
-   "delta": -14
+   "delta": -13
   },
   {
    "name": "정부 · 보건복지부",
@@ -218,7 +218,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 171,
+   "count": 173,
    "prev": 118,
    "status": ""
   },
@@ -230,7 +230,7 @@
   },
   {
    "word": "서울대병원",
-   "count": 98,
+   "count": 99,
    "prev": 208,
    "status": ""
   },
@@ -242,7 +242,7 @@
   },
   {
    "word": "국회",
-   "count": 69,
+   "count": 70,
    "prev": 100,
    "status": ""
   },
@@ -259,20 +259,20 @@
    "status": ""
   },
   {
+   "word": "과기정통부",
+   "count": 48,
+   "prev": 42,
+   "status": ""
+  },
+  {
    "word": "학술대회",
    "count": 48,
    "prev": 117,
    "status": ""
   },
   {
-   "word": "과기정통부",
-   "count": 46,
-   "prev": 42,
-   "status": ""
-  },
-  {
    "word": "포럼",
-   "count": 45,
+   "count": 46,
    "prev": 97,
    "status": ""
   },
@@ -307,6 +307,12 @@
    "status": ""
   },
   {
+   "word": "상급종합병원",
+   "count": 38,
+   "prev": 38,
+   "status": ""
+  },
+  {
    "word": "구글",
    "count": 38,
    "prev": 54,
@@ -319,21 +325,15 @@
    "status": ""
   },
   {
-   "word": "상급종합병원",
-   "count": 37,
-   "prev": 38,
+   "word": "심포지엄",
+   "count": 29,
+   "prev": 63,
    "status": ""
   },
   {
    "word": "의료법",
    "count": 29,
    "prev": 28,
-   "status": ""
-  },
-  {
-   "word": "심포지엄",
-   "count": 28,
-   "prev": 63,
    "status": ""
   }
  ],
@@ -1930,6 +1930,17 @@
     "importance": 40
    },
    {
+    "title": "미소정보기술, 의무기록 작성용 LLM '닥터M' 출시",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416390",
+    "date": "2026-12-14",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 15,
+    "similar_count": 6,
+    "source": "monews.co.kr",
+    "importance": 30
+   },
+   {
     "title": "12월5일 인사",
     "link": "https://www.hani.co.kr/arti/society/internalmove/1290597.html",
     "date": "2026-12-04",
@@ -1939,17 +1950,6 @@
     "similar_count": 9,
     "source": "hani.co.kr",
     "importance": 29
-   },
-   {
-    "title": "의정부성모병원, 생성형 AI 도입해 전사 업무혁신",
-    "link": "https://www.kmib.co.kr/article/20261209500689",
-    "date": "2026-12-09",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 11,
-    "similar_count": 7,
-    "source": "kmib.co.kr",
-    "importance": 28
    }
   ],
   "국내 · 학술·연구·행사": [
