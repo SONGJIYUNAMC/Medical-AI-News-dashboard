@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-14T16:52:50.028296+09:00",
+ "generated_at": "2026-12-14T17:37:48.407711+09:00",
  "prev_month": "2026-11",
  "collected_days": 14,
  "first_day": "2026-12-01",
  "last_day": "2026-12-14",
- "total": 3801,
+ "total": 3835,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2316,
-  "일간지": 830,
+  "국내": 2334,
+  "일간지": 846,
   "해외": 538,
   "정부": 117
  },
@@ -27,8 +27,8 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 220,
-   "일간지": 57,
+   "국내": 238,
+   "일간지": 73,
    "해외": 20,
    "정부": 20
   }
@@ -36,27 +36,27 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 724,
+   "count": 728,
    "prev": 1237,
-   "delta": -513
+   "delta": -509
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 619,
+   "count": 627,
    "prev": 1103,
-   "delta": -484
+   "delta": -476
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 314,
+   "count": 317,
    "prev": 551,
-   "delta": -237
+   "delta": -234
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 289,
+   "count": 291,
    "prev": 717,
-   "delta": -428
+   "delta": -426
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -72,9 +72,9 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 190,
+   "count": 191,
    "prev": 439,
-   "delta": -249
+   "delta": -248
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -90,21 +90,21 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 108,
+   "count": 112,
    "prev": 116,
-   "delta": -8
+   "delta": -4
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 92,
+   "count": 94,
    "prev": 111,
-   "delta": -19
+   "delta": -17
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 86,
+   "count": 87,
    "prev": 96,
-   "delta": -10
+   "delta": -9
   },
   {
    "name": "일간지 · KBS",
@@ -125,6 +125,12 @@
    "delta": 59
   },
   {
+   "name": "일간지 · 경향신문",
+   "count": 65,
+   "prev": 68,
+   "delta": -3
+  },
+  {
    "name": "해외 · 해외 연구·학술",
    "count": 65,
    "prev": 117,
@@ -132,15 +138,9 @@
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 60,
+   "count": 61,
    "prev": 87,
-   "delta": -27
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 57,
-   "prev": 68,
-   "delta": -11
+   "delta": -26
   },
   {
    "name": "일간지 · 한국일보",
@@ -224,7 +224,7 @@
   },
   {
    "word": "식약처",
-   "count": 144,
+   "count": 145,
    "prev": 202,
    "status": ""
   },
@@ -248,19 +248,19 @@
   },
   {
    "word": "아산병원",
-   "count": 52,
+   "count": 53,
    "prev": 106,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 49,
+   "count": 51,
    "prev": 105,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 48,
+   "count": 49,
    "prev": 42,
    "status": ""
   },
@@ -326,7 +326,7 @@
   },
   {
    "word": "심포지엄",
-   "count": 29,
+   "count": 30,
    "prev": 63,
    "status": ""
   },
@@ -1936,9 +1936,9 @@
     "category": "국내 의료기관",
     "region": "국내",
     "score": 15,
-    "similar_count": 6,
+    "similar_count": 7,
     "source": "monews.co.kr",
-    "importance": 30
+    "importance": 32
    },
    {
     "title": "12월5일 인사",
