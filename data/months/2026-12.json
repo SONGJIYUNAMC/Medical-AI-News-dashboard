@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-14T18:33:41.682640+09:00",
+ "generated_at": "2026-12-15T07:26:53.378802+09:00",
  "prev_month": "2026-11",
- "collected_days": 14,
+ "collected_days": 15,
  "first_day": "2026-12-01",
- "last_day": "2026-12-14",
- "total": 3850,
+ "last_day": "2026-12-15",
+ "total": 3943,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2343,
-  "일간지": 851,
-  "해외": 539,
-  "정부": 117
+  "국내": 2402,
+  "일간지": 861,
+  "해외": 561,
+  "정부": 119
  },
  "weekly": {
   "2026-W49": {
@@ -27,42 +27,42 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 247,
-   "일간지": 78,
-   "해외": 21,
-   "정부": 20
+   "국내": 306,
+   "일간지": 88,
+   "해외": 43,
+   "정부": 22
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 728,
+   "count": 743,
    "prev": 1237,
-   "delta": -509
+   "delta": -494
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 630,
+   "count": 648,
    "prev": 1103,
-   "delta": -473
+   "delta": -455
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 319,
+   "count": 327,
    "prev": 551,
-   "delta": -232
+   "delta": -224
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 293,
+   "count": 303,
    "prev": 717,
-   "delta": -424
+   "delta": -414
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 220,
+   "count": 230,
    "prev": 400,
-   "delta": -180
+   "delta": -170
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -72,33 +72,33 @@
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 192,
+   "count": 195,
    "prev": 439,
-   "delta": -247
+   "delta": -244
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 178,
+   "count": 183,
    "prev": 238,
-   "delta": -60
+   "delta": -55
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 177,
+   "count": 182,
    "prev": 407,
-   "delta": -230
+   "delta": -225
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 112,
+   "count": 113,
    "prev": 116,
-   "delta": -4
+   "delta": -3
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 95,
+   "count": 97,
    "prev": 111,
-   "delta": -16
+   "delta": -14
   },
   {
    "name": "일간지 · 중앙일보",
@@ -108,15 +108,15 @@
   },
   {
    "name": "일간지 · KBS",
-   "count": 78,
+   "count": 83,
    "prev": 0,
-   "delta": 78
+   "delta": 83
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 74,
+   "count": 80,
    "prev": 87,
-   "delta": -13
+   "delta": -7
   },
   {
    "name": "정부 · 보건복지부",
@@ -132,21 +132,21 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 65,
+   "count": 66,
    "prev": 117,
-   "delta": -52
+   "delta": -51
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 61,
+   "count": 62,
    "prev": 87,
-   "delta": -26
+   "delta": -25
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 55,
+   "count": 56,
    "prev": 96,
-   "delta": -41
+   "delta": -40
   },
   {
    "name": "일간지 · JTBC",
@@ -174,21 +174,21 @@
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
-   "count": 16,
+   "count": 17,
    "prev": 6,
-   "delta": 10
+   "delta": 11
+  },
+  {
+   "name": "정부 · 정부 보도자료 (검색)",
+   "count": 7,
+   "prev": 27,
+   "delta": -20
   },
   {
    "name": "정부 · 과학기술정보통신부",
    "count": 6,
    "prev": 10,
    "delta": -4
-  },
-  {
-   "name": "정부 · 정부 보도자료 (검색)",
-   "count": 6,
-   "prev": 27,
-   "delta": -21
   },
   {
    "name": "국내 · 정부 발표",
@@ -218,20 +218,26 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 174,
+   "count": 176,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 146,
+   "count": 148,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 100,
+   "count": 105,
    "prev": 208,
+   "status": ""
+  },
+  {
+   "word": "국회",
+   "count": 71,
+   "prev": 100,
    "status": ""
   },
   {
@@ -241,33 +247,27 @@
    "status": ""
   },
   {
-   "word": "국회",
-   "count": 70,
-   "prev": 100,
+   "word": "루닛",
+   "count": 60,
+   "prev": 105,
    "status": ""
   },
   {
    "word": "아산병원",
-   "count": 53,
+   "count": 55,
    "prev": 106,
    "status": ""
   },
   {
-   "word": "루닛",
-   "count": 52,
-   "prev": 105,
+   "word": "포럼",
+   "count": 50,
+   "prev": 97,
    "status": ""
   },
   {
    "word": "과기정통부",
    "count": 49,
    "prev": 42,
-   "status": ""
-  },
-  {
-   "word": "포럼",
-   "count": 48,
-   "prev": 97,
    "status": ""
   },
   {
@@ -278,19 +278,19 @@
   },
   {
    "word": "세브란스",
-   "count": 45,
+   "count": 46,
    "prev": 112,
    "status": ""
   },
   {
    "word": "분당서울대",
-   "count": 45,
+   "count": 46,
    "prev": 81,
    "status": ""
   },
   {
    "word": "세미나",
-   "count": 41,
+   "count": 42,
    "prev": 68,
    "status": ""
   },
@@ -301,22 +301,22 @@
    "status": ""
   },
   {
-   "word": "질병관리청",
-   "count": 39,
-   "prev": 18,
-   "status": "급증"
-  },
-  {
    "word": "상급종합병원",
-   "count": 38,
+   "count": 40,
    "prev": 38,
    "status": ""
   },
   {
    "word": "구글",
-   "count": 38,
+   "count": 39,
    "prev": 54,
    "status": ""
+  },
+  {
+   "word": "질병관리청",
+   "count": 39,
+   "prev": 18,
+   "status": "급증"
   },
   {
    "word": "심평원",
@@ -326,13 +326,13 @@
   },
   {
    "word": "심포지엄",
-   "count": 30,
+   "count": 31,
    "prev": 63,
    "status": ""
   },
   {
    "word": "의료법",
-   "count": 29,
+   "count": 30,
    "prev": 28,
    "status": ""
   }
@@ -381,6 +381,17 @@
    "similar_count": 29,
    "source": "donga.com",
    "importance": 68
+  },
+  {
+   "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
+   "link": "https://www.yna.co.kr/view/AKR20261214086000017?input=1195m",
+   "date": "2026-12-14",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 15,
+   "similar_count": 26,
+   "source": "yna.co.kr",
+   "importance": 70
   },
   {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
@@ -436,17 +447,6 @@
    "similar_count": 24,
    "source": "newsis.com",
    "importance": 56
-  },
-  {
-   "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
-   "link": "https://www.yna.co.kr/view/AKR20261203170900017?input=1195m",
-   "date": "2026-12-03",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 16,
-   "similar_count": 23,
-   "source": "yna.co.kr",
-   "importance": 65
   }
  ],
  "issues_global": [
@@ -983,6 +983,17 @@
  ],
  "government_other": [
   {
+   "title": "('26. 12. 14) 국가AI전략위, 울산서 ‘UNIST·산업 AX·피지컬 AI’ 정책현장 방문",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUMjhGVUdqbmg3VUJuZEh5TEYxQnpOXzdTSTF2MjgzcTVaM3BseTVLTGhhWmhUSXY0cW9JTG1PdzZXMktvcjFVUFhIaklWTlFPUllrVWNEdU9EZGR1dnBDSnZpSQ?oc=5",
+   "date": "2026-12-14",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
+  {
    "title": "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최",
    "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50601",
    "date": "2026-12-14",
@@ -1013,6 +1024,17 @@
    "score": 0,
    "similar_count": 0,
    "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "개인정보보호위원회, 인공지능 시대 학생 맞춤형 개인정보 보호 교육 강화",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82bHJmUjJjaVB6ZEhhXy1ic1dNUXVSd2QwM1JrZXdmUE9KMGpzNEw2c0xsRDFtam44MVB3YkZCS1RYVXNkRjNCRVA4WVNKekMzNjNxT1RyWTNQc2kxUEJvbWhWNkpQZHZSY3F2QUVzZHVwRW5I?oc=5",
+   "date": "2026-12-14",
+   "category": "정부 보도자료 (검색)",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "정부 보도자료 (검색)",
    "importance": 0
   },
   {
@@ -1253,9 +1275,9 @@
    "category": "보건복지부",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 2,
    "source": "보건복지부",
-   "importance": 0
+   "importance": 4
   },
   {
    "title": "AI 전환(AX)과 안전한 데이터 활용 지원 예산 22억 원 편성 - 전체 | 카드/한컷",
@@ -1288,28 +1310,6 @@
    "score": 0,
    "similar_count": 1,
    "source": "과학기술정보통신부",
-   "importance": 2
-  },
-  {
-   "title": "복지부 제1차관 주재, 의료정보보호 협의체 제1차 회의 개최",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV1pXTjhlUFl6UEtKd0p2MTRNaFBWdzlEWUEwSzhHYXZ6OG9lVUkxODJqaklnaC15bWlHMVFrckVVYTRYV0MwVWlVT2JISVdyS0hWdkRKb3hLeXo2MnlwSHEyTkdqdmJhZU5RdTZhQ3JEQVVjTjUwbW9Ba1Vnckw0SHphQWF6V1ZnUjEzaEVFbHYzV0JJcGpJQlEweGt0V2g3M2hsSGhpYUZyaHdjLUQtTTJuc0tEY01jOTZfRTY4aW5SdTZpaUpnZDRfVnJUczhEY0hwbkJqOVRoejg5bWlVMVhiQQ?oc=5",
-   "date": "2026-12-08",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "('26. 12. 08.) 국가인공지능전략위원회 『문화·콘텐츠 AI 혁신 TF』 킥오프 회의",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bW1HZXhfRGpfenVGZ2Y4YnUxenA1WTdSQ01abW9tSG5DeG5mSHA3cDRQMllrcE9zYmM2bFhlR0N6UGRBTDNyTlZHbFlCaW1UdDU3VjBjY3Zab0V5ZVdoUFdTYnljNjhD?oc=5",
-   "date": "2026-12-08",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "국가인공지능전략위원회",
    "importance": 2
   }
  ],
@@ -1458,6 +1458,17 @@
    "importance": 70
   },
   {
+   "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
+   "link": "https://www.yna.co.kr/view/AKR20261214086000017?input=1195m",
+   "date": "2026-12-14",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 15,
+   "similar_count": 26,
+   "source": "yna.co.kr",
+   "importance": 70
+  },
+  {
    "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
    "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
    "date": "2026-12-01",
@@ -1521,17 +1532,6 @@
    "score": 4,
    "similar_count": 26,
    "source": "sports.donga.com",
-   "importance": 59
-  },
-  {
-   "title": "동아에스티, 도우와 AI 독점 판매 계약…의료 AI 솔루션 3종 공급",
-   "link": "https://www.sedaily.com/article/20123650?ref=naver",
-   "date": "2026-12-07",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 12,
-   "similar_count": 22,
-   "source": "sedaily.com",
    "importance": 59
   }
  ],
@@ -1658,6 +1658,17 @@
    "importance": 8
   },
   {
+   "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1ZURWdhcDU1NmNIekVrRDBYYUZvZE9RdWNoazBodEVUdkl6ajFCZ3pZajVOcmFnZ19xZFhYRVpwa1g2dHRXN21mM2phWTM0alBKR005dkRGekw0eEFySHZLdTNqQWRkUjBydV82dG8yeTVKVVVXT1FKWTRzRzJIMm0tVDFNTktEN3A5TXkwZ3oya2F4UGJLWmNBRms0cm1yVmc?oc=5",
+   "date": "2026-12-14",
+   "category": "해외 정책·규제 (미국)",
+   "region": "해외",
+   "score": 5,
+   "similar_count": 0,
+   "source": "STAT",
+   "importance": 8
+  },
+  {
    "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
    "date": "2026-12-03",
@@ -1688,17 +1699,6 @@
    "score": 4,
    "similar_count": 0,
    "source": "STAT",
-   "importance": 7
-  },
-  {
-   "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0ZlQXFYZWxrZlFBVy12dkU3SjlBOWNwTzJXczQwdlRSNG1CSlJGbWQxMU9BWkxGQ2RORG92clk1aEJUTmxqV29qT2lTaW1rVlFfV2ZXYkc4TnlSdTAxTzVIR2laUV9tN2RxMFVZWm1VbFctaWdzUDRVWG5MOVRzdG5OWFVJODdqSkNCLUpBMVBuZlQxQ1FWM0xpUTdUaXAwdG1mZUF4eUVKQkNIS055RzFLc3I4aldW?oc=5",
-   "date": "2026-11-30",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 4,
-   "similar_count": 0,
-   "source": "Fierce Healthcare",
    "importance": 7
   }
  ],
@@ -1871,15 +1871,15 @@
     "importance": 70
    },
    {
-    "title": "월 30만원 혈당측정기 3만~6만원에…카카오헬스케어, HK이노엔과 손잡았...",
-    "link": "https://www.donga.com/news/Health/article/all/20261201/135124213/2",
-    "date": "2026-12-01",
+    "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
+    "link": "https://www.yna.co.kr/view/AKR20261214086000017?input=1195m",
+    "date": "2026-12-14",
     "category": "국내 의료 AI 기업",
     "region": "국내",
-    "score": 7,
-    "similar_count": 29,
-    "source": "donga.com",
-    "importance": 68
+    "score": 15,
+    "similar_count": 26,
+    "source": "yna.co.kr",
+    "importance": 70
    }
   ],
   "국내 · 해외 의료기관·정책·규제": [
@@ -2081,15 +2081,15 @@
     "importance": 8
    },
    {
-    "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
-    "date": "2026-12-03",
+    "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1ZURWdhcDU1NmNIekVrRDBYYUZvZE9RdWNoazBodEVUdkl6ajFCZ3pZajVOcmFnZ19xZFhYRVpwa1g2dHRXN21mM2phWTM0alBKR005dkRGekw0eEFySHZLdTNqQWRkUjBydV82dG8yeTVKVVVXT1FKWTRzRzJIMm0tVDFNTktEN3A5TXkwZ3oya2F4UGJLWmNBRms0cm1yVmc?oc=5",
+    "date": "2026-12-14",
     "category": "해외 정책·규제 (미국)",
     "region": "해외",
-    "score": 4,
+    "score": 5,
     "similar_count": 0,
     "source": "STAT",
-    "importance": 7
+    "importance": 8
    }
   ],
   "일간지 · 연합뉴스": [
