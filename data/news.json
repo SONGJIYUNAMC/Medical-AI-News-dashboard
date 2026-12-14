@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T15:23:57.172911+09:00",
+  "generated_at": "2026-12-14T16:02:55.563988+09:00",
   "window_hours": 26,
-  "count": 206,
-  "filtered_out": 1317,
-  "filtered_off_topic": 129,
-  "merged_similar": 136,
+  "count": 217,
+  "filtered_out": 1424,
+  "filtered_off_topic": 135,
+  "merged_similar": 147,
   "category_order": [
     "국내 정책·규제",
     "국내 의료기관",
@@ -91,13 +91,13 @@
       "score": 15,
       "query": "루닛",
       "source_type": "major",
-      "similar_count": 7,
+      "similar_count": 9,
       "similar_sources": [
+        "businessplus.kr",
         "datanews.co.kr",
         "dizzotv.com",
         "econovill.com",
-        "etnews.com",
-        "joongangenews.com"
+        "etnews.com"
       ]
     },
     {
@@ -170,28 +170,6 @@
       "similar_sources": []
     },
     {
-      "title": "마이크로소프트, 2027년 AI 핵심 과제로 에이전트 보안·의료·사이버범...",
-      "summary": "주요 과제로는 AI 에이전트의 보안과 신뢰성 확보가 꼽혔다. 기업 데이터와 애플리케이션에 접근하는... 메이요 클리닉 등 의료기관과의 협력도 진행하고 있다. AI 연구 속도가 인간의 이해와 검증 능력을 앞지를...",
-      "link": "https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12",
-      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12",
-      "pubDate": "2026-12-14T10:10:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI 보안",
-        "메이요클리닉 AI",
-        "마이크로소프트 의료 AI",
-        "의료 AI"
-      ],
-      "category": "해외 의료기관·정책·규제",
-      "score": 13,
-      "query": "의료 AI 기업",
-      "source_type": "other",
-      "similar_count": 1,
-      "similar_sources": [
-        "dailysecu.com"
-      ]
-    },
-    {
       "title": "충남대병원, 바이오·AI 융합연구 협력 모색…연례학술대회 개최",
       "summary": "한국과학기술원(KAIST)과 한국화학연구원, 충남대병원, ㈜뷰노 소속 연구자들은 암 유전체 데이터 활용, 환자 유래 폐암 오가노이드 연구, 의료 AI의 임상 적용 사례 등을 공유했다. 마지막 세션에서는 충남대병원과...",
       "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117154",
@@ -209,6 +187,30 @@
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "AI가 일 쏟아낼수록 병목은 ‘사람’...마이크로소프트가 꼽은 2027년 7대...",
+      "summary": "도미닉 킹 마이크로소프트 AI 헬스 부문 기업 부사장은 의료 초지능이 의학 교과서 시험 문제를 의사보다 잘 푸는 AI를 만드는 데 그치는 일이 아니라고 전하며 “의료는 그보다 훨씬 복잡하다”고 말했다. 회사는...",
+      "link": "https://n.news.naver.com/mnews/article/009/0005777568?sid=105",
+      "originallink": "https://www.mk.co.kr/article/12233659",
+      "pubDate": "2026-12-14T15:32:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 책임",
+        "메이요클리닉 AI",
+        "마이크로소프트 의료 AI",
+        "의료 AI 논문",
+        "의료 AI"
+      ],
+      "category": "해외 의료기관·정책·규제",
+      "score": 12,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "dailysecu.com",
+        "econovill.com"
+      ]
     },
     {
       "title": "데이터 공개없이 안전하게 AI 학습…'지크립토' 과기정통부 AI 챔피언 1...",
@@ -230,6 +232,27 @@
       "similar_sources": []
     },
     {
+      "title": "[해봤어요] ‘모두의 AI’, 내 번호로 전화 걸고 카톡서 결제",
+      "summary": "타이레놀이 무엇인지 말로 묻자 의료 AI 기업 루닛의 에이전트가 설명을 내놨다. 연말정산은 세금 환급 서비스 삼쩜삼이 맡는다. 국민연금 가입 내역을 조회해 달라고 하면 고객 동의와 카카오 인증서 인증을 거쳐...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141418513030198",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141418513030198",
+      "pubDate": "2026-12-14T14:42:00+09:00",
+      "queries": [
+        "루닛",
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 12,
+      "query": "루닛",
+      "source_type": "other",
+      "similar_count": 2,
+      "similar_sources": [
+        "ekn.kr",
+        "the-biz.co.kr"
+      ]
+    },
+    {
       "title": "[천안 24시] 천안시, 노인 고립·고독사 예방에 AI 기술 활용",
       "summary": "시는 지난 10월 보건복지부의 '2026년 복지분야 AI 응용제품 신속 상용화 지원사업'에 선정된 주식회사 퐁과 '어르신의 고립감 완화와 고독사 예방을 위한 업무협약'을 체결했다. 양 기관은 의료·요양 통합돌봄 사업과...",
       "link": "https://n.news.naver.com/mnews/article/586/0000144309?sid=102",
@@ -246,13 +269,13 @@
       "score": 12,
       "query": "디지털의료제품",
       "source_type": "other",
-      "similar_count": 6,
+      "similar_count": 7,
       "similar_sources": [
         "asiatoday.co.kr",
         "ccdn.co.kr",
         "ggilbo.com",
         "kukinews.com",
-        "newsworker.co.kr"
+        "newstnt.com"
       ]
     },
     {
@@ -270,7 +293,7 @@
       "score": 12,
       "query": "의료 AI 지원사업",
       "source_type": "major",
-      "similar_count": 8,
+      "similar_count": 9,
       "similar_sources": [
         "getnews.co.kr",
         "inthenews.co.kr",
@@ -346,23 +369,44 @@
       "similar_sources": []
     },
     {
-      "title": "[해봤어요] ‘모두의 AI’, 내 번호로 전화 걸고 카톡서 결제",
-      "summary": "타이레놀이 무엇인지 말로 묻자 의료 AI 기업 루닛의 에이전트가 설명을 내놨다. 연말정산은 세금 환급 서비스 삼쩜삼이 맡는다. 국민연금 가입 내역을 조회해 달라고 하면 고객 동의와 카카오 인증서 인증을 거쳐...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141418513030198",
-      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141418513030198",
-      "pubDate": "2026-12-14T14:42:00+09:00",
+      "title": "마이크로소프트, 2027년 AI 핵심 과제로 에이전트 보안·의료·사이버범...",
+      "summary": "주요 과제로는 AI 에이전트의 보안과 신뢰성 확보가 꼽혔다. 기업 데이터와 애플리케이션에 접근하는... 메이요 클리닉 등 의료기관과의 협력도 진행하고 있다. AI 연구 속도가 인간의 이해와 검증 능력을 앞지를...",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612141007599724204ead0791_12",
+      "pubDate": "2026-12-14T10:10:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 보안",
+        "메이요클리닉 AI",
+        "마이크로소프트 의료 AI",
+        "의료 AI"
+      ],
+      "category": "해외 의료기관·정책·규제",
+      "score": 12,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "카카오, 일상형 AI 서비스 '톡톡박사' 공개…카카오톡에서 대화로 이용",
+      "summary": "루닛은 건강 상담과 의약품 정보, 의료 이용 안내를 제공하며, 삼쩜삼을 운영하는 자비스앤빌런즈는 연말정산과 세금 환급 정보를 안내합니다. 원더풀플랫폼은 시니어 맞춤형 퀴즈를 통해 일상 속 두뇌 건강 관리를...",
+      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124654",
+      "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124654",
+      "pubDate": "2026-12-14T15:36:00+09:00",
       "queries": [
         "루닛",
-        "의료 AI 기업",
         "의료 AI"
       ],
       "category": "국내 의료 AI 기업",
       "score": 11,
       "query": "루닛",
       "source_type": "other",
-      "similar_count": 1,
+      "similar_count": 3,
       "similar_sources": [
-        "ekn.kr"
+        "e-science.co.kr",
+        "sports.hankooki.com",
+        "viva100.com"
       ]
     },
     {
@@ -484,6 +528,29 @@
       ]
     },
     {
+      "title": "유방암 병리 판독하는 AI, 정확도 높아도 놓치는 암 있다",
+      "summary": "더욱 주목할 부분은 이미지에 존재하지 않는 소견을 만들어내는 이른바 ‘환각(Hallucination)’ 현상이다.... 이번 연구는 AI의 의료 활용 가능성을 부정하기보다, 정확도라는 하나의 지표만으로 임상 적용 여부를...",
+      "link": "https://n.news.naver.com/mnews/article/081/0003708644?sid=102",
+      "originallink": "https://www.seoul.co.kr/news/society/health-medical/2026/12/14/20261214500099?wlog_tag3=naver",
+      "pubDate": "2026-12-14T12:50:00+09:00",
+      "queries": [
+        "의료 AI 환각",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "AI 거버넌스·보안",
+      "score": 10,
+      "query": "의료 AI 환각",
+      "source_type": "major",
+      "similar_count": 4,
+      "similar_sources": [
+        "bosa.co.kr",
+        "doctorstimes.com",
+        "k-health.com",
+        "lawissue.co.kr"
+      ]
+    },
+    {
       "title": "[바이오스냅] 휴젤, '코리아더마' 학술대회서 제품 선보여",
       "summary": "식품의약품안전평가원, AI 활용 의약품 개발 안내서 발간 에이비엘바이오, 유방암 심포지엄서 초기 임상시험 결과 발표 휴젤은 '코리아더마 2026' 학술대회에 참가해 글로벌 의료진에게 제품을 선보였다. ▲ 휴젤은 11...",
       "link": "https://n.news.naver.com/mnews/article/001/0016496870?sid=101",
@@ -521,6 +588,33 @@
       "similar_sources": []
     },
     {
+      "title": "\"의료AI 사용량 늘었지만\"…임상 근거 확보 과제",
+      "summary": "앞서 정부는 2023년 디지털치료기기와 AI 영상진단 의료기기 등의 의료현장 진입을 지원하기 위해 건강보험... 의료기관의 제품 사용량에 따라 비용을 산정하는 국내 종량제(PPU) 매출은 61% 늘었다. 회사는 국내에서는...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014382142?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261214_0003908047",
+      "pubDate": "2026-12-14T15:25:00+09:00",
+      "queries": [
+        "디지털의료제품",
+        "의료 AI 수가",
+        "서울대병원 AI",
+        "루닛",
+        "뷰노",
+        "제이엘케이",
+        "코어라인소프트",
+        "의료 AI 기업",
+        "의료 AI 환자안전",
+        "의료 AI 보안",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 9,
+      "query": "디지털의료제품",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "[인사이트 뉴스] 전화로 예약하고 카톡으로 혜택 받는다…'모두아이'로...",
       "summary": "카카오의 카나나와 LG AI연구원의 엑사원 등 국산 AI 모델을 기반으로 하며, 의료 AI 기업 루닛의 건강 상담과 삼쩜삼의 연말정산·세금 환급 안내 등 전문 서비스도 연결한다. 향후 서울대병원의 전화 AI 건강 상담...",
       "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9559",
@@ -540,25 +634,6 @@
       "similar_sources": []
     },
     {
-      "title": "카카오 컨소시엄, 생활 밀착형 AI 서비스 '톡톡박사' 출시",
-      "summary": "루닛은 건강 상담과 의약품 정보, 자비스앤빌런즈는 연말정산과 세금 환급 관련 정보를 제공한다. 원더풀플랫폼은 고령층의 두뇌 건강 관리를 위한 맞춤형 퀴즈를 지원한다. 향후 서울대학교병원의 전화 AI 건강 상담과...",
-      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945302",
-      "originallink": "https://sports.hankooki.com/news/articleView.html?idxno=6945302",
-      "pubDate": "2026-12-14T14:00:00+09:00",
-      "queries": [
-        "루닛"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 9,
-      "query": "루닛",
-      "source_type": "other",
-      "similar_count": 2,
-      "similar_sources": [
-        "e-science.co.kr",
-        "viva100.com"
-      ]
-    },
-    {
       "title": "청주대, AI 방사선 피폭 저감 기술로 과기정통부 장관상",
       "summary": "과학기술정보통신부 장관상을 수상한 방사선학과 김정연·박정현·김다은(3년) 학생은 '장애인 및 소아 환자의 의료 안전망 구축을 위한 AI 방사선 저감화 시스템 개발'을 주제로 연구를 진행했다. 이들은 장애인과 소아...",
       "link": "https://news.unn.net/news/articleView.html?idxno=602458",
@@ -575,28 +650,6 @@
       "similar_count": 1,
       "similar_sources": [
         "gukjenews.com"
-      ]
-    },
-    {
-      "title": "유방암 병리 판독하는 AI, 정확도 높아도 놓치는 암 있다",
-      "summary": "더욱 주목할 부분은 이미지에 존재하지 않는 소견을 만들어내는 이른바 ‘환각(Hallucination)’ 현상이다.... 이번 연구는 AI의 의료 활용 가능성을 부정하기보다, 정확도라는 하나의 지표만으로 임상 적용 여부를...",
-      "link": "https://n.news.naver.com/mnews/article/081/0003708644?sid=102",
-      "originallink": "https://www.seoul.co.kr/news/society/health-medical/2026/12/14/20261214500099?wlog_tag3=naver",
-      "pubDate": "2026-12-14T12:50:00+09:00",
-      "queries": [
-        "의료 AI 환각",
-        "병원 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 9,
-      "query": "의료 AI 환각",
-      "source_type": "major",
-      "similar_count": 4,
-      "similar_sources": [
-        "bosa.co.kr",
-        "doctorstimes.com",
-        "k-health.com",
-        "lawissue.co.kr"
       ]
     },
     {
@@ -699,23 +752,23 @@
       ]
     },
     {
-      "title": "송기헌 의원, 국회서 강원의료 AX대전환' 협력체계 구축...간담회 및 7개...",
-      "summary": "7개 기관은 이번 협약으로 △정책·제도 지원 △의료데이터의 안전한 활용 △인허가 규제 개선 △의료AI 정보보호 △관련 기업 육성을 위한 협력체계를 구축한다. 협약 이후에는 실무협의체를 꾸려 세부 과제를...",
-      "link": "https://n.news.naver.com/mnews/article/654/0000216655?sid=100",
-      "originallink": "https://www.kado.net/news/articleView.html?idxno=2090944",
-      "pubDate": "2026-12-13T14:00:00+09:00",
+      "title": "전국민 무료 '모두의 AI' 15일 출범…쉽고 편리한 생활밀착 서비스 제공",
+      "summary": "먼저 건강, 세무, 돌봄 등 국민의 삶과 맞닿은 분야로 루닛은 건강 상담과 의약품 정보, 의료 이용 안내를, 삼쩜삼을 운영하는 자비스앤빌런즈는 연말정산과 세금 환급 안내를, 원더풀플랫폼은 시니어 맞춤형 퀴즈를...",
+      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367489",
+      "originallink": "http://www.smedaily.co.kr/news/articleView.html?idxno=367489",
+      "pubDate": "2026-12-14T15:36:00+09:00",
       "queries": [
+        "루닛",
         "의료 AI 기업",
-        "의료 AI 보안",
         "의료 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 9,
-      "query": "의료 AI 기업",
+      "category": "국내 의료 AI 기업",
+      "score": 8,
+      "query": "루닛",
       "source_type": "other",
       "similar_count": 1,
       "similar_sources": [
-        "shinailbo.co.kr"
+        "zdnet.co.kr"
       ]
     },
     {
@@ -825,8 +878,8 @@
     {
       "title": "음압 제어 AI 시연 설명 듣는 류제명 차관",
       "summary": "류제명 과학기술정보통신부 제2차관이 14일 충북 청주시 흥덕구 베스티안병원을 방문해 이석희 X2R 대표로부터 '실내 바이러스 실시간 탐지판독 기반 음압 제어 AI 시연' 설명을 듣고 있다. (사진...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014381222?sid=100",
-      "originallink": "https://www.newsis.com/view/NISI20261214_0021567347",
+      "link": "https://n.news.naver.com/mnews/article/003/0014381220?sid=100",
+      "originallink": "https://www.newsis.com/view/NISI20261214_0021567348",
       "pubDate": "2026-12-14T10:53:00+09:00",
       "queries": [
         "병원 AI"
@@ -988,6 +1041,26 @@
       "similar_sources": []
     },
     {
+      "title": "제주대학교 약대, 서울대병원 장혜진 약사 초청 특강…병원약사의 역할...",
+      "summary": "제주대 국립대학육성사업의 지원으로 마련된 이번 특강에는 약학대학 재학생들이 참석해 병원약사의 실제... 특히 인공지능(AI)과 디지털 기술이 의료 현장에 빠르게 도입되는 상황에서 약사의 전문적 판단이 더욱...",
+      "link": "https://www.lecturernews.com/news/articleView.html?idxno=215346",
+      "originallink": "https://www.lecturernews.com/news/articleView.html?idxno=215346",
+      "pubDate": "2026-12-14T15:50:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "서울대병원 AI",
+        "의료 AI 환자안전",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 7,
+      "query": "의료 AI 지원사업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "MS 사장 \"AI 사이버공격 '퍼펙트 스톰'…재앙 닥치기 전 규제해야\"",
       "summary": "AI 에이전트를 활용한 공격과 사이버 공격이 늘어나면서 정상적으로 운영되는 기관들조차 소프트웨어 보안... 그는 AI가 이미 의료기술 발전과 의사들의 생산성 향상에 기여하고 있지만 부작용에 대처하지 못하고...",
       "link": "https://n.news.naver.com/mnews/article/421/0009343980?sid=104",
@@ -1114,34 +1187,13 @@
       "score": 7,
       "query": "의료 AI 수가",
       "source_type": "major",
-      "similar_count": 14,
+      "similar_count": 15,
       "similar_sources": [
         "biospectator.com",
         "daily.hankooki.com",
         "digitalchosun.dizzo.com",
         "etnews.com",
         "getnews.co.kr"
-      ]
-    },
-    {
-      "title": "MS가 제시한 2027년 AI 화두…'성능' 넘어 '신뢰'",
-      "summary": "의료 분야에서는 환자 개인에 대한 장기적인 이해를 바탕으로 한 '의료 초지능'이 새로운 목표로 제시됐다. 도미닉 킹 MS AI 헬스 부문 기업 부사장은 \"MS의 목표는 깊은 의학 지식과 정교한 추론, 그리고 시간에 따른...",
-      "link": "https://n.news.naver.com/mnews/article/421/0009343202?sid=105",
-      "originallink": "https://www.news1.kr/it-science/internet-platform/6385371",
-      "pubDate": "2026-12-14T10:59:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI 환자안전"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 7,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 3,
-      "similar_sources": [
-        "datanet.co.kr",
-        "econovill.com",
-        "epnc.co.kr"
       ]
     },
     {
@@ -1297,6 +1349,26 @@
       "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "MS가 제시한 2027년 AI 화두…'성능' 넘어 '신뢰'",
+      "summary": "의료 분야에서는 환자 개인에 대한 장기적인 이해를 바탕으로 한 '의료 초지능'이 새로운 목표로 제시됐다. 도미닉 킹 MS AI 헬스 부문 기업 부사장은 \"MS의 목표는 깊은 의학 지식과 정교한 추론, 그리고 시간에 따른...",
+      "link": "https://n.news.naver.com/mnews/article/421/0009343202?sid=105",
+      "originallink": "https://www.news1.kr/it-science/internet-platform/6385371",
+      "pubDate": "2026-12-14T10:59:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI 환자안전"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 6,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "datanet.co.kr",
+        "epnc.co.kr"
+      ]
     },
     {
       "title": "MS가 전망한 2027년 AI...\"이제 능력보다 의미를 물을 때\"",
@@ -1492,21 +1564,46 @@
       ]
     },
     {
-      "title": "상명대, 인공지능 활용 고령자 근감소증 선별 기술 연구",
-      "summary": "국내 대학 연구진이 고령자의 생체신호를 인공지능(AI)으로 분석해 근감소증을 선별할 수 있다는 사실을... 윤 연구교수가 제1저자로 참여한 논문 3편은 의료정보학과 생리학, 노년학 분야 국제학술지인 ‘BMC Medical...",
-      "link": "https://www.naeil.com/news/read/612169?ref=naver",
-      "originallink": "https://www.naeil.com/news/read/612169?ref=naver",
-      "pubDate": "2026-12-13T13:52:00+09:00",
+      "title": "청주대 AI 기반 감염병 조기 감지 기술 연구 성과",
+      "summary": "대학의 연구역량과 기업의 기술력, 의료기관의 현장 경험을 결합해 연구 성과의 실제 활용 가능성을 살펴보는 자리였다. 병원에서 시민 일상으로 청주대 연구팀은 앞으로 AI 분석 기술을 고도화하고 감염 위험을 예측하는...",
+      "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365173",
+      "originallink": "https://www.ccreview.co.kr/news/articleView.html?idxno=365173",
+      "pubDate": "2026-12-14T16:00:00+09:00",
       "queries": [
-        "의료 AI 논문",
-        "의료 AI"
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
       ],
-      "category": "학술·연구·행사",
-      "score": 6,
-      "query": "의료 AI 논문",
+      "category": "국내 의료 AI 기업",
+      "score": 5,
+      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
+    },
+    {
+      "title": "양천구, 노인맞춤돌봄서비스 전국 1위…복지부 대상 수상",
+      "summary": "노인맞춤돌봄서비스와 의료·요양·돌봄 통합지원 사업의 연계를 강화했다. 목동어르신복지관 등 지역 내... 사업과 연계한 ‘노인맞춤돌봄 지원단’을 운영해 생활지원사의 업무 공백을 지원할 계획이다. 인공지능(AI)...",
+      "link": "https://n.news.naver.com/mnews/article/005/0001891125?sid=102",
+      "originallink": "https://www.kmib.co.kr/article/20261214501014",
+      "pubDate": "2026-12-14T15:37:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 5,
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
+      "similar_count": 7,
+      "similar_sources": [
+        "bravo.etoday.co.kr",
+        "gukjenews.com",
+        "m-i.kr",
+        "munhwa.com",
+        "news.ifm.kr"
+      ]
     },
     {
       "title": "대구 서구, 기술 전문성에 AI 혁신 더해 안전·건강도시 만든다",
@@ -1585,7 +1682,7 @@
       ]
     },
     {
-      "title": "식약처 의약품 행정처분 정보서 개인정보 118명 유출···5년간 몰랐다",
+      "title": "식약처 의약품 행정처분 정보서 개인정보 118명 유출···\"5년 간 몰랐다...",
       "summary": "관련된 의료인 등 118명의 개인정보가 비식별 처리되지 않은 채 외부에 공개된 사실이 드러났다. 14일 업계와... 장기간 외부에 유통된 개인정보가 2·3차 가공을 거쳐 다른 플랫폼은 물론 인공지능(AI) 학습 데이터 등에...",
       "link": "https://www.seoulfn.com/news/articleView.html?idxno=645735",
       "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=645735",
@@ -1614,7 +1711,7 @@
       "score": 5,
       "query": "의료 AI",
       "source_type": "major",
-      "similar_count": 8,
+      "similar_count": 10,
       "similar_sources": [
         "dailian.co.kr",
         "edaily.co.kr",
@@ -2012,30 +2109,6 @@
       "similar_sources": []
     },
     {
-      "title": "양천구, ‘노인맞춤돌봄서비스 종합평가’ 복지부 대상 수상…“229개 시...",
-      "summary": "기존 노인맞춤돌봄서비스와 의료·요양·돌봄 통합지원 사업 간 연계를 강화해 체계적인 지원 기반을... ‘노인맞춤돌봄 지원단’을 운영해 생활지원사의 업무 공백을 지원할 방침”이라며 “인공지능(AI) 기반 인지기능...",
-      "link": "https://n.news.naver.com/mnews/article/021/0002839705?sid=102",
-      "originallink": "https://www.munhwa.com/article/11638359?ref=naver",
-      "pubDate": "2026-12-14T06:56:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 5,
-      "query": "의료 AI 지원사업",
-      "source_type": "major",
-      "similar_count": 7,
-      "similar_sources": [
-        "bravo.etoday.co.kr",
-        "gukjenews.com",
-        "m-i.kr",
-        "megaeconomy.co.kr",
-        "news.ifm.kr"
-      ]
-    },
-    {
       "title": "AI가 직접 약 만든다…앤스로픽 2028년 임상 목표, 韓도 실험 성과",
       "summary": "헬스케어와 생물안보를 포함한 전체 관련 채용 공고도 같은 기간 10건에서 37건으로 뛰었다. 오픈AI가 19건에서 21건으로 소폭 늘어난 것과 대비된다. 연구직 채용 공고는 앤스로픽이 9건으로 오픈AI(3건)의 세 배에...",
       "link": "https://n.news.naver.com/mnews/article/018/0006424681?sid=105",
@@ -2198,18 +2271,52 @@
       "similar_sources": []
     },
     {
-      "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
-      "summary": "금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다. 바쁜 현대인들의 월요병을... 16일 과학기술정보통신부 주최 '2026 인공지능반도체 미래기술 컨퍼런스'가 열립니다. IITP 오윤제 PM이 '중장기 AI...",
-      "link": "https://n.news.naver.com/mnews/article/092/0002449354?sid=105",
-      "originallink": "https://zdnet.co.kr/view/?no=20261213154751",
-      "pubDate": "2026-12-13T15:48:00+09:00",
+      "title": "청주대, AI 활용 환자 안전 기술 개발 '장관상'",
+      "summary": "장관상을 받은 김정연·박정현·김다은(3년) 학생은 '장애인 및 소아 환자의 의료 안전망 구축을 위한 AI 방사선 저감화 시스템 개발'을 주제로 연구를 진행했다. 이들은 장애인과 소아 환자 등 의료 취약계층의 불필요한...",
+      "link": "https://www.inews365.com/news/article.html?no=947949",
+      "originallink": "https://www.inews365.com/news/article.html?no=947949",
+      "pubDate": "2026-12-14T16:00:00+09:00",
       "queries": [
-        "디지털 헬스케어 컨퍼런스"
+        "의료 AI 환자안전",
+        "의료 AI"
       ],
-      "category": "학술·연구·행사",
-      "score": 5,
-      "query": "디지털 헬스케어 컨퍼런스",
+      "category": "AI 거버넌스·보안",
+      "score": 4,
+      "query": "의료 AI 환자안전",
       "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[COMEUP 2026 Media Stage] 비주얼캠프, 카메라만으로 읽는 시선 추적 AI…...",
+      "summary": "AI 방식이라 운영체제와 기기에 관계없이 탑재할 수 있고, 별도 장비가 필요 없어 의료·헬스케어, 마케팅... 한자리에 모여 글로벌 스케일업과 투자, 오픈 이노베이션, 비즈니스 매칭, 국경 간 협력 기회를 모색했다.",
+      "link": "https://kr.aving.net/news/articleView.html?idxno=1818153",
+      "originallink": "https://kr.aving.net/news/articleView.html?idxno=1818153",
+      "pubDate": "2026-12-14T15:46:00+09:00",
+      "queries": [
+        "오픈AI 헬스케어",
+        "의료 AI"
+      ],
+      "category": "해외 의료기관·정책·규제",
+      "score": 4,
+      "query": "오픈AI 헬스케어",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[바이오스냅] 식약처, 난임 시술용 레이저장치 등 의료기기 품목 신설",
+      "summary": "7% 구두 발표 식품의약품안전처는 '배아세포 투명대 천공 레이저장치' 등 의료기기 3개 품목을 새로... ▲ 로킷헬스케어는 중국 파트너사 '비즈니스 2.0 컨설팅'과 인공지능(AI) 기반 신장재생 플랫폼의 중국 본토...",
+      "link": "https://n.news.naver.com/mnews/article/001/0016498027?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261214118200017?input=1195m",
+      "pubDate": "2026-12-14T15:24:00+09:00",
+      "queries": [
+        "의료 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI",
+      "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -2409,6 +2516,22 @@
       "queries": [
         "의료 AI",
         "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 4,
+      "query": "의료 AI",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "송기헌 의원, 15일 강원의료 AX대전환 사업 추진 위한 국회 간담회 개최",
+      "summary": "강원 원주를 중심으로 인공지능(AI) 기반 의료산업 생태계를 구축하기 위해 국회와 지방자치단체, 의료데이터 및 정보보호 관련 기관이 협력에 나선다. 송기헌 국회의원(강원 원주을)은 오는 15일 오전 11시 국회...",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094793",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094793",
+      "pubDate": "2026-12-14T12:48:00+09:00",
+      "queries": [
+        "의료 AI"
       ],
       "category": "국내 정책·규제",
       "score": 4,
@@ -2739,6 +2862,46 @@
       "similar_count": 1,
       "similar_sources": [
         "jeollailbo.com"
+      ]
+    },
+    {
+      "title": "조달청, 필리핀 보건부에 전달…국산 결핵 진단 기자재",
+      "summary": "국내 혁신기업의 휴대용 엑스레이(X-ray)와 인공지능(AI) 영상판독기술이 필리핀의 결핵 진단현장에 투입돼 현지 보건의료 환경개선에 활용된다. 조달청은 14일 필리핀 보건부(DOH)에서 '필리핀 혁신기술기반 결핵진단 관리...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014382086?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261214_0003908128",
+      "pubDate": "2026-12-14T15:17:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 3,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 2,
+      "similar_sources": [
+        "dailian.co.kr",
+        "mt.co.kr"
+      ]
+    },
+    {
+      "title": "경북도청신도시에 '메디컬 캠퍼스'...500여 병상 대학병원과 교육·연구...",
+      "summary": "인공지능(AI) 기반 의료기술과 디지털 헬스케어, 첨단의료기기 등으로 산업 영역을 확대할 방침이다. 우수 의료진과 연구인력을 유치하고 연구성과를 기술이전과 창업, 기업 투자로 연결해 양질의 일자리를 창출하는...",
+      "link": "https://n.news.naver.com/mnews/article/469/0000971297?sid=102",
+      "originallink": "https://www.hankookilbo.com/news/article/A2026121412520002975?did=NA",
+      "pubDate": "2026-12-14T15:11:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 3,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 1,
+      "similar_sources": [
+        "sedaily.com"
       ]
     },
     {
@@ -3122,30 +3285,11 @@
       "similar_sources": []
     },
     {
-      "title": "조달청, 필리핀 보건부에 전달…국산 결핵 진단 기자재",
-      "summary": "국내 혁신기업의 휴대용 엑스레이(X-ray)와 인공지능(AI) 영상판독기술이 필리핀의 결핵 진단현장에 투입돼 현지 보건의료 환경개선에 활용된다. 조달청은 14일 필리핀 보건부(DOH)에서 '필리핀 혁신기술기반 결핵진단 관리...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014382086?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261214_0003908128",
-      "pubDate": "2026-12-14T15:17:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 2,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 1,
-      "similar_sources": [
-        "dailian.co.kr"
-      ]
-    },
-    {
-      "title": "경북도청신도시에 '메디컬 캠퍼스'...500여 병상 대학병원과 교육·연구...",
-      "summary": "인공지능(AI) 기반 의료기술과 디지털 헬스케어, 첨단의료기기 등으로 산업 영역을 확대할 방침이다. 우수 의료진과 연구인력을 유치하고 연구성과를 기술이전과 창업, 기업 투자로 연결해 양질의 일자리를 창출하는...",
-      "link": "https://n.news.naver.com/mnews/article/469/0000971297?sid=102",
-      "originallink": "https://www.hankookilbo.com/news/article/A2026121412520002975?did=NA",
-      "pubDate": "2026-12-14T15:11:00+09:00",
+      "title": "비대면진료 시행 열흘 앞으로…다이나믹솔루션·토마토시스템·차바이오...",
+      "summary": "확산할지, 기업별 매출로 연결될지는 추가로 확인해야 할 부분이다. 종목별로는 다이나믹솔루션이 가장 높은 상승률을 기록했다. 홈 재활과 원격의료, 사물인터넷(IoT)·인공지능(AI) 연계 사업에 대한 기대가 매수세로...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513911",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513911",
+      "pubDate": "2026-12-14T15:50:00+09:00",
       "queries": [
         "의료 AI 기업",
         "의료 AI",
@@ -3154,7 +3298,43 @@
       "category": "국내 의료 AI 기업",
       "score": 2,
       "query": "의료 AI 기업",
-      "source_type": "major",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "국립의대 품은 경북, '한국형 보스턴' 꿈꾼다…안동 바이오·포항 첨단...",
+      "summary": "바이오의료 산업 생태계 구축에 나선다. 세계적인 의과대학과 연구병원, 글로벌 바이오기업이 집적된 미국... 인공지능(AI) 기반 의료기술과 디지털 헬스케어, 첨단의료기기 등으로 산업 영역을 확장한다는 전략이다....",
+      "link": "https://n.news.naver.com/mnews/article/088/0001045773?sid=102",
+      "originallink": "https://www.imaeil.com/page/view/2026121414280404241",
+      "pubDate": "2026-12-14T15:38:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 2,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "병원 감염 위험 미리 읽는다…청주대 '지능형 탐지기술' 공개",
+      "summary": "기반으로 의료 현장에 적용할 수 있는 AI 기술을 고도화하고, 향후 공공시설의 감염병 예방과 안전관리에도... 에어로졸 발생 시술이 이뤄지는 공간은 환자 1명당 초당 160ℓ 또는 시간당 12회 이상의 공기 교환을...",
+      "link": "https://www.bzeronews.com/news/articleView.html?idxno=826768",
+      "originallink": "https://www.bzeronews.com/news/articleView.html?idxno=826768",
+      "pubDate": "2026-12-14T15:24:00+09:00",
+      "queries": [
+        "의료 AI 환자안전",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "AI 거버넌스·보안",
+      "score": 2,
+      "query": "의료 AI 환자안전",
+      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -3523,19 +3703,53 @@
       "similar_sources": []
     },
     {
-      "title": "경상북도의회, 행정보건복지위원회 제367회 정례회 주요 안건 의결",
-      "summary": "계획된 사업의 차질 없는 추진을 당부했다. 박채아 의원(경산)은 AI 비서 전화의 민원 상담 제외 규정 마련을... 최병준 의원(경주)은 방문의료 활성화 지원 사업의 추진 실적과 예산 운용 현황을 짚으며 사업 추진 방안을...",
-      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568119",
-      "originallink": "https://www.idaegu.co.kr/news/articleView.html?idxno=568119",
-      "pubDate": "2026-12-13T13:34:00+09:00",
+      "title": "복무기간 24개월로 단축해야 할 이유는…\"사명감 아닌 선택받는 제도돼...",
+      "summary": "AI 생성 이미지 \"복무 기간 단축은 필요하지만 충분조건은 아닙니다. 규제는 의무감을 강요할 수 없으며, 의무감은 젊은 의사들이 합리적으로 선택할 수 있는 시스템 내에서 형성됩니다. 24개월 복무는 의료계에 대한...",
+      "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7130",
+      "originallink": "http://www.ggmedinews.com/news/articleView.html?idxno=7130",
+      "pubDate": "2026-12-14T15:56:00+09:00",
       "queries": [
-        "의료 AI 지원사업",
+        "의료 AI 책임",
         "의료 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 2,
-      "query": "의료 AI 지원사업",
+      "category": "AI 거버넌스·보안",
+      "score": 1,
+      "query": "의료 AI 책임",
       "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[경주 24시] 경주시, 미래차 편의안전 기술연구센터 건립…170억원 투입",
+      "summary": "경주시보건소, 경북 24개 보건소 대상 공공의료 평가 최우수상 경주경찰서 유도암 정보관, 행안부 'AI 챔피언... 센터가 들어서면 자체 장비와 연구 인력이 부족한 중소기업도 차량용 시트와 내장재 등 탑승자의 편의와...",
+      "link": "https://n.news.naver.com/mnews/article/586/0000144335?sid=102",
+      "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=397433",
+      "pubDate": "2026-12-14T15:55:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 1,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "노발재단 사무총장 “재취업 넘어 경력 개발로…중장년 지원 판 바꾼다...",
+      "summary": "인공지능(AI) 등 디지털 직무 교육, 훈련기관 연계, 일경험, 면접 동행까지 지원한다. 지난해 11월부터 올해... 보건의료 인프라와 기업 수요를 연계해 취업으로 이어졌다.” -내년부터 재취업지원서비스 의무가 500인 이상...",
+      "link": "https://n.news.naver.com/mnews/article/081/0003708729?sid=102",
+      "originallink": "https://www.seoul.co.kr/news/society/2026/12/14/20261214500187?wlog_tag3=naver",
+      "pubDate": "2026-12-14T15:44:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 1,
+      "query": "의료 AI 기업",
+      "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
     },

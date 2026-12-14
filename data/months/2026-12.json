@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-14T15:26:07.593752+09:00",
+ "generated_at": "2026-12-14T16:05:11.955432+09:00",
  "prev_month": "2026-11",
  "collected_days": 14,
  "first_day": "2026-12-01",
  "last_day": "2026-12-14",
- "total": 3757,
+ "total": 3778,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2288,
-  "일간지": 819,
-  "해외": 535,
-  "정부": 115
+  "국내": 2303,
+  "일간지": 822,
+  "해외": 536,
+  "정부": 117
  },
  "weekly": {
   "2026-W49": {
@@ -27,36 +27,36 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 192,
-   "일간지": 46,
-   "해외": 17,
-   "정부": 18
+   "국내": 207,
+   "일간지": 49,
+   "해외": 18,
+   "정부": 20
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 717,
+   "count": 720,
    "prev": 1237,
-   "delta": -520
+   "delta": -517
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 612,
+   "count": 618,
    "prev": 1103,
-   "delta": -491
+   "delta": -485
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 310,
+   "count": 313,
    "prev": 551,
-   "delta": -241
+   "delta": -238
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 286,
+   "count": 287,
    "prev": 717,
-   "delta": -431
+   "delta": -430
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -65,16 +65,16 @@
    "delta": -182
   },
   {
+   "name": "일간지 · 연합뉴스",
+   "count": 189,
+   "prev": 0,
+   "delta": 189
+  },
+  {
    "name": "국내 · 학술·연구·행사",
    "count": 187,
    "prev": 439,
    "delta": -252
-  },
-  {
-   "name": "일간지 · 연합뉴스",
-   "count": 187,
-   "prev": 0,
-   "delta": 187
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -84,9 +84,9 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 172,
+   "count": 174,
    "prev": 407,
-   "delta": -235
+   "delta": -233
   },
   {
    "name": "일간지 · 동아일보",
@@ -114,15 +114,15 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 72,
+   "count": 73,
    "prev": 87,
-   "delta": -15
+   "delta": -14
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 70,
+   "count": 71,
    "prev": 12,
-   "delta": 58
+   "delta": 59
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -144,9 +144,9 @@
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 54,
+   "count": 55,
    "prev": 96,
-   "delta": -42
+   "delta": -41
   },
   {
    "name": "일간지 · JTBC",
@@ -168,9 +168,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 17,
+   "count": 18,
    "prev": 8,
-   "delta": 9
+   "delta": 10
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -218,13 +218,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 170,
+   "count": 171,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 140,
+   "count": 144,
    "prev": 202,
    "status": ""
   },
@@ -242,7 +242,7 @@
   },
   {
    "word": "국회",
-   "count": 68,
+   "count": 69,
    "prev": 100,
    "status": ""
   },
@@ -254,7 +254,7 @@
   },
   {
    "word": "루닛",
-   "count": 48,
+   "count": 49,
    "prev": 105,
    "status": ""
   },
@@ -562,6 +562,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "「청년 생애 첫 연금보험료 지원」 “사전신청 10만 명” 돌파! 청년 ？ 부모 관심 뜨거워",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492919&act=view",
+   "date": "2026-12-14",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "개인정보관리 전문기관(특수전문기관) 변경승인 공고_카카오헬스케어(파스타)",
    "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492917&act=view",
@@ -972,6 +983,17 @@
  ],
  "government_other": [
   {
+   "title": "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50601",
+   "date": "2026-12-14",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
    "title": "공공보건의료 한 해 돌아보며, 우수 성과 공유 및 발전 방향 모색",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492915&act=view",
    "date": "2026-12-14",
@@ -1288,17 +1310,6 @@
    "score": 0,
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
-   "importance": 2
-  },
-  {
-   "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492835&act=view",
-   "date": "2026-12-08",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "보건복지부",
    "importance": 2
   }
  ],
