@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T21:53:12.185147+09:00",
+  "generated_at": "2026-12-15T22:26:38.688244+09:00",
   "window_hours": 24,
-  "count": 59,
-  "filtered_out": 1865,
+  "count": 57,
+  "filtered_out": 1789,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -24,22 +24,6 @@
     {
       "query": "KBS RSS rss_news.htm?lang=k",
       "error": "no element found: line 1, column 0 → 구글 뉴스 검색으로 대체"
-    },
-    {
-      "query": "JTBC RSS issue",
-      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/issue (Caused by Co → 구글 뉴스 검색으로 대체"
-    },
-    {
-      "query": "JTBC RSS newsflesh",
-      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/newsflesh (Caused b → 구글 뉴스 검색으로 대체"
-    },
-    {
-      "query": "JTBC RSS society",
-      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/society (Ca → 구글 뉴스 검색으로 대체"
-    },
-    {
-      "query": "JTBC RSS politics",
-      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/politics (C → 구글 뉴스 검색으로 대체"
     },
     {
       "query": "MBC RSS news_00.xml",
@@ -200,6 +184,22 @@
       "queries": [
         "의료",
         "진료"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "환자 안 왔는데 “진료했다”ㆍ검사 부풀리기…'부당청구'에 16억 샜다",
+      "link": "https://news.jtbc.co.kr/article/NB12333111",
+      "originallink": "https://news.jtbc.co.kr/article/NB12333111",
+      "summary": "미용 시술이나 예방접종 후 환자에게 비용을 받고도 국민건강보험공단에 진찰료를 이중 청구하거나 엑스레이를 실제로 찍은 횟수보다 늘려 청구한 의료기관이 무더기로 적발됐습니다. 보건복지부는 지난 8~10월 건강보험 진료",
+      "pubDate": "2026-12-15T16:12:24+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "진료",
+        "환자"
       ],
       "source_type": "major",
       "score": 5
@@ -381,20 +381,34 @@
       "score": 5
     },
     {
-      "title": "[단독] 대통령실 \"관리 가능한 상황\"이라는데…오늘도 병원 못 찾은 환자 사망",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-15T04:00:18+09:00",
+      "title": "“피부색 변하고 흉해”..수술 앞둔 한그루, 병원서 뜻밖의 소식에 당황(그루니까)",
+      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MMZWMZLEGMYGMMJXMZSWCZJWGU/",
+      "originallink": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MMZWMZLEGMYGMMJXMZSWCZJWGU/",
+      "summary": "[OSEN=임혜영 기자] 수술을 결심한 한그루가 병원에서 뜻밖의 소식을 들었다.15일 유튜브 채널 ‘그루니까말이야’에는 ‘요즘 내가 사는 법. 운동부터 택배 언박싱, 그리고 뜻밖의 소식’이라는 영상이 게재됐다.한그루는 “다음 주에 수술한다”라고 말문을 열었다. 한그루는 “머리를 다친 건 아니다. 제가 탈장이 있었다. 오른쪽 비키니 라인 쪽이 불룩 튀어나왔다",
+      "pubDate": "2026-12-15T21:54:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "독감환자 최다 찍었는데…\"아직 정점 안 왔다\" 백신 권고",
+      "link": "https://news.jtbc.co.kr/article/NB12333128",
+      "originallink": "https://news.jtbc.co.kr/article/NB12333128",
+      "summary": "[앵커] 독감 환자수가 7년 만에 최대치를 기록했습니다. 하지만 보건당국은 아직 정점이 아니라며 지금이라도 백신을 맞으라고 당부했습니다. 백신을 맞아도 독감에 걸릴 수는 있지만 중증으로 번지거나 사망할 위험을 확",
+      "pubDate": "2026-12-15T21:04:06+09:00",
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
       "queries": [
-        "병원",
         "환자"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
       "title": "가지도 않았는데 “진료했다”…건보 거짓 청구한 병의원들",
@@ -413,8 +427,8 @@
     },
     {
       "title": "울산시, 통합돌봄 확대…병원행 택시비 지원",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95SkV2R3VLNGUtWjFsWm9WTGlJOGVGRm5uNW8zVWwzZEhxUHMzd2MxWEdBaVJ4dFN2TUZVdXFsamota2pVTDNVRm9yOXdhVF9yXzg1N0VXcFhmZ3BlOTlwTUhUZ3ctdFBkdHlJ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95SkV2R3VLNGUtWjFsWm9WTGlJOGVGRm5uNW8zVWwzZEhxUHMzd2MxWEdBaVJ4dFN2TUZVdXFsamota2pVTDNVRm9yOXdhVF9yXzg1N0VXcFhmZ3BlOTlwTUhUZ3ctdFBkdHlJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ea2NEd3VkczdpOUVJNjZCd3l2MjdldUg0TWlFU3lhVncySm9RVlVHdEdDZGNPMHRTSWFKaEdOVTNzTWtmMXI1eUhyYnpMQUZaR0lMbEdISlJaUTlOa2w0ZWdCQkhOQQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Ea2NEd3VkczdpOUVJNjZCd3l2MjdldUg0TWlFU3lhVncySm9RVlVHdEdDZGNPMHRTSWFKaEdOVTNzTWtmMXI1eUhyYnpMQUZaR0lMbEdISlJaUTlOa2w0ZWdCQkhOQQ?oc=5",
       "summary": "",
       "pubDate": "2026-12-15T19:38:00+09:00",
       "category": "KBS",
@@ -467,6 +481,21 @@
       "source": "연합뉴스",
       "queries": [
         "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "‘진찰료 부당 청구’ 의료기관 69곳 적발",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjX29YX29kWmlGWU9mSmJoenRUNzZmNmtfMjNQVUxsRHZMSDE5X2d2RXFOWC1XYUJmU3k4U0dSV0lfS3dmTTZZUkQ2YWd5cDVRSFJ5LU05dFdmRS0zaXpFX2djYmhZSXpVNU5Z?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjX29YX29kWmlGWU9mSmJoenRUNzZmNmtfMjNQVUxsRHZMSDE5X2d2RXFOWC1XYUJmU3k4U0dSV0lfS3dmTTZZUkQ2YWd5cDVRSFJ5LU05dFdmRS0zaXpFX2djYmhZSXpVNU5Z?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T17:17:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의료"
       ],
       "source_type": "major",
       "score": 4
@@ -772,21 +801,6 @@
       "score": 4
     },
     {
-      "title": "제주대병원, 중증소아 단기입원서비스 운영 시작",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUS1VaWFpRlMxZHZkeXBhc05rSWdJTDlGQWM4Rm1YcXhHSElnWHRzMHZpQ0FONTlaZnBSZjdWdTFxbGRadW9hOFNvWV8tV3ZGcFdwTFBhQklDWWZ0a2VQSlgyanNuVHhTSFNN?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUS1VaWFpRlMxZHZkeXBhc05rSWdJTDlGQWM4Rm1YcXhHSElnWHRzMHZpQ0FONTlaZnBSZjdWdTFxbGRadW9hOFNvWV8tV3ZGcFdwTFBhQklDWWZ0a2VQSlgyanNuVHhTSFNN?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-15T11:18:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "울산시, 통합돌봄 강화…안심동행 택시·퇴원환자 방문간호 도입",
       "link": "https://www.yna.co.kr/view/AKR20261215078400057",
       "originallink": "https://www.yna.co.kr/view/AKR20261215078400057",
@@ -797,21 +811,6 @@
       "source": "연합뉴스",
       "queries": [
         "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[단독] 강남 성형외과 진료실 해킹 영상 유포…연예인 등 30여 명 피해",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5dkJLZmNFVU5KZDM2LThiNGRSLVlmSnBkWXJtZnduN25hTGgyYTY0bF9sNHVRTEVNTXBQdTExTjRjdDZoRkxDWkgzcEFQYjRoZWVFMQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5dkJLZmNFVU5KZDM2LThiNGRSLVlmSnBkWXJtZnduN25hTGgyYTY0bF9sNHVRTEVNTXBQdTExTjRjdDZoRkxDWkgzcEFQYjRoZWVFMQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-15T10:13:10+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "진료"
       ],
       "source_type": "major",
       "score": 4
@@ -907,21 +906,6 @@
       "score": 4
     },
     {
-      "title": "[단독] 의대협 비대위원장 탄핵 움직임…의대생들 \"학교 돌아가겠다\"",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaem1qQUdxQjBaVjh3QlE0WGFhblJrRml4TEV6MUdCdG9xY3p5c0pwcFJkazFaYWtVNXFQTDVlU1FLbDdMLXY5aHNzQlpKSW4wQnVybmxBTjRLcmJpRVNrX1BuZVg5RzJnUlJleXVCT3JDd0R1cmxxMUh2UQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaem1qQUdxQjBaVjh3QlE0WGFhblJrRml4TEV6MUdCdG9xY3p5c0pwcFJkazFaYWtVNXFQTDVlU1FLbDdMLXY5aHNzQlpKSW4wQnVybmxBTjRLcmJpRVNrX1BuZVg5RzJnUlJleXVCT3JDd0R1cmxxMUh2UQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-15T02:51:54+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "뇌졸중 환자 20% 발병 1년 내 숨져",
       "link": "https://www.chosun.com/national/welfare-medical/2026/12/15/F7C2BU33Y5FXXH7J5LAMCFMSAY/",
       "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/15/F7C2BU33Y5FXXH7J5LAMCFMSAY/",
@@ -932,36 +916,6 @@
       "source": "조선일보",
       "queries": [
         "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "대구·경북 권역응급의료센터 5곳 모두 B등급",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GbHdsNEUxbFpJTHAyT1ZaNVFnTG9mS0ZOcWNvTHR1bUNTSmVRMm5jaWhjQV9KOHBmYjc2Y3Z1N2ZrMndza1p0dzlhVGNCZ3RxQmhkSm9ULXlGYUU?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GbHdsNEUxbFpJTHAyT1ZaNVFnTG9mS0ZOcWNvTHR1bUNTSmVRMm5jaWhjQV9KOHBmYjc2Y3Z1N2ZrMndza1p0dzlhVGNCZ3RxQmhkSm9ULXlGYUU?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T22:02:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘상급종합 탈락 위기’ 화순전대병원 이의신청",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mV3pxcUxzY0pja1hzalZFZW1EUEJNUGkteUVUcmVmODVJcWxEOUk4bFJMemtua3l6TDZQOWdiSFJzNkdTTVRseTNCRGJHRVdqSV9ZV0tBZGw1MHM?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mV3pxcUxzY0pja1hzalZFZW1EUEJNUGkteUVUcmVmODVJcWxEOUk4bFJMemtua3l6TDZQOWdiSFJzNkdTTVRseTNCRGJHRVdqSV9ZV0tBZGw1MHM?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T21:50:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
       ],
       "source_type": "major",
       "score": 4
