@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T07:26:52.209884+09:00",
+  "generated_at": "2026-12-15T21:53:12.185147+09:00",
   "window_hours": 24,
-  "count": 66,
-  "filtered_out": 1971,
+  "count": 59,
+  "filtered_out": 1865,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -26,6 +26,22 @@
       "error": "no element found: line 1, column 0 → 구글 뉴스 검색으로 대체"
     },
     {
+      "query": "JTBC RSS issue",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/issue (Caused by Co → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS newsflesh",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/newsflesh (Caused b → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS society",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/society (Ca → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS politics",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/politics (C → 구글 뉴스 검색으로 대체"
+    },
+    {
       "query": "MBC RSS news_00.xml",
       "error": "mismatched tag: line 40, column 2 → 구글 뉴스 검색으로 대체"
     },
@@ -36,131 +52,115 @@
   ],
   "items": [
     {
-      "title": "강동삼성재활의학과병원, ‘2026 대한민국 존경받는 의료대상’ 환자중심 재활의료 우수병원 부문 대상 수상",
-      "link": "https://www.donga.com/news/Society/article/all/20261214/135195201/1",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261214/135195201/1",
-      "summary": "강동삼성재활의학과병원은 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 환자중심 재활의료 우수병원 부문 대상을 수상했다고 14일 밝혔다.시상식은 지난달 27일 서울 마포구 스탠포드호텔코리아 2층 그랜드볼룸에서열렸다. 동아일보, 보건복지부, 질병관리청, 의료기관평가인증원, 한국건강증진개발원, 국민건강보험공단이 후원했다.강동삼성재활의학과병원은 환자의 회복과 삶의 질 향상을 최우선 가치로 삼고 있다. 체계적인 재활치료 시스템, 첨단 의료기술을 바탕으로 환자 중심의 재활의료 서",
-      "pubDate": "2026-12-14T14:29:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
+      "title": "[병원소식] 서울의료원, 인공지능 기반 연속진료 심포지엄…공공 방문의료 과제 논의",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kXy1Xa0xyMWJ4T19VeDZoUlBiUGZBdUdjLURQdmhIMjdzQ3RuVHNubFdMVHdCelBuMUJmUE15RWFtN2pscnhrQU93MEw5YWdkT2RubkFGNWxNeGRZLXNEMk9DYlRIMHZvWmJj?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kXy1Xa0xyMWJ4T19VeDZoUlBiUGZBdUdjLURQdmhIMjdzQ3RuVHNubFdMVHdCelBuMUJmUE15RWFtN2pscnhrQU93MEw5YWdkT2RubkFGNWxNeGRZLXNEMk9DYlRIMHZvWmJj?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T16:48:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
       "queries": [
         "의료",
         "병원",
-        "의학",
-        "환자"
+        "진료",
+        "인공지능"
       ],
       "source_type": "major",
       "score": 7
     },
     {
-      "title": "복지부 ‘2026 응급의료기관 평가’… 가천대 길병원, 전국 1위",
-      "link": "https://www.chosun.com/national/regional/2026/12/14/QPZR7G4JZ5CXJHKIU3QXDHA5Y4/",
-      "originallink": "https://www.chosun.com/national/regional/2026/12/14/QPZR7G4JZ5CXJHKIU3QXDHA5Y4/",
-      "summary": "",
-      "pubDate": "2026-12-14T17:17:22+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "title": "울주보건소·의사회, 울주병원-동네의원 환자 연계 구축 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261215075500057",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215075500057",
+      "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주군보건소는 울주군의사회와 함께 지역 의료서비스 향상 및 보건의료 협력체계 강화를 위한 간담회를 진행했...",
+      "pubDate": "2026-12-15T11:21:47+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
       "queries": [
-        "의료",
+        "의사",
         "병원",
-        "복지부"
+        "환자",
+        "보건소"
+      ],
+      "source_type": "major",
+      "score": 7
+    },
+    {
+      "title": "전국 대학병원급 15곳에서 진료 불가‥무너지는 소아중환자실",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZSnpKVnMwa3loUldPV0l0bmJzcmVHdW0tTkVKX3J2eU9fZGJQTzhQX0pnZHZBQTNGZFIzMC1aWWVkcXhwQ2hEWnlCdGhHd21DeFZ4Rjl4U2VzWG9Najk3M0pFNFEtSlRwOFR1dFl0bXRrVnVwcGt1a3N30gF6QVVfeXFMUG1uT1d1cEFMSkRmSjJIOGNxU0t5b3JOWkJhSUtFUFZyR1d1aTFYTFItVHFGN25UUS05bEhVUHJ4bWdsOUdDVXNoZG00ZmdEVmFFc1NLMnR1MUFUYWVqOHp2V0lzN2VSeUljZnlRazBCZzRSVl9OUDczUnc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZSnpKVnMwa3loUldPV0l0bmJzcmVHdW0tTkVKX3J2eU9fZGJQTzhQX0pnZHZBQTNGZFIzMC1aWWVkcXhwQ2hEWnlCdGhHd21DeFZ4Rjl4U2VzWG9Najk3M0pFNFEtSlRwOFR1dFl0bXRrVnVwcGt1a3N30gF6QVVfeXFMUG1uT1d1cEFMSkRmSjJIOGNxU0t5b3JOWkJhSUtFUFZyR1d1aTFYTFItVHFGN25UUS05bEhVUHJ4bWdsOUdDVXNoZG00ZmdEVmFFc1NLMnR1MUFUYWVqOHp2V0lzN2VSeUljZnlRazBCZzRSVl9OUDczUnc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T20:13:17+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
+      "queries": [
+        "병원",
+        "진료",
+        "환자"
       ],
       "source_type": "major",
       "score": 6
     },
     {
-      "title": "울산대병원, 복지부 응급의료기관 평가 3년 연속 최고 등급",
-      "link": "https://www.yna.co.kr/view/AKR20261214135400057",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214135400057",
-      "summary": "(울산=연합뉴스) 장지현 기자 = 울산대병원은 보건복지부 '2026년도 응급의료기관 평가'에서 3년 연속 최고 등급인 A등급을 받았다고 14일 ...",
-      "pubDate": "2026-12-14T16:15:23+09:00",
+      "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
+      "link": "https://www.yna.co.kr/view/AKR20261215057000530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215057000530",
+      "summary": "(서울=연합뉴스) 김영신 기자 = 정부가 인공지능(AI)과 보건의료데이터를 활용해 지역별 의료수요를 예측하고 재난 발생시 의료자원 배분과 환자 ...",
+      "pubDate": "2026-12-15T17:38:03+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
         "의료",
-        "병원",
-        "복지부"
+        "환자",
+        "AI"
       ],
       "source_type": "major",
       "score": 6
     },
     {
-      "title": "가천대 길병원, 복지부 응급의료기관 평가서 만점…전국 1위",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yNG13THNOZnlUWXUxOVVQM1BNeVlKQ0l1OE9EaDZhVjJfS3ZRMl9XLVRyTk42Vk1ybkNHR0djb0ZyWmFocjBPaElncHpMY1N5eVlmaVhJaVpwZ3lhRmZqNEo2MHI3UF9QNXBCOXZTenM2RGvSAXNBVV95cUxOMjRtd0xzTmZ5VFl1MTlVUDNQTXlZSkNJdThPRGg2YVYyX0t2UTJfVy1Uck5ONlZNcm5DR0dHY29GclphaHIwT2hJZ3B6TGNTeXlZZmlYSWlacGd5YUZmajRKNjByN1BfUDVwQjl2U3pzNkRr?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yNG13THNOZnlUWXUxOVVQM1BNeVlKQ0l1OE9EaDZhVjJfS3ZRMl9XLVRyTk42Vk1ybkNHR0djb0ZyWmFocjBPaElncHpMY1N5eVlmaVhJaVpwZ3lhRmZqNEo2MHI3UF9QNXBCOXZTenM2RGvSAXNBVV95cUxOMjRtd0xzTmZ5VFl1MTlVUDNQTXlZSkNJdThPRGg2YVYyX0t2UTJfVy1Uck5ONlZNcm5DR0dHY29GclphaHIwT2hJZ3B6TGNTeXlZZmlYSWlacGd5YUZmajRKNjByN1BfUDVwQjl2U3pzNkRr?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T13:14:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의료",
-        "병원",
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
-      "title": "가천대 길병원, 복지부 응급의료기관 평가 전국 1위…A등급 128곳",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kSXBtR3F0X3R3MklUQ2ZZczVWNjdUR1A5bkdVcEpsS0RCUFh4TlcwVEh0UHQ0TEY5UTREWExrN2ZsbXN6eWJOMnBTOEJ1V242alZMRTdn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kSXBtR3F0X3R3MklUQ2ZZczVWNjdUR1A5bkdVcEpsS0RCUFh4TlcwVEh0UHQ0TEY5UTREWExrN2ZsbXN6eWJOMnBTOEJ1V242alZMRTdn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T11:25:25+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의료",
-        "병원",
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
-      "title": "중앙병원 일요일 소아과 진료 시작…주말 의료 공백 해소될까",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNWFJeVF3NDRIV3dndGtBWnpRdDhXSld6dUUwZDZLTXhvNWFvNTA3NlBGVGxBTFR1Smh6S29BRndQYzIzeW5URjZvZG41SUoxbGNkYVlNdTVZNDA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHNWFJeVF3NDRIV3dndGtBWnpRdDhXSld6dUUwZDZLTXhvNWFvNTA3NlBGVGxBTFR1Smh6S29BRndQYzIzeW5URjZvZG41SUoxbGNkYVlNdTVZNDA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T10:24:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "의료",
-        "병원",
-        "진료"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
-      "title": "가천대 길병원, 복지부 응급의료기관 평가서 전국 1위",
-      "link": "https://www.yna.co.kr/view/AKR20261214038000065",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214038000065",
-      "summary": "(인천=연합뉴스) 황정환 기자 = 가천대 길병원은 보건복지부가 실시한 '2026년 응급의료기관 평가'에서 전국 44개 권역 응급의료센터를 포함한...",
-      "pubDate": "2026-12-14T09:27:00+09:00",
+      "title": "원주시, 건보공단·심평원과 의료 피지컬AI 산업화 본격 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261215112600062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215112600062",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시는 국민건강보험공단, 건강보험심사평가원 등 관계기관과 협력해 의료 피지컬 인공지능(AI) 산업화 거...",
+      "pubDate": "2026-12-15T14:04:19+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
         "의료",
-        "병원",
-        "복지부"
+        "심평원",
+        "AI"
       ],
       "source_type": "major",
       "score": 6
     },
     {
-      "title": "[인사] 서울아산병원",
-      "link": "https://www.yna.co.kr/view/AKR20261214030900530",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214030900530",
-      "summary": "▲ 암병원장 이종원 ▲ 윤리경영실장 장성수 ▲ 진료지원실장 김형렬 ▲ 교육수련실장 홍석경 ▲ 커뮤니케이션실장 안중호 ▲ 가치기반의료실장 사호석 ...",
-      "pubDate": "2026-12-14T09:10:02+09:00",
+      "title": "환자 중증도 예측부터 이송 병원까지 추천하는 'AI 구급차'",
+      "link": "https://www.yna.co.kr/view/AKR20261215071600530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215071600530",
+      "summary": "(서울=연합뉴스) 김잔디 기자 = 환자 중증도 예측부터 이송 병원까지 추천하는 인공지능(AI)이 탑재된 구급차가 서울 서북권에서 가동된다.",
+      "pubDate": "2026-12-15T10:30:24+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원",
+        "환자",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 6
+    },
+    {
+      "title": "서울아산병원, 카자흐스탄에 '생체 간 이식' 노하우 전수",
+      "link": "https://www.yna.co.kr/view/AKR20261215053400530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215053400530",
+      "summary": "(서울=연합뉴스) 김잔디 기자 = 서울아산병원은 카자흐스탄에서 현지 의료진과 함께 생체 간이식 수술을 시행하며 수술, 마취, 회복 관리에 이르는...",
+      "pubDate": "2026-12-15T09:51:29+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
@@ -173,59 +173,107 @@
       "score": 6
     },
     {
-      "title": "[여기는 안동] 국립경국대 의대 연계 바이오의료 산업 육성 외",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43cXVkdG92SnJCR2hZR0tXTmFaUGNJRUVGV3ozaEU5VUxFYWNrTHVLSFExX29uR3VLOFBvUTU0b1RUSlN3NUNRSWJtODB0eWd3XzRtXy1GWWRoTFk?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43cXVkdG92SnJCR2hZR0tXTmFaUGNJRUVGV3ozaEU5VUxFYWNrTHVLSFExX29uR3VLOFBvUTU0b1RUSlN3NUNRSWJtODB0eWd3XzRtXy1GWWRoTFk?oc=5",
+      "title": "\"제가 떠나면 대가 끊겨요\"‥소아중환자실, 이을 의사가 없다",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MUFZjYWNUMUZkNW02TFA5XzJfS1ZjU1poOVBmWk5IWFFDSWpaZlJNQUFuM3AtS1lYNDBDM2lwdUtlaEZKdUZvUm5TQ2tTcnpjaGRSM0x5czRjdkZzQlpLZmNXRjVBVTZvUXQwZ01ZdGRyNFJHWW5kdUpn0gF6QVVfeXFMTzc3NC0ySHZpSFVvd1ZqSVB3anlWcG1MdHlyM1gxc3dCTXhmbXR0bldtQWNyMHpscnNXSnV5dGJqRjhjbGFGMm5pdnYzU3RDcjZWN2pQd2RkUXo5VlFLSlljLXdkTkVYWUxDVV9oQ2N4N2dSY2M5NXNtNXc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MUFZjYWNUMUZkNW02TFA5XzJfS1ZjU1poOVBmWk5IWFFDSWpaZlJNQUFuM3AtS1lYNDBDM2lwdUtlaEZKdUZvUm5TQ2tTcnpjaGRSM0x5czRjdkZzQlpLZmNXRjVBVTZvUXQwZ01ZdGRyNFJHWW5kdUpn0gF6QVVfeXFMTzc3NC0ySHZpSFVvd1ZqSVB3anlWcG1MdHlyM1gxc3dCTXhmbXR0bldtQWNyMHpscnNXSnV5dGJqRjhjbGFGMm5pdnYzU3RDcjZWN2pQd2RkUXo5VlFLSlljLXdkTkVYWUxDVV9oQ2N4N2dSY2M5NXNtNXc?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T19:45:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
+      "pubDate": "2026-12-15T20:15:22+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
       "queries": [
-        "의료",
-        "의대"
+        "의사",
+        "환자"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "0.6㎜짜리 고기 속 이물도 AI로 잡는다…식약처, 안전강화 논의",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892626&plink=RSSLINK&cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892626&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "▲ 오유경 식약처장인공지능을 활용한 식육 이물 검출기의 개발 현황을 점검하고 산업계의 의견을 모으는 자리가 마련됐습니다.식품의약품안전…",
-      "pubDate": "2026-12-14T18:53:31+09:00",
+      "title": "일 정부 '스시자로' 의료기관 조사…\"온라인 진료 규제 준수 여부 확인\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894232&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894232&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 마운자로 2.5㎎과 5㎎일본 정부가 한국인 관광객 등의 당뇨병 치료제 '마운자로' 원정구매…",
+      "pubDate": "2026-12-15T16:43:11+09:00",
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
       "queries": [
-        "식약처",
-        "AI"
+        "의료",
+        "진료"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "‘사무장병원’ 수사 11개월서 3개월로···건보 특사경에 복지부도 동행 검토",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPa1l4ZDIxakZLUFRkTWF1UUt3T0x4azFEX2tHV1RBMTl1MGtQN3BqazJHZFV3RXM2OFRueVVDSjk0eDlUc05zNmt3NFNLYkNVQVdVNF9CZTNFZw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPa1l4ZDIxakZLUFRkTWF1UUt3T0x4azFEX2tHV1RBMTl1MGtQN3BqazJHZFV3RXM2OFRueVVDSjk0eDlUc05zNmt3NFNLYkNVQVdVNF9CZTNFZw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T18:16:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
+      "title": "뉴로엑스티 “인공지능 알츠하이머 진단·기수 파악…정밀의료 앞당겨” [SBA 글로벌]",
+      "link": "https://www.donga.com/news/It/article/all/20261215/135204825/1",
+      "originallink": "https://www.donga.com/news/It/article/all/20261215/135204825/1",
+      "summary": "[동아닷컴 x SBA x IT동아 공동기획] 서울시와 서울경제진흥원(SBA)은 2005년부터 ‘서울형 R&D 지원사업’을 통해 대학, 연구기관, 중소기업에 약 9486억원을 지원하여 서울의 경제 활성화와 혁신 성장의 기반을 다져왔다. 최근에는 첨단 기술 산업 시대를 맞아 인공지능(AI), 양자기술, 우주항공 등 신성장 분야에 중점을 두고, 중소·벤처·창업기업의 혁신 기술 개발과 사업화를 적극 지원하고 있다. 동아닷컴과 IT동아는 서울시, SBA와 함께 서울형 R&D 지원사업을 토대로 발전한 스타트업을 소개한다.사람의 삶의 질을 떨어",
+      "pubDate": "2026-12-15T15:49:19+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "넥슨재단, 서울대병원 넥슨어린이통합케어센터 운영기금 전달",
+      "link": "https://www.yna.co.kr/view/AKR20261215127600017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215127600017",
+      "summary": "(서울=연합뉴스) 김주환 기자 = 넥슨재단은 서울대병원 넥슨어린이통합케어센터(도토리하우스)에 운영기금 1억5천만원을 전달했다고 15일 밝혔다.",
+      "pubDate": "2026-12-15T15:10:29+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
       "queries": [
         "병원",
-        "복지부"
+        "서울대병원"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "순천의료재단 성남정병원, ‘2026 대한민국 존경받는 의료대상’ 무릎·어깨 내시경 부문 대상 수상",
-      "link": "https://www.donga.com/news/It/article/all/20261214/135184060/1",
-      "originallink": "https://www.donga.com/news/It/article/all/20261214/135184060/1",
-      "summary": "순천의료재단 성남정병원이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 무릎·어깨 내시경 부문 대상을 수상했다.성남정병원은 무릎과 어깨 질환의 진단부터 비수술 치료, 관절내시경 수술, 재활치료까지 이어지는 진료체계를 운영하고 있다. 회전근개 파열과 오십견, 반월상연골판 손상, 십자인대 파열 등 관절 질환에 대해 환자의 상태와 연령, 활동 수준을 고려해 치료한다. 필요한 경우 인공관절 수술까지 연계한다. 또한 정형외과를 비롯해 내과, 영상의학과, 마취통증의학과가 협진해 ",
-      "pubDate": "2026-12-14T17:15:55+09:00",
+      "title": "[대구소식] 경북대병원, 공공보건의료계획 시행결과 '최우수'",
+      "link": "https://www.yna.co.kr/view/AKR20261215129000053",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215129000053",
+      "summary": "(대구=연합뉴스) ▲경북대병원, 공공보건의료계획 시행결과 최우수 = 경북대병원은 보건복지부의 올해 '공공보건의료계획 시행결과 평가'에서 5년 연...",
+      "pubDate": "2026-12-15T14:58:02+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "박기열 승화썬크루즈 대표, 강릉아산병원에 기부금 1억원 전달",
+      "link": "https://www.yna.co.kr/view/AKR20261215125800062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215125800062",
+      "summary": "(강릉=연합뉴스) 류호준 기자 = 박기열 승화썬크루즈 대표가 강릉아산병원에 발전기금 1억원을 추가로 기부했다.",
+      "pubDate": "2026-12-15T14:46:39+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원",
+        "아산병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "가톨릭관동대학교 국제성모병원, ‘2026 대한민국 존경받는 의료대상’ 글로벌 의료협력 혁신병원 부문 대상 수상",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135185797/1",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261215/135185797/1",
+      "summary": "가톨릭관동대학교 국제성모병원이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 글로벌 의료협력 혁신병원 부문 대상을 수상했다.국제성모병원은 해외 환자 진료뿐 아니라 해외 의료진 교육과 연수, 의료기관 간 협력, 학술·인적 교류 등을 통해 국제 의료협력 네트워크를 확대하고 있다. 우즈베키스탄과 카자흐스탄, 러시아, 몽골, 인도네시아 등 국가별 의료환경과 수요에 맞춰 협력 사업을 진행하고 있다.2025년에는 ‘APEC 2025 & World Bio Summit’에서 국내 의",
+      "pubDate": "2026-12-15T14:28:00+09:00",
       "category": "동아일보",
       "press": "동아일보",
       "source": "동아일보",
@@ -237,107 +285,43 @@
       "score": 5
     },
     {
-      "title": "'1조원 규모' 강원 의료 AI 산업화 거점 조성…국회와 맞손",
-      "link": "https://www.yna.co.kr/view/AKR20261214137600062",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214137600062",
-      "summary": "(춘천=연합뉴스) 이재현 기자 = 강원도가 1조원 규모의 의료 피지컬 인공지능(AI) 산업화 거점 조성을 위해 국회, 관계기관과 손을 잡는다.",
-      "pubDate": "2026-12-14T16:16:55+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
+      "title": "김세영마취통증의학과의원, ‘2026 대한민국 존경받는 의료대상’ 신경통증치료 부문 대상 수상",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135185838/1",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261215/135185838/1",
+      "summary": "김세영마취통증의학과의원이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 신경통증치료 부문 대상을 수상했다.김세영마취통증의학과의원은 척추와 관절, 신경 관련 통증 질환을 진료하는 의료기관이다. 경막외 신경성형술과 풍선확장술, 추간판 고주파 열치료술, 신경차단술, 초음파 유도하 주사치료, 증식치료 등 비수술적 치료를 시행하고 있다.김세영 대표원장은 경북대병원 마취통증의학과 교수와 계명대 동산병원 부교수를 역임했다. 캐나다 토론토대 세인트마이클스병원(St. Michael’s",
+      "pubDate": "2026-12-15T14:27:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
       "queries": [
         "의료",
-        "AI"
+        "의학"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "밀양시보건소, 의료취약지 주민 원격협진…민간 의원 2곳과 협약",
-      "link": "https://www.yna.co.kr/view/AKR20261214135800052",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214135800052",
-      "summary": "(밀양=연합뉴스) 이준영 기자 = 경남 밀양시보건소는 의료취약지역 주민의 의료 접근성을 높이기 위해 내일동 정내과의원, 삼랑진읍 황의원과 '의료...",
-      "pubDate": "2026-12-14T16:08:48+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료",
-        "보건소"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "'AI 혁신의 기반'…과기정통부, 클라우드·데이터 진흥주간 진행",
-      "link": "https://www.yna.co.kr/view/AKR20261214067000017",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214067000017",
-      "summary": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI) 산업의 핵심 기반인 클라우드와 데이터 분야의 최신 기술 동향을 공유하고 산업 발전 방향을 모색...",
-      "pubDate": "2026-12-14T16:00:00+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "과기정통부",
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "0.6㎜짜리 고기 속 이물도 AI로 잡는다…식약처, 안전강화 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261214132900017",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214132900017",
-      "summary": "(서울=연합뉴스) 신선미 기자 = 인공지능(AI)을 활용한 식육 이물 검출기의 개발 현황을 점검하고 산업계의 의견을 모으는 자리가 마련됐다.",
-      "pubDate": "2026-12-14T15:57:36+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "식약처",
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "[바이오스냅] 식약처, 난임 시술용 레이저장치 등 의료기기 품목 신설",
-      "link": "https://www.yna.co.kr/view/AKR20261214118200017",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214118200017",
-      "summary": "(서울=연합뉴스) 한민구 기자 = 식품의약품안전처는 '배아세포 투명대 천공 레이저장치' 등 의료기기 3개 품목을 새로 만드는 내용의 '의료기기 ...",
-      "pubDate": "2026-12-14T15:24:28+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료",
-        "식약처"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "바노바기 성형외과, 뉴스위크 ‘2027 세계 최고 의료관광 병원·클리닉’ 3개 분야 선정",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vYUthc3ZqaWxvZzZVZ2k1MHdoR3BUV0ljWHZ0ajVSenhUOEx4ZVVLcTBJRDJWaVhRQVZmTEtLQmNUN0c4VGgxTzBsQW5ENXI1MFRId3ZDS1pNbkhfa2fSAWNBVV95cUxPZmxVT3lkMnFFOFYwUlBXTC1qRDZINEZ2VE9DU2V3djZjRWh5YUhBR0wxcVJwLXcwRk41MEIyRjVrRUxJaDlkSHowOFlpX3V5clVOV1Q0NENsRDcxc3hwZ2pGT2M?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vYUthc3ZqaWxvZzZVZ2k1MHdoR3BUV0ljWHZ0ajVSenhUOEx4ZVVLcTBJRDJWaVhRQVZmTEtLQmNUN0c4VGgxTzBsQW5ENXI1MFRId3ZDS1pNbkhfa2fSAWNBVV95cUxPZmxVT3lkMnFFOFYwUlBXTC1qRDZINEZ2VE9DU2V3djZjRWh5YUhBR0wxcVJwLXcwRk41MEIyRjVrRUxJaDlkSHowOFlpX3V5clVOV1Q0NENsRDcxc3hwZ2pGT2M?oc=5",
+      "title": "‘건보 이중청구·환자 수 부풀리기’…의료기관 69곳 부당청구 적발",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYXJQLVp3ZHU1ZF9WVFhOSzJfdDNoSk9wRkNjakU2ck4tYktOeVhWcFl6RnNncTU0dkVKNTVtblg2TWl3MG5WMWJ6MUdBczVob043NHhpVnZlbE0?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCYXJQLVp3ZHU1ZF9WVFhOSzJfdDNoSk9wRkNjakU2ck4tYktOeVhWcFl6RnNncTU0dkVKNTVtblg2TWl3MG5WMWJ6MUdBczVob043NHhpVnZlbE0?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T15:13:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "스포츠경향",
+      "pubDate": "2026-12-15T13:33:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
       "queries": [
         "의료",
-        "병원"
+        "환자"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "삼성창원병원, 자원순환 공로 기후부 장관 표창…의료기관 유일",
-      "link": "https://www.yna.co.kr/view/AKR20261214120000052",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214120000052",
-      "summary": "(창원=연합뉴스) 박영민 기자 = 성균관대학교 삼성창원병원은 '2026 ESG 자원순환 어워즈'에서 기후에너지환경부 장관 표창을 받았다고 14일...",
-      "pubDate": "2026-12-14T15:03:03+09:00",
+      "title": "김종광 칠곡경북대병원장 등 응급의료 유공자에 정부 표창",
+      "link": "https://www.yna.co.kr/view/AKR20261215045900530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215045900530",
+      "summary": "(서울=연합뉴스) 성서호 기자 = 보건복지부와 소방청, 국립중앙의료원은 15일 제20회 응급의료 전진대회를 열고, 응급의료 발전에 기여한 유공자...",
+      "pubDate": "2026-12-15T13:30:01+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
@@ -349,144 +333,560 @@
       "score": 5
     },
     {
-      "title": "동의대 앵커사업단, AI·해양바이오 지역 신산업 생태계 키운다",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWk9WSzc0ZkFCOUljbHNEaXNPd0ppNnlPSVkzWGZPREc5bGc3V056WVRsYUptSVFXd1NBbENBTW9PcVNMSUUwa1RHSjVpd0h5OVVxeTYwQWZFRzZnbFBnX2hhTWkydTJxTHVhVUtn0gFzQVVfeXFMTmRYVWE1Mkdzb0lKQ052ZjhMRU1ueVpxTEpBUklPaWlQVDdmdGRKeHZtaFlOQlJ3T0w0akk0cFRXcFdZTXV0QTRaYkVWSzZpaHpPdkNCVlpVZURlVVZ5UUljbGg3a1F0UVdhX3JMQzNKTHBTcw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWk9WSzc0ZkFCOUljbHNEaXNPd0ppNnlPSVkzWGZPREc5bGc3V056WVRsYUptSVFXd1NBbENBTW9PcVNMSUUwa1RHSjVpd0h5OVVxeTYwQWZFRzZnbFBnX2hhTWkydTJxTHVhVUtn0gFzQVVfeXFMTmRYVWE1Mkdzb0lKQ052ZjhMRU1ueVpxTEpBUklPaWlQVDdmdGRKeHZtaFlOQlJ3T0w0akk0cFRXcFdZTXV0QTRaYkVWSzZpaHpPdkNCVlpVZURlVVZ5UUljbGg3a1F0UVdhX3JMQzNKTHBTcw?oc=5",
+      "title": "위고비 진찰료 두 번 받고, 오지도 않은 환자 진료한 척… 건보 16억 샜다",
+      "link": "https://www.chosun.com/national/welfare-medical/2026/12/15/AMLJ2HGRNBAAVA6EPRGA5GUOKA/",
+      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/15/AMLJ2HGRNBAAVA6EPRGA5GUOKA/",
       "summary": "",
-      "pubDate": "2026-12-14T15:03:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
+      "pubDate": "2026-12-15T12:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
       "queries": [
-        "의대",
-        "AI"
+        "진료",
+        "환자"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "대구시, 야간·휴일 소아 진료체계 강화…달빛어린이병원 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261214117700053",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214117700053",
-      "summary": "(대구=연합뉴스) 이강일 기자 = 대구시는 야간·휴일 소아 진료체계를 강화하기 위한 예산 10억 7천만원을 확보했다고 14일 밝혔다.",
-      "pubDate": "2026-12-14T15:02:53+09:00",
+      "title": "‘경국대 의대’ 연계 대학병원·캠퍼스 조성 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjM05HWWJmS0QxS1hGWW9GY2dLQlVNS1pBSDdrOTJhUzNKQTM2elVGU085M1JKdmVWb2hBc2Y3NUNjeWg0STlBQ1EtZno0aC1iTXB1WEN6aWJBYXNadjJXdG9MN2tKUQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjM05HWWJmS0QxS1hGWW9GY2dLQlVNS1pBSDdrOTJhUzNKQTM2elVGU085M1JKdmVWb2hBc2Y3NUNjeWg0STlBQ1EtZno0aC1iTXB1WEN6aWJBYXNadjJXdG9MN2tKUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T09:24:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "병원",
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "단국대병원, 정밀의학폐암센터 문 열어…조기진단·맞춤치료",
+      "link": "https://www.yna.co.kr/view/AKR20261215039700063",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215039700063",
+      "summary": "(천안=연합뉴스) 유의주 기자 = 단국대병원은 14일 정밀의학폐암센터 개소식을 열고 폐암의 조기진단부터 환자별 맞춤치료까지 연계하는 정밀의학 진...",
+      "pubDate": "2026-12-15T09:10:53+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
         "병원",
-        "진료"
+        "의학"
       ],
       "source_type": "major",
       "score": 5
     },
     {
-      "title": "복지부, 공공보건의료 성과보고회…공공의료 발전 방향 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261214117000530",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214117000530",
-      "summary": "(서울=연합뉴스) 고유선 기자 = 보건복지부와 국립중앙의료원은 14일 오후 서울 강남구 코엑스에서 '2026년 공공보건의료 성과보고회'를 열어 ...",
-      "pubDate": "2026-12-14T14:57:04+09:00",
+      "title": "[단독] 대통령실 \"관리 가능한 상황\"이라는데…오늘도 병원 못 찾은 환자 사망",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T04:00:18+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "병원",
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "가지도 않았는데 “진료했다”…건보 거짓 청구한 병의원들",
+      "link": "https://www.khan.co.kr/article/202612152049015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612152049015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "69곳 16억6700만원 규모 적발엑스레이 촬영 횟수 부풀리거나환자 본인부담금 과다하게 징수공단에 진찰료 이중 청구하기도정부가 거짓으로 건강보험 청구를 한 것으로 의심되는 병의원 100곳에 대해 기획조사를 벌인 결과 69곳에서 16억6700만원 규모의 부당청구가 적발됐다. 일부 병원은 진료를 하지 않은 환자를 진료한 것처럼 꾸미고, 미용 시술을 한 후에 진···",
+      "pubDate": "2026-12-15T20:49:01+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "울산시, 통합돌봄 확대…병원행 택시비 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95SkV2R3VLNGUtWjFsWm9WTGlJOGVGRm5uNW8zVWwzZEhxUHMzd2MxWEdBaVJ4dFN2TUZVdXFsamota2pVTDNVRm9yOXdhVF9yXzg1N0VXcFhmZ3BlOTlwTUhUZ3ctdFBkdHlJ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95SkV2R3VLNGUtWjFsWm9WTGlJOGVGRm5uNW8zVWwzZEhxUHMzd2MxWEdBaVJ4dFN2TUZVdXFsamota2pVTDNVRm9yOXdhVF9yXzg1N0VXcFhmZ3BlOTlwTUhUZ3ctdFBkdHlJ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T19:38:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "인도 상공부 장관 \"미 제품 5천억 달러 구매는 의사 표명일뿐\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894456&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894456&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "▲ 14일 미국 플로리다주 마이애미에서 모디 인도 총리와 트럼프 미국 대통령이 지켜보는 가운데 고얄 인도 상공부 장관과 그리어 미국 …",
+      "pubDate": "2026-12-15T18:17:22+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "‘스시자로’ 성행에…日정부, 대마도 대량발송 의료기관 조사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBcUl3cTVaaWxjQ3BOdDBVTi1tUDRBOTZxVC01WW9jMk5FeTlZRVlua0JBYWFkeDJTN1NydEZRMm1mRmRTWDd4dWxwQ1ltd01pSDd3VjdR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBcUl3cTVaaWxjQ3BOdDBVTi1tUDRBOTZxVC01WW9jMk5FeTlZRVlua0JBYWFkeDJTN1NydEZRMm1mRmRTWDd4dWxwQ1ltd01pSDd3VjdR?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T17:54:55+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "인도 상공부 장관 \"美제품 5천억달러 구매는 의사 표명일 뿐\"",
+      "link": "https://www.yna.co.kr/view/AKR20261215168300104",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215168300104",
+      "summary": "(자카르타=연합뉴스) 손현규 특파원 = 피유시 고얄 인도 상공부 장관은 미국과 무역협정을 맺은 뒤 5천억달러(약 670조원) 규모의 미국 제품 ...",
+      "pubDate": "2026-12-15T17:26:36+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
-        "의료",
-        "복지부"
+        "의사"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "허리 수술 뒤 희귀 합병증 진단 놓쳐 환자 사망…법원 “병원 책임 50%”",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9adjVkUjFOUkdpbnQ0WUgxZ0trOTZ4SEltTl9EdTcxWmZzRDRQU3RUMVdES3FMSVlLQ043cXBWUVJJb1pfVF95TzV4UUZZNFYwcjkwVTJiaFdBeENVMlNVUUEyYw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9adjVkUjFOUkdpbnQ0WUgxZ0trOTZ4SEltTl9EdTcxWmZzRDRQU3RUMVdES3FMSVlLQ043cXBWUVJJb1pfVF95TzV4UUZZNFYwcjkwVTJiaFdBeENVMlNVUUEyYw?oc=5",
+      "title": "경기도, 전국 첫 ‘환자 권리·지원 조례’ 제정…환자단체 “전국 확산돼야” [건강한겨레]",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MZkJPYVJkbWZyNkdlX1ZSc001S0FzZ1dGSHRiMVd5NjVrWnV1eVdxLXBpRTF2SGc4S01qSnJUanlWVFRjUUFuT0FVbjNtNnhfSGVWaU9EUkNRbjhhVUsxNnlXLU5OeHNobkJv?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MZkJPYVJkbWZyNkdlX1ZSc001S0FzZ1dGSHRiMVd5NjVrWnV1eVdxLXBpRTF2SGc4S01qSnJUanlWVFRjUUFuT0FVbjNtNnhfSGVWaU9EUkNRbjhhVUsxNnlXLU5OeHNobkJv?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T13:58:00+09:00",
+      "pubDate": "2026-12-15T16:57:00+09:00",
       "category": "한겨레",
       "press": "한겨레",
       "source": "한겨레",
       "queries": [
-        "병원",
         "환자"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "의사 적고 환자 많은 한국… 암 치료 성과는 아태 최상위권",
-      "link": "https://www.chosun.com/national/welfare-medical/2026/12/14/3ZYTBQ46L5AT3NR7US73WN4GW4/",
-      "originallink": "https://www.chosun.com/national/welfare-medical/2026/12/14/3ZYTBQ46L5AT3NR7US73WN4GW4/",
+      "title": "사무장병원·면허대여약국 징수금 체납자 명단 공개…최고 595억 원",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xRGRyU21pTUROTW9xeHJQQTJQdkctWlFoVl90bDN6eEhjQkdpNUFhdk1Ea1ZiRkRtc3dOWHFUdmE3M2Q3cmhaSjc4ZndsUVZUOFFsMjRwaXRwanc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xRGRyU21pTUROTW9xeHJQQTJQdkctWlFoVl90bDN6eEhjQkdpNUFhdk1Ea1ZiRkRtc3dOWHFUdmE3M2Q3cmhaSjc4ZndsUVZUOFFsMjRwaXRwanc?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T10:24:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "pubDate": "2026-12-15T16:56:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
       "queries": [
-        "의사",
-        "환자"
+        "병원"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "단국대병원, 대전·충청지역 첫 '5주기 의료기관 인증' 획득",
-      "link": "https://www.yna.co.kr/view/AKR20261214051600063",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214051600063",
-      "summary": "(천안=연합뉴스) 유의주 기자 = 단국대병원은 최근 보건복지부로부터 '5주기 의료기관 인증'을 받았다고 14일 밝혔다.",
-      "pubDate": "2026-12-14T10:03:19+09:00",
+      "title": "순천 지역사회, 국립의대 설립 지원 모금 잇따라(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261215128351054",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215128351054",
+      "summary": "(순천=연합뉴스) 장아름 = 순천시 공직자와 주민단체들이 국립 의과대학 및 대학병원 설립을 위한 후원금을 잇따라 기탁했다.",
+      "pubDate": "2026-12-15T16:44:46+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
-        "의료",
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "응급의료 강화 시급한 충남… 정부 병상 축소에 역풍 맞나",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQU5zbWRtXzM0QU94Y0NuX2R4cllpdEd4MFJCX19aZUNGVUNzdlVCUmhta1hOVE0xRHZOODB1ZWVFcTlEVEFJWTZOSUdUZWU0VUQwMnVnZjNZWmF6bXNsdUFkSVVXSjNJbFYtODhR0gFzQVVfeXFMUDlIaHMwYmlMZG5udll0VVlNNVlTLXAxN2JxUzhleUViTG9hbGcxYW9LdG43UVo1YjlGLXBfaTJlN3VpSUNEV0FBek1ESy1xbVVaTzR1SUVYdkl2VDJwVW1nZFgyLUNUN1V3TklaVm5BbG1wRQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQU5zbWRtXzM0QU94Y0NuX2R4cllpdEd4MFJCX19aZUNGVUNzdlVCUmhta1hOVE0xRHZOODB1ZWVFcTlEVEFJWTZOSUdUZWU0VUQwMnVnZjNZWmF6bXNsdUFkSVVXSjNJbFYtODhR0gFzQVVfeXFMUDlIaHMwYmlMZG5udll0VVlNNVlTLXAxN2JxUzhleUViTG9hbGcxYW9LdG43UVo1YjlGLXBfaTJlN3VpSUNEV0FBek1ESy1xbVVaTzR1SUVYdkl2VDJwVW1nZFgyLUNUN1V3TklaVm5BbG1wRQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T16:09:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "'스시자로' 찾아 한국인 대마도 몰리자… 日정부, 물품 대량 발송 의료기관 조사",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoYjF6SzFpcjhxc1Utek9lRnlJT1ktc3labXJvV01GSXZka1EybFo1TTU4X3kxdDJWSzhlSjh0MWd1VFF1NGthZ3ZKaDNVZ0Y5SlY0T0xGS1R2ZGsyVGJTVzNQNXk4Wkl1d1QxZXRn0gFzQVVfeXFMT2pLdmFQWVpnSG1Sa1VpS19vTFJ3RFZEZFdWN09VcW9Bd09tUEJQU3lxQXhtN1Myb3lWNHR3UE5XZnhQNzFBcjRaXzFnSkdSa0Q3OHpDd0Q3OHR1NllxMXJXTFh4eV8yeVhmQjB5bG9PZUhVNA?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoYjF6SzFpcjhxc1Utek9lRnlJT1ktc3labXJvV01GSXZka1EybFo1TTU4X3kxdDJWSzhlSjh0MWd1VFF1NGthZ3ZKaDNVZ0Y5SlY0T0xGS1R2ZGsyVGJTVzNQNXk4Wkl1d1QxZXRn0gFzQVVfeXFMT2pLdmFQWVpnSG1Sa1VpS19vTFJ3RFZEZFdWN09VcW9Bd09tUEJQU3lxQXhtN1Myb3lWNHR3UE5XZnhQNzFBcjRaXzFnSkdSa0Q3OHpDd0Q3OHR1NllxMXJXTFh4eV8yeVhmQjB5bG9PZUhVNA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T16:08:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "1000명 ‘블랙리스트’ 만든 전공의에…경기도의사회 “무죄, 면허취소 피해야” 탄원서",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZC1UdUw4V0JMZGNaTVE5UjVTVzRxdzlJMXN5LUpJQlFheWNpLXI1UEJSYmdLdWdKOHd5UmNpRlNfb0tGMTdJNklDSTQ3b1YwSUc3Z0Vn?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jZC1UdUw4V0JMZGNaTVE5UjVTVzRxdzlJMXN5LUpJQlFheWNpLXI1UEJSYmdLdWdKOHd5UmNpRlNfb0tGMTdJNklDSTQ3b1YwSUc3Z0Vn?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T15:56:55+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "환아는 계속 느는데... 적자에 허덕이는 국내 유일 공공어린이 재활병원",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WTGx0cERHWjZISS1Ed1Z5U1pIT0lNdUtEdGtMWWhOOEQxdUNjbFM2OFV6X1VHMTJJQndBUHZMZ0RCV1JmWWFxZzBXWVlxN2dJeXFmVW9UdmNLdG9jMGp4dFo0MHVFN1lBMVBMbmxn0gFzQVVfeXFMTnZEclhQWVhtZWN0Nnp4Mkg3X0JJQUJhZlRrbnpzakJpZ0FQNzhfQ2FEc3NTVGFvSnMzb0h6dWNnWVE3enU4MjFiQlFCczNsWkVzVEI4eHdSSlZsQzZlZElhd2ZsRkMwVlhQLUtfUzR2cnNHcw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WTGx0cERHWjZISS1Ed1Z5U1pIT0lNdUtEdGtMWWhOOEQxdUNjbFM2OFV6X1VHMTJJQndBUHZMZ0RCV1JmWWFxZzBXWVlxN2dJeXFmVW9UdmNLdG9jMGp4dFo0MHVFN1lBMVBMbmxn0gFzQVVfeXFMTnZEclhQWVhtZWN0Nnp4Mkg3X0JJQUJhZlRrbnpzakJpZ0FQNzhfQ2FEc3NTVGFvSnMzb0h6dWNnWVE3enU4MjFiQlFCczNsWkVzVEI4eHdSSlZsQzZlZElhd2ZsRkMwVlhQLUtfUzR2cnNHcw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T15:35:00+09:00",
+      "category": "한국일보",
+      "press": "한국일보",
+      "source": "한국일보",
+      "queries": [
         "병원"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "앤트로픽 CEO “AI가 인간의 의사결정권 빼앗아선 안돼”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHaG1fMTYyNXFWQ1l2R3NTQlZhTzJpYkN5Y0F1VXU0TTJFT3JTbng5RXY4eU1oQ19URDVjdVZ0M1hiR0RVVTBfRE05eWpQUEVpdXN3TnVOOGN0ckk?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHaG1fMTYyNXFWQ1l2R3NTQlZhTzJpYkN5Y0F1VXU0TTJFT3JTbng5RXY4eU1oQ19URDVjdVZ0M1hiR0RVVTBfRE05eWpQUEVpdXN3TnVOOGN0ckk?oc=5",
+      "title": "속초의료원, 공공의료 발전 공로로 기관·개인 표창 동시 수상",
+      "link": "https://www.yna.co.kr/view/AKR20261215136500062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215136500062",
+      "summary": "(속초=연합뉴스) 류호준 기자 = 강원도 속초의료원이 공공의료 발전에 기여한 공로로 기관 상과 개인 표창을 동시에 받았다.",
+      "pubDate": "2026-12-15T15:22:23+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "경북도, 결핵 관리 유공 기관에 선정 '질병관리청장 표창'",
+      "link": "https://www.yna.co.kr/view/AKR20261215132100053",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215132100053",
+      "summary": "(안동=연합뉴스) 이승형 기자 = 경북도는 15일 대구 인터불고 엑스코 호텔에서 열린 '2026년 경북권 질병 대응 포럼'에서 결핵 관리 유공 ...",
+      "pubDate": "2026-12-15T15:06:23+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "질병관리청"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "'스시자로' 죄는 日정부‥대마도 대량발송 의료기관 조사",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNDNyb0NINzJoU1pFVXhjTWlXTk9vWnpKT014TzBZVDBYZjM5dFA5YWdvcHRsZ0FiVl9peHJST2txZ0YtbkdVSVQ4Qkk2UEdDTkVvWEJsRUJTdFBPMVJYbzhaMWE3d013cUVaMkRyZmpqcnhIZ3fSAXZBVV95cUxPaVZpVjdJaHdNU19CaXBiRUo5WFRsNnFKV1BVZVlHUVJCVTdxZTFwdWZQejN3Uk9ZcG5LLXNHV3YzeFFCbzZLU2UwS2VHeU5ONjdSUUd6QzFfejNkcHNRRlkxcy1qbjhvNEdxXzAwcXhzbUZNNjNR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FNDNyb0NINzJoU1pFVXhjTWlXTk9vWnpKT014TzBZVDBYZjM5dFA5YWdvcHRsZ0FiVl9peHJST2txZ0YtbkdVSVQ4Qkk2UEdDTkVvWEJsRUJTdFBPMVJYbzhaMWE3d013cUVaMkRyZmpqcnhIZ3fSAXZBVV95cUxPaVZpVjdJaHdNU19CaXBiRUo5WFRsNnFKV1BVZVlHUVJCVTdxZTFwdWZQejN3Uk9ZcG5LLXNHV3YzeFFCbzZLU2UwS2VHeU5ONjdSUUd6QzFfejNkcHNRRlkxcy1qbjhvNEdxXzAwcXhzbUZNNjNR?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T09:14:00+09:00",
+      "pubDate": "2026-12-15T15:03:46+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "일본 정부, ‘스시자로’ 들여다 본다…대마도 대량 발송 의료기관 조사",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mRGRQcEdvYW1hM0RJbVd0cVN1YjliSG1yUG5ncDVsS1N1TnNSQWVuSkhkaElCVDY4M1JRYlFJV1NKMVV5RlhjRE5aODJ2c1M2bG9DcVhfdUZ0UjA?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mRGRQcEdvYW1hM0RJbVd0cVN1YjliSG1yUG5ncDVsS1N1TnNSQWVuSkhkaElCVDY4M1JRYlFJV1NKMVV5RlhjRE5aODJ2c1M2bG9DcVhfdUZ0UjA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T14:57:00+09:00",
       "category": "KBS",
       "press": "KBS",
       "source": "KBS 뉴스",
       "queries": [
-        "의사",
-        "AI"
+        "의료"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "‘환자 4명 사망’ 인천 정신병원에 사업정지 8일 예고",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ejgwUVJjSDVlNkZXTHhnQlpLd3FTRUY5VlA1dkxpdEZ5MERLYVU2OURQVG4yUHhDQWhqSnFWdEljMmkzWDlSTUNVVTI0bC1IQmViREY2VkhVb2s?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ejgwUVJjSDVlNkZXTHhnQlpLd3FTRUY5VlA1dkxpdEZ5MERLYVU2OURQVG4yUHhDQWhqSnFWdEljMmkzWDlSTUNVVTI0bC1IQmViREY2VkhVb2s?oc=5",
+      "title": "순천대 교직원들, 의대 설립 발전기금 2억원 약정",
+      "link": "https://www.yna.co.kr/view/AKR20261215128300054",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215128300054",
+      "summary": "(순천=연합뉴스) 장아름 기자 = 순천대학교 교수들과 직원들이 15일 국립 의과대학 및 대학병원 설립을 위한 발전기금 2억원 기부를 약정했다.",
+      "pubDate": "2026-12-15T14:52:52+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "대구의료원장에 차순도 전 계명대 의무부총장 임명",
+      "link": "https://www.yna.co.kr/view/AKR20261215123400053",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215123400053",
+      "summary": "(대구=연합뉴스) 이강일 기자 = 대구시는 15일 제16대 대구의료원장으로 차순도 전 계명대 의무부총장을 임명했다.",
+      "pubDate": "2026-12-15T14:40:12+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "라셀릭, ‘2026 대한민국 존경받는 의료대상’ 차세대 정밀의료 세포치료제 기술혁신 부문 대상 수상",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135185833/1",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261215/135185833/1",
+      "summary": "주식회사 라셀릭이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 차세대 정밀의료 세포치료제 기술혁신 부문 대상을 수상했다.라셀릭은 재생의학과 헬스케어 솔루션을 연구하는 기업이다. 줄기세포(EvoStem)와 면역세포(EvoNK), 세포 간 신호전달 기술(EvoX)을 결합한 세포치료제 플랫폼을 기반으로 암과 뇌졸중, 파킨슨병 등 난치성 질환 관련 연구를 진행하고 있다.줄기세포를 활용한 조직 재생 기술과 면역세포 기술, 세포 기능 조절을 위한 신호전달 기술 등을 연구하고 있",
+      "pubDate": "2026-12-15T14:27:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "양지바른치과, ‘2026 대한민국 존경받는 의료대상’ 라미네이트 부문 대상 수상",
+      "link": "https://www.donga.com/news/Economy/article/all/20261215/135184633/1",
+      "originallink": "https://www.donga.com/news/Economy/article/all/20261215/135184633/1",
+      "summary": "양지바른치과가 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 라미네이트 부문 대상을 수상했다.2008년 서울 서초구에 개원한 양지바른치과는 디지털 치과 진료 시스템을 기반으로 심미치료를 하고 있다. 특히 라미네이트 분야에서 자체 진료 시스템인 ‘라미네이트 5.0’을 운영하고 있다.라미네이트 5.0은 진단과 설계, 제작, 부착에 이르는 과정을 개선한 시스템이다. 치아 삭제를 최소화하는 보존적 치료를 원칙으로 환자별 치아 형태와 색조, 미소 등을 분석해 치료 계획을 세운다",
+      "pubDate": "2026-12-15T14:27:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"기다리다 기회 잃어\"…혈우병 환자들, 유전자치료제 급여 촉구",
+      "link": "https://www.yna.co.kr/view/AKR20261215099800017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215099800017",
+      "summary": "(서울=연합뉴스) 최현석 기자 = B형 혈우병 유전자치료제의 건강보험 급여 등재를 촉구하는 환자단체와 의료계의 목소리가 커지고 있다.",
+      "pubDate": "2026-12-15T14:05:53+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "엄홍길휴먼재단, 네팔 대학병원에 소아용 초음파 진단기 기증",
+      "link": "https://www.yna.co.kr/view/AKR20261215103000371",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215103000371",
+      "summary": "(서울=연합뉴스) 김지선 기자 = 엄홍길휴먼재단(이사장 이재후)은 지난 10일(현지시간) 네팔 수도 카트만두에 있는 트리부반대학교 티칭병원(TU...",
+      "pubDate": "2026-12-15T13:33:40+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "창원한마음병원, 부울경 ‘첫 양성자 치료기’ 도입한다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZGFFcnpMUXFVUXN4UXY4N3VYUEdER3RGbmVpWW5JTDRsRHBlaC1RUXlfYmt5NHkzT2J6d3RiR3NTWGdOeWwybTZkTlZfTDJ4VUdsR2JB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZGFFcnpMUXFVUXN4UXY4N3VYUEdER3RGbmVpWW5JTDRsRHBlaC1RUXlfYmt5NHkzT2J6d3RiR3NTWGdOeWwybTZkTlZfTDJ4VUdsR2JB?oc=5",
       "summary": "",
-      "pubDate": "2026-12-14T07:45:00+09:00",
+      "pubDate": "2026-12-15T11:47:00+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "식약처 \"규제외교로 K뷰티 수출 지원\"…올해 수출액 30%↑ 전망",
+      "link": "https://www.yna.co.kr/view/AKR20261215084600017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215084600017",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 식품의약품안전처는 규제 외교를 강화해 K뷰티 기업의 글로벌 시장 진출을 적극 지원하겠다고 밝혔다.",
+      "pubDate": "2026-12-15T11:45:41+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "중앙일보 채혜선 기자 등 3명 ‘올해의 젊은의학기자상’",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jY3dZclYzdlNIMmNtSVM2U2d1eFBHTVJvYnVBOTdWWDVMek1QS3JxMGwtVG50YXp0ZXlWZXRXNTViUTgtYWdpTHpLRDlJTDZ6YURpd0hR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jY3dZclYzdlNIMmNtSVM2U2d1eFBHTVJvYnVBOTdWWDVMek1QS3JxMGwtVG50YXp0ZXlWZXRXNTViUTgtYWdpTHpLRDlJTDZ6YURpd0hR?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T11:23:19+09:00",
+      "category": "중앙일보",
+      "press": "중앙일보",
+      "source": "중앙일보",
+      "queries": [
+        "의학"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "제주대병원, 중증소아 단기입원서비스 운영 시작",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUS1VaWFpRlMxZHZkeXBhc05rSWdJTDlGQWM4Rm1YcXhHSElnWHRzMHZpQ0FONTlaZnBSZjdWdTFxbGRadW9hOFNvWV8tV3ZGcFdwTFBhQklDWWZ0a2VQSlgyanNuVHhTSFNN?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tUS1VaWFpRlMxZHZkeXBhc05rSWdJTDlGQWM4Rm1YcXhHSElnWHRzMHZpQ0FONTlaZnBSZjdWdTFxbGRadW9hOFNvWV8tV3ZGcFdwTFBhQklDWWZ0a2VQSlgyanNuVHhTSFNN?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T11:18:00+09:00",
       "category": "KBS",
       "press": "KBS",
       "source": "KBS 뉴스",
       "queries": [
-        "병원",
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "울산시, 통합돌봄 강화…안심동행 택시·퇴원환자 방문간호 도입",
+      "link": "https://www.yna.co.kr/view/AKR20261215078400057",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215078400057",
+      "summary": "(울산=연합뉴스) 김근주 기자 = 울산시는 안심동행 택시와 퇴원환자 방문간호서비스 도입 등으로 통합돌봄 서비스를 강화한다고 15일 밝혔다.",
+      "pubDate": "2026-12-15T11:00:01+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
         "환자"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "[스타트UP] 美 셀루라젠 테라퓨틱스 “환자 몸 안에서 CAR-T 만든다”…자가면역 치료 새 도전",
-      "link": "https://www.chosun.com/economy/science/2026/12/15/MQ2DMOBZMZRTGM3BGU3DSMTDG4/",
-      "originallink": "https://www.chosun.com/economy/science/2026/12/15/MQ2DMOBZMZRTGM3BGU3DSMTDG4/",
-      "summary": "암 치료의 혁신 기술로 꼽히는 CAR-T(키메라항원수용체 T세포·카티) 치료제는 환자 자신의 면역세포를 꺼내 유전적으로 조작한 뒤 다시 몸에 주입하는 방식이다. 치료 효과는 뛰어나지만, 제조 공정이 복잡하고, 치료비도 수억 원에 이른다. 미국 바이오 스타트업 셀루라젠 테라퓨틱스(Celuragen Therapeutics, 이하 셀루라젠)는 아예 환자 몸 안에",
-      "pubDate": "2026-12-15T06:00:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "title": "[단독] 강남 성형외과 진료실 해킹 영상 유포…연예인 등 30여 명 피해",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5dkJLZmNFVU5KZDM2LThiNGRSLVlmSnBkWXJtZnduN25hTGgyYTY0bF9sNHVRTEVNTXBQdTExTjRjdDZoRkxDWkgzcEFQYjRoZWVFMQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5dkJLZmNFVU5KZDM2LThiNGRSLVlmSnBkWXJtZnduN25hTGgyYTY0bF9sNHVRTEVNTXBQdTExTjRjdDZoRkxDWkgzcEFQYjRoZWVFMQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T10:13:10+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "진료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "제주 섬 안에서 필수의료 해결한다…233억원 규모 계획 마련",
+      "link": "https://www.yna.co.kr/view/AKR20261215054100056",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215054100056",
+      "summary": "(제주=연합뉴스) 변지철 기자 = 제주도가 도민들이 섬 안에서 필요한 진료를 제때 받을 수 있게 233억원 규모의 내년도 필수의료 사업계획안...",
+      "pubDate": "2026-12-15T09:49:08+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[바이오스냅] 식약처, 희귀질환치료제 개발 간담회",
+      "link": "https://www.yna.co.kr/view/AKR20261215040300017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215040300017",
+      "summary": "(서울=연합뉴스) 신선미 기자 = 의료계와 제약업계, 환자단체가 모여 희귀질환 치료 접근성 제고 방안을 논의하는 자리가 마련됐다.",
+      "pubDate": "2026-12-15T09:40:16+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "원주시치매안심센터, 치매환자 돌봄 사각지대 해소 나서",
+      "link": "https://www.yna.co.kr/view/AKR20261215043900062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215043900062",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시치매안심센터는 치매환자의 돌봄 사각지대를 줄이고 가족의 돌봄 부담을 덜기 위해 맞춤형 사례관리사업을...",
+      "pubDate": "2026-12-15T09:23:10+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
       "queries": [
         "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "의료보험 없는 미국인 2800만명…MBC 다큐 '아메리카 쇼크'서 조명",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ka0FmV2FVZk1PU1liN0x3aFlZcVcxV09kdEp5ajBCUHdGZU5tcENGbzhnd0hCMDB1WXM0bmhmMjFWS2dWX2dyeHRsSmVTTzhsYTBUYk16UnV1TF9GQnQ1Yw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ka0FmV2FVZk1PU1liN0x3aFlZcVcxV09kdEp5ajBCUHdGZU5tcENGbzhnd0hCMDB1WXM0bmhmMjFWS2dWX2dyeHRsSmVTTzhsYTBUYk16UnV1TF9GQnQ1Yw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T09:05:00+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "iMBC 연예",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "성남시, 저소득층 특수의료장비 촬영비 연간 최대 70만원 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261215034600061",
+      "originallink": "https://www.yna.co.kr/view/AKR20261215034600061",
+      "summary": "(성남=연합뉴스) 김광호 기자 = 경기 성남시는 저소득층 주민들의 정밀검사 비용 부담을 덜어주기 위해 특수의료장비 촬영비를 연간 최대 70만원까...",
+      "pubDate": "2026-12-15T08:58:39+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "의료"
       ],
       "source_type": "major",
       "score": 4
@@ -502,6 +902,21 @@
       "source": "동아일보",
       "queries": [
         "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[단독] 의대협 비대위원장 탄핵 움직임…의대생들 \"학교 돌아가겠다\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaem1qQUdxQjBaVjh3QlE0WGFhblJrRml4TEV6MUdCdG9xY3p5c0pwcFJkazFaYWtVNXFQTDVlU1FLbDdMLXY5aHNzQlpKSW4wQnVybmxBTjRLcmJpRVNrX1BuZVg5RzJnUlJleXVCT3JDd0R1cmxxMUh2UQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaem1qQUdxQjBaVjh3QlE0WGFhblJrRml4TEV6MUdCdG9xY3p5c0pwcFJkazFaYWtVNXFQTDVlU1FLbDdMLXY5aHNzQlpKSW4wQnVybmxBTjRLcmJpRVNrX1BuZVg5RzJnUlJleXVCT3JDd0R1cmxxMUh2UQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-15T02:51:54+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "의대"
       ],
       "source_type": "major",
       "score": 4
@@ -542,516 +957,6 @@
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mV3pxcUxzY0pja1hzalZFZW1EUEJNUGkteUVUcmVmODVJcWxEOUk4bFJMemtua3l6TDZQOWdiSFJzNkdTTVRseTNCRGJHRVdqSV9ZV0tBZGw1MHM?oc=5",
       "summary": "",
       "pubDate": "2026-12-14T21:50:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "한미약품 해킹당해…고객 건강·의료 정보까지 유출 가능성",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aYmdqU19HTnpvOWJIQVh6dGlkOXRpcjdQVXVxU3BMUE5HQnBMek5jLWxCeDZsVzIyRWhYendRRnVCWHNoNlhhZVc5ZkQ2SHp3OXBNdk95Rkk5VGdTeG02NjBZVTZmb0xIQWFEbkFUVGtlZw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aYmdqU19HTnpvOWJIQVh6dGlkOXRpcjdQVXVxU3BMUE5HQnBMek5jLWxCeDZsVzIyRWhYendRRnVCWHNoNlhhZVc5ZkQ2SHp3OXBNdk95Rkk5VGdTeG02NjBZVTZmb0xIQWFEbkFUVGtlZw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T21:02:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "원주의료원, 중증·필수의료시설 추가 확충",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkOUdsOGV2bjdNemlxSGxjVVEwX3Q0c2pGZ2RzOGZqVk04UElYOWJhMC1oS19GN3NIdlNNUGhUWGRxbnlTQ1pIUnpNR05tOE1ibnZXd244MUtsclk?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkOUdsOGV2bjdNemlxSGxjVVEwX3Q0c2pGZ2RzOGZqVk04UElYOWJhMC1oS19GN3NIdlNNUGhUWGRxbnlTQ1pIUnpNR05tOE1ibnZXd244MUtsclk?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T19:21:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "'건보공단 특사경' 도입에 \"의사 인권 침해\"vs\"건보 누수 방지\"",
-      "link": "https://www.yna.co.kr/view/AKR20261214160700530",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214160700530",
-      "summary": "(서울=연합뉴스) 김잔디 기자 = 국민건강보험공단(건보공단)에 특별사법경찰(특사경) 권한을 부여하는 법안을 두고 의료계와 정부의 입장 차이가 좀...",
-      "pubDate": "2026-12-14T18:11:14+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "'노동 착취 의혹' 헤이지니, 우울증 고백 \"심각해 병원 가라고\"",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tR0Q3UUhIMExRWHIwYnhVNkJqMVJycDhBaDNiUldwYzk1UG5BOGVHbWVHd0JDRUR1ak44VEtSSFdxb1VSUGRzY2l6ZUw5WWtpb251UWd3SFhDY25kbldJeA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tR0Q3UUhIMExRWHIwYnhVNkJqMVJycDhBaDNiUldwYzk1UG5BOGVHbWVHd0JDRUR1ak44VEtSSFdxb1VSUGRzY2l6ZUw5WWtpb251UWd3SFhDY25kbldJeA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T17:54:00+09:00",
-      "category": "MBC",
-      "press": "MBC",
-      "source": "iMBC 연예",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[단독] 알코올 들었다고? 안 들었다고?…식약처, 내년에 표현 바꾼다",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mTldUSjUtbDllREJOcGlnLXJZM21fWXJSb1NXQlRWZkIwTTdZcEVHajBsWTZOZ1pqaERUWFlScTdPcVZqSF9DaWgxSTBsMVRsM3c2Z21vYTJOdk9GamdIZlNkaE12QQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mTldUSjUtbDllREJOcGlnLXJZM21fWXJSb1NXQlRWZkIwTTdZcEVHajBsWTZOZ1pqaERUWFlScTdPcVZqSF9DaWgxSTBsMVRsM3c2Z21vYTJOdk9GamdIZlNkaE12QQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T17:22:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "식약처"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "매일 운동하고 술·담배 안 했다…암 걸린 의사 “이 습관 최악”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKWENSbU9qZ29QVHFBbVg1QWdLVEJBMEh1bzlYak1rU2tWeWo2aEd2WHQxcEx3YjdCZU4yelhXMUVxbmxMWmcwa25KeWJrNWRzd3o3VXV3?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKWENSbU9qZ29QVHFBbVg1QWdLVEJBMEh1bzlYak1rU2tWeWo2aEd2WHQxcEx3YjdCZU4yelhXMUVxbmxMWmcwa25KeWJrNWRzd3o3VXV3?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T17:20:46+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "창원한마음병원, 꿈의 암 치료 장비 ‘양성자 치료기’ 도입 추진",
-      "link": "https://www.chosun.com/national/2026/12/14/PIFEMIOBYJC5FKMFGPXEXKEIPQ/",
-      "originallink": "https://www.chosun.com/national/2026/12/14/PIFEMIOBYJC5FKMFGPXEXKEIPQ/",
-      "summary": "",
-      "pubDate": "2026-12-14T17:15:29+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "무드온성형외과의원, ‘2026 대한민국 존경받는 의료대상’ 코성형 부문 대상 수상",
-      "link": "https://www.donga.com/news/Economy/article/all/20261214/135184058/1",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261214/135184058/1",
-      "summary": "무드온성형외과의원이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 코성형 부문 대상을 수상했다.무드온성형외과의원은 환자의 얼굴 비율과 코의 구조, 피부 특성 등을 고려한 맞춤형 코성형을 시행하고 있다. 첫 코성형뿐 아니라 코재수술과 구축코, 휜코 등 다양한 유형의 수술을 진료한다.정밀 진단부터 수술, 사후관리까지 이어지는 진료체계를 운영하고 있으며, 환자별 상태를 고려해 수술 계획을 세우고 있다. 지속적인 학술 연구와 의료기술 개발도 진행하고 있다.윤태경 무드온성형외과",
-      "pubDate": "2026-12-14T17:14:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "강남예스외과의원, ‘2026 대한민국 존경받는 의료대상’ 갑상선 암 전문 부문 대상 수상",
-      "link": "https://www.donga.com/news/Economy/article/all/20261214/135184048/1",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261214/135184048/1",
-      "summary": "강남예스외과의원이 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 갑상선 암 전문 부문 대상을 수상했다.강남예스외과의원은 2025년 서울 서초구에 문을 열고 갑상선 질환을 중심으로 외과 진료를 이어오고 있다. 외과와 마취통증의학과 전문의가 근무하며, 초음파 검사 장비와 수술실, 입원실을 갖췄다. 외래 진료와 검사부터 수술이 필요한 환자의 입원까지 대응할 수 있는 진료 환경을 마련하고 있다.",
-      "pubDate": "2026-12-14T17:13:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘제5회 달리는 기부천사 챌린지’ 성료…소아암 환자 100가정 지원",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40eE5XV2dIY0RvOTFMSlMtMFRXRzhPN0UtZzluMmVVMUZteXVrWVBfUWdFYzljcm1FVS1IdHl6VFMzQllRRU44alZUbG92bE5vcmloR0RxbjNZaU5UdWdiYzRvdjBJUnpqWTh0TVNR0gFzQVVfeXFMTzhLR05MMURtcmo0YUVINGdFSU9HYUhnYmhzcDNKNlVMVEVwXzVGdG9wM255ank1djNyZ0xuVHhyRDhadjFNcW5tZktnRkg0NmVCRXdzc3lhWC1YT1JMUUxyc1N1Zk5ENWdoU1AzaUNMNVN1NA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40eE5XV2dIY0RvOTFMSlMtMFRXRzhPN0UtZzluMmVVMUZteXVrWVBfUWdFYzljcm1FVS1IdHl6VFMzQllRRU44alZUbG92bE5vcmloR0RxbjNZaU5UdWdiYzRvdjBJUnpqWTh0TVNR0gFzQVVfeXFMTzhLR05MMURtcmo0YUVINGdFSU9HYUhnYmhzcDNKNlVMVEVwXzVGdG9wM255ank1djNyZ0xuVHhyRDhadjFNcW5tZktnRkg0NmVCRXdzc3lhWC1YT1JMUUxyc1N1Zk5ENWdoU1AzaUNMNVN1NA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T17:04:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "부산 주원초 폐교 부지, 지역 필수의료시설 활용 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261214136700051",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214136700051",
-      "summary": "(부산=연합뉴스) 김선호 기자 = 부산진구 주원초등학교 폐교 부지가 지역주민의 건강과 생명을 지키는 필수 의료 기반시설로 활용될 수 있는 길이 ...",
-      "pubDate": "2026-12-14T16:29:13+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "화순전남대병원, 상급종합병원 탈락 이의신청",
-      "link": "https://www.yna.co.kr/view/AKR20261214138900054",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214138900054",
-      "summary": "(전남광주=연합뉴스) 정회성 기자 = 보건복지부의 상급종합병원 재지정 심사에서 탈락한 화순전남대학교병원이 14일 정부에 이의를 신청했다.",
-      "pubDate": "2026-12-14T16:21:00+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "창원한마음병원, 양성자 치료기 도입 추진…미 제조사 등 실사",
-      "link": "https://www.yna.co.kr/view/AKR20261214122400052",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214122400052",
-      "summary": "(창원=연합뉴스) 박영민 기자 = 경남 창원한마음병원이 2031년 가동을 목표로 양성자 치료기 도입을 추진한다.",
-      "pubDate": "2026-12-14T15:17:01+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "경북도청신도시에 '메디컬 캠퍼스'...500여 병상 대학병원과 교육·연구시설",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93N1VCNlVaUTlJU1h1WTluTDJHNHJuVmZBemRxRjBvMUttc3lYTVN5UDlKWnBBZEJfQTVJckt0MnN0SE1FaTM5WjRRbEI5SXhDUDJjVHFjVERGNFRBNVpjaEthQk5XbVFZbjNZMHNn0gFzQVVfeXFMTlNTNTBiZGJ6aUNCOFQwQ3liUVZkQXBrR0JqTEpMTkVqaldxZVdzUXJFb3VQT3VxM3hTQXJiVEtfLUxyRXhkSVQxVkhUenJhblFGU1p6VlZoc21NVU8zMzI5d1ZENDMxUHI2emZsV0JvYk5pbw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93N1VCNlVaUTlJU1h1WTluTDJHNHJuVmZBemRxRjBvMUttc3lYTVN5UDlKWnBBZEJfQTVJckt0MnN0SE1FaTM5WjRRbEI5SXhDUDJjVHFjVERGNFRBNVpjaEthQk5XbVFZbjNZMHNn0gFzQVVfeXFMTlNTNTBiZGJ6aUNCOFQwQ3liUVZkQXBrR0JqTEpMTkVqaldxZVdzUXJFb3VQT3VxM3hTQXJiVEtfLUxyRXhkSVQxVkhUenJhblFGU1p6VlZoc21NVU8zMzI5d1ZENDMxUHI2emZsV0JvYk5pbw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T15:10:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "대구, 소아 야간·휴일 진료기관 지원 확대···진료 공백 줄인다",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84SG1aTWltY3lCT3Y2RFFmOGYyallCRUFiVzNGQzROTnhQR2JZdG5CVjM4bTJFODJ1WWhPTWxiSjZza0toOFVLY2dlTjlzdjQtbWxWdHN1VmNMVV91VThB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84SG1aTWltY3lCT3Y2RFFmOGYyallCRUFiVzNGQzROTnhQR2JZdG5CVjM4bTJFODJ1WWhPTWxiSjZza0toOFVLY2dlTjlzdjQtbWxWdHN1VmNMVV91VThB?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T14:46:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "진료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "도레성형외과의원, ‘2026 대한민국 존경받는 의료대상’ 첨단의료기술선도병의원 부문 대상 수상",
-      "link": "https://www.donga.com/news/Society/article/all/20261214/135195542/1",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261214/135195542/1",
-      "summary": "도레성형외과의원은 대한민국 존경받는 의료대상 선정위원회가 주최하고 동아일보가 후원하는 ‘2026 대한민국 존경받는 의료대상’에서 첨단의료기술선도병의원 부문 대상을 수상했다고 14일 밝혔다.시상식은 지난달 27일 서울 마포구 스탠포드호텔코리아 2층 그랜드볼룸에서 열렸다. 동아일보, 보건복지부, 질병관리청, 의료기관평가인증원, 한국건강증진개발원, 국민건강보험공단이 후원했다.2026년 4월 서울 강남역 인근에 개원한 도레성형외과의원은 리프팅, 스킨부스터, 보톡스·필러 등 다양한 피부·미용 의료 서비스를 제공하고 있다. 환자 개개인이 지닌",
-      "pubDate": "2026-12-14T14:28:35+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "순천향대 의대 동문들, 후배들 위해 8억6천여만원 모았다",
-      "link": "https://www.yna.co.kr/view/AKR20261214102700063",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214102700063",
-      "summary": "(천안=연합뉴스) 유의주 기자 = 순천향대는 의대 총동창회가 후배들의 교육·연구 환경을 개선하기 위해 동문 등 후원자 427명과 함께 8억6천6...",
-      "pubDate": "2026-12-14T14:08:47+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "법원, 신호 위반으로 사고 낸 오토바이 운전자에 건강보험금 환수 안 돼",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KeEltUldkVVJLazB2VVdCbUpjZEFoQXo1VUd6Q1pqeFdIRjVMZlJOZ1FXeXRoYzhwaWVjTW5mcmxNN0M3WC1WOG1OS1VFSEdaLTNsdXM3dk5GaHNwOUVn?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KeEltUldkVVJLazB2VVdCbUpjZEFoQXo1VUd6Q1pqeFdIRjVMZlJOZ1FXeXRoYzhwaWVjTW5mcmxNN0M3WC1WOG1OS1VFSEdaLTNsdXM3dk5GaHNwOUVn?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T13:48:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "건강보험"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "독감 유행 언제 끝나나…입원환자 7년 만에 최다",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1VlZCZndfNUl1VmJ2amtEWEZyOWxfaFI0eEFZb0g1YjhxdEVYZVQ5YlptU0ZIemZaUkpfWFJMbi12aEpXaUZVbEZKanB5THE1UWRRc1JNNEJxRVk?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1VlZCZndfNUl1VmJ2amtEWEZyOWxfaFI0eEFZb0g1YjhxdEVYZVQ5YlptU0ZIemZaUkpfWFJMbi12aEpXaUZVbEZKanB5THE1UWRRc1JNNEJxRVk?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T13:12:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "라이프 | 건강·의학",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RYVlMMXNTNS1ZSEFJTE9DNHhOcU9fU0xwb0xyX2hISC03dDllUlprbVJDV2E0cXFsTnh1SUVkdHRVLWZVR1RxRl9aMy12bHEySHhOcHJR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RYVlMMXNTNS1ZSEFJTE9DNHhOcU9fU0xwb0xyX2hISC03dDllUlprbVJDV2E0cXFsTnh1SUVkdHRVLWZVR1RxRl9aMy12bHEySHhOcHJR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T12:38:30+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "의학"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "복지부, 공보의 집단면접조사…근무여건 개선논의",
-      "link": "https://www.yna.co.kr/view/AKR20261214028700530",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214028700530",
-      "summary": "(서울=연합뉴스) 김영신 기자 = 보건복지부는 공중보건의사의 근무 여건을 개선하고 역량 강화 지원 방안을 마련하고자 공보의를 대상으로 초점집단면...",
-      "pubDate": "2026-12-14T12:00:13+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[르포] HPV 백신 맞은 캄보디아 소녀 \"의사 돼 아픈 사람 치료해줄래요\"",
-      "link": "https://www.yna.co.kr/view/AKR20261213049900371",
-      "originallink": "https://www.yna.co.kr/view/AKR20261213049900371",
-      "summary": "(시엠레아프[캄보디아]=연합뉴스) 박현수 기자 = \"의사가 돼서 아픈 사람들 치료해줄래요.\"",
-      "pubDate": "2026-12-14T11:36:01+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의사"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "디스크 수술 5시간 만에 숨진 50대…法 “병원, 1억2000만원 배상”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMdV90MVo0NEFyakdGQ0xQODJYLXp6T2p6RmpfTThBTlVpTVFiT0w0NVctdG1GOG1LcTgyWEQtOEtpaTdqbV9LQlVjTVg5di1jQUpJcGJ3?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMdV90MVo0NEFyakdGQ0xQODJYLXp6T2p6RmpfTThBTlVpTVFiT0w0NVctdG1GOG1LcTgyWEQtOEtpaTdqbV9LQlVjTVg5di1jQUpJcGJ3?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T11:34:33+09:00",
-      "category": "중앙일보",
-      "press": "중앙일보",
-      "source": "중앙일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "병원 찾던 22주 임신부, 구급차서 조기분만…신생아 심정지",
-      "link": "https://news.jtbc.co.kr/article/NB12332834",
-      "originallink": "https://news.jtbc.co.kr/article/NB12332834",
-      "summary": "경북 칠곡군에서 임신 22주 차인 외국인 임신부가 조기 진통을 호소해 119에 신고했지만 병원 수용에 어려움을 겪는 사이 구급차 안에서 출산했습니다. 오늘(14일) 소방당국에 따르면 이날 새벽 3시 27분쯤 경북",
-      "pubDate": "2026-12-14T10:34:56+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "양산부산대병원 발달장애인 센터, 18일 개소 10주년 심포지엄",
-      "link": "https://www.yna.co.kr/view/AKR20261214061600052",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214061600052",
-      "summary": "(양산=연합뉴스) 이준영 기자 = 양산부산대학교병원 발달장애인 거점병원 및 행동발달증진센터(이하 센터)는 오는 18일 오후 1시 30분 병원 중...",
-      "pubDate": "2026-12-14T10:33:38+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "경북도, 경국대의대 연계 백신·바이오 등 산업활성화 전략 마련",
-      "link": "https://www.yna.co.kr/view/AKR20261214057300053",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214057300053",
-      "summary": "(안동=연합뉴스) 이승형 기자 = 경북도는 국립경국대학교 의과대학 설립과 연계해 백신, 바이오, 임상 연구 등 첨단산업 활성화 전략을 마련한다.",
-      "pubDate": "2026-12-14T10:31:42+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "순천향대천안병원, 권역응급센터 부문 전국 2위·충청 유일 'A'",
-      "link": "https://www.yna.co.kr/view/AKR20261214053800063",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214053800063",
-      "summary": "(천안=연합뉴스) 유의주 기자 = 순천향대 부속 천안병원은 보건복지부 주관 '2026년 응급의료기관 평가'에서 권역응급의료센터 부문 전국 2위를...",
-      "pubDate": "2026-12-14T10:13:47+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "허리 수술 뒤 5시간 만에 사망…법원 \"병원 1억 2천만원 배상하라\"",
-      "link": "https://news.jtbc.co.kr/article/NB12332825",
-      "originallink": "https://news.jtbc.co.kr/article/NB12332825",
-      "summary": "허리디스크 수술을 받은 50대가 수술 5시간여 만에 숨진 사건과 관련해 법원이 병원 측의 의료 과실을 인정했습니다. 재판부는 병원이 수술 후 나타난 이상 증상에 대해 적절히 대처하지 못했다고 판단했습니다. 다만 질환",
-      "pubDate": "2026-12-14T09:50:41+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "관광공사, 카자흐스탄 에너지기업 임직원 의료관광 유치 나서",
-      "link": "https://www.yna.co.kr/view/AKR20261214041400030",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214041400030",
-      "summary": "(서울=연합뉴스) 구정모 기자 = 한국관광공사는 카자흐스탄 아스타나에서 카자흐스탄 석유·가스 및 에너지산업협회(KAZENERGY)와 업무협약을 ...",
-      "pubDate": "2026-12-14T09:46:46+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "성동구, 고혈압·당뇨병 의료비 지원 확대…최대 8만원",
-      "link": "https://www.yna.co.kr/view/AKR20261214028300004",
-      "originallink": "https://www.yna.co.kr/view/AKR20261214028300004",
-      "summary": "(서울=연합뉴스) 정준영 기자 = 서울 성동구(구청장 유보화)는 내년 1월부터 65세 이상 고혈압·당뇨병 등록환자들의 진료비 지원금액과 대상자가...",
-      "pubDate": "2026-12-14T09:02:37+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "갓세븐 잭슨, 사생팬 달래더니···결국 병원행 ‘공연 취소’ [가요판]",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RTjlFWG5aN0wxYUdBbGpTc3d6Q3owM2VaOTRrZEtuOEx6TzJWaHBwYmVhUTQtLWMwR0xQWThqMm50UFUyQmE5cjJtYXNqVm1VdWJhVDQ4eDZ4RF81bWfSAWNBVV95cUxPTGNSWmJHX01lTXFGTWIyeTlIZUVwT3o4OEdFQmlCbG8xYjNxMmlBNmkyWEEtMWtfT3p3N2N0Nnc0ZEFSZlVfdjlvcFRaamNLZWFubUJBNUI3b1NycnBzNXQ0QWs?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RTjlFWG5aN0wxYUdBbGpTc3d6Q3owM2VaOTRrZEtuOEx6TzJWaHBwYmVhUTQtLWMwR0xQWThqMm50UFUyQmE5cjJtYXNqVm1VdWJhVDQ4eDZ4RF81bWfSAWNBVV95cUxPTGNSWmJHX01lTXFGTWIyeTlIZUVwT3o4OEdFQmlCbG8xYjNxMmlBNmkyWEEtMWtfT3p3N2N0Nnc0ZEFSZlVfdjlvcFRaamNLZWFubUJBNUI3b1NycnBzNXQ0QWs?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T08:56:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "스포츠경향",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "식약처, 경남 배달음식점 위생 불량 등 26곳 적발",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMVFza0FKWWFXRlpOM1hFeXhvbWhPdFo4c18yZGpyN1I2NWpaenJOYXJqcHJWVEFOem9tYkJfeGRnSWlWRGt0d24xdmpJZWF3SFJmZlpYOS1TYTA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMVFza0FKWWFXRlpOM1hFeXhvbWhPdFo4c18yZGpyN1I2NWpaenJOYXJqcHJWVEFOem9tYkJfeGRnSWlWRGt0d24xdmpJZWF3SFJmZlpYOS1TYTA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T08:21:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "식약처"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "경남 6개 병원 야간·주말 ‘정신응급’ 당직 운영",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Udjg2dmtMVEQ1bWwyaDZxM0gyRU1NcU03N1hDTFI3V0w2UHlwMkl1VTZRSzRnakdTa3d1UWwzQTlBZVNNYWxjS05FaXRacTd4dVo3SC16dllLZjg?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Udjg2dmtMVEQ1bWwyaDZxM0gyRU1NcU03N1hDTFI3V0w2UHlwMkl1VTZRSzRnakdTa3d1UWwzQTlBZVNNYWxjS05FaXRacTd4dVo3SC16dllLZjg?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T08:20:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "병원서 의자 던지고 50분간 난동…70대 징역 6개월",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTmo4MVZlY19oQkluc2tYaHVXNkdGNHE0OXZKeGVUcEt0TlhrTmo3bG5ITmx3OHRSYUdBbXA1c0dZdnVQRVhlRWlXMGJVLWxBLVhXTGNaeEJ0SUE?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTmo4MVZlY19oQkluc2tYaHVXNkdGNHE0OXZKeGVUcEt0TlhrTmo3bG5ITmx3OHRSYUdBbXA1c0dZdnVQRVhlRWlXMGJVLWxBLVhXTGNaeEJ0SUE?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-14T08:10:00+09:00",
       "category": "KBS",
       "press": "KBS",
       "source": "KBS 뉴스",
