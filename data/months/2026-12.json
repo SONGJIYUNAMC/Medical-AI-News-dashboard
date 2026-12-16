@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-16T07:26:52.993227+09:00",
+ "generated_at": "2026-12-16T16:45:21.672961+09:00",
  "prev_month": "2026-11",
  "collected_days": 16,
  "first_day": "2026-12-01",
  "last_day": "2026-12-16",
- "total": 4257,
+ "total": 4469,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2604,
-  "일간지": 927,
-  "해외": 596,
-  "정부": 130
+  "국내": 2753,
+  "일간지": 980,
+  "해외": 602,
+  "정부": 134
  },
  "weekly": {
   "2026-W49": {
@@ -27,90 +27,90 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 508,
-   "일간지": 154,
-   "해외": 78,
-   "정부": 33
+   "국내": 657,
+   "일간지": 207,
+   "해외": 84,
+   "정부": 37
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 804,
+   "count": 848,
    "prev": 1237,
-   "delta": -433
+   "delta": -389
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 698,
+   "count": 731,
    "prev": 1103,
-   "delta": -405
+   "delta": -372
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 352,
+   "count": 371,
    "prev": 551,
-   "delta": -199
+   "delta": -180
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 336,
+   "count": 366,
    "prev": 717,
-   "delta": -381
+   "delta": -351
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 247,
+   "count": 251,
    "prev": 400,
-   "delta": -153
+   "delta": -149
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 221,
+   "count": 238,
    "prev": 0,
-   "delta": 221
-  },
-  {
-   "name": "국내 · 학술·연구·행사",
-   "count": 210,
-   "prev": 439,
-   "delta": -229
+   "delta": 238
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 200,
+   "count": 218,
    "prev": 407,
-   "delta": -207
+   "delta": -189
+  },
+  {
+   "name": "국내 · 학술·연구·행사",
+   "count": 215,
+   "prev": 439,
+   "delta": -224
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 197,
+   "count": 198,
    "prev": 238,
-   "delta": -41
+   "delta": -40
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 118,
+   "count": 126,
    "prev": 116,
-   "delta": 2
+   "delta": 10
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 100,
+   "count": 114,
    "prev": 111,
-   "delta": -11
-  },
-  {
-   "name": "일간지 · 중앙일보",
-   "count": 93,
-   "prev": 96,
-   "delta": -3
+   "delta": 3
   },
   {
    "name": "일간지 · KBS",
-   "count": 92,
+   "count": 95,
    "prev": 0,
-   "delta": 92
+   "delta": 95
+  },
+  {
+   "name": "일간지 · 중앙일보",
+   "count": 94,
+   "prev": 96,
+   "delta": -2
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -120,51 +120,51 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 76,
+   "count": 78,
    "prev": 12,
-   "delta": 64
+   "delta": 66
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 68,
+   "count": 69,
    "prev": 117,
-   "delta": -49
+   "delta": -48
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 67,
+   "count": 68,
    "prev": 68,
-   "delta": -1
+   "delta": 0
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 64,
+   "count": 65,
    "prev": 87,
-   "delta": -23
+   "delta": -22
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 60,
+   "count": 61,
    "prev": 96,
-   "delta": -36
+   "delta": -35
   },
   {
    "name": "일간지 · JTBC",
-   "count": 45,
+   "count": 46,
    "prev": 52,
-   "delta": -7
+   "delta": -6
   },
   {
    "name": "일간지 · SBS",
-   "count": 38,
+   "count": 41,
    "prev": 0,
-   "delta": 38
+   "delta": 41
   },
   {
    "name": "일간지 · MBC",
-   "count": 29,
+   "count": 32,
    "prev": 0,
-   "delta": 29
+   "delta": 32
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -180,15 +180,15 @@
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
-   "count": 9,
+   "count": 10,
    "prev": 27,
-   "delta": -18
+   "delta": -17
   },
   {
    "name": "정부 · 과학기술정보통신부",
-   "count": 6,
+   "count": 7,
    "prev": 10,
-   "delta": -4
+   "delta": -3
   },
   {
    "name": "국내 · 정부 발표",
@@ -218,62 +218,74 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 188,
+   "count": 199,
    "prev": 118,
    "status": ""
   },
   {
    "word": "식약처",
-   "count": 158,
+   "count": 163,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 113,
+   "count": 119,
    "prev": 208,
    "status": ""
   },
   {
-   "word": "FDA",
-   "count": 76,
-   "prev": 114,
-   "status": ""
-  },
-  {
    "word": "국회",
-   "count": 74,
+   "count": 79,
    "prev": 100,
    "status": ""
   },
   {
+   "word": "FDA",
+   "count": 79,
+   "prev": 114,
+   "status": ""
+  },
+  {
    "word": "루닛",
-   "count": 70,
+   "count": 71,
    "prev": 105,
    "status": ""
   },
   {
    "word": "아산병원",
-   "count": 60,
+   "count": 65,
    "prev": 106,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 54,
+   "count": 59,
    "prev": 112,
    "status": ""
   },
   {
    "word": "포럼",
-   "count": 53,
+   "count": 55,
    "prev": 97,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 50,
+   "count": 52,
    "prev": 42,
+   "status": ""
+  },
+  {
+   "word": "분당서울대",
+   "count": 51,
+   "prev": 81,
+   "status": ""
+  },
+  {
+   "word": "건보공단",
+   "count": 51,
+   "prev": 38,
    "status": ""
   },
   {
@@ -283,15 +295,15 @@
    "status": ""
   },
   {
-   "word": "분당서울대",
-   "count": 49,
-   "prev": 81,
+   "word": "구글",
+   "count": 44,
+   "prev": 54,
    "status": ""
   },
   {
-   "word": "건보공단",
-   "count": 47,
-   "prev": 38,
+   "word": "심평원",
+   "count": 44,
+   "prev": 58,
    "status": ""
   },
   {
@@ -301,26 +313,14 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 41,
-   "prev": 54,
-   "status": ""
-  },
-  {
    "word": "상급종합병원",
-   "count": 40,
+   "count": 43,
    "prev": 38,
    "status": ""
   },
   {
-   "word": "심평원",
-   "count": 40,
-   "prev": 58,
-   "status": ""
-  },
-  {
    "word": "질병관리청",
-   "count": 40,
+   "count": 41,
    "prev": 18,
    "status": "급증"
   },
@@ -331,9 +331,9 @@
    "status": ""
   },
   {
-   "word": "의료법",
-   "count": 32,
-   "prev": 28,
+   "word": "신의료기술",
+   "count": 33,
+   "prev": 53,
    "status": ""
   }
  ],
@@ -405,6 +405,17 @@
    "importance": 61
   },
   {
+   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
+   "date": "2026-12-16",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 26,
+   "source": "yna.co.kr",
+   "importance": 60
+  },
+  {
    "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
    "link": "https://sports.donga.com/region/article/all/20261204/135141969/1",
    "date": "2026-12-04",
@@ -436,17 +447,6 @@
    "similar_count": 24,
    "source": "donga.com",
    "importance": 59
-  },
-  {
-   "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
-   "link": "https://www.newsis.com/view/NISX20261204_0003895828",
-   "date": "2026-12-04",
-   "category": "AI 거버넌스·보안",
-   "region": "국내",
-   "score": 5,
-   "similar_count": 24,
-   "source": "newsis.com",
-   "importance": 56
   }
  ],
  "issues_global": [
@@ -562,6 +562,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "경찰청, 「인공지능(AI) 윤리준칙」 제정 책임있는 인공지능 활용 문화 조성",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG1xY1hXZEV5alFZV3VvMGNVS2FtVmtwTkl0ZENqMmhCeVFDckxJN2g4QjlEN3FQUmhxMmVDSE45VzJWemo0VnhnUEVhaVBJanA1cmF4bEpHeWE1XzE0UGFoNXhRRDE1dTBoY2ZucFV0blNibTJORHdjT0twb1N6M3VlTjljd1hXOUR0V0gxV1RUUW05R29oWHFUUm1SU1lKSk95VUpuTzlFZEotSmFxcnQ0NWZNZjdlYkVoLWZOT01iWDdwU180Zlo3MW42YTFlNW1RTmxsMTFKS2JXUUJFTTRzME9BVWJYM2dSSEFwNA?oc=5",
+   "date": "2026-12-16",
+   "category": "정부 보도자료 (검색)",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "정부 보도자료 (검색)",
+   "importance": 0
+  },
   {
    "title": "보건복지부, AI로 행정 혁신 이끈다, ‘2026 보건복지부 제1회 AI 해커톤 경진대회’ 개최",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492934&act=view",
@@ -1005,6 +1016,39 @@
  ],
  "government_other": [
   {
+   "title": "의료급여 입원환자 더 건강한 식사 지원한다 내년 의료급여 식대 건강보험 수준으로 인상",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492958&act=view",
+   "date": "2026-12-16",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "앞으로 20년, 대한민국 의료 미래 국민과 함께 그린다",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492948&act=view",
+   "date": "2026-12-16",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "대한민국 첨단바이오 대도약, ‘바이오 데이터와 인공지능’으로 연다",
+   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188105",
+   "date": "2026-12-16",
+   "category": "과학기술정보통신부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "과학기술정보통신부",
+   "importance": 2
+  },
+  {
    "title": "[하이-사이드] 하GPT가 미래 과학자에게 꼭 해주고 싶었던 이야기",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50ZnljN2JUS2plZ0JieUxFS3B1X1loUDFCcHFPSHY3bjVwWlN6b19RYnk0dFlPdkRuLVY4Qkh1ZjZaZmtUbVRnSldyS0pLWFVUYTFiVGxWTFRxalBvaWI1X0x0RXZUREtt?oc=5",
    "date": "2026-12-15",
@@ -1033,9 +1077,9 @@
    "category": "정부 보도자료 (검색)",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "정부 보도자료 (검색)",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "“생명 지키는 응급의료 종사자들의 헌신과 노고에 감사” 제20회 응급의료 전진대회 개최",
@@ -1088,9 +1132,9 @@
    "category": "식품의약품안전처",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "식품의약품안전처",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "('26. 12. 14) 울산 학성중학교 방문, 국제중등과학올림피아드(IJSO) 1위 김주하 학생 격려",
@@ -1300,39 +1344,6 @@
    "similar_count": 0,
    "source": "정부 보도자료 (검색)",
    "importance": 0
-  },
-  {
-   "title": "인공지능과 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢인공지능 쟁점 공론화 시민토론회｣ 개최",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188071",
-   "date": "2026-12-10",
-   "category": "과학기술정보통신부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "과학기술정보통신부",
-   "importance": 0
-  },
-  {
-   "title": "카드뉴스",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdENOV2hPc1QxS0FINkVpbFJvWEFnaVdpbHE3ZGRyTEZ5dE1zS3g3UFZnVTFyN0ljbkRMZW01UmZhTlJHM0lMcW9GeEVkTThjUVFRTk15RUhfNnJrYTBrU19DaF9wc29NR0daOHUwMGR0X0ZMZmhhc1Z6aFowWDd4NnVTXzdQUi1QLTR4eFNSblRlYWZneXMyRkZ1dHhIWE4yV0ljWWprY3Y0aGdEc3JFdDg0bTNyUlF5bENPVDNCU1FGNTFLS3Z5OUlNRmZycGtQMWFNUGhBVW51NFd1NndxVkF6cHZSdTl0?oc=5",
-   "date": "2026-12-09",
-   "category": "식품의약품안전처",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "식품의약품안전처",
-   "importance": 0
-  },
-  {
-   "title": "어르신 곁 지킨 돌봄 현장 격려, 퇴원 후 단기집중 돌봄 등 더 촘촘해진 민관협력 ‘2026년 사랑 나눔의 장’ 개최",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492852&act=view",
-   "date": "2026-12-09",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
   }
  ],
  "important_domestic": [
@@ -1535,6 +1546,17 @@
    "importance": 61
   },
   {
+   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
+   "date": "2026-12-16",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 26,
+   "source": "yna.co.kr",
+   "importance": 60
+  },
+  {
    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
    "link": "https://www.donga.com/news/Health/article/all/20261202/135133064/1",
    "date": "2026-12-02",
@@ -1543,17 +1565,6 @@
    "score": 8,
    "similar_count": 24,
    "source": "donga.com",
-   "importance": 59
-  },
-  {
-   "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
-   "link": "https://sports.donga.com/region/article/all/20261204/135141969/1",
-   "date": "2026-12-04",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 4,
-   "similar_count": 26,
-   "source": "sports.donga.com",
    "importance": 59
   }
  ],
@@ -1952,26 +1963,26 @@
     "importance": 40
    },
    {
-    "title": "미소정보기술, 의무기록 작성용 LLM '닥터M' 출시",
-    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416390",
-    "date": "2026-12-14",
+    "title": "배경훈 \"모두의 AI에 피클 연동 검토…양자내성암호 앞당길 것\"",
+    "link": "https://www.yna.co.kr/view/AKR20261216104300017?input=1195m",
+    "date": "2026-12-16",
     "category": "국내 의료기관",
     "region": "국내",
-    "score": 15,
-    "similar_count": 7,
-    "source": "monews.co.kr",
-    "importance": 32
+    "score": 9,
+    "similar_count": 11,
+    "source": "yna.co.kr",
+    "importance": 34
    },
    {
-    "title": "환자 중증도 예측부터 이송 병원까지 추천하는 'AI 구급차'",
-    "link": "https://www.yna.co.kr/view/AKR20261215071600530?input=1195m",
+    "title": "시험 중 혈당 어쩌죠…당뇨병 학생들, AI 커닝 대책에 노심초사 [건강한...",
+    "link": "https://www.hani.co.kr/arti/hanihealth/medical/1292112.html",
     "date": "2026-12-15",
     "category": "국내 의료기관",
     "region": "국내",
     "score": 10,
-    "similar_count": 9,
-    "source": "yna.co.kr",
-    "importance": 31
+    "similar_count": 10,
+    "source": "hani.co.kr",
+    "importance": 33
    }
   ],
   "국내 · 학술·연구·행사": [
