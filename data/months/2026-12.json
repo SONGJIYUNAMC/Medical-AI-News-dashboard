@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-16T17:59:12.402032+09:00",
+ "generated_at": "2026-12-16T18:33:49.393985+09:00",
  "prev_month": "2026-11",
  "collected_days": 16,
  "first_day": "2026-12-01",
  "last_day": "2026-12-16",
- "total": 4502,
+ "total": 4515,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2780,
-  "일간지": 984,
+  "국내": 2788,
+  "일간지": 989,
   "해외": 604,
   "정부": 134
  },
@@ -27,8 +27,8 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 684,
-   "일간지": 211,
+   "국내": 692,
+   "일간지": 216,
    "해외": 86,
    "정부": 37
   }
@@ -36,27 +36,27 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 860,
+   "count": 863,
    "prev": 1237,
-   "delta": -377
+   "delta": -374
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 736,
+   "count": 738,
    "prev": 1103,
-   "delta": -367
+   "delta": -365
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 372,
+   "count": 373,
    "prev": 551,
-   "delta": -179
+   "delta": -178
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 371,
+   "count": 372,
    "prev": 717,
-   "delta": -346
+   "delta": -345
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -71,16 +71,16 @@
    "delta": 240
   },
   {
+   "name": "국내 · 해외 의료기관·정책·규제",
+   "count": 219,
+   "prev": 407,
+   "delta": -188
+  },
+  {
    "name": "국내 · 학술·연구·행사",
    "count": 219,
    "prev": 439,
    "delta": -220
-  },
-  {
-   "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 218,
-   "prev": 407,
-   "delta": -189
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -90,15 +90,15 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 127,
+   "count": 128,
    "prev": 116,
-   "delta": 11
+   "delta": 12
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 115,
+   "count": 116,
    "prev": 111,
-   "delta": 4
+   "delta": 5
   },
   {
    "name": "일간지 · KBS",
@@ -132,9 +132,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 68,
+   "count": 69,
    "prev": 68,
-   "delta": 0
+   "delta": 1
   },
   {
    "name": "일간지 · 한겨레",
@@ -144,9 +144,9 @@
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 61,
+   "count": 63,
    "prev": 96,
-   "delta": -35
+   "delta": -33
   },
   {
    "name": "일간지 · JTBC",
@@ -272,7 +272,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 53,
+   "count": 54,
    "prev": 42,
    "status": ""
   },
@@ -296,8 +296,14 @@
   },
   {
    "word": "심평원",
-   "count": 46,
+   "count": 47,
    "prev": 58,
+   "status": ""
+  },
+  {
+   "word": "구글",
+   "count": 45,
+   "prev": 54,
    "status": ""
   },
   {
@@ -307,14 +313,8 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 44,
-   "prev": 54,
-   "status": ""
-  },
-  {
    "word": "상급종합병원",
-   "count": 43,
+   "count": 44,
    "prev": 38,
    "status": ""
   },
@@ -438,15 +438,15 @@
    "importance": 62
   },
   {
-   "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
-   "link": "https://www.donga.com/news/Health/article/all/20261202/135133064/1",
-   "date": "2026-12-02",
-   "category": "AI 거버넌스·보안",
+   "title": "의료기기 재고조사 3시간→30분…온라인팜, 병원 물류관리 디지털 전환",
+   "link": "https://biz.sbs.co.kr/article_hub/20000353269?division=NAVER",
+   "date": "2026-12-16",
+   "category": "국내 의료 AI 기업",
    "region": "국내",
-   "score": 8,
-   "similar_count": 24,
-   "source": "donga.com",
-   "importance": 59
+   "score": 5,
+   "similar_count": 25,
+   "source": "biz.sbs.co.kr",
+   "importance": 58
   }
  ],
  "issues_global": [
