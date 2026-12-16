@@ -1,27 +1,22 @@
 {
-  "generated_at": "2026-12-17T08:03:55.584158+09:00",
+  "generated_at": "2026-12-17T08:28:39.112458+09:00",
   "window_hours": 168,
-  "count": 56,
-  "filtered_out": 374,
+  "count": 53,
+  "filtered_out": 358,
   "category_order": [
-    "식품의약품안전처",
     "국가인공지능전략위원회",
     "정부 보도자료 (검색)",
     "보건복지부",
-    "과학기술정보통신부"
+    "과학기술정보통신부",
+    "식품의약품안전처"
   ],
-  "errors": [],
-  "items": [
+  "errors": [
     {
-      "title": "[보도참고자료] 식약처 바이오의약품 분야 민·관 협력 성과 공유",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50613",
-      "summary": "",
-      "pubDate": "2026-12-17T08:03:12+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "기타 발표",
-      "via": "rss",
-      "official": true
-    },
+      "query": "식품의약품안전처 보도자료 (https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021)",
+      "error": "HTTPSConnectionPool(host='www.mfds.go.kr', port=443): Max retries exceeded with url: /www/rss/brd.do?brdId=ntc0021 (Caus → 사이트 검색으로 대체"
+    }
+  ],
+  "items": [
     {
       "title": "('26.12.22.) 대통령 직속 위원회 합동 워크숍",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nLUJ3d0VaVHQwYnk4U1ZLZFZ6bWQ5ai1oejRXR1dMY3pMdWw0aTg4OElPaTFNQ2l1ZWRHOURsQUMxeGxSTFdhY1Z1OTlfd2dBdG5hMXlUWDV0dUtiUUpDUHJR?oc=5",
@@ -30,16 +25,6 @@
       "agency": "국가인공지능전략위원회",
       "kind": "지원사업·정책",
       "via": "gnews",
-      "official": true
-    },
-    {
-      "title": "(정부합동)[보도자료] '제각각 바이오' 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50612",
-      "summary": "",
-      "pubDate": "2026-12-16T15:00:54+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "기타 발표",
-      "via": "rss",
       "official": true
     },
     {
@@ -123,6 +108,16 @@
       "official": true
     },
     {
+      "title": "사진자료실",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XcjdsbUc3Q1ppTTl2aWVOOGtFN2R2LVdWaUZMXzRpTGJaSGs4VWhxSXAzZ2Q5dnNaY1hBQWdwRjQ3Z25yQVN2SXVGWnAySFFHSU8tOHlmQVVZRlZjWlE?oc=5",
+      "summary": "사진자료실 식품의약품안전처",
+      "pubDate": "2026-12-15T17:24:31+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "기타 발표",
+      "via": "gnews",
+      "official": true
+    },
+    {
       "title": "보건복지부, AI로 행정 혁신 이끈다, ‘2026 보건복지부 제1회 AI 해커톤 경진대회’ 개최",
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492934&act=view",
       "summary": "보건복지부, AI로 행정 혁신 이끈다, ‘2026 보건복지부 제1회 AI 해커톤 경진대회’ 개최 - ‘지침연구소’ 등 8개 팀 참여, 현장 문제 해결하는 창의적 AI 아이디어 발굴 - - 단순 반복 업무 자동화 통한 국민이 체감할 수 있는 복지 서비스 구현 - 보건복지부(장관 정은경)는 12월 14일(월) ‘2026 보건복지부 제1회 AI 해커톤 경진대회’를 개최하여, ‘지침연구소’, ‘레거시제거’ 등 5개 팀이 최종 수상하였다고 밝혔다. 이번 경진대회는 부내 직원들이 바이브코딩 교육을 통해 습득한 역량을 바탕으로, 실제 행정 현장",
@@ -148,16 +143,6 @@
       "summary": "“생명 지키는 응급의료 종사자들의 헌신과 노고에 감사” 제20회 응급의료 전진대회 개최 - 응급의료 발전 유공자 포상 및 배우 소주연 응급의료 홍보대사위촉 -- 중증응급환자 이송 치료 연계 강화와 올바른 응급실 이용 문화 확산 다짐 - 보건복지부(장관 정은경)와 소방청(청장 최용철), 국립중앙의료원(원장 서길준)은 12월 15일(화) 오후 1시 30분 JW 메리어트 동대문 스퀘어(서울 종로구 소재)에서 「제20회 응급의료 전진대회」를 개최하였다. 응급의료 전진대회는 응급의료 발전에 기여한 유공자를 발굴해 표창하여 응급의료분야 종사자",
       "pubDate": "2026-12-15T13:35:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "rss",
-      "official": true
-    },
-    {
-      "title": "[보도참고] 퇴장방지의약품의 의약품 부작용 피해구제 부담금 한시적 면제 기간 연장",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50605",
-      "summary": "",
-      "pubDate": "2026-12-15T12:16:19+09:00",
-      "agency": "식품의약품안전처",
       "kind": "기타 발표",
       "via": "rss",
       "official": true
@@ -203,13 +188,23 @@
       "official": true
     },
     {
-      "title": "[보도참고] 식약처, 소아 희귀질환 환자 가족과 치료의 희망을 이야기하다",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50602",
-      "summary": "",
-      "pubDate": "2026-12-15T07:40:33+09:00",
+      "title": "합성 펩타이드 의약품 품질 가이드라인(민원인 안내서)",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcm9LVWphcktoSXZZcGZ2QjdENWtSanZBLXA2MUhGa3ZXUHdnTVR6d2pqdVBsWHNKWllMUlhQSnZTWnNsSWJYQ1U5WHJnLU1kcHZOV2NwLWVlT0lNVnFPcGRfMHhST1czSHEtem1mQmdleFdmbjRob3NMSzNSOFN2OWhqU19LZVJtZ3A5Um1tYkZmR3VWYkwxZEFVTmFfa29QUXU0MjVrT1B3Z2NjWkxJekJjZzhKRy0zOXM4Mk54SXNmSE9XdXhEWE9WRFZqRWNnVGRPWmhVMmF5LWRQRmRJSEZMbC1jcEx0T0kteA?oc=5",
+      "summary": "합성 펩타이드 의약품 품질 가이드라인(민원인 안내서) 식품의약품안전처",
+      "pubDate": "2026-12-15T08:23:05+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "gnews",
+      "official": true
+    },
+    {
+      "title": "보도자료",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSlBoRTBsdVFhT1ZmVVlNUDZocVlrakZiek9mSGNZMXdyeUZUVndLZVVGVjRQMmVrTFZoaVo3WENmTGJHSWo5SW9Ed09jb25vNzFjM2did2xMVjBVRDVJNXZjZU1BRGdDdVRWNXBDVVZjNFZ5T05uNzJXVmpIcXhKU1Vma1dtWU9oRWtDVzFMY3VQUWpsQnB3MTJkNi1naGxxVnk2Mk4xZG9iaTNsZkFpR3dfRVNNejdCNUhQVWJtM1UwZGkwMGVjN0hvejlLWGw4akN5NEhBNERNY3dmZmVkaHdmM0R6OFkzaXc?oc=5",
+      "summary": "보도자료 식품의약품안전처",
+      "pubDate": "2026-12-15T01:14:44+09:00",
       "agency": "식품의약품안전처",
       "kind": "기타 발표",
-      "via": "rss",
+      "via": "gnews",
       "official": true
     },
     {
@@ -253,16 +248,6 @@
       "official": true
     },
     {
-      "title": "식약처장, ‘AI 식육 이물검출기’ 실증 현장 방문 및 간담회 개최",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50601",
-      "summary": "",
-      "pubDate": "2026-12-14T14:59:11+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "기타 발표",
-      "via": "rss",
-      "official": true
-    },
-    {
       "title": "개인정보관리 전문기관(특수전문기관) 변경승인 공고_카카오헬스케어(파스타)",
       "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1492917&act=view",
       "summary": "보건복지부 공고 제2026-996호 개인정보관리 전문기관(특수전문기관) 변경승인 공고 개인정보 보호법 제35조의3 및 같은 법 시행령 제42조의12에 따라, 개인정보관리 전문기관(특수전문기관)에 대해 아래와 같이 변경승인하여 공고합니다. 2026년 12월 14일 보건복지부장관 □ 주식회사 카카오헬스케어 변경승인 ㅇ 변경승인 사항 구분 기 지정사항 최종 변경내용 서비스 명칭 케어챗 마이데이터 (추가) 파스타 마이데이터 서비스 내용 · 약물처방정보 미 진료이력 기반 약물비서 서비스 · 건강검진 결과 분석 서비스 · 의료데이터 조회 및 ",
@@ -279,16 +264,6 @@
       "pubDate": "2026-12-14T14:22:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "rss",
-      "official": true
-    },
-    {
-      "title": "[보도참고] 의료기기 품목 및 품목별 등급에 관한 규정 개정안 행정예고",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50600",
-      "summary": "",
-      "pubDate": "2026-12-14T13:46:59+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "법령·입법",
       "via": "rss",
       "official": true
     },
@@ -373,16 +348,6 @@
       "official": true
     },
     {
-      "title": "[보도참고] 식약처, AI 활용 의약품 개발 돕는 가이드라인 제정",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50599",
-      "summary": "",
-      "pubDate": "2026-12-14T07:58:35+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "법령·입법",
-      "via": "rss",
-      "official": true
-    },
-    {
       "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
       "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188087",
       "summary": "담당부서: 디지털콘텐츠과",
@@ -390,6 +355,16 @@
       "agency": "과학기술정보통신부",
       "kind": "기타 발표",
       "via": "api",
+      "official": true
+    },
+    {
+      "title": "민원인안내서",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFR4QTRORFV1NkVpYWxkSk5UZjA1aU45bVFuenBRblozcGw5WDloQmdXVHRUcHlqOFVIQmtLMGh4X1h2MGFqMDE4a1Z0azA2aDdkUjZxRGt1dl9YY05BanpBazhvYmRJdnhHeGYzZ1pWQzNSeXRfenNiYnhWUDRLdFlXanFTNXo0dWpv?oc=5",
+      "summary": "민원인안내서 식품의약품안전처",
+      "pubDate": "2026-12-13T17:29:30+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "기타 발표",
+      "via": "gnews",
       "official": true
     },
     {
@@ -524,12 +499,12 @@
     },
     {
       "title": "[보도참고] 식약처, 체외진단의료기기 허가심사 규제개선",
-      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50594",
-      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQTRWR3lBdlB2UUVLNmJSellLNGp1dVRqNGQzSHdCN2NLNTRIb244bURSYjRONVRJZ1RZX3FMbUh0aThqRWNTQmJVRnVEZDhZSnlyUDVBbmh6dWN6SXpHb0o3VDJJZmN2RTFacU8tcXVCdzBUTi11alZjeWh5LXZzU0VfdnRhcklOTGlieQ?oc=5",
+      "summary": "[보도참고] 식약처, 체외진단의료기기 허가심사 규제개선 대한민국 정책브리핑",
       "pubDate": "2026-12-10T16:07:33+09:00",
-      "agency": "식품의약품안전처",
+      "agency": "정부 보도자료 (검색)",
       "kind": "가이드라인·기준",
-      "via": "rss",
+      "via": "gnews",
       "official": true
     },
     {
