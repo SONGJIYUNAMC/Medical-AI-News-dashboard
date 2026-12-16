@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-16T17:33:47.597604+09:00",
+ "generated_at": "2026-12-16T17:59:12.402032+09:00",
  "prev_month": "2026-11",
  "collected_days": 16,
  "first_day": "2026-12-01",
  "last_day": "2026-12-16",
- "total": 4488,
+ "total": 4502,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2768,
-  "일간지": 983,
-  "해외": 603,
+  "국내": 2780,
+  "일간지": 984,
+  "해외": 604,
   "정부": 134
  },
  "weekly": {
@@ -27,24 +27,24 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 672,
-   "일간지": 210,
-   "해외": 85,
+   "국내": 684,
+   "일간지": 211,
+   "해외": 86,
    "정부": 37
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 855,
+   "count": 860,
    "prev": 1237,
-   "delta": -382
+   "delta": -377
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 733,
+   "count": 736,
    "prev": 1103,
-   "delta": -370
+   "delta": -367
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -54,9 +54,9 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 368,
+   "count": 371,
    "prev": 717,
-   "delta": -349
+   "delta": -346
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -71,16 +71,16 @@
    "delta": 240
   },
   {
+   "name": "국내 · 학술·연구·행사",
+   "count": 219,
+   "prev": 439,
+   "delta": -220
+  },
+  {
    "name": "국내 · 해외 의료기관·정책·규제",
    "count": 218,
    "prev": 407,
    "delta": -189
-  },
-  {
-   "name": "국내 · 학술·연구·행사",
-   "count": 218,
-   "prev": 439,
-   "delta": -221
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 126,
+   "count": 127,
    "prev": 116,
-   "delta": 10
+   "delta": 11
   },
   {
    "name": "일간지 · 조선일보",
@@ -126,9 +126,9 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 69,
+   "count": 70,
    "prev": 117,
-   "delta": -48
+   "delta": -47
   },
   {
    "name": "일간지 · 경향신문",
@@ -236,7 +236,7 @@
   },
   {
    "word": "국회",
-   "count": 80,
+   "count": 81,
    "prev": 100,
    "status": ""
   },
@@ -272,7 +272,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 52,
+   "count": 53,
    "prev": 42,
    "status": ""
   },
@@ -301,15 +301,15 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 44,
-   "prev": 54,
+   "word": "세미나",
+   "count": 45,
+   "prev": 68,
    "status": ""
   },
   {
-   "word": "세미나",
+   "word": "구글",
    "count": 44,
-   "prev": 68,
+   "prev": 54,
    "status": ""
   },
   {
@@ -383,6 +383,17 @@
    "importance": 68
   },
   {
+   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
+   "date": "2026-12-16",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 27,
+   "source": "yna.co.kr",
+   "importance": 62
+  },
+  {
    "title": "대신 전화걸고 기차예매도…SKT·KT·카카오, 국민 AI비서 3파전",
    "link": "https://www.yna.co.kr/view/AKR20261214086000017?input=1195m",
    "date": "2026-12-14",
@@ -403,17 +414,6 @@
    "similar_count": 26,
    "source": "donga.com",
    "importance": 61
-  },
-  {
-   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
-   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
-   "date": "2026-12-16",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 5,
-   "similar_count": 26,
-   "source": "yna.co.kr",
-   "importance": 60
   },
   {
    "title": "대구 23개 기관·단체·대학 “2차 이전 공공기관 대구로 이전“ 범시민...",
@@ -1535,6 +1535,17 @@
    "importance": 62
   },
   {
+   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
+   "date": "2026-12-16",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 27,
+   "source": "yna.co.kr",
+   "importance": 62
+  },
+  {
    "title": "HK이노엔·카카오헬스케어 연속혈당측정기 ‘덱스콤 G7’ 판매 협력",
    "link": "https://www.donga.com/news/Health/article/all/20261201/135122712/1",
    "date": "2026-12-01",
@@ -1544,17 +1555,6 @@
    "similar_count": 26,
    "source": "donga.com",
    "importance": 61
-  },
-  {
-   "title": "호암재단, 28일부터 이틀간 겨울 청소년 무료 강연회 개최",
-   "link": "https://www.yna.co.kr/view/AKR20261216034000003?input=1195m",
-   "date": "2026-12-16",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 5,
-   "similar_count": 26,
-   "source": "yna.co.kr",
-   "importance": 60
   },
   {
    "title": "“고령 환자 수술 전후 24시간 모니터링”… 대웅제약 AI 기반 ‘씽크’...",
@@ -1963,6 +1963,17 @@
     "importance": 40
    },
    {
+    "title": "시험 중 혈당 어쩌죠…당뇨병 학생들, AI 커닝 대책에 노심초사 [건강한...",
+    "link": "https://www.hani.co.kr/arti/hanihealth/medical/1292112.html",
+    "date": "2026-12-15",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 10,
+    "similar_count": 11,
+    "source": "hani.co.kr",
+    "importance": 35
+   },
+   {
     "title": "배경훈 \"모두의 AI에 피클 연동 검토…양자내성암호 앞당길 것\"",
     "link": "https://www.yna.co.kr/view/AKR20261216104300017?input=1195m",
     "date": "2026-12-16",
@@ -1972,17 +1983,6 @@
     "similar_count": 11,
     "source": "yna.co.kr",
     "importance": 34
-   },
-   {
-    "title": "시험 중 혈당 어쩌죠…당뇨병 학생들, AI 커닝 대책에 노심초사 [건강한...",
-    "link": "https://www.hani.co.kr/arti/hanihealth/medical/1292112.html",
-    "date": "2026-12-15",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 10,
-    "similar_count": 10,
-    "source": "hani.co.kr",
-    "importance": 33
    }
   ],
   "국내 · 학술·연구·행사": [
@@ -2044,9 +2044,9 @@
     "importance": 10
    },
    {
-    "title": "강동삼성재활의학과병원, ‘2026 대한민국 존경받는 의료대상’ 환자중심 재활의료 우수병원 부문 대상 수상",
-    "link": "https://www.donga.com/news/Society/article/all/20261214/135195201/1",
-    "date": "2026-12-14",
+    "title": "퍼슬리 “내 병원 기록 꿰뚫는 AI 주치의… 의료 주도권, 환자에게 돌린다”",
+    "link": "https://www.donga.com/news/It/article/all/20261216/135213598/1",
+    "date": "2026-12-16",
     "category": "동아일보",
     "region": "일간지",
     "score": 7,
