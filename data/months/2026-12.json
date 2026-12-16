@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-17T07:26:58.012043+09:00",
+ "generated_at": "2026-12-17T08:05:03.463334+09:00",
  "prev_month": "2026-11",
  "collected_days": 17,
  "first_day": "2026-12-01",
  "last_day": "2026-12-17",
- "total": 4621,
+ "total": 4626,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2844,
-  "일간지": 1004,
+  "국내": 2846,
+  "일간지": 1005,
   "해외": 639,
-  "정부": 134
+  "정부": 136
  },
  "weekly": {
   "2026-W49": {
@@ -27,36 +27,36 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 748,
-   "일간지": 231,
+   "국내": 750,
+   "일간지": 232,
    "해외": 121,
-   "정부": 37
+   "정부": 39
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 882,
+   "count": 881,
    "prev": 1237,
-   "delta": -355
+   "delta": -356
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 749,
+   "count": 750,
    "prev": 1103,
-   "delta": -354
+   "delta": -353
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 383,
+   "count": 384,
    "prev": 551,
-   "delta": -168
+   "delta": -167
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 382,
+   "count": 383,
    "prev": 717,
-   "delta": -335
+   "delta": -334
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -72,15 +72,15 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 222,
+   "count": 223,
    "prev": 407,
-   "delta": -185
+   "delta": -184
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 222,
+   "count": 221,
    "prev": 439,
-   "delta": -217
+   "delta": -218
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -138,9 +138,9 @@
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 65,
+   "count": 66,
    "prev": 87,
-   "delta": -22
+   "delta": -21
   },
   {
    "name": "일간지 · 한국일보",
@@ -168,15 +168,15 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 20,
+   "count": 21,
    "prev": 8,
-   "delta": 12
+   "delta": 13
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
-   "count": 19,
+   "count": 20,
    "prev": 6,
-   "delta": 13
+   "delta": 14
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -224,13 +224,13 @@
   },
   {
    "word": "식약처",
-   "count": 169,
+   "count": 170,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 123,
+   "count": 124,
    "prev": 208,
    "status": ""
   },
@@ -266,7 +266,7 @@
   },
   {
    "word": "포럼",
-   "count": 57,
+   "count": 56,
    "prev": 97,
    "status": ""
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "분당서울대",
-   "count": 52,
+   "count": 53,
    "prev": 81,
    "status": ""
   },
@@ -296,7 +296,7 @@
   },
   {
    "word": "심평원",
-   "count": 48,
+   "count": 47,
    "prev": 58,
    "status": ""
   },
@@ -1016,6 +1016,28 @@
  ],
  "government_other": [
   {
+   "title": "[보도참고자료] 식약처 바이오의약품 분야 민·관 협력 성과 공유",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50613",
+   "date": "2026-12-17",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
+   "title": "('26.12.22.) 대통령 직속 위원회 합동 워크숍",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nLUJ3d0VaVHQwYnk4U1ZLZFZ6bWQ5ai1oejRXR1dMY3pMdWw0aTg4OElPaTFNQ2l1ZWRHOURsQUMxeGxSTFdhY1Z1OTlfd2dBdG5hMXlUWDV0dUtiUUpDUHJR?oc=5",
+   "date": "2026-12-16",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
+  {
    "title": "의료급여 입원환자 더 건강한 식사 지원한다 내년 의료급여 식대 건강보험 수준으로 인상",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492958&act=view",
    "date": "2026-12-16",
@@ -1321,28 +1343,6 @@
    "score": 0,
    "similar_count": 0,
    "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "복지부, ‘김의성의 빌런 3부작’, 「2026 대한민국 디지털광고대상」에서 대상 수상",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492862&act=view",
-   "date": "2026-12-10",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "AI·반도체 등 16조 4000억 투자 신속 지원…규제·인프라 걸림돌 푼다",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wR25uN1ZsajllMENlREpCWlFpWnpvNFVncldsejFYaF9teG1oOEZtU19ZaVc0Mk9KSlBkM0hhcHFrY3JzTDBEb01VbXpkU09vZ1JtcFBXb2YtVDJTRFVrcFd6VEFneWc4Y2h4eA?oc=5",
-   "date": "2026-12-10",
-   "category": "정부 보도자료 (검색)",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "정부 보도자료 (검색)",
    "importance": 0
   }
  ],
