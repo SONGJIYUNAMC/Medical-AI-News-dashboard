@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T06:13:40.296687+09:00",
+  "generated_at": "2026-12-18T07:10:53.258728+09:00",
   "window_hours": 24,
-  "count": 49,
-  "filtered_out": 1934,
+  "count": 58,
+  "filtered_out": 1985,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -24,6 +24,22 @@
     {
       "query": "KBS RSS rss_news.htm?lang=k",
       "error": "no element found: line 1, column 0 → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS issue",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/issue (Caused by Co → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS newsflesh",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/newsflesh (Caused b → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS society",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/society (Ca → 구글 뉴스 검색으로 대체"
+    },
+    {
+      "query": "JTBC RSS politics",
+      "error": "HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries exceeded with url: /v1/get/rss/section/politics (C → 구글 뉴스 검색으로 대체"
     },
     {
       "query": "MBC RSS news_00.xml",
@@ -87,6 +103,22 @@
       "score": 6
     },
     {
+      "title": "[단독] 대통령실 \"관리 가능한 상황\"이라는데…오늘도 병원 못 찾은 환자 사망",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NklVRkktOV84XzAxNGE1NFNLRmhieFZ0RXhzRUhSM0JVNjk3V241WHZ1cXhjNlRvM1h4Z25WZkJ0Y2poMjlNZThzQXg5TlM3eFBCUzhPZl94LVlUVXBaWklKMDByblhB?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T02:44:32+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "병원",
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
       "title": "의협 “비대면 진료 안전장치 완화되면 참여 거부 검토”",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDMGhIT1ExdTl5SnpwUW5Helg2dXVCSmdiYVRKaFVXc2Z0bGFkWGw4WWdVdlNqNW5mbVg0SjZzVUJKN2hHMS05MGVoX2RZRDdhSHgyYk9IZFJQbVk?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDMGhIT1ExdTl5SnpwUW5Helg2dXVCSmdiYVRKaFVXc2Z0bGFkWGw4WWdVdlNqNW5mbVg0SjZzVUJKN2hHMS05MGVoX2RZRDdhSHgyYk9IZFJQbVk?oc=5",
@@ -103,11 +135,11 @@
       "score": 5
     },
     {
-      "title": "[단독] 전공의 시험에서도 '스마트안경' 나왔다...복지부, AI 부정행위 등 2명 적발",
-      "link": "https://news.jtbc.co.kr/article/NB12333487",
-      "originallink": "https://news.jtbc.co.kr/article/NB12333487",
-      "summary": "각종 시험에서 AI 부정행위가 논란이 되는 가운데, 전공의 선발을 위한 전공의 필기시험에서도 AI 기기를 이용한 부정행위가 벌어진 것으로 확인됐습니다. 17일 보건복지부에 따르면, 지난 13일 치러진 내년 상반기",
-      "pubDate": "2026-12-17T15:49:04+09:00",
+      "title": "[단독] 전공의 시험에서도 ‘스마트안경’ 나왔다...복지부, AI 부정행위 등 2명 적발",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VeXdvd001UXhMdWVTa2ZLLWRoLUduYTlYWW5MemFLbDJuVENkRlRGbFhFZWFlSGxRa3lPcUpRdUdCM3dfcFl0N2ZoaU10TVQ4aUhuaw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VeXdvd001UXhMdWVTa2ZLLWRoLUduYTlYWW5MemFLbDJuVENkRlRGbFhFZWFlSGxRa3lPcUpRdUdCM3dfcFl0N2ZoaU10TVQ4aUhuaw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T15:49:00+09:00",
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
@@ -146,6 +178,22 @@
       "queries": [
         "의료",
         "병원"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "[속보]신촌세브란스 의사 얼굴에 흉기 휘둘러...피의자 검거",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajF5aXNMVlJmRGlaZEppLVRCdnhhSE9adURJRTdrZXJvTzM5MUo1d0RjaEYzNFZEQm5JOEpQSG5xeDFLNFNPTTZTRUJPVzNSUnlkUDFrNXNZeFMtMjVrV1Z5X2NKODZ1Q1l2am4tYWd6SjlvUWZCa2FDRjRJR3JNcWhTaktNbmM?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajF5aXNMVlJmRGlaZEppLVRCdnhhSE9adURJRTdrZXJvTzM5MUo1d0RjaEYzNFZEQm5JOEpQSG5xeDFLNFNPTTZTRUJPVzNSUnlkUDFrNXNZeFMtMjVrV1Z5X2NKODZ1Q1l2am4tYWd6SjlvUWZCa2FDRjRJR3JNcWhTaktNbmM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T13:46:02+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "의사",
+        "세브란스"
       ],
       "source_type": "major",
       "score": 5
@@ -199,6 +247,21 @@
       "score": 5
     },
     {
+      "title": "'레이디 보이' 앞세워 8억…태국인 성전환자 성매매 알선 '경악'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898467&plink=RSSLINK&cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898467&plink=RSSLINK&cooper=RSSREADER",
+      "summary": "태국인 성전환자 수십 명을 고용해, 국내에서 성매매로 8억 원을 챙긴 일당이 적발됐습니다. 일당은 전국 곳곳의 오피스텔을 거점 삼아, 조직적으로 성매매를 알선했습니다.보도에 정지연 기자입니다.",
+      "pubDate": "2026-12-18T06:30:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "간호사 국가시험 '총점 60% 이상' 합격기준 폐지…회차별로 결정",
       "link": "https://www.yna.co.kr/view/AKR20261217177900530",
       "originallink": "https://www.yna.co.kr/view/AKR20261217177900530",
@@ -214,11 +277,26 @@
       "score": 4
     },
     {
+      "title": "천호냐 고덕이냐 보훈병원이냐…GTX-D 정차역 따라 강동 집값 갈린다",
+      "link": "https://www.chosun.com/economy/realty/investment_trends/2026/12/18/HE3DAZRQGAZTAMZUGAZWEMTBMI/",
+      "originallink": "https://www.chosun.com/economy/realty/investment_trends/2026/12/18/HE3DAZRQGAZTAMZUGAZWEMTBMI/",
+      "summary": "[땅집고] “지금 강동구는 동부와 서부가 완전히 갈렸어요. 내분 수준입니다.” 수도권광역급행철도(GTX)-D 강동구 경유 노선이 공식화하면서 서울 동남권 부동산 시장이 술렁이고 있다. 강동구는 새로운 고민에 빠졌다. 그동안 GTX-D 유치에 주민 10만명이 힘을 모았지만, 정작 정차역 위치를 두고 서부와 동부 지역 주민 간의 유치 경쟁이 ‘동서 갈등’으",
+      "pubDate": "2026-12-18T06:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "심부전 환자 54% 이렇게 잤다…심장마비 부르는 최악 자세",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVTdvdm9EeG9oREl4dUdna2tKZ0h0eWRtRWZmREhkYk1xZTU4b05YYVBiTU5ySk1HTFBtcWRsRWp2cjhSSWFVM0ppR1VUazltYlJqQWJB?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVTdvdm9EeG9oREl4dUdna2tKZ0h0eWRtRWZmREhkYk1xZTU4b05YYVBiTU5ySk1HTFBtcWRsRWp2cjhSSWFVM0ppR1VUazltYlJqQWJB?oc=5",
       "summary": "",
-      "pubDate": "2026-12-18T05:05:43+09:00",
+      "pubDate": "2026-12-18T05:04:33+09:00",
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
@@ -229,16 +307,16 @@
       "score": 4
     },
     {
-      "title": "'레이디 보이' 앞세워 8억…태국인 성전환자 성매매 알선 '경악'",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898467&plink=RSSLINK&cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898467&plink=RSSLINK&cooper=RSSREADER",
-      "summary": "태국인 성전환자 수십 명을 고용해, 국내에서 성매매로 8억 원을 챙긴 일당이 적발됐습니다. 일당은 전국 곳곳의 오피스텔을 거점 삼아, 조직적으로 성매매를 알선했습니다.보도에 정지연 기자입니다.",
-      "pubDate": "2026-12-18T03:48:00+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
+      "title": "무면허 사망사고 낸 10대들, 병원서 춤판 벌이고 ‘깔깔’",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41dnJ6UUdfaWtzT05MalQxZ0VOZG12Mm5TNVptdDZ4OVU2THU2WlFVSzZkb1FCLS1CVlFOZ0tITEZfWnFNeW5RYmhFdnhuYXJFSXNTWF9SRHVuRGtocXY1WGJ6dXowUEdZWGEzTDU0NEpDZUMwMlluRTFnTQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41dnJ6UUdfaWtzT05MalQxZ0VOZG12Mm5TNVptdDZ4OVU2THU2WlFVSzZkb1FCLS1CVlFOZ0tITEZfWnFNeW5RYmhFdnhuYXJFSXNTWF9SRHVuRGtocXY1WGJ6dXowUEdZWGEzTDU0NEpDZUMwMlluRTFnTQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T03:08:40+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
       "queries": [
-        "환자"
+        "병원"
       ],
       "source_type": "major",
       "score": 4
@@ -259,31 +337,76 @@
       "score": 4
     },
     {
-      "title": "이러다 진짜 오타니도 대만 가나? 선수들 참석 의사 밝혔다 \"나도 가고싶어\"",
-      "link": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
-      "originallink": "https://www.chosun.com/sports/world-baseball/2026/12/18/MRSDSNJYGY3DOZTGGU4DKY3GGQ/",
-      "summary": "[스포츠조선 나유리 기자]직장폐쇄가 불러온 심각한 상황. 오타니 쇼헤이 역시 국가대표 평가전이라도 뛰어야 하는 상황이 될 수 있다. 내년 3월 6~7일 대만 타이베이돔에서 일본과 대만의 야구 대표팀 평가전이 펼칠 예정이다. 친선전 성격이지만, LA 올림픽 본선 진출 티켓이 걸린 '프리미어12'를 앞두고 전력 분석을 하는 중요한 기회이기도 하다. 그런데 이",
-      "pubDate": "2026-12-18T01:20:55+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "title": "개강 코앞인데 강의실은 ‘공사중’…충북대 의대 가보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaV9MTllFcjJZY2VvN3lkSDQwTkxseHVyd0t0OHRVZFZudVpxd1kwMHY2cE1yaXdNY2pVZFI4aVpqV0RwNTd2YkVIZVJjVUx4VXc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VaV9MTllFcjJZY2VvN3lkSDQwTkxseHVyd0t0OHRVZFZudVpxd1kwMHY2cE1yaXdNY2pVZFI4aVpqV0RwNTd2YkVIZVJjVUx4VXc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T02:07:28+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
       "queries": [
-        "의사"
+        "의대"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[단독] ‘병 보석’ 한학자, 수시로 병원 빠져나와 ‘통일교 궁전행’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PMUdXS3hmRTl3emNvcy01UHp1Y05wamM3WVlaUXEwbzdQSEd1ZW1FTjBxVy1BLWVtSVRiQVdNVDlRbnpZSXNycjJDM2pGdVdfSkE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PMUdXS3hmRTl3emNvcy01UHp1Y05wamM3WVlaUXEwbzdQSEd1ZW1FTjBxVy1BLWVtSVRiQVdNVDlRbnpZSXNycjJDM2pGdVdfSkE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T01:51:09+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "병원"
       ],
       "source_type": "major",
       "score": 4
     },
     {
       "title": "\"맨유가 좋아? 맨시티가 좋아?\" 산타로 변신한 홀란, 소아과 병원에서 6살 어린이팬과 만났다",
-      "link": "https://www.chosun.com/sports/world-football/2026/12/18/MVTGKYJTGZSTCYLBHBQWIZJWGE/",
-      "originallink": "https://www.chosun.com/sports/world-football/2026/12/18/MVTGKYJTGZSTCYLBHBQWIZJWGE/",
-      "summary": "[OSEN=서정환 기자] '괴물공격수' 엘링 홀란(26, 맨체스터 시티)이 산타클로스로 깜짝 변신해 어린이들에게 특별한 크리스마스 선물을 선사했다. 홀란은 17일 자신의 유튜브채널에서 산타로 변신한 콘텐츠를 공개했다. 홀란은 맨체스터 소아과 병원에서 산타클로스 복장을 하고 어린이들을 만났다. 홀란은 산타클로스 복장으로 정체를 숨긴 채 아이들과 이야기를 나누",
+      "link": "https://biz.chosun.com/sports/football/2026/12/18/MVRTAOLCHEYDAMDCHBRTKY3BMQ/",
+      "originallink": "https://biz.chosun.com/sports/football/2026/12/18/MVRTAOLCHEYDAMDCHBRTKY3BMQ/",
+      "summary": "'괴물공격수' 엘링 홀란(26, 맨체스터 시티)이 산타클로스로 깜짝 변신해 어린이들에게 특별한 크리스마스 선물을 선사했다. 홀란은 17일 자신의 유튜브채널에서 산타로 변신한 콘텐츠를 공개했다. 홀란은 맨체스터 소아과 병원에서 산타클로스 복장을 하고 어린이들을 만났다. 홀란은 산타클로스 복장으로 정체를 숨긴 채 아이들과 이야기를 나누고 선물을 전달했다. 이후",
       "pubDate": "2026-12-18T00:52:00+09:00",
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
       "queries": [
         "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"연명의료 안 받을래\" 스스로 선택했지만…현실은",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVU3VXYxOG9EZTZYTzlqTWhVbEVkMHlqQmFFQUlxU21LelJsUEJjN1lZYWZaQTVjTVJKQnV2RFp4b0hBSFFVeVMwMlYzNkxnWk1XR3lVamRtU19uRUhGbEs0NENOSTdfSDRnOV8xSU5kcGNxRXFWY3F0aFpZVERDQnI2eFJKTFE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVU3VXYxOG9EZTZYTzlqTWhVbEVkMHlqQmFFQUlxU21LelJsUEJjN1lZYWZaQTVjTVJKQnV2RFp4b0hBSFFVeVMwMlYzNkxnWk1XR3lVamRtU19uRUhGbEs0NENOSTdfSDRnOV8xSU5kcGNxRXFWY3F0aFpZVERDQnI2eFJKTFE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-18T00:06:50+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "해외여행 안 갔는데…창원서 10년 만에 국내 감염 추정 콜레라 환자 발생",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rYW5tNVo5Qm1qYVl4Z1ZsSTEyZ2J2aDF6cm5VYTBWalN5U2NpY0xadHlMMnlhOGhXU3phTHRKLUN1b05IUXBtZlNuY1paZWgxWWZzSkJzZmFOekQ1a19nVHc1R0p2SFFZMmc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rYW5tNVo5Qm1qYVl4Z1ZsSTEyZ2J2aDF6cm5VYTBWalN5U2NpY0xadHlMMnlhOGhXU3phTHRKLUN1b05IUXBtZlNuY1paZWgxWWZzSkJzZmFOekQ1a19nVHc1R0p2SFFZMmc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T23:38:07+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "환자"
       ],
       "source_type": "major",
       "score": 4
@@ -329,6 +452,21 @@
       "source": "KBS 뉴스",
       "queries": [
         "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"이거 정신병동 냄새인데\"…무단 이탈 환자 알아본 간호대생",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pc2UyRkthU2hsUU9wbFRjeDRXaFZiV012M3ZqTzRHdlFQMldVeVNCRzc0R0hjWlphTXFwazQtRGI2Q2xWcF9nU3o0ZHVhY002UTJBTl9tMG9iV1UzNDlpODI1Y0EtMll0?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pc2UyRkthU2hsUU9wbFRjeDRXaFZiV012M3ZqTzRHdlFQMldVeVNCRzc0R0hjWlphTXFwazQtRGI2Q2xWcF9nU3o0ZHVhY002UTJBTl9tMG9iV1UzNDlpODI1Y0EtMll0?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T19:37:39+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "환자"
       ],
       "source_type": "major",
       "score": 4
@@ -447,6 +585,21 @@
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[밀착카메라] 총 맞고, 몸 뒤틀리고…‘천원’ 동물병원 \"목표는 폐업\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNGlTQkxQNE1TQi1aUHlBazdVZ2lUVE15ZjFzMVRiREtRMzBmazJodW11eVBGdW53NF9vUnctUFBFTGNNbFJaTUJhQ2RJUklsX3F2MzVqcU05OEczMHp4VnFLWXhsQjd5?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYNGlTQkxQNE1TQi1aUHlBazdVZ2lUVE15ZjFzMVRiREtRMzBmazJodW11eVBGdW53NF9vUnctUFBFTGNNbFJaTUJhQ2RJUklsX3F2MzVqcU05OEczMHp4VnFLWXhsQjd5?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-17T15:48:49+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
       "queries": [
         "병원"
       ],
