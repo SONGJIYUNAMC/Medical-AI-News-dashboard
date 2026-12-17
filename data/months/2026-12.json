@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-17T09:04:17.508367+09:00",
+ "generated_at": "2026-12-17T09:57:48.214359+09:00",
  "prev_month": "2026-11",
  "collected_days": 17,
  "first_day": "2026-12-01",
  "last_day": "2026-12-17",
- "total": 4640,
+ "total": 4670,
  "prev_total": 6006,
  "by_region": {
-  "국내": 2857,
-  "일간지": 1008,
-  "해외": 639,
-  "정부": 136
+  "국내": 2876,
+  "일간지": 1014,
+  "해외": 641,
+  "정부": 139
  },
  "weekly": {
   "2026-W49": {
@@ -27,30 +27,30 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 761,
-   "일간지": 235,
-   "해외": 121,
-   "정부": 39
+   "국내": 780,
+   "일간지": 241,
+   "해외": 123,
+   "정부": 42
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 883,
+   "count": 890,
    "prev": 1237,
-   "delta": -354
-  },
-  {
-   "name": "국내 · 국내 의료 AI 기업",
-   "count": 756,
-   "prev": 1103,
    "delta": -347
   },
   {
+   "name": "국내 · 국내 의료 AI 기업",
+   "count": 764,
+   "prev": 1103,
+   "delta": -339
+  },
+  {
    "name": "국내 · 국내 의료기관",
-   "count": 385,
+   "count": 387,
    "prev": 717,
-   "delta": -332
+   "delta": -330
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -60,45 +60,45 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 264,
+   "count": 265,
    "prev": 400,
-   "delta": -136
+   "delta": -135
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 241,
+   "count": 244,
    "prev": 0,
-   "delta": 241
+   "delta": 244
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 223,
+   "count": 224,
    "prev": 407,
-   "delta": -184
+   "delta": -183
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 222,
+   "count": 223,
    "prev": 439,
-   "delta": -217
+   "delta": -216
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 211,
+   "count": 212,
    "prev": 238,
-   "delta": -27
+   "delta": -26
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 129,
+   "count": 130,
    "prev": 116,
-   "delta": 13
+   "delta": 14
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 122,
+   "count": 123,
    "prev": 111,
-   "delta": 11
+   "delta": 12
   },
   {
    "name": "일간지 · 중앙일보",
@@ -120,9 +120,9 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 78,
+   "count": 80,
    "prev": 12,
-   "delta": 66
+   "delta": 68
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -144,9 +144,9 @@
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 64,
+   "count": 65,
    "prev": 96,
-   "delta": -32
+   "delta": -31
   },
   {
    "name": "일간지 · JTBC",
@@ -167,16 +167,16 @@
    "delta": 33
   },
   {
+   "name": "정부 · 국가인공지능전략위원회",
+   "count": 21,
+   "prev": 6,
+   "delta": 15
+  },
+  {
    "name": "정부 · 식품의약품안전처",
    "count": 21,
    "prev": 8,
    "delta": 13
-  },
-  {
-   "name": "정부 · 국가인공지능전략위원회",
-   "count": 20,
-   "prev": 6,
-   "delta": 14
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -218,7 +218,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 201,
+   "count": 206,
    "prev": 118,
    "status": ""
   },
@@ -236,7 +236,7 @@
   },
   {
    "word": "국회",
-   "count": 82,
+   "count": 83,
    "prev": 100,
    "status": ""
   },
@@ -248,7 +248,7 @@
   },
   {
    "word": "루닛",
-   "count": 72,
+   "count": 73,
    "prev": 105,
    "status": ""
   },
@@ -266,7 +266,7 @@
   },
   {
    "word": "포럼",
-   "count": 56,
+   "count": 57,
    "prev": 97,
    "status": ""
   },
@@ -302,7 +302,7 @@
   },
   {
    "word": "세미나",
-   "count": 46,
+   "count": 47,
    "prev": 68,
    "status": ""
   },
@@ -562,6 +562,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수 정정고시",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1492984&act=view",
+   "date": "2026-12-17",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "경찰청, 「인공지능(AI) 윤리준칙」 제정 책임있는 인공지능 활용 문화 조성",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOG1xY1hXZEV5alFZV3VvMGNVS2FtVmtwTkl0ZENqMmhCeVFDckxJN2g4QjlEN3FQUmhxMmVDSE45VzJWemo0VnhnUEVhaVBJanA1cmF4bEpHeWE1XzE0UGFoNXhRRDE1dTBoY2ZucFV0blNibTJORHdjT0twb1N6M3VlTjljd1hXOUR0V0gxV1RUUW05R29oWHFUUm1SU1lKSk95VUpuTzlFZEotSmFxcnQ0NWZNZjdlYkVoLWZOT01iWDdwU180Zlo3MW42YTFlNW1RTmxsMTFKS2JXUUJFTTRzME9BVWJYM2dSSEFwNA?oc=5",
@@ -1016,6 +1027,17 @@
  ],
  "government_other": [
   {
+   "title": "“성장을 넘어 더 큰 가능성으로”‘2026 바이오헬스 미래인재 어워드 & 포럼’ 개최",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492983&act=view",
+   "date": "2026-12-17",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "[보도참고자료] 식약처 바이오의약품 분야 민·관 협력 성과 공유",
    "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50613",
    "date": "2026-12-17",
@@ -1029,6 +1051,17 @@
   {
    "title": "('26.12.22.) 대통령 직속 위원회 합동 워크숍",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nLUJ3d0VaVHQwYnk4U1ZLZFZ6bWQ5ai1oejRXR1dMY3pMdWw0aTg4OElPaTFNQ2l1ZWRHOURsQUMxeGxSTFdhY1Z1OTlfd2dBdG5hMXlUWDV0dUtiUUpDUHJR?oc=5",
+   "date": "2026-12-16",
+   "category": "국가인공지능전략위원회",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "국가인공지능전략위원회",
+   "importance": 0
+  },
+  {
+   "title": "('26. 12. 16.) 국가AI전략위, 부산·거제서 ‘중소기업·항만·조선 AX’ 정책현장 방문",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NGtRM3FVb1R1RHJVZW5hOFdfcV8xRlI3VXNhNGNVZWt2MFlmdjVmQVh3WUxpV3Q2RWhOeE1LUkx0S2doZUtfMUVBMlVScEhPMWF2ZDZwdUlka0tfTnBZWHZ6Zl9zQQ?oc=5",
    "date": "2026-12-16",
    "category": "국가인공지능전략위원회",
    "region": "정부",
@@ -1322,28 +1355,6 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
-  },
-  {
-   "title": "26. 12. 10.) AI와 함께 일하는 시대, 노동의 권리와 책임을 묻다 제3회 ｢AI 이슈 공론화 시민토론회｣ 개최",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5b3d6UWg1TnNzVmRzejBrWDE5d0ZGMGsyV2pNa1o3UkkycUp0azlIdjNSVEphRXRhd2R0VU1sdGJyWTJWR29sM2JlMGx0dldSSzgyMUhmSkRaWVNDUmpWTw?oc=5",
-   "date": "2026-12-10",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "국가인공지능전략위원회",
-   "importance": 2
-  },
-  {
-   "title": "사회보장 AI 심포지엄 및 AX 스프린트 성과공유회 개최",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFZEc3RhMG5XNzJsb05JdHB1dndkck5ZQXExalIxSUpGQjZZVkFPb0NJSXVsUEJTbVBnVUV3VkZYTFM3OFRFUkc4V3VlX3pMUlVkRG5hWnRqcFJ5d1kycDlxeHJFTkZ3eE16QnVGUDFEaUJ0aURDQkhOSy1OMmNSNXIzTzFlVWZaWFl2dGhFYmlaSW1KYVBNXzRfOW5GZXhaRUx6b0stV3BxdnNjWnFCQ29PSkxhT3dPcEVtVDZqLXFOYkR1REVrbUZQaS1XTnI4ZnpvUnJqd2liX3NCYlpTOS1IRQ?oc=5",
-   "date": "2026-12-10",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
   }
  ],
  "important_domestic": [
