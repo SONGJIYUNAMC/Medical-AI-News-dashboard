@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-18T07:48:47.190171+09:00",
+ "generated_at": "2026-12-18T09:34:54.886509+09:00",
  "prev_month": "2026-11",
  "collected_days": 18,
  "first_day": "2026-12-01",
  "last_day": "2026-12-18",
- "total": 4964,
+ "total": 4989,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3068,
-  "일간지": 1066,
+  "국내": 3086,
+  "일간지": 1072,
   "해외": 686,
-  "정부": 144
+  "정부": 145
  },
  "weekly": {
   "2026-W49": {
@@ -27,30 +27,30 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 972,
-   "일간지": 293,
+   "국내": 990,
+   "일간지": 299,
    "해외": 168,
-   "정부": 47
+   "정부": 48
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 948,
+   "count": 956,
    "prev": 1237,
-   "delta": -289
+   "delta": -281
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 812,
+   "count": 818,
    "prev": 1103,
-   "delta": -291
+   "delta": -285
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 418,
+   "count": 419,
    "prev": 717,
-   "delta": -299
+   "delta": -298
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -66,15 +66,15 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 259,
+   "count": 260,
    "prev": 0,
-   "delta": 259
+   "delta": 260
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 236,
+   "count": 239,
    "prev": 407,
-   "delta": -171
+   "delta": -168
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -96,9 +96,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 128,
+   "count": 131,
    "prev": 111,
-   "delta": 17
+   "delta": 20
   },
   {
    "name": "일간지 · 중앙일보",
@@ -137,16 +137,16 @@
    "delta": 5
   },
   {
+   "name": "일간지 · 한국일보",
+   "count": 67,
+   "prev": 96,
+   "delta": -29
+  },
+  {
    "name": "일간지 · 한겨레",
    "count": 67,
    "prev": 87,
    "delta": -20
-  },
-  {
-   "name": "일간지 · 한국일보",
-   "count": 66,
-   "prev": 96,
-   "delta": -30
   },
   {
    "name": "일간지 · JTBC",
@@ -156,9 +156,9 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 45,
+   "count": 46,
    "prev": 0,
-   "delta": 45
+   "delta": 46
   },
   {
    "name": "일간지 · MBC",
@@ -168,9 +168,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 22,
+   "count": 23,
    "prev": 8,
-   "delta": 14
+   "delta": 15
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -224,7 +224,7 @@
   },
   {
    "word": "식약처",
-   "count": 174,
+   "count": 178,
    "prev": 202,
    "status": ""
   },
@@ -235,15 +235,15 @@
    "status": ""
   },
   {
-   "word": "국회",
-   "count": 85,
-   "prev": 100,
+   "word": "FDA",
+   "count": 86,
+   "prev": 114,
    "status": ""
   },
   {
-   "word": "FDA",
+   "word": "국회",
    "count": 85,
-   "prev": 114,
+   "prev": 100,
    "status": ""
   },
   {
@@ -260,7 +260,7 @@
   },
   {
    "word": "세브란스",
-   "count": 66,
+   "count": 67,
    "prev": 112,
    "status": ""
   },
@@ -290,7 +290,7 @@
   },
   {
    "word": "학술대회",
-   "count": 53,
+   "count": 54,
    "prev": 117,
    "status": ""
   },
@@ -320,7 +320,7 @@
   },
   {
    "word": "질병관리청",
-   "count": 45,
+   "count": 46,
    "prev": 18,
    "status": "급증"
   },
@@ -562,6 +562,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "[보도참고] 식약처, 「임상시험용의약품 표시 등에 관한 규정」 제정",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50616",
+   "date": "2026-12-18",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "식품의약품안전처",
+   "importance": 2
+  },
   {
    "title": "장애 유형별 특성과 욕구 반영한 장애인 통합돌봄 서비스 표준안 마련한다",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492989&act=view",
