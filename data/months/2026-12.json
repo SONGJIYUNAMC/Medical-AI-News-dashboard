@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-19T09:31:17.135444+09:00",
+ "generated_at": "2026-12-20T04:50:33.027772+09:00",
  "prev_month": "2026-11",
- "collected_days": 19,
+ "collected_days": 20,
  "first_day": "2026-12-01",
- "last_day": "2026-12-19",
- "total": 5245,
+ "last_day": "2026-12-20",
+ "total": 5304,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3258,
-  "일간지": 1118,
-  "해외": 718,
+  "국내": 3285,
+  "일간지": 1144,
+  "해외": 724,
   "정부": 151
  },
  "weekly": {
@@ -27,30 +27,30 @@
    "정부": 55
   },
   "2026-W51": {
-   "국내": 1162,
-   "일간지": 345,
-   "해외": 200,
+   "국내": 1189,
+   "일간지": 371,
+   "해외": 206,
    "정부": 54
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1025,
+   "count": 1036,
    "prev": 1237,
-   "delta": -212
+   "delta": -201
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 860,
+   "count": 864,
    "prev": 1103,
-   "delta": -243
+   "delta": -239
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 438,
+   "count": 444,
    "prev": 717,
-   "delta": -279
+   "delta": -273
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -60,63 +60,69 @@
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 298,
+   "count": 301,
    "prev": 400,
-   "delta": -102
+   "delta": -99
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 275,
+   "count": 276,
    "prev": 0,
-   "delta": 275
+   "delta": 276
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 253,
+   "count": 256,
    "prev": 407,
-   "delta": -154
+   "delta": -151
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 242,
+   "count": 245,
    "prev": 439,
-   "delta": -197
+   "delta": -194
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 237,
+   "count": 238,
    "prev": 238,
-   "delta": -1
+   "delta": 0
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 144,
+   "count": 148,
    "prev": 111,
-   "delta": 33
+   "delta": 37
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 137,
+   "count": 139,
    "prev": 116,
-   "delta": 21
+   "delta": 23
   },
   {
    "name": "일간지 · KBS",
-   "count": 108,
+   "count": 114,
    "prev": 0,
-   "delta": 108
+   "delta": 114
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 105,
+   "count": 107,
    "prev": 96,
-   "delta": 9
+   "delta": 11
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
-   "count": 96,
+   "count": 97,
    "prev": 87,
-   "delta": 9
+   "delta": 10
+  },
+  {
+   "name": "해외 · 해외 연구·학술",
+   "count": 86,
+   "prev": 117,
+   "delta": -31
   },
   {
    "name": "정부 · 보건복지부",
@@ -125,22 +131,16 @@
    "delta": 74
   },
   {
-   "name": "해외 · 해외 연구·학술",
-   "count": 85,
-   "prev": 117,
-   "delta": -32
-  },
-  {
    "name": "일간지 · 경향신문",
-   "count": 75,
+   "count": 76,
    "prev": 68,
-   "delta": 7
+   "delta": 8
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 68,
+   "count": 69,
    "prev": 96,
-   "delta": -28
+   "delta": -27
   },
   {
    "name": "일간지 · 한겨레",
@@ -150,21 +150,21 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 56,
+   "count": 63,
    "prev": 52,
-   "delta": 4
+   "delta": 11
   },
   {
    "name": "일간지 · SBS",
-   "count": 49,
+   "count": 50,
    "prev": 0,
-   "delta": 49
+   "delta": 50
   },
   {
    "name": "일간지 · MBC",
-   "count": 34,
+   "count": 35,
    "prev": 0,
-   "delta": 34
+   "delta": 35
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -224,7 +224,7 @@
   },
   {
    "word": "식약처",
-   "count": 191,
+   "count": 192,
    "prev": 202,
    "status": ""
   },
@@ -236,13 +236,13 @@
   },
   {
    "word": "FDA",
-   "count": 93,
+   "count": 94,
    "prev": 114,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 86,
+   "count": 87,
    "prev": 100,
    "status": ""
   },
@@ -266,7 +266,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 62,
+   "count": 63,
    "prev": 42,
    "status": ""
   },
@@ -278,8 +278,14 @@
   },
   {
    "word": "포럼",
-   "count": 58,
+   "count": 59,
    "prev": 97,
+   "status": ""
+  },
+  {
+   "word": "건보공단",
+   "count": 59,
+   "prev": 38,
    "status": ""
   },
   {
@@ -289,21 +295,21 @@
    "status": ""
   },
   {
-   "word": "건보공단",
-   "count": 56,
-   "prev": 38,
-   "status": ""
-  },
-  {
    "word": "구글",
-   "count": 52,
+   "count": 53,
    "prev": 54,
    "status": ""
   },
   {
    "word": "상급종합병원",
-   "count": 50,
+   "count": 51,
    "prev": 38,
+   "status": ""
+  },
+  {
+   "word": "세미나",
+   "count": 50,
+   "prev": 68,
    "status": ""
   },
   {
@@ -313,20 +319,14 @@
    "status": ""
   },
   {
-   "word": "세미나",
-   "count": 49,
-   "prev": 68,
-   "status": ""
-  },
-  {
    "word": "질병관리청",
-   "count": 46,
+   "count": 48,
    "prev": 18,
    "status": "급증"
   },
   {
    "word": "의료법",
-   "count": 39,
+   "count": 40,
    "prev": 28,
    "status": ""
   },
@@ -1110,9 +1110,9 @@
    "category": "과학기술정보통신부",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "과학기술정보통신부",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "해외에 나가지 않고도 국내에서 안전한 치료, ‘정부주도 임상연구’ 현장 점검",
@@ -2484,15 +2484,15 @@
     "importance": 9
    },
    {
-    "title": "보건의료 국시 문제지 회수…“의사 시험은 전신 가리개”",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNHltNzBrZV9mLUNwWXUyMG1MZFJDOXp2eDlEYi05a3puZkE5cmlzZmNkQ25HYm10VDlVZkhzaTFSa21FM2JxZUc5dmg5eTdPMlBXMkwyRGQyeFE?oc=5",
-    "date": "2026-12-05",
+    "title": "구마모토 강진에 요동치는 수술실…환자 지켜려 몸 던진 의료진 [잇슈 SNS]",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jMzZiS3ZsR1ppMlUzbnZQdlV3cG1ndzZuNTktMnlyblZCM3JzcGNRNlV3X09RUFFkZHE0Y1kxcnMxR0x6Y2pmdHMtQXlqWEcxRHEtSklWdmRGOUw2ZTFvR0pSZFRiU2o0SWxrX01R?oc=5",
+    "date": "2026-12-19",
     "category": "KBS",
     "region": "일간지",
-    "score": 5,
+    "score": 6,
     "similar_count": 0,
     "source": "news.google.com",
-    "importance": 8
+    "importance": 9
    }
   ],
   "일간지 · MBC": [
