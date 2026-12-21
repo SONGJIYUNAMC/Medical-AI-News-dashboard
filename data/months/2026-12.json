@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-21T07:32:40.539715+09:00",
+ "generated_at": "2026-12-21T09:26:19.873655+09:00",
  "prev_month": "2026-11",
  "collected_days": 21,
  "first_day": "2026-12-01",
  "last_day": "2026-12-21",
- "total": 5488,
+ "total": 5533,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3380,
-  "일간지": 1202,
-  "해외": 741,
-  "정부": 165
+  "국내": 3418,
+  "일간지": 1207,
+  "해외": 742,
+  "정부": 166
  },
  "weekly": {
   "2026-W49": {
@@ -33,36 +33,36 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 87,
-   "일간지": 44,
-   "해외": 13,
-   "정부": 14
+   "국내": 125,
+   "일간지": 49,
+   "해외": 14,
+   "정부": 15
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1072,
+   "count": 1082,
    "prev": 1237,
-   "delta": -165
+   "delta": -155
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 885,
+   "count": 895,
    "prev": 1103,
-   "delta": -218
+   "delta": -208
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 458,
+   "count": 472,
    "prev": 717,
-   "delta": -259
+   "delta": -245
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 449,
+   "count": 452,
    "prev": 551,
-   "delta": -102
+   "delta": -99
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -72,15 +72,15 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 282,
+   "count": 283,
    "prev": 0,
-   "delta": 282
+   "delta": 283
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 262,
+   "count": 263,
    "prev": 407,
-   "delta": -145
+   "delta": -144
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -90,15 +90,15 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 242,
+   "count": 243,
    "prev": 238,
-   "delta": 4
+   "delta": 5
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 154,
+   "count": 155,
    "prev": 111,
-   "delta": 43
+   "delta": 44
   },
   {
    "name": "일간지 · 동아일보",
@@ -162,21 +162,21 @@
   },
   {
    "name": "일간지 · SBS",
-   "count": 53,
+   "count": 55,
    "prev": 0,
-   "delta": 53
+   "delta": 55
   },
   {
    "name": "일간지 · MBC",
-   "count": 40,
+   "count": 41,
    "prev": 0,
-   "delta": 40
+   "delta": 41
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 27,
+   "count": 28,
    "prev": 8,
-   "delta": 19
+   "delta": 20
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -224,25 +224,25 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 238,
+   "count": 240,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 197,
+   "count": 198,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 141,
+   "count": 145,
    "prev": 208,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 95,
+   "count": 97,
    "prev": 114,
    "status": ""
   },
@@ -254,7 +254,7 @@
   },
   {
    "word": "루닛",
-   "count": 80,
+   "count": 83,
    "prev": 105,
    "status": ""
   },
@@ -266,14 +266,20 @@
   },
   {
    "word": "세브란스",
-   "count": 69,
+   "count": 71,
    "prev": 112,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 63,
+   "count": 64,
    "prev": 42,
+   "status": ""
+  },
+  {
+   "word": "분당서울대",
+   "count": 63,
+   "prev": 81,
    "status": ""
   },
   {
@@ -289,27 +295,21 @@
    "status": ""
   },
   {
-   "word": "분당서울대",
-   "count": 60,
-   "prev": 81,
-   "status": ""
-  },
-  {
    "word": "학술대회",
    "count": 56,
    "prev": 117,
    "status": ""
   },
   {
-   "word": "구글",
+   "word": "상급종합병원",
    "count": 55,
-   "prev": 54,
+   "prev": 38,
    "status": ""
   },
   {
-   "word": "상급종합병원",
-   "count": 54,
-   "prev": 38,
+   "word": "구글",
+   "count": 55,
+   "prev": 54,
    "status": ""
   },
   {
@@ -337,9 +337,9 @@
    "status": ""
   },
   {
-   "word": "심포지엄",
-   "count": 38,
-   "prev": 63,
+   "word": "신의료기술",
+   "count": 39,
+   "prev": 53,
    "status": ""
   }
  ],
@@ -568,6 +568,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "[보도참고] 식약처, 바이오의약품 공동심사 ‘OPEN’ 활성화 나선다",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50620",
+   "date": "2026-12-21",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
   {
    "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493021&act=view",
@@ -2079,6 +2090,17 @@
     "importance": 40
    },
    {
+    "title": "KT·연세의료원, 의료 AI 플랫폼 구축 시동…내년 에이전트 시범 도입",
+    "link": "https://www.newsis.com/view/NISX20261221_0003916870",
+    "date": "2026-12-21",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 16,
+    "similar_count": 10,
+    "source": "newsis.com",
+    "importance": 39
+   },
+   {
     "title": "배경훈 \"모두의 AI에 피클 연동 검토…양자내성암호 앞당길 것\"",
     "link": "https://www.yna.co.kr/view/AKR20261216104300017?input=1195m",
     "date": "2026-12-16",
@@ -2088,17 +2110,6 @@
     "similar_count": 12,
     "source": "yna.co.kr",
     "importance": 36
-   },
-   {
-    "title": "\"정보보호부터 AI까지\"…서울성모, 국제표준 인증",
-    "link": "https://www.newsis.com/view/NISX20261217_0003912459",
-    "date": "2026-12-17",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 12,
-    "similar_count": 10,
-    "source": "newsis.com",
-    "importance": 35
    }
   ],
   "국내 · 학술·연구·행사": [

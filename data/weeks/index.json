@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:32:40.152777+09:00",
+ "generated_at": "2026-12-21T09:26:19.364015+09:00",
  "weeks": [
   {
    "week": "2026-W42",
@@ -343,38 +343,38 @@
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "count": 158,
+   "count": 203,
    "by_region": {
-    "국내": 87,
-    "일간지": 44,
-    "해외": 13,
-    "정부": 14
+    "국내": 125,
+    "일간지": 49,
+    "해외": 14,
+    "정부": 15
    },
    "by_category": {
-    "국내 정책·규제": 34,
+    "국내 의료기관": 26,
+    "국내 의료 AI 기업": 29,
+    "국내 정책·규제": 44,
+    "AI 거버넌스·보안": 15,
     "학술·연구·행사": 5,
-    "AI 거버넌스·보안": 12,
-    "국내 의료기관": 12,
-    "국내 의료 AI 기업": 19,
+    "해외 의료기관·정책·규제": 6,
     "한겨레": 5,
     "중앙일보": 8,
-    "MBC": 5,
+    "SBS": 5,
+    "MBC": 6,
     "동아일보": 2,
-    "조선일보": 4,
-    "SBS": 3,
-    "연합뉴스": 3,
-    "해외 의료기관·정책·규제": 5,
+    "조선일보": 5,
+    "연합뉴스": 4,
     "KBS": 7,
     "경향신문": 1,
     "JTBC": 1,
     "한국일보": 5,
+    "해외 정책·규제 (미국)": 5,
     "해외 의료기관 AI 도입·운영": 7,
-    "해외 정책·규제 (미국)": 4,
     "해외 정책·규제 (유럽·영국)": 1,
     "해외 연구·학술": 1,
+    "식품의약품안전처": 5,
     "보건복지부": 4,
     "정부 보도자료 (검색)": 2,
-    "식품의약품안전처": 4,
     "국가인공지능전략위원회": 2,
     "과학기술정보통신부": 2
    }
@@ -382,31 +382,19 @@
  ],
  "last_run": {
   "국내": {
-   "generated_at": "2026-12-21T07:25:01.088402+09:00",
+   "generated_at": "2026-12-21T09:23:48.837301+09:00",
    "errors": []
   },
   "해외": {
-   "generated_at": "2026-12-21T07:25:29.921296+09:00",
+   "generated_at": "2026-12-21T09:24:20.205791+09:00",
    "errors": []
   },
   "정부": {
-   "generated_at": "2026-12-21T07:31:26.032265+09:00",
-   "errors": [
-    "과학기술정보통신부 보도자료(공식 API) - HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1721000/msitpressreleaseinfo/pres",
-    "과학기술정보통신부 보도자료 - HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=94 (Cause",
-    "과학기술정보통신부 보도설명 - HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=86 (Cause",
-    "과학기술정보통신부 주간동향 - HTTPSConnectionPool(host='www.msit.go.kr', port=443): Max retries exceeded with url: /user/rss/rss.do?bbsSeqNo=81 (Cause",
-    "보건복지부 보도자료 - HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10503000000&bid= → 사이트 검색으로 대체",
-    "보건복지부 보도자료(목록 주소) - HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10503010100&bid= → 사이트 검색으로 대체",
-    "보건복지부 공지사항 - HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10501010000&bid= → 사이트 검색으로 대체",
-    "보건복지부 훈령·예규·고시·지침 - HTTPSConnectionPool(host='www.mohw.go.kr', port=443): Max retries exceeded with url: /rss/board.es?mid=a10409020000&upda → 사이트 검색으로 대체",
-    "식품의약품안전처 보도자료 - HTTPSConnectionPool(host='www.mfds.go.kr', port=443): Max retries exceeded with url: /www/rss/brd.do?brdId=ntc0021 (Caus → 사이트 검색으로 대체",
-    "국가데이터처 보도자료 - HTTPSConnectionPool(host='mods.go.kr', port=443): Max retries exceeded with url: /board.es?mid=a10301010000&bid=a1030101",
-    "국가데이터처 공지사항 - HTTPSConnectionPool(host='mods.go.kr', port=443): Max retries exceeded with url: /board.es?mid=a10306020000&bid=a1030601"
-   ]
+   "generated_at": "2026-12-21T09:25:03.238362+09:00",
+   "errors": []
   },
   "일간지": {
-   "generated_at": "2026-12-21T07:32:40.040773+09:00",
+   "generated_at": "2026-12-21T09:26:19.236162+09:00",
    "errors": [
     "KBS RSS rss-news.xml",
     "KBS RSS rss_news.htm?lang=k",
