@@ -1011,15 +1011,48 @@ function addLinkBox() {
   return box;
 }
 // 하루치 기사에서 카테고리별 상위 2건(직접 고정한 기사 우선) — "오늘의 주요 뉴스"이자 주간 대시보드로 자동 누적되는 선정분
+// 주요 일간지 기사 중 의료와 전혀 닿지 않는 것은 '오늘의 주요 뉴스'에서 제외(목록에서는 그대로 보임)
+const pickable = it => !it.press || state.ov.imp[ovKey(it)] || isWk(it)
+  || REL.test(it.title || "") || REL.test((it.summary || "").slice(0, 160));
+// 같은 사안을 두 신문사가 쓴 경우: 제목이 비슷하면 한 건만 올린다(글자 2개씩 겹치는 비율)
+const bigr = s0 => { const t = (s0 || "").replace(/[^0-9a-zA-Z가-힣]/g, ""), g = new Set(); for (let i = 0; i < t.length - 1; i++) g.add(t.slice(i, i + 2)); return g; };
+function titleAlike(a, b) {
+  const A = bigr(a), B = bigr(b);
+  if (A.size < 4 || B.size < 4) return false;
+  let n = 0; A.forEach(g => { if (B.has(g)) n++; });
+  return n / Math.min(A.size, B.size) >= 0.55;
+}
+const STOPW = /^(AI|인공지능|의료|병원|환자|기술|서비스|도입|확대|추진|개최|사업|국내|올해|위해|관련|지원|첫|등|및)$/;
+const wordsOf = t => [...new Set((t || "").replace(/[^0-9a-zA-Z가-힣]/g, " ").split(/\s+/)
+  .map(w => w.replace(/(으로|에서|에게|에는|이라|라고|까지|부터|보다|으로서|로서|하는|한다|했다|된다|들이|들을|의|를|을|이|가|은|는|도|에|와|과|로)$/, ""))
+  .filter(w => w.length >= 2 && !STOPW.test(w)))];
 function dayPicksFor(day, region) {
   const by = new Map(), grp = dayGroup(day);
-  state.items.forEach(it => { if (grp.includes(it.first_seen) && inRegion(it, region)) { const c = catFor(it, region); if (!by.has(c)) by.set(c, []); by.get(c).push(it); } });
+  state.items.forEach(it => { if (grp.includes(it.first_seen) && inRegion(it, region) && pickable(it)) { const c = catFor(it, region); if (!by.has(c)) by.set(c, []); by.get(c).push(it); } });
   const out = new Map();
-  by.forEach((arr0, c) => {
-    const arr = mergeCompany(arr0);
+  // 같은 사안 판별용: 그날 기사 전체에서 드물게 쓰인 낱말(= 그 사건 고유어)을 찾는다
+  const df = new Map();
+  by.forEach(arr => arr.forEach(it => wordsOf(it.title).forEach(w => df.set(w, (df.get(w) || 0) + 1))));
+  const rareOf = t => wordsOf(t).filter(w => (df.get(w) || 0) <= 4);
+  const sameStory = (a, b) => {
+    if (titleAlike(a, b)) return true;
+    const A = rareOf(a), B = new Set(rareOf(b));
+    return A.filter(w => B.has(w)).length >= 2;      // 고유어 2개 이상 겹치면 같은 사안
+  };
+  const shown = [];                       // 이미 올린 기사 제목(카테고리를 넘나드는 중복 방지)
+  orderedCats([...by.keys()]).forEach(c => {
+    const arr0 = by.get(c), arr = mergeCompany(arr0);
     arr.sort(better);
     const pinned = pinsOf(pinKey(day, c, region)).map(k => arr0.find(x => ovKey(x) === k)).filter(Boolean);
-    out.set(c, { total: arr0.length, pk: pinKey(day, c, region), top: [...pinned, ...arr.filter(x => !pinned.includes(x))].slice(0, 2) });
+    const top = [...pinned];
+    for (const x of arr) {
+      if (top.length >= 2) break;
+      if (pinned.includes(x)) continue;
+      if (shown.some(t => sameStory(t, x.title))) continue;
+      top.push(x);
+    }
+    top.forEach(x => shown.push(x.title));
+    out.set(c, { total: arr0.length, pk: pinKey(day, c, region), top: top.slice(0, 2) });
   });
   return out;
 }
