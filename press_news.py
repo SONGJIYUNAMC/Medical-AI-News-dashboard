@@ -229,6 +229,24 @@ def main():
                                    "error": str(e)[:120] + " → 구글 뉴스 검색으로 대체"})
                     print(f"[WARN] {name} {url}: {e}", file=sys.stderr)
                 time.sleep(0.4)
+            if feed_ok and got and cfg.get("gnews_supplement"):
+                # RSS 에 없는 섹션 기사를 메우기 위해 검색 한 번 더(첫 키워드 묶음만)
+                group = cfg["keyword_groups"][0]
+                q = "(" + " OR ".join(group) + ") " + " OR ".join(f"site:{dmn}" for dmn in sites)
+                try:
+                    for a in fetch(q, window, s):
+                        if a["pubDate"] < cutoff or not a["title"] or not from_site(a, sites):
+                            continue
+                        hits = kw_hits(a["title"], strong, weak)
+                        if not hits or any(p.search(a["title"]) for p in excl):
+                            dropped += 1
+                            continue
+                        if any(similar(r["title"], a["title"]) >= 0.6 for r in got):
+                            continue
+                        got.append({**a, "source": name, "queries": hits[:6], "summary": ""})
+                except Exception as e:
+                    errors.append({"query": f"{name} 보완 검색", "error": str(e)[:120]})
+                time.sleep(1.5)
             if feed_ok and got:
                 got.sort(key=lambda a: a["pubDate"], reverse=True)
                 for a in got[: int(cfg.get("max_per_paper", 40))]:

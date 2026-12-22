@@ -13,7 +13,10 @@
         "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml",
         "https://www.chosun.com/arc/outboundfeeds/rss/category/national/?outputType=xml",
         "https://www.chosun.com/arc/outboundfeeds/rss/category/culture-life/?outputType=xml",
-        "https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml"
+        "https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+        "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml",
+        "https://www.chosun.com/arc/outboundfeeds/rss/category/tech_it/?outputType=xml",
+        "https://www.chosun.com/arc/outboundfeeds/rss/category/science/?outputType=xml"
       ]
     },
     {
@@ -226,5 +229,7 @@
   "keywords_weak": [
     "AI",
     "인공지능"
-  ]
+  ],
+  "gnews_supplement": true,
+  "note_supplement": "RSS 가 성공해도 섹션 누락을 메우려고 구글 뉴스 site: 검색을 1회 더 돌린다(첫 키워드 묶음만)"
 }
