@@ -1239,7 +1239,7 @@ function renderWeekly(list) {
   const more = el("button", { type: "button", className: "tab primary", textContent: "다른 뉴스 보기 →" });
   more.onclick = () => { setView("cats"); applyDefaultDay(); clearSearch(); render(); window.scrollTo(0, 0); };
   const tg = el("select", { ariaLabel: "표시 방식" }, [
-    el("option", { value: "wk", textContent: "주간에 올린 기사 모두" }),
+    el("option", { value: "wk", textContent: "주요 기사" }),
     el("option", { value: "picks", textContent: "일별 선정 기사 모두 (주제별 · 안 올린 것 포함)" })]);
   tg.value = state.wkMode || "wk"; tg.onchange = () => { state.wkMode = tg.value; render(); };
   const wchips = el("div", { className: "chips" }, [["국내", "국내"], ["해외", "해외"]].map(([v, t]) => {
