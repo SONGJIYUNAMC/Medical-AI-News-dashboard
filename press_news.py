@@ -99,6 +99,37 @@ def to_dt(val):
     return None
 
 
+CTRL_RX = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+AMP_RX = re.compile(r"&(?!#?\w{1,8};)")
+
+
+def clean_xml(body):
+    """제어문자·홑따옴표 & 등 XML 파서가 거부하는 문자를 정리."""
+    return AMP_RX.sub("&amp;", CTRL_RX.sub("", body))
+
+
+def scrape_feed(body):
+    """XML 파싱이 끝내 실패하면 item/entry 블록을 정규식으로 긁어낸다."""
+    out = []
+    for blk in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", body, re.S | re.I):
+        def pick(tagname, attr=None):
+            m = re.search(rf"<{tagname}\b[^>]*>(.*?)</{tagname}>", blk, re.S | re.I)
+            if m:
+                v = re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1))
+                return unescape(re.sub(r"<[^>]+>", " ", v)).strip()
+            if attr:
+                m = re.search(rf"<{tagname}\b[^>]*{attr}=[\"\']([^\"\']+)", blk, re.I)
+                if m:
+                    return m.group(1).strip()
+            return ""
+        ti, ln = pick("title"), pick("link", "href") or pick("guid")
+        dt = to_dt(pick("pubDate") or pick("published") or pick("updated") or pick("dc:date"))
+        if ti and ln.startswith("http") and dt:
+            out.append({"title": ti, "link": ln, "pubDate": dt,
+                        "summary": re.sub(r"\s+", " ", pick("description") or pick("summary"))[:300]})
+    return out
+
+
 def fetch_feed(url, session):
     """신문사 RSS/Atom(또는 JSON) 피드에서 기사 목록을 읽는다."""
     h = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
@@ -130,7 +161,10 @@ def fetch_feed(url, session):
                 out.append({"title": ti, "link": ln, "pubDate": dt,
                             "summary": re.sub(r"<[^>]+>", " ", unescape(str(d.get("description") or d.get("summary") or "")))[:300]})
         return out
-    root = ET.fromstring(body.encode("utf-8"))
+    try:
+        root = ET.fromstring(clean_xml(body).encode("utf-8"))
+    except ET.ParseError:
+        return scrape_feed(body)                    # 형식이 깨진 피드(MBC 등)는 정규식으로 복구
     for node in root.iter():
         if tag(node) not in ("item", "entry"):
             continue
@@ -207,7 +241,7 @@ def main():
     with requests.Session() as s:
         for paper in cfg["papers"]:
             name, sites = paper["name"], paper.get("sites", [])
-            got, feed_ok = [], False
+            got, feed_ok, ferrs = [], False, []
             for url in paper.get("feeds", []):          # ① 신문사 RSS
                 try:
                     items = fetch_feed(url, s)
@@ -227,8 +261,7 @@ def main():
                             continue
                         got.append({**a, "source": name, "source_url": a["link"], "queries": hits[:6]})
                 except Exception as e:
-                    errors.append({"query": f"{name} RSS {url.split('/')[-1]}",
-                                   "error": str(e)[:120] + " → 구글 뉴스 검색으로 대체"})
+                    ferrs.append(f"{url.split('/')[-1]}: {str(e)[:70]}")
                     print(f"[WARN] {name} {url}: {e}", file=sys.stderr)
                 time.sleep(0.4)
             if feed_ok and got and cfg.get("gnews_supplement"):
@@ -258,6 +291,8 @@ def main():
                                     "queries": a["queries"], "source_type": "major",
                                     "score": min(len(a["queries"]), 5) + 3})
                 print(f"{name}: {len(got)}건 (RSS)")
+                if ferrs:
+                    print(f"[INFO] {name} 일부 섹션 실패(기사는 수집됨): {'; '.join(ferrs)}", file=sys.stderr)
                 continue
             for group in cfg["keyword_groups"]:         # ② RSS 가 없거나 실패하면 Google News site: 검색
                 q = "(" + " OR ".join(f'"{k}"' if " " in k else k for k in group) + ") " + \
@@ -290,6 +325,8 @@ def main():
                     errors.append({"query": f"{name} ({'/'.join(group[:2])}…)", "error": str(e)[:150]})
                     print(f"[WARN] {name} {group[:2]}: {e}", file=sys.stderr)
                 time.sleep(1.5)
+            if ferrs:          # RSS 가 전부 실패해 검색으로만 수집한 경우에만 오류로 보고
+                errors.append({"query": f"{name} RSS", "error": "; ".join(ferrs)[:150] + " → 구글 뉴스 검색으로 대체"})
             got.sort(key=lambda a: (kw_score(a.get("queries", []), strong), a["pubDate"]), reverse=True)
             for a in got[: int(cfg.get("max_per_paper", 40))]:
                 results.append({"title": a["title"], "link": a["link"], "originallink": a["link"],
