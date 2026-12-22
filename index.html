@@ -143,7 +143,12 @@
 .why{margin-top:8px;font-size:12px;color:var(--muted)}
 .homemore{margin-top:auto;font:inherit;font-size:13px;font-weight:700;color:var(--teal);background:none;border:0;border-top:1px solid var(--line);padding:12px 0 0;cursor:pointer;display:flex;justify-content:space-between;width:100%;margin-top:14px}
 @media(max-width:800px){.homegrid{grid-template-columns:1fr}}
+.pressline{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
+.pressline .pl-tag{background:var(--navy);color:#fff;font-weight:700;font-size:14px;letter-spacing:-.2px;padding:3px 12px;border-radius:8px}
+.pressline .pl-name{font-weight:600;font-size:14px;color:var(--navy)}
+@media (prefers-color-scheme: dark){.pressline .pl-tag{background:#3d6ea8}.pressline .pl-name{color:#9dc2ea}}
 .chip.imp3{background:#fff1e0;color:#b45309;font-weight:700}.chip.imp2{background:#fef9e0;color:#8a6d00;font-weight:600}
+.navlist .tab.sub{margin-left:14px;width:calc(100% - 14px);font-size:13px}
 </style>
 </head>
 <body>
@@ -200,7 +205,7 @@
 <script>
 const REL = /의료|병원|헬스|환자|진료|임상|의사|간호|보건|의약|바이오|건강|health|hospital|clinic|medical|patient/i;
 const AI_T = /(^|[^A-Za-z])AI(?![A-Za-z])|인공지능|딥러닝|머신러닝|생성형|LLM|언어\s?모델|챗\s?GPT|파운데이션\s?모델|디지털의료기기/i;
-const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkTop2: false, wkReg: "국내", mergeCo: true, allSrc: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
+const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkTop2: false, wkReg: "국내", mergeCo: true, allSrc: false, pressOnly: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
 function setView(v) { state.today = v === "today"; state.home = v === "weekly"; state.cats = v === "cats"; }
 const $ = id => document.getElementById(id);
 
@@ -433,10 +438,11 @@ function isMinorSrc(it) {
 }
 const regionOf = it => (it.global ? "해외" : "국내");   // 정부 발표·주요 일간지는 국내 뉴스에 함께 들어간다
 const paperOf = it => it.press || "";
-const inRegion = (it, r) => (r === "주요 일간지" ? !!it.press
-  : regionOf(it) === r && (state.allSrc || !isMinorSrc(it)));   // 일간지 기사는 국내에도, 주요 일간지 칸에도 나온다
-const catFor = (it, r) => (r === "주요 일간지" ? (paperOf(it) || "주요 일간지") : catOf(it));
-const REGIONS = ["국내", "주요 일간지", "해외"];
+// 주요 일간지는 국내 뉴스에 합쳐서 본다('주요 일간지만 보기'로 추려 볼 수 있음)
+const inRegion = (it, r) => regionOf(it) === r && (state.allSrc || !isMinorSrc(it))
+  && (!(state.pressOnly && r === "국내") || !!it.press);
+const catFor = (it, r) => catOf(it);
+const REGIONS = ["국내", "해외"];
 const todayKST = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const DOW = ds => new Date(ds + "T00:00:00Z").getUTCDay();                 // 0=일, 1=월 … 6=토
 const addDays = (ds, n) => { const d = new Date(ds + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -464,7 +470,7 @@ const RECRUIT = /채용|인재\s?영입|직원\s?모집|수시\s?모집|인턴\s
 // 정부 발표 탭: 언론 기사(검색 결과)는 제외하고 기관 직접 발표만(이전에 저장된 데이터 보정)
 const keepItem = it => !RECRUIT.test(it.title) && !(it.region === "국내" && !it.manual && /^기타/.test(it.category || "")) &&
   !(it.region === "정부" && it.via === "gnews" && it.agency === "국가인공지능전략위원회" && !it.official);
-const REGION_LABEL = { "국내": "국내 뉴스", "해외": "해외 뉴스 (Google News)", "주요 일간지": "주요 일간지" };
+const REGION_LABEL = { "국내": "국내 뉴스", "해외": "해외 뉴스 (Google News)" };
 
 // 수집일 기본값: 국내·해외는 오늘(없으면 최근 수집일), 정부 발표는 전체
 function applyDefaultDay() {
@@ -500,6 +506,13 @@ function renderTabs() {
                  [el("span", { textContent: REGION_LABEL[r] }), el("span", { className: "n", textContent: n.toLocaleString() })]);
     b.onclick = () => { state.region = r; state.cat = "전체"; if (!state.today && !state.home) { setView("cats"); applyDefaultDay(); } else applyDefaultDay(); clearSearch(); render(); };
     rbox.append(b);
+    if (r === "국내") {        // 국내 뉴스 안에서 주요 일간지 기사만 추려 보기
+      const np = state.items.filter(it => !!it.press && (state.allSrc || !isMinorSrc(it))).length;
+      const pb = el("button", { className: "tab sub" + (state.pressOnly ? " active" : ""), type: "button" },
+                    [el("span", { textContent: "주요 일간지만 보기" }), el("span", { className: "n", textContent: np.toLocaleString() })]);
+      pb.onclick = () => { state.pressOnly = !state.pressOnly; state.region = "국내"; state.cat = "전체"; clearSearch(); render(); };
+      rbox.append(pb);
+    }
   });
   const inReg0 = state.items.filter(it => inRegion(it, state.region));
   const counts = {};
@@ -922,6 +935,13 @@ function wkBtn(it) {   // 주간 대시보드에 올리기 / 내리기
   };
   return b;
 }
+// 주요 일간지 기사는 제목 아래에 크게 표시한다
+const pressLine = it => (it.press
+  ? [el("div", { className: "pressline" }, [el("span", { className: "pl-tag", textContent: "주요 일간지" }),
+      el("span", { className: "pl-name", textContent: it.source || it.press })])]
+  : []);
+
+
 function newsCard(it, pk, pinnable, dayChip) {
   const im = impOf(it), pins = pinsOf(pk), pinned = pins.includes(ovKey(it));
   const a = el("a", { href: safeUrl(it.originallink || it.link), target: "_blank", rel: "noopener noreferrer", textContent: it.title });
@@ -931,8 +951,8 @@ function newsCard(it, pk, pinnable, dayChip) {
     ...(pinnable && isWk(it) ? [el("span", { className: "chip imp3", textContent: "주간 등록됨" })] : []),
     ...(it._co ? [el("span", { className: "chip score", title: it._co.srcs.join(", "), textContent: `${it._co.name} 관련 ${it._co.n}건` })] : []),
     ...(it.manual ? [el("span", { className: "chip", textContent: "직접 등록" })] : []),
-    ...(it.source_type === "major" ? [el("span", { className: "chip", textContent: "주요 일간지" })] : it.source_type === "medical" ? [el("span", { className: "chip", textContent: "의료 전문지" })] : []),
-    el("span", { textContent: it.gov ? it.agency : it.press ? (it.source || it.category) : it.global ? (it.sources || []).join(", ") : host(it.originallink || it.link) + (it.similar_count ? " 외 " + it.similar_count + "곳 보도" : "") }),
+    ...(it.press ? [] : it.source_type === "major" ? [el("span", { className: "chip", textContent: "주요 일간지" })] : it.source_type === "medical" ? [el("span", { className: "chip", textContent: "의료 전문지" })] : []),
+    ...(it.press ? [] : [el("span", { textContent: it.gov ? it.agency : it.global ? (it.sources || []).join(", ") : host(it.originallink || it.link) + (it.similar_count ? " 외 " + it.similar_count + "곳 보도" : "") })]),
     el("span", { textContent: fmtDate(it.pubDate) }),
   ];
   const pin = el("button", { type: "button", className: "tab", textContent: pinned ? "대표 고정 해제" : "대표로 고정" });
@@ -942,7 +962,7 @@ function newsCard(it, pk, pinnable, dayChip) {
     pinSet(pk, cur.slice(-2));
   };
   return el("div", { className: "wkcard" + (state.ov.nl[ovKey(it)] ? " nl-on" : "") }, [
-    el("h3", {}, [a]), (it.summary ? el("p", { textContent: it.summary }) : ""),
+    el("h3", {}, [a]), ...pressLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""),
     el("div", { className: "foot" }, meta),
     ...(it._co ? [coBox(it)] : []),
     ...(pinned ? [el("div", { className: "why", textContent: "직접 고정한 대표 기사" })] : (im.why.length ? [el("div", { className: "why", textContent: "판단 근거: " + im.why.join(" · ") })] : [])),
@@ -1122,7 +1142,7 @@ function renderToday(list) {
     const pk = dayPicksFor(day, state.region), rows = [];
     orderedCats([...pk.keys()]).forEach(c => pk.get(c).top.forEach(it => rows.push(csvRow(it, it.first_seen || day))));
     if (!rows.length) { alert("내려받을 선정 기사가 없습니다."); return; }
-    csvSave(`daily_${day}_${({ "해외": "GL", "주요 일간지": "PR" }[state.region]) || "KR"}.csv`, CSV_HEAD, rows);
+    csvSave(`daily_${day}_${state.region === "해외" ? "GL" : state.pressOnly ? "PR" : "KR"}.csv`, CSV_HEAD, rows);
   });
   list.append(el("div", { className: "wkhead" }, [el("h2", { textContent: "오늘의 주요 뉴스" }), dsel, dnote, regionChips(), dayCsv, more]));
   list.append(el("div", { className: "why wide", textContent: "수집한 뉴스 중 카테고리별 중요도·관련도가 높은 2건입니다. 중요도 변경·뉴스레터 후보 체크는 모든 사용자에게 반영되고, [편집] → [주간 대시보드에 올리기]를 누른 기사만 주간 대시보드에 모입니다." }));
@@ -1143,7 +1163,7 @@ function renderWeekly(list) {
   more.onclick = () => { setView("cats"); applyDefaultDay(); clearSearch(); render(); window.scrollTo(0, 0); };
   const tg = el("select", { ariaLabel: "표시 방식" }, [el("option", { value: "0", textContent: "일별 선정 기사 모두" }), el("option", { value: "1", textContent: "카테고리별 중요도 상위 2건만" })]);
   tg.value = state.wkTop2 ? "1" : "0"; tg.onchange = () => { state.wkTop2 = tg.value === "1"; render(); };
-  const wchips = el("div", { className: "chips" }, [["국내", "국내"], ["해외", "해외"], ["주요 일간지", "주요 일간지"]].map(([v, t]) => {
+  const wchips = el("div", { className: "chips" }, [["국내", "국내"], ["해외", "해외"]].map(([v, t]) => {
     const x = el("button", { type: "button", className: "tab" + ((state.wkReg || "국내") === v ? " active" : ""), textContent: t });
     x.onclick = () => { state.wkReg = v; render(); }; return x; }));
   const nws = nlWeeks();
@@ -1152,7 +1172,7 @@ function renderWeekly(list) {
   nsel.value = state.nlWeek;
   nsel.onchange = () => { state.nlWeek = nsel.value; render(); };
   const wkName = () => state.nlWeek || "week";
-  const rg = () => ({ "해외": "GL", "주요 일간지": "PR" }[state.wkReg] || "KR");
+  const rg = () => (state.wkReg === "해외" ? "GL" : "KR");
   const wkCsv = csvBtn("주간 CSV 내려받기", () => { const rows = weeklyRows(false); if (!rows.length) { alert("내려받을 선정 기사가 없습니다."); return; } csvSave(`weekly_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
   const wkNl = csvBtn("뉴스레터 후보만 CSV", () => { const rows = weeklyRows(true); if (!rows.length) { alert("뉴스레터 후보로 체크된 선정 기사가 없습니다."); return; } csvSave(`newsletter_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
   list.append(el("div", { className: "wkhead" }, [el("h2", { textContent: "주간 대시보드" }), nsel, wchips, tg, wkCsv, wkNl, more]));
@@ -1317,8 +1337,8 @@ function render() {
       ...(it.gov ? [el("span", { className: "chip score", textContent: it.kind })]
         : [el("span", { className: "chip score", textContent: "관련도 " + (it.score ?? 0) })]),
       ...((it.kw && it.kw.length) ? [el("span", { className: "kws", textContent: "키워드: " + it.kw.join(", ") })] : []),
-      el("span", { textContent: it.gov ? it.agency : it.press ? (it.source || it.category) : it.global ? (it.sources || []).join(", ") + " (Google News)" : host(it.originallink || it.link) }),
-      ...(it.source_type === "major" ? [el("span", { className: "chip", textContent: "주요 일간지" })]
+      ...(it.press ? [] : [el("span", { textContent: it.gov ? it.agency : it.global ? (it.sources || []).join(", ") + " (Google News)" : host(it.originallink || it.link) })]),
+      ...(it.press ? [] : it.source_type === "major" ? [el("span", { className: "chip", textContent: "주요 일간지" })]
         : it.source_type === "medical" ? [el("span", { className: "chip", textContent: "의료 전문지" })]
         : it.source_type === "global_pref" ? [el("span", { className: "chip", textContent: "주요 매체" })] : []),
       ...(it.similar_count ? [el("span", { className: "chip score", title: (it.similar_sources || []).join(", "),
@@ -1331,7 +1351,7 @@ function render() {
     tgl.onclick = () => { const on = more.style.display === "none"; more.style.display = on ? "" : "none"; tgl.textContent = on ? "닫기" : "편집"; };
     head.append(tgl);
     list.append(el("article", { className: (it.similar_count ? "hi" : "") + (state.ov.nl[ovKey(it)] ? " nl-on" : "") },
-      [el("h2", {}, [a]), (it.summary ? el("p", { textContent: it.summary }) : ""), head, ...(it._co ? [coBox(it)] : []), more]));
+      [el("h2", {}, [a]), ...pressLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""), head, ...(it._co ? [coBox(it)] : []), more]));
   });
 }
 
