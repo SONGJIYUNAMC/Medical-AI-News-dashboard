@@ -205,7 +205,7 @@
 <script>
 const REL = /의료|병원|헬스|환자|진료|임상|의사|간호|보건|의약|바이오|건강|health|hospital|clinic|medical|patient/i;
 const AI_T = /(^|[^A-Za-z])AI(?![A-Za-z])|인공지능|딥러닝|머신러닝|생성형|LLM|언어\s?모델|챗\s?GPT|파운데이션\s?모델|디지털의료기기/i;
-const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkTop2: false, wkReg: "국내", mergeCo: true, allSrc: false, pressOnly: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
+const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkMode: "wk", wkReg: "국내", mergeCo: true, allSrc: false, pressOnly: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
 function setView(v) { state.today = v === "today"; state.home = v === "weekly"; state.cats = v === "cats"; }
 const $ = id => document.getElementById(id);
 
@@ -1026,9 +1026,10 @@ const STOPW = /^(AI|인공지능|의료|병원|환자|기술|서비스|도입|�
 const wordsOf = t => [...new Set((t || "").replace(/[^0-9a-zA-Z가-힣]/g, " ").split(/\s+/)
   .map(w => w.replace(/(으로|에서|에게|에는|이라|라고|까지|부터|보다|으로서|로서|하는|한다|했다|된다|들이|들을|의|를|을|이|가|은|는|도|에|와|과|로)$/, ""))
   .filter(w => w.length >= 2 && !STOPW.test(w)))];
-function dayPicksFor(day, region) {
-  const by = new Map(), grp = dayGroup(day);
-  state.items.forEach(it => { if (grp.includes(it.first_seen) && inRegion(it, region) && pickable(it)) { const c = catFor(it, region); if (!by.has(c)) by.set(c, []); by.get(c).push(it); } });
+function dayPicksFor(day, region) { return picksOf(state.items, day, region); }
+function picksOf(items, day, region, grp0) {
+  const by = new Map(), grp = grp0 || dayGroup(day);
+  items.forEach(it => { if (grp.includes(it.first_seen) && inRegion(it, region) && pickable(it)) { const c = catFor(it, region); if (!by.has(c)) by.set(c, []); by.get(c).push(it); } });
   const out = new Map();
   // 같은 사안 판별용: 그날 기사 전체에서 드물게 쓰인 낱말(= 그 사건 고유어)을 찾는다
   const df = new Map();
@@ -1176,9 +1177,31 @@ function weeklyBy(gl) {   // 선택한 주간(화~다음 월) 중 '주간 대시
   by.forEach(arr => arr.sort((a, b) => better(a.it, b.it) || (a.day < b.day ? 1 : -1)));
   return by;
 }
+// 그 주(화~월)의 '오늘의 주요 뉴스' 선정 기사를 모두 모아 주제별로 묶는다(주간에 올리지 않은 것 포함)
+function weekPicksBy(gl) {
+  const region = (gl === undefined ? state.wkReg : gl) || "국내";
+  const items = state.nlItems || [];
+  const have = new Set(items.map(i => i.first_seen).filter(Boolean));
+  const days = [...have].filter(d => DOW(d) !== 6 && DOW(d) !== 0).sort().reverse();   // 토·일은 월요일에 합침
+  const by = new Map(), seen = new Set();
+  days.forEach(day => {
+    const grp = DOW(day) === 1 ? [addDays(day, -2), addDays(day, -1), day].filter(d => have.has(d)) : [day];
+    picksOf(items, day, region, grp).forEach((v, c) => v.top.forEach(it => {
+      const k = ovKey(it);
+      if (seen.has(k)) return;
+      seen.add(k);
+      if (!by.has(c)) by.set(c, []);
+      by.get(c).push({ it, day: it.first_seen || day });
+    }));
+  });
+  by.forEach(arr => arr.sort((a, b) => better(a.it, b.it) || (a.day < b.day ? 1 : -1)));
+  return by;
+}
+const weeklyGroups = gl => (state.wkMode === "picks" ? weekPicksBy(gl) : weeklyBy(gl));
+
 function weeklyRows(candOnly) {
-  const by = weeklyBy(), rows = [];
-  orderedCats([...by.keys()]).forEach(c => (state.wkTop2 ? by.get(c).slice(0, 2) : by.get(c)).forEach(x => { if (!candOnly || state.ov.nl[ovKey(x.it)]) rows.push(csvRow(x.it, x.day)); }));
+  const by = weeklyGroups(), rows = [];
+  orderedCats([...by.keys()]).forEach(c => by.get(c).forEach(x => { if (!candOnly || state.ov.nl[ovKey(x.it)]) rows.push(csvRow(x.it, x.day)); }));
   return rows;
 }
 
@@ -1215,8 +1238,10 @@ function renderToday(list) {
 function renderWeekly(list) {
   const more = el("button", { type: "button", className: "tab primary", textContent: "다른 뉴스 보기 →" });
   more.onclick = () => { setView("cats"); applyDefaultDay(); clearSearch(); render(); window.scrollTo(0, 0); };
-  const tg = el("select", { ariaLabel: "표시 방식" }, [el("option", { value: "0", textContent: "일별 선정 기사 모두" }), el("option", { value: "1", textContent: "카테고리별 중요도 상위 2건만" })]);
-  tg.value = state.wkTop2 ? "1" : "0"; tg.onchange = () => { state.wkTop2 = tg.value === "1"; render(); };
+  const tg = el("select", { ariaLabel: "표시 방식" }, [
+    el("option", { value: "wk", textContent: "주간에 올린 기사 모두" }),
+    el("option", { value: "picks", textContent: "일별 선정 기사 모두 (주제별 · 안 올린 것 포함)" })]);
+  tg.value = state.wkMode || "wk"; tg.onchange = () => { state.wkMode = tg.value; render(); };
   const wchips = el("div", { className: "chips" }, [["국내", "국내"], ["해외", "해외"]].map(([v, t]) => {
     const x = el("button", { type: "button", className: "tab" + ((state.wkReg || "국내") === v ? " active" : ""), textContent: t });
     x.onclick = () => { state.wkReg = v; render(); }; return x; }));
@@ -1289,9 +1314,9 @@ function renderWeekly(list) {
     snRows.filter(r => r[0] === reg).forEach(r => { if (!by.has(r[2])) by.set(r[2], []); by.get(r[2]).push(r); });
     if (!by.size) list.append(el("div", { className: "empty", textContent: "확정본에 이 구분의 기사가 없습니다." }));
     orderedCats([...by.keys()]).forEach(c => {
-      const arr = by.get(c), shown = state.wkTop2 ? arr.slice(0, 2) : arr;
+      const arr = by.get(c), shown = arr;
       list.append(el("section", { className: "wksec" }, [
-        el("div", { className: "hch" }, [el("b", { textContent: c }), el("em", { textContent: "확정 " + arr.length + "건" + (state.wkTop2 ? " 중 상위 " + shown.length + "건" : "") })]),
+        el("div", { className: "hch" }, [el("b", { textContent: c }), el("em", { textContent: "확정 " + arr.length + "건" })]),
         el("div", { className: "wkgrid" }, shown.map(r => el("div", { className: "wkcard" + (r[8] === "Y" ? " nl-on" : "") }, [
           el("h3", {}, [el("a", { href: safeUrl(r[5]), target: "_blank", rel: "noopener noreferrer", textContent: r[3] })]),
           (r[9] ? el("p", { textContent: r[9] }) : ""),
@@ -1328,14 +1353,19 @@ function renderWeekly(list) {
     list.append(box);
   }
 
-  const by = weeklyBy();
-  if (!by.size) { list.append(el("div", { className: "empty", textContent: "이 주차·구분에는 올린 기사가 없습니다. '오늘의 주요 뉴스'에서 [편집] → [주간 대시보드에 올리기]를 누르면 그 기사의 수집일이 속한 주차에 들어갑니다." })); list.append(learnBox()); return; }
+  const picksMode = state.wkMode === "picks";
+  const by = weeklyGroups();
+  if (picksMode) list.append(el("div", { className: "why wide", textContent: "이 주차에 날마다 '오늘의 주요 뉴스'로 선정된 기사를 주제별로 모두 모았습니다(주간 대시보드에 올리지 않은 기사도 포함). 여기서 바로 중요도·뉴스레터 후보를 지정하거나 주간에 올릴 수 있습니다." }));
+  if (!by.size) {
+    list.append(el("div", { className: "empty", textContent: picksMode ? "이 주차·구분에는 선정된 기사가 없습니다."
+      : "이 주차·구분에는 올린 기사가 없습니다. '오늘의 주요 뉴스'에서 [편집] → [주간 대시보드에 올리기]를 누르면 그 기사의 수집일이 속한 주차에 들어갑니다." }));
+    list.append(learnBox()); return;
+  }
   orderedCats([...by.keys()]).forEach(c => {
     const arr = by.get(c);
-    const shown = state.wkTop2 ? arr.slice(0, 2) : arr;
     list.append(el("section", { className: "wksec" }, [
-      el("div", { className: "hch" }, [el("b", { textContent: c }), el("em", { textContent: "선정 " + arr.length + "건" + (state.wkTop2 ? " 중 상위 " + shown.length + "건" : "") })]),
-      el("div", { className: "wkgrid" }, shown.map(x => newsCard(x.it, "", false, x.day)))]));
+      el("div", { className: "hch" }, [el("b", { textContent: c }), el("em", { textContent: (picksMode ? "일별 선정 " : "선정 ") + arr.length + "건" })]),
+      el("div", { className: "wkgrid" }, arr.map(x => newsCard(x.it, "", false, x.day)))]));
   });
   list.append(learnBox());
 }
