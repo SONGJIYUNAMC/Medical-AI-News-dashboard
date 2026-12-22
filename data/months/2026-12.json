@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-22T10:24:28.738863+09:00",
+ "generated_at": "2026-12-22T11:44:29.083704+09:00",
  "prev_month": "2026-11",
  "collected_days": 22,
  "first_day": "2026-12-01",
  "last_day": "2026-12-22",
- "total": 6077,
+ "total": 6169,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3662,
-  "일간지": 1467,
+  "국내": 3695,
+  "일간지": 1526,
   "해외": 777,
   "정부": 171
  },
@@ -33,8 +33,8 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 369,
-   "일간지": 309,
+   "국내": 402,
+   "일간지": 368,
    "해외": 49,
    "정부": 20
   }
@@ -42,27 +42,33 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1157,
+   "count": 1168,
    "prev": 1237,
-   "delta": -80
+   "delta": -69
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 959,
+   "count": 968,
    "prev": 1103,
-   "delta": -144
+   "delta": -135
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 506,
+   "count": 511,
    "prev": 717,
-   "delta": -211
+   "delta": -206
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 476,
+   "count": 479,
    "prev": 551,
-   "delta": -75
+   "delta": -72
+  },
+  {
+   "name": "일간지 · 연합뉴스",
+   "count": 341,
+   "prev": 0,
+   "delta": 341
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -71,22 +77,16 @@
    "delta": -74
   },
   {
-   "name": "일간지 · 연합뉴스",
-   "count": 323,
-   "prev": 0,
-   "delta": 323
-  },
-  {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 285,
+   "count": 286,
    "prev": 407,
-   "delta": -122
+   "delta": -121
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 274,
+   "count": 278,
    "prev": 439,
-   "delta": -165
+   "delta": -161
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -96,27 +96,27 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 190,
+   "count": 203,
    "prev": 111,
-   "delta": 79
+   "delta": 92
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 175,
+   "count": 182,
    "prev": 116,
-   "delta": 59
+   "delta": 66
   },
   {
    "name": "일간지 · KBS",
-   "count": 152,
+   "count": 155,
    "prev": 0,
-   "delta": 152
+   "delta": 155
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 147,
+   "count": 149,
    "prev": 96,
-   "delta": 51
+   "delta": 53
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -126,21 +126,21 @@
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 95,
+   "count": 99,
    "prev": 96,
-   "delta": -1
+   "delta": 3
+  },
+  {
+   "name": "일간지 · 한겨레",
+   "count": 97,
+   "prev": 87,
+   "delta": 10
   },
   {
    "name": "해외 · 해외 연구·학술",
    "count": 94,
    "prev": 117,
    "delta": -23
-  },
-  {
-   "name": "일간지 · 한겨레",
-   "count": 93,
-   "prev": 87,
-   "delta": 6
   },
   {
    "name": "정부 · 보건복지부",
@@ -150,21 +150,21 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 87,
+   "count": 90,
    "prev": 68,
-   "delta": 19
+   "delta": 22
   },
   {
    "name": "일간지 · JTBC",
-   "count": 85,
+   "count": 86,
    "prev": 52,
-   "delta": 33
+   "delta": 34
   },
   {
    "name": "일간지 · SBS",
-   "count": 70,
+   "count": 74,
    "prev": 0,
-   "delta": 70
+   "delta": 74
   },
   {
    "name": "일간지 · MBC",
@@ -224,68 +224,68 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 257,
+   "count": 262,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 221,
+   "count": 225,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 154,
+   "count": 156,
    "prev": 208,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 101,
+   "count": 102,
    "prev": 114,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 96,
+   "count": 97,
    "prev": 100,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 85,
+   "count": 87,
    "prev": 105,
    "status": ""
   },
   {
    "word": "아산병원",
-   "count": 83,
+   "count": 86,
    "prev": 106,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 72,
+   "count": 73,
    "prev": 42,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 71,
+   "count": 72,
    "prev": 112,
+   "status": ""
+  },
+  {
+   "word": "포럼",
+   "count": 67,
+   "prev": 97,
    "status": ""
   },
   {
    "word": "분당서울대",
    "count": 67,
    "prev": 81,
-   "status": ""
-  },
-  {
-   "word": "포럼",
-   "count": 65,
-   "prev": 97,
    "status": ""
   },
   {
@@ -314,21 +314,21 @@
   },
   {
    "word": "세미나",
-   "count": 53,
+   "count": 54,
    "prev": 68,
    "status": ""
+  },
+  {
+   "word": "질병관리청",
+   "count": 53,
+   "prev": 18,
+   "status": "급증"
   },
   {
    "word": "심평원",
    "count": 51,
    "prev": 58,
    "status": ""
-  },
-  {
-   "word": "질병관리청",
-   "count": 51,
-   "prev": 18,
-   "status": "급증"
   },
   {
    "word": "의료법",
@@ -2112,15 +2112,15 @@
     "importance": 39
    },
    {
-    "title": "배경훈 \"모두의 AI에 피클 연동 검토…양자내성암호 앞당길 것\"",
-    "link": "https://www.yna.co.kr/view/AKR20261216104300017?input=1195m",
-    "date": "2026-12-16",
+    "title": "심장·폐 기본검사 한 번으로 AI활용해 ‘노쇠’까지 짚어낸다",
+    "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500019?wlog_tag3=naver",
+    "date": "2026-12-21",
     "category": "국내 의료기관",
     "region": "국내",
-    "score": 9,
-    "similar_count": 12,
-    "source": "yna.co.kr",
-    "importance": 36
+    "score": 12,
+    "similar_count": 11,
+    "source": "seoul.co.kr",
+    "importance": 37
    }
   ],
   "국내 · 학술·연구·행사": [
@@ -2171,6 +2171,17 @@
     "importance": 11
    },
    {
+    "title": "“아이에게 새로운 희망을”…우즈베키스탄 구순구개열 환자 도운 한국 의료진",
+    "link": "https://www.donga.com/news/Society/article/all/20261222/135245268/2",
+    "date": "2026-12-22",
+    "category": "동아일보",
+    "region": "일간지",
+    "score": 8,
+    "similar_count": 0,
+    "source": "donga.com",
+    "importance": 11
+   },
+   {
     "title": "심장·폐 검사했는데 노쇠까지 보인다…AI가 발견한 새로운 가능성",
     "link": "https://www.donga.com/news/It/article/all/20261221/135237660/2",
     "date": "2026-12-21",
@@ -2180,17 +2191,6 @@
     "similar_count": 0,
     "source": "donga.com",
     "importance": 11
-   },
-   {
-    "title": "AI로 취약계층 찾고 암환자 마음까지 돌본다…고려대병원 의료사회복지 수련 20년",
-    "link": "https://www.donga.com/news/It/article/all/20261211/135182066/2",
-    "date": "2026-12-11",
-    "category": "동아일보",
-    "region": "일간지",
-    "score": 7,
-    "similar_count": 0,
-    "source": "donga.com",
-    "importance": 10
    }
   ],
   "일간지 · 조선일보": [
@@ -2217,8 +2217,8 @@
     "importance": 10
    },
    {
-    "title": "SK바이오팜, 방사성 의약품 임상 1상 첫 환자 투여",
-    "link": "https://www.chosun.com/economy/science/2026/12/22/MY2TQODFGQYTOYLFMI2TMNBVGQ/",
+    "title": "[인터뷰] 김법민 범부처의료기기연구개발사업단장 “국가 R&D, 10년은 지원해야 글로벌 기업 나온다”",
+    "link": "https://www.chosun.com/economy/science/2026/12/22/GUYGEMBXG5SDINRXMMYWEMLCME/",
     "date": "2026-12-22",
     "category": "조선일보",
     "region": "일간지",
