@@ -171,6 +171,8 @@
     <label class="toggle"><input type="checkbox" id="rel"> 의료·병원·헬스 관련어 포함 기사만</label>
     <label class="toggle"><input type="checkbox" id="aiT"> 제목에 AI 포함 기사만</label>
     <label class="toggle"><input type="checkbox" id="mergeCo" checked> 같은 기업·같은 날 기사 합치기</label>
+    <label class="toggle"><input type="checkbox" id="allSrc"> 지역·군소 매체 기사도 보기</label>
+    <div class="ghstat" id="srcStat"></div>
     <button class="tab csv" id="csv" type="button">CSV 내려받기</button>
     <h4>GitHub 연결 (선택)</h4>
     <button class="tab csv" id="ghBtn" type="button">토큰 입력/해제</button>
@@ -198,7 +200,7 @@
 <script>
 const REL = /의료|병원|헬스|환자|진료|임상|의사|간호|보건|의약|바이오|건강|health|hospital|clinic|medical|patient/i;
 const AI_T = /(^|[^A-Za-z])AI(?![A-Za-z])|인공지능|딥러닝|머신러닝|생성형|LLM|언어\s?모델|챗\s?GPT|파운데이션\s?모델|디지털의료기기/i;
-const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkTop2: false, wkReg: "국내", mergeCo: true, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
+const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkTop2: false, wkReg: "국내", mergeCo: true, allSrc: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
 function setView(v) { state.today = v === "today"; state.home = v === "weekly"; state.cats = v === "cats"; }
 const $ = id => document.getElementById(id);
 
@@ -394,11 +396,47 @@ function filtered() {
   return merged;
 }
 
+// 수집 대상 매체: 전국 일간지·방송·통신사 / 경제지 / 의학·제약 전문지 / IT·과학 전문지.
+// 여기에 없는 지역신문·군소 인터넷 매체 기사는 기본적으로 숨긴다(사이드바에서 해제 가능).
+const OUTLETS = [
+  // 전국 일간지·방송·통신사
+  "chosun.com", "joongang.co.kr", "joins.com", "donga.com", "hani.co.kr", "khan.co.kr", "hankookilbo.com",
+  "hankooki.com", "seoul.co.kr", "kmib.co.kr", "segye.com", "munhwa.com", "pressian.com", "ohmynews.com",
+  "yna.co.kr", "ytn.co.kr", "kbs.co.kr", "imbc.com", "sbs.co.kr", "jtbc.co.kr", "mbn.co.kr", "tvchosun.com",
+  "ichannela.com", "nocutnews.co.kr", "newsis.com", "news1.kr", "kukinews.com", "dailian.co.kr",
+  "sisajournal.com", "sisain.co.kr", "newdaily.co.kr",
+  // 경제·산업지
+  "hankyung.com", "mk.co.kr", "sedaily.com", "fnnews.com", "edaily.co.kr", "mt.co.kr", "mtn.co.kr",
+  "heraldcorp.com", "asiae.co.kr", "ajunews.com", "etoday.co.kr", "newspim.com", "econovill.com",
+  "thebell.co.kr", "dealsite.co.kr", "biotimes.co.kr", "biospectator.com", "koreabiomed.com", "ekn.kr",
+  "mediatoday.co.kr",
+  // 의학·제약·병원 전문지
+  "medigatenews.com", "medicaltimes.com", "dailymedi.com", "docdocdoc.co.kr", "bosa.co.kr", "medipana.com",
+  "mdtoday.co.kr", "rapportian.com", "medicalworldnews.co.kr", "newsmp.com", "monews.co.kr", "hitnews.co.kr",
+  "dailypharm.com", "pharmnews.com", "yakup.com", "kpanews.co.kr", "kormedi.com", "k-health.com", "hkn24.com",
+  "medifonews.com", "whosaeng.com", "doctorsnews.co.kr", "doctorstimes.com", "kmedinfo.co.kr",
+  "medisobizanews.com", "bokuennews.com", "newsthevoice.com", "monewsmd.com", "mkhealth.co.kr",
+  "medical-tribune.co.kr",
+  // IT·과학 전문지
+  "etnews.com", "zdnet.co.kr", "ddaily.co.kr", "dt.co.kr", "inews24.com", "bloter.net", "aitimes.com",
+  "aitimes.kr", "techm.kr", "byline.network", "platum.kr", "venturesquare.net", "digitaltoday.co.kr",
+  "itworld.co.kr", "ciokorea.com", "thelec.kr", "sciencetimes.co.kr", "dongascience.com", "irobotnews.com",
+  "aving.net", "hellodd.com"];
+const _minorCache = new Map();
+// 주요 일간지·해외·정부 발표·직접 등록 기사는 이 판정을 적용하지 않는다
+function isMinorSrc(it) {
+  if (it.gov || it.press || it.global || it.manual || it.region === "정부") return false;
+  const h = host(it.originallink || it.link);
+  if (!h) return false;
+  if (!_minorCache.has(h)) _minorCache.set(h, !OUTLETS.some(d => h === d || h.endsWith("." + d)));
+  return _minorCache.get(h);
+}
 const regionOf = it => (it.global ? "해외" : "국내");   // 정부 발표·주요 일간지는 국내 뉴스에 함께 들어간다
 const paperOf = it => it.press || "";
-const inRegion = (it, r) => (r === "주요 일간지" ? !!it.press : regionOf(it) === r);   // 일간지 기사는 국내에도, 주요 일간지 칸에도 나온다
+const inRegion = (it, r) => (r === "주요 일간지" ? !!it.press
+  : regionOf(it) === r && (state.allSrc || !isMinorSrc(it)));   // 일간지 기사는 국내에도, 주요 일간지 칸에도 나온다
 const catFor = (it, r) => (r === "주요 일간지" ? (paperOf(it) || "주요 일간지") : catOf(it));
-const REGIONS = ["국내", "해외", "주요 일간지"];
+const REGIONS = ["국내", "주요 일간지", "해외"];
 const todayKST = () => new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const DOW = ds => new Date(ds + "T00:00:00Z").getUTCDay();                 // 0=일, 1=월 … 6=토
 const addDays = (ds, n) => { const d = new Date(ds + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -1477,6 +1515,7 @@ async function loadPeriod() {
   }
   const days = [...new Set(state.items.map(i => i.first_seen).filter(Boolean))].sort().reverse();
   setDayRange();
+  srcStat();
   setTimeout(autoCollectIfStale, 1500);
   const today = todayKST();
   state.defDay = days.includes(today) ? today : (state.period === "n:1" && days.length ? days[0] : "전체");
@@ -1560,6 +1599,22 @@ $("ghBtn").addEventListener("click", () => {
 $("runBtn").addEventListener("click", () => runCollect(true));
 try { if (lsGet("autoRun") === "0") $("autoRun").checked = false; } catch (e) {}
 $("autoRun").addEventListener("change", e => lsSet("autoRun", e.target.checked ? "1" : "0"));
+try { if (lsGet("allSrc") === "1") { state.allSrc = true; $("allSrc").checked = true; } } catch (e) {}
+$("allSrc").addEventListener("change", e => {
+  state.allSrc = e.target.checked; lsSet("allSrc", e.target.checked ? "1" : "0");
+  srcStat(); render();
+});
+// 숨겨진 지역·군소 매체가 몇 곳에서 몇 건인지 알려 준다(추가하고 싶은 매체를 찾기 위해)
+function srcStat() {
+  const e = $("srcStat"); if (!e) return;
+  const m = new Map();
+  state.items.forEach(it => { if (isMinorSrc(it)) { const h = host(it.originallink || it.link); m.set(h, (m.get(h) || 0) + 1); } });
+  const n = [...m.values()].reduce((a, b) => a + b, 0);
+  if (!n) { e.textContent = ""; return; }
+  const top = [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([h, c]) => `${h} ${c}`).join(", ");
+  e.textContent = state.allSrc ? `지역·군소 매체 ${n.toLocaleString()}건 포함해서 보는 중`
+    : `지역·군소 매체 ${n.toLocaleString()}건 숨김 (${m.size}곳) · 많은 곳: ${top}`;
+}
 if (ghTok()) ghStatus("GitHub 연결됨");
 fbInit();
 if (!fbDb) getJson("data/overrides.json").catch(() => null).then(o => { ovLoad(o); if (state.items.length) render(); });
