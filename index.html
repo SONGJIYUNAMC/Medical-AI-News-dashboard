@@ -143,6 +143,10 @@
 .why{margin-top:8px;font-size:12px;color:var(--muted)}
 .homemore{margin-top:auto;font:inherit;font-size:13px;font-weight:700;color:var(--teal);background:none;border:0;border-top:1px solid var(--line);padding:12px 0 0;cursor:pointer;display:flex;justify-content:space-between;width:100%;margin-top:14px}
 @media(max-width:800px){.homegrid{grid-template-columns:1fr}}
+.usedline{display:flex;align-items:center;gap:8px;margin:2px 0 8px;flex-wrap:wrap}
+.usedline .u-tag{background:#166534;color:#fff;font-weight:700;font-size:13px;padding:3px 10px;border-radius:8px}
+.usedline .u-wk{font-size:12.5px;color:var(--mut)}
+@media (prefers-color-scheme: dark){.usedline .u-tag{background:#2f7a52}}
 .pressline{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
 .pressline .pl-tag{background:var(--navy);color:#fff;font-weight:700;font-size:14px;letter-spacing:-.2px;padding:3px 12px;border-radius:8px}
 .pressline .pl-name{font-weight:600;font-size:14px;color:var(--navy)}
@@ -725,7 +729,7 @@ function fbInit() {
   fbDb.collection("weeks").onSnapshot(snap => {
     const sn = {};
     snap.forEach(d => { const x = d.data(); if (!x.w) return; let rows = []; try { rows = JSON.parse(x.rows || "[]"); } catch (e) {} if (rows.length) sn[x.w] = { w: x.w, t: x.t || 0, rows }; });
-    state.snap = sn; snapSaveLocal(); done(snap);
+    state.snap = sn; state._used = null; snapSaveLocal(); done(snap);
   }, bad);
   fbDb.collection("pins").onSnapshot(snap => {
     const pin = {}; snap.forEach(d => { const x = d.data(); if (x.k && Array.isArray(x.keys)) pin[x.k] = x.keys; });
@@ -955,6 +959,16 @@ function wkBtn(it) {   // 주간 대시보드에 올리기 / 내리기
   return b;
 }
 // 주요 일간지 기사는 제목 아래에 크게 표시한다
+// 이미 뉴스레터로 쓴 기사임을 카드에 표시하고, 거기서 바로 그 주차 확정을 해제할 수 있게 한다
+function usedLine(it) {
+  const u = usedOf(it);
+  if (!u) return [];
+  const b = el("button", { type: "button", className: "tab mini", textContent: "확정 해제" });
+  b.onclick = () => { if (confirm(`${nlLabel(u.w)} 확정을 해제하면 그 주차 대시보드가 다시 수정 가능한 상태가 되고, 이 표시도 사라집니다.`)) snapSet(u.w, []); };
+  return [el("div", { className: "usedline" }, [
+    el("span", { className: "u-tag", textContent: u.nl ? "기사로 씀" : "확정본 포함" }),
+    el("span", { className: "u-wk", textContent: nlLabel(u.w) + " 확정" }), b])];
+}
 const pressLine = it => (it.press
   ? [el("div", { className: "pressline" }, [el("span", { className: "pl-tag", textContent: "주요 일간지" }),
       el("span", { className: "pl-name", textContent: it.source || it.press })])]
@@ -981,7 +995,7 @@ function newsCard(it, pk, pinnable, dayChip) {
     pinSet(pk, cur.slice(-2));
   };
   return el("div", { className: "wkcard" + (state.ov.nl[ovKey(it)] ? " nl-on" : "") }, [
-    el("h3", {}, [a]), ...pressLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""),
+    el("h3", {}, [a]), ...pressLine(it), ...usedLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""),
     el("div", { className: "foot" }, meta),
     ...(it._co ? [coBox(it)] : []),
     ...(pinned ? [el("div", { className: "why", textContent: "직접 고정한 대표 기사" })] : (im.why.length ? [el("div", { className: "why", textContent: "판단 근거: " + im.why.join(" · ") })] : [])),
@@ -1077,6 +1091,18 @@ function csvRow(it, day) {
 // ---------- 주간 확정(스냅샷) ----------
 const snapWeek = () => state.nlWeek || "";
 const snapOf = w => (w && state.snap[w] && state.snap[w].rows && state.snap[w].rows.length ? state.snap[w] : null);
+// 확정본에 들어간 기사 = 이미 뉴스레터로 쓴 기사. 링크로 찾을 수 있게 모아 둔다
+function usedMap() {
+  if (state._used) return state._used;
+  const m = {};
+  Object.values(state.snap || {}).forEach(sn => (sn.rows || []).forEach(r => {
+    const k = r[5]; if (!k) return;
+    const cur = m[k];
+    if (!cur || (!cur.nl && r[8] === "Y") || cur.w < sn.w) m[k] = { w: sn.w, nl: r[8] === "Y" };
+  }));
+  return (state._used = m);
+}
+const usedOf = it => usedMap()[ovKey(it)];
 function snapRowsFor(week) {   // 이 주에 올린 기사 전부(국내+해외+주요 일간지)를 표 한 줄씩으로
   const rows = [];
   REGIONS.forEach(region => {
@@ -1087,6 +1113,7 @@ function snapRowsFor(week) {   // 이 주에 올린 기사 전부(국내+해외+
 }
 function snapSet(w, rows) {
   if (rows && rows.length) state.snap[w] = { w, t: Date.now(), rows }; else delete state.snap[w];
+  state._used = null;
   snapSaveLocal();
   if (fbDb) fbWrite("weeks", w, { w, rows: JSON.stringify(rows || []), n: (rows || []).length });
   render();
@@ -1247,14 +1274,21 @@ function renderWeekly(list) {
     x.onclick = () => { state.wkReg = v; render(); }; return x; }));
   const nws = nlWeeks();
   if (!nws.includes(state.nlWeek)) state.nlWeek = nws[0] || "";
-  const nsel = el("select", { ariaLabel: "주간 선택" }, nws.map(id => el("option", { value: id, textContent: nlLabel(id) + (id === nws[0] ? " (이번 주)" : "") })));
+  const nsel = el("select", { ariaLabel: "주간 선택" }, nws.map(id => el("option", { value: id,
+    textContent: nlLabel(id) + (id === nws[0] ? " (이번 주)" : "") + (snapOf(id) ? " ✓확정" : "") })));
   nsel.value = state.nlWeek;
   nsel.onchange = () => { state.nlWeek = nsel.value; render(); };
   const wkName = () => state.nlWeek || "week";
   const rg = () => (state.wkReg === "해외" ? "GL" : "KR");
   const wkCsv = csvBtn("주간 CSV 내려받기", () => { const rows = weeklyRows(false); if (!rows.length) { alert("내려받을 선정 기사가 없습니다."); return; } csvSave(`weekly_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
   const wkNl = csvBtn("뉴스레터 후보만 CSV", () => { const rows = weeklyRows(true); if (!rows.length) { alert("뉴스레터 후보로 체크된 선정 기사가 없습니다."); return; } csvSave(`newsletter_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
-  list.append(el("div", { className: "wkhead" }, [el("h2", { textContent: "주간 대시보드" }), nsel, wchips, tg, wkCsv, wkNl, more]));
+  const head0 = [el("h2", { textContent: "주간 대시보드" }), nsel, wchips, tg, wkCsv, wkNl, more];
+  if (snapOf(state.nlWeek)) {     // 이미 기사로 쓴 주차: 어디서든 바로 보이고 해제할 수 있게
+    const ub = el("button", { type: "button", className: "tab", textContent: "확정 해제" });
+    ub.onclick = () => { if (confirm(`${nlLabel(state.nlWeek)} 확정을 해제하고 다시 수정 가능한 상태로 돌아갑니다.`)) snapSet(state.nlWeek, []); };
+    head0.splice(2, 0, el("span", { className: "chip imp3", textContent: "확정됨 · 기사 작성 완료" }), ub);
+  }
+  list.append(el("div", { className: "wkhead" }, head0));
   list.append(el("div", { className: "why wide", textContent: `뉴스레터 대상 기간: ${nlLabel(state.nlWeek)} (화요일 ~ 다음 월요일 오전 수집분, 월요일 수집분에는 토·일 기사 포함). '오늘의 주요 뉴스'에서 [편집] → [주간 대시보드에 올리기]를 누르거나 뉴스레터 후보로 체크한 기사만 모입니다.` }));
 
   if (state.nlLoaded !== state.nlWeek) {   // 이 주를 포함하는 주차 파일을 불러온 뒤 다시 그린다
@@ -1435,7 +1469,7 @@ function render() {
     tgl.onclick = () => { const on = more.style.display === "none"; more.style.display = on ? "" : "none"; tgl.textContent = on ? "닫기" : "편집"; };
     head.append(tgl);
     list.append(el("article", { className: (it.similar_count ? "hi" : "") + (state.ov.nl[ovKey(it)] ? " nl-on" : "") },
-      [el("h2", {}, [a]), ...pressLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""), head, ...(it._co ? [coBox(it)] : []), more]));
+      [el("h2", {}, [a]), ...pressLine(it), ...usedLine(it), (it.summary ? el("p", { textContent: it.summary }) : ""), head, ...(it._co ? [coBox(it)] : []), more]));
   });
 }
 
