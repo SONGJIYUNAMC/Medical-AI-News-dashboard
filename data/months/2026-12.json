@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-23T07:08:40.732505+09:00",
+ "generated_at": "2026-12-23T07:28:07.259299+09:00",
  "prev_month": "2026-11",
  "collected_days": 23,
  "first_day": "2026-12-01",
  "last_day": "2026-12-23",
- "total": 6549,
+ "total": 6563,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3838,
-  "일간지": 1724,
-  "해외": 807,
-  "정부": 180
+  "국내": 3840,
+  "일간지": 1729,
+  "해외": 810,
+  "정부": 184
  },
  "weekly": {
   "2026-W49": {
@@ -33,18 +33,18 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 545,
-   "일간지": 566,
-   "해외": 79,
-   "정부": 29
+   "국내": 547,
+   "일간지": 571,
+   "해외": 82,
+   "정부": 33
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1214,
+   "count": 1215,
    "prev": 1237,
-   "delta": -23
+   "delta": -22
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -66,9 +66,9 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 367,
+   "count": 370,
    "prev": 0,
-   "delta": 367
+   "delta": 370
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -78,9 +78,9 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 298,
+   "count": 299,
    "prev": 407,
-   "delta": -109
+   "delta": -108
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -90,9 +90,9 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 264,
+   "count": 266,
    "prev": 238,
-   "delta": 26
+   "delta": 28
   },
   {
    "name": "일간지 · 조선일보",
@@ -144,21 +144,21 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 99,
+   "count": 100,
    "prev": 117,
-   "delta": -18
-  },
-  {
-   "name": "일간지 · JTBC",
-   "count": 96,
-   "prev": 52,
-   "delta": 44
+   "delta": -17
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 96,
+   "count": 100,
    "prev": 12,
-   "delta": 84
+   "delta": 88
+  },
+  {
+   "name": "일간지 · JTBC",
+   "count": 98,
+   "prev": 52,
+   "delta": 46
   },
   {
    "name": "일간지 · SBS",
@@ -224,13 +224,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 275,
+   "count": 277,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 239,
+   "count": 238,
    "prev": 202,
    "status": ""
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "포럼",
-   "count": 70,
+   "count": 72,
    "prev": 97,
    "status": ""
   },
@@ -568,6 +568,39 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "2027년도 의사자 유족에 대한 보상금 고시",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493164&act=view",
+   "date": "2026-12-22",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493159&act=view",
+   "date": "2026-12-22",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493144&act=view",
+   "date": "2026-12-22",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "[보도참고] 식약처, 바이오의약품 공동심사 ‘OPEN’ 활성화 나선다",
    "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50620",
@@ -1176,6 +1209,17 @@
    "importance": 0
   },
   {
+   "title": "고령화·기후위기 등으로 달라지는 건강위험, 한발 앞서 읽고 대비",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493147&act=view",
+   "date": "2026-12-22",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmlrRHRfWmp1d2pCVVRmX3JYMUxHeHZuU3gwMkJZeHJyRUpuM2NzYWhYSWVzQzBnSnlPdzlfNGowSWhqclgyQWt5b0lJTDdVeTg1WEdXNDNTeFBZclhNcEtfN0dDcEdIWEs5NXMxNjBvRmRRcnZ2MzNZZlZEeHRjWUc3M1h5RExuZUMzUW1RZ0puVl8zQ0Q2SXJEOA?oc=5",
    "date": "2026-12-22",
@@ -1460,17 +1504,6 @@
    "similar_count": 1,
    "source": "국가인공지능전략위원회",
    "importance": 2
-  },
-  {
-   "title": "(정부합동)[보도자료] '제각각 바이오' 바꾼다 데이터 한 곳에 모으고, 거점 클러스터 지정",
-   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50612",
-   "date": "2026-12-16",
-   "category": "식품의약품안전처",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "식품의약품안전처",
-   "importance": 0
   }
  ],
  "important_domestic": [
@@ -2195,6 +2228,17 @@
   ],
   "일간지 · 조선일보": [
    {
+    "title": "의료계 다시 부글부글…특사경 이어 비대면진료 놓고 정부와 대립",
+    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/23/2CYRAKBYYBDRZDQAEAHAFGXN2A/",
+    "date": "2026-12-23",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 8,
+    "similar_count": 0,
+    "source": "biz.chosun.com",
+    "importance": 11
+   },
+   {
     "title": "큰 병원은 중증환자·지역 병원은 필수진료…공공의료 역할 나눈다",
     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/04/M7L4B6L5WFFPNLS55V3L27PQQ4/",
     "date": "2026-12-04",
@@ -2209,17 +2253,6 @@
     "title": "식약처, AI 가짜 의사 광고 금지…의료기기 제조·수입업체 최대 6개월 판매 정지",
     "link": "https://www.chosun.com/national/welfare-medical/2026/12/10/KBVCS4OBENBMPDWI4EPC2H6DCU/",
     "date": "2026-12-10",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 7,
-    "similar_count": 0,
-    "source": "chosun.com",
-    "importance": 10
-   },
-   {
-    "title": "연명의료 중단 시기, 임종 직전서 사망 수개월 전으로 확대 권고",
-    "link": "https://www.chosun.com/economy/science/2026/12/22/MQYTCNRTMVTGKNRVGZTGIMTFHA/",
-    "date": "2026-12-22",
     "category": "조선일보",
     "region": "일간지",
     "score": 7,
