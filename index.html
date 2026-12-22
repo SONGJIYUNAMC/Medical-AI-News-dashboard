@@ -728,7 +728,7 @@ function fbInit() {
   }, bad);
   fbDb.collection("weeks").onSnapshot(snap => {
     const sn = {};
-    snap.forEach(d => { const x = d.data(); if (!x.w) return; let rows = []; try { rows = JSON.parse(x.rows || "[]"); } catch (e) {} if (rows.length) sn[x.w] = { w: x.w, t: x.t || 0, rows }; });
+    snap.forEach(d => { const x = d.data(); if (!x.w) return; let rows = []; try { rows = JSON.parse(x.rows || "[]"); } catch (e) {} if (rows.length) sn[x.w] = { w: x.w, t: x.t || 0, rows, done: x.done ? 1 : 0 }; });
     state.snap = sn; state._used = null; snapSaveLocal(); done(snap);
   }, bad);
   fbDb.collection("pins").onSnapshot(snap => {
@@ -760,6 +760,13 @@ function fbWrite(coll, key, data) {
     if (e.message === "cancel") return;
     const code = e.code || e.message;
     // 규칙이 아직 최신이 아니면 새 항목(ww) 때문에 저장 전체가 거부된다 → 그 항목만 빼고 한 번 더 시도
+    if (code === "permission-denied" && "done" in data) {   // 규칙이 아직 최신이 아닐 때
+      const { done, ...rest } = data;
+      return put(rest).then(() => {
+        fbStatus("저장됨(작성 완료 표시는 이 브라우저에만)");
+        saveWarn("'뉴스레터 작성 완료' 표시가 공유 저장에는 기록되지 않았습니다(이 브라우저에는 남습니다). Firebase 콘솔 → Firestore Database → 규칙에 최신 firestore.rules 를 게시하면 해결됩니다.");
+      }).catch(() => failed(code));
+    }
     if (code === "permission-denied" && "ww" in data) {
       const { ww, ...rest } = data;
       return put(rest).then(() => {
@@ -963,11 +970,13 @@ function wkBtn(it) {   // 주간 대시보드에 올리기 / 내리기
 function usedLine(it) {
   const u = usedOf(it);
   if (!u) return [];
-  const b = el("button", { type: "button", className: "tab mini", textContent: "확정 해제" });
-  b.onclick = () => { if (confirm(`${nlLabel(u.w)} 확정을 해제하면 그 주차 대시보드가 다시 수정 가능한 상태가 되고, 이 표시도 사라집니다.`)) snapSet(u.w, []); };
+  const frozen = !!snapFrozen(u.w);
+  const b = el("button", { type: "button", className: "tab mini", textContent: frozen ? "확정 해제" : "기록 삭제" });
+  b.onclick = () => { if (confirm(frozen ? `${nlLabel(u.w)} 확정을 해제하면 그 주차 대시보드가 다시 수정 가능한 상태가 되고, 이 표시도 사라집니다.`
+    : `${nlLabel(u.w)} 확정 기록을 지웁니다. 이 표시도 사라집니다.`)) snapSet(u.w, []); };
   return [el("div", { className: "usedline" }, [
     el("span", { className: "u-tag", textContent: u.nl ? "기사로 씀" : "확정본 포함" }),
-    el("span", { className: "u-wk", textContent: nlLabel(u.w) + " 확정" }), b])];
+    el("span", { className: "u-wk", textContent: nlLabel(u.w) + (snapFrozen(u.w) ? " 확정" : " 뉴스레터 발행") }), b])];
 }
 const pressLine = it => (it.press
   ? [el("div", { className: "pressline" }, [el("span", { className: "pl-tag", textContent: "주요 일간지" }),
@@ -1103,6 +1112,19 @@ function usedMap() {
   return (state._used = m);
 }
 const usedOf = it => usedMap()[ovKey(it)];
+// 확정본이 아직 '작성 완료' 전이면 그 주차 화면은 고정된다. 작성 완료를 누르면 기록만 남고 고정은 풀린다
+const snapFrozen = w => { const sn = snapOf(w); return sn && !sn.done ? sn : null; };
+function snapDone(w) {
+  const sn = snapOf(w); if (!sn) return;
+  const nlKeys = (sn.rows || []).filter(r => r[8] === "Y").map(r => r[5]).filter(k => state.ov.nl[k]);
+  if (!confirm(`${nlLabel(w)} 뉴스레터 작성 완료로 표시합니다.\n\n· 확정본 기록과 '기사로 씀' 표시는 그대로 남습니다\n· 주간 대시보드 고정이 풀려 다음 주 후보를 다시 고를 수 있습니다` +
+    (nlKeys.length ? `\n· 이 주차 뉴스레터 후보 체크 ${nlKeys.length}건은 해제됩니다` : ""))) return;
+  state.snap[w] = { ...sn, done: 1, doneT: Date.now() };
+  state._used = null; snapSaveLocal();
+  if (fbDb) fbWrite("weeks", w, { w, rows: JSON.stringify(sn.rows || []), n: (sn.rows || []).length, done: 1 });
+  nlKeys.forEach(k => markSet(k, "nl", false));     // 후보 체크를 비워 다음 주차를 깨끗하게 시작
+  render();
+}
 function snapRowsFor(week) {   // 이 주에 올린 기사 전부(국내+해외+주요 일간지)를 표 한 줄씩으로
   const rows = [];
   REGIONS.forEach(region => {
@@ -1275,7 +1297,7 @@ function renderWeekly(list) {
   const nws = nlWeeks();
   if (!nws.includes(state.nlWeek)) state.nlWeek = nws[0] || "";
   const nsel = el("select", { ariaLabel: "주간 선택" }, nws.map(id => el("option", { value: id,
-    textContent: nlLabel(id) + (id === nws[0] ? " (이번 주)" : "") + (snapOf(id) ? " ✓확정" : "") })));
+    textContent: nlLabel(id) + (id === nws[0] ? " (이번 주)" : "") + (snapFrozen(id) ? " ✓확정" : snapOf(id) ? " ✓작성완료" : "") })));
   nsel.value = state.nlWeek;
   nsel.onchange = () => { state.nlWeek = nsel.value; render(); };
   const wkName = () => state.nlWeek || "week";
@@ -1283,10 +1305,14 @@ function renderWeekly(list) {
   const wkCsv = csvBtn("주간 CSV 내려받기", () => { const rows = weeklyRows(false); if (!rows.length) { alert("내려받을 선정 기사가 없습니다."); return; } csvSave(`weekly_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
   const wkNl = csvBtn("뉴스레터 후보만 CSV", () => { const rows = weeklyRows(true); if (!rows.length) { alert("뉴스레터 후보로 체크된 선정 기사가 없습니다."); return; } csvSave(`newsletter_${wkName()}_${rg()}.csv`, CSV_HEAD, rows); });
   const head0 = [el("h2", { textContent: "주간 대시보드" }), nsel, wchips, tg, wkCsv, wkNl, more];
-  if (snapOf(state.nlWeek)) {     // 이미 기사로 쓴 주차: 어디서든 바로 보이고 해제할 수 있게
+  if (snapFrozen(state.nlWeek)) {     // 확정 상태: 작성 완료 처리나 해제를 어디서든 할 수 있게
+    const db = el("button", { type: "button", className: "tab primary", textContent: "뉴스레터 작성 완료" });
+    db.onclick = () => snapDone(state.nlWeek);
     const ub = el("button", { type: "button", className: "tab", textContent: "확정 해제" });
     ub.onclick = () => { if (confirm(`${nlLabel(state.nlWeek)} 확정을 해제하고 다시 수정 가능한 상태로 돌아갑니다.`)) snapSet(state.nlWeek, []); };
-    head0.splice(2, 0, el("span", { className: "chip imp3", textContent: "확정됨 · 기사 작성 완료" }), ub);
+    head0.splice(2, 0, el("span", { className: "chip imp3", textContent: "확정됨 (화면 고정)" }), db, ub);
+  } else if (snapOf(state.nlWeek)) {
+    head0.splice(2, 0, el("span", { className: "chip", textContent: "뉴스레터 작성 완료" }));
   }
   list.append(el("div", { className: "wkhead" }, head0));
   list.append(el("div", { className: "why wide", textContent: `뉴스레터 대상 기간: ${nlLabel(state.nlWeek)} (화요일 ~ 다음 월요일 오전 수집분, 월요일 수집분에는 토·일 기사 포함). '오늘의 주요 뉴스'에서 [편집] → [주간 대시보드에 올리기]를 누르거나 뉴스레터 후보로 체크한 기사만 모입니다.` }));
@@ -1297,7 +1323,7 @@ function renderWeekly(list) {
     return;
   }
 
-  const wk = snapWeek(), sn = snapOf(wk);
+  const wk = snapWeek(), sn = snapFrozen(wk), rec = snapOf(wk);
   const snRows = sn ? sn.rows : null;
   const cands = snRows ? snRows.filter(r => r[8] === "Y") : (state.nlItems || []).filter(it => state.ov.nl[ovKey(it)]).sort(better);
   const cp = el("details", { className: "candbox", open: true }, [el("summary", { textContent: `뉴스레터 후보 ${cands.length}건` + (sn ? " (확정본)" : "") })]);
@@ -1305,10 +1331,17 @@ function renderWeekly(list) {
   // 확정 버튼 · 엑셀 초안 (목록 맨 위)
   const topRow = el("div", { className: "editrow" }, []);
   if (sn) {
+    const dn = el("button", { type: "button", className: "tab primary", textContent: "뉴스레터 작성 완료" });
+    dn.onclick = () => snapDone(wk);
     const un = el("button", { type: "button", className: "tab", textContent: "확정 해제" });
     un.onclick = () => { if (confirm(`${nlLabel(wk)} 확정을 해제하고 다시 수정 가능한 상태로 돌아갑니다.`)) snapSet(wk, []); };
     topRow.append(el("span", { className: "chip imp3", textContent: nlLabel(wk) + " 확정됨" }),
-      el("span", { className: "why", textContent: fmtDate(new Date(sn.t).toISOString()) + " 기준 · 선정 " + sn.rows.length + "건" }), un);
+      el("span", { className: "why", textContent: fmtDate(new Date(sn.t).toISOString()) + " 기준 · 선정 " + sn.rows.length + "건" }), dn, un);
+  } else if (rec) {
+    const un = el("button", { type: "button", className: "tab", textContent: "확정 기록 삭제" });
+    un.onclick = () => { if (confirm(`${nlLabel(wk)} 확정 기록을 지웁니다. 기사에 붙은 '기사로 씀' 표시도 사라집니다.`)) snapSet(wk, []); };
+    topRow.append(el("span", { className: "chip", textContent: nlLabel(wk) + " 뉴스레터 작성 완료" }),
+      el("span", { className: "why", textContent: "확정본 " + rec.rows.length + "건은 기록으로 남아 있고, 후보는 다시 고를 수 있습니다." }), un);
   } else {
     const fx = el("button", { type: "button", className: "tab primary", textContent: "이번 주 확정" });
     fx.onclick = () => snapConfirm(wk);

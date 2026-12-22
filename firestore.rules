@@ -31,10 +31,11 @@ service cloud.firestore {
     match /weeks/{id} {
       allow read: if true;
       allow create, update: if request.auth != null
-        && request.resource.data.keys().hasOnly(['w', 'rows', 'n', 't'])
+        && request.resource.data.keys().hasOnly(['w', 'rows', 'n', 't', 'done'])
         && request.resource.data.w is string && request.resource.data.w.size() < 20
         && request.resource.data.rows is string && request.resource.data.rows.size() < 900000
-        && (!('n' in request.resource.data) || request.resource.data.n is int);
+        && (!('n' in request.resource.data) || request.resource.data.n is int)
+        && (!('done' in request.resource.data) || request.resource.data.done is int);
       allow delete: if false;
     }
   }
