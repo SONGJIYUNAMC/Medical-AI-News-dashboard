@@ -1,7 +1,7 @@
 {
   "window": "1d",
   "hours": 24,
-  "max_per_paper": 25,
+  "max_per_paper": 30,
   "papers": [
     {
       "name": "조선일보",
@@ -189,8 +189,8 @@
     "부동산 시세",
     "로또"
   ],
-  "note": "feeds 가 있는 신문사는 RSS 로, 없거나 실패하면 Google News site: 검색으로 수집. 키워드는 기사 '제목'에서 찾고, keywords_weak(AI·인공지능)은 keywords_strong 과 함께 있을 때만 수집한다.",
-  "match": "title",
+  "note": "feeds 가 있는 신문사는 RSS 로, 없거나 실패하면 Google News site: 검색으로 수집(성공해도 보완 검색 1회). 키워드는 제목과 본문 요약에서 찾고, AI·인공지능 단독도 수집한다(주요 일간지 한정).",
+  "match": "title+summary",
   "keywords_strong": [
     "의료",
     "의료진",

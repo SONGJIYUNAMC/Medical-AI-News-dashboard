@@ -178,12 +178,14 @@ def fetch(query, window, session):
                "pubDate": pub.astimezone(KST)}
 
 
-def kw_hits(title, strong, weak):
-    """제목에서 키워드를 찾는다. AI·인공지능(weak)만 걸린 기사는 의료·정부 키워드(strong)가 함께 있어야 수집."""
-    s_hit = [k for k in strong if k in title]
-    if not s_hit:
-        return []
-    return s_hit + [k for k in weak if k in title]
+def kw_hits(text, strong, weak):
+    """제목이든 본문 요약이든 키워드가 하나라도 있으면 수집(AI·인공지능 단독도 인정)."""
+    return [k for k in strong if k in text] + [k for k in weak if k in text]
+
+
+def kw_score(hits, strong):
+    """의료·정부 키워드에 가중치를 둬, 건수 제한에 걸릴 때 관련 기사가 먼저 남도록."""
+    return sum(2 if h in strong else 1 for h in hits)
 
 
 def main():
@@ -213,11 +215,11 @@ def main():
                     for a in items:
                         if a["pubDate"] < cutoff:
                             continue
-                        hits = kw_hits(a["title"], strong, weak)   # 제목 기준, AI 단독 기사는 제외
+                        hits = kw_hits(a["title"] + " " + a.get("summary", ""), strong, weak)   # 제목·본문 요약 모두 확인
                         if not hits:
                             dropped += 1
                             continue
-                        if any(p.search(a["title"]) for p in excl):
+                        if any(p.search(a["title"] + " " + a.get("summary", "")) for p in excl):
                             dropped += 1
                             continue
                         if any(r["link"] == a["link"] for r in got) or \
@@ -248,7 +250,7 @@ def main():
                     errors.append({"query": f"{name} 보완 검색", "error": str(e)[:120]})
                 time.sleep(1.5)
             if feed_ok and got:
-                got.sort(key=lambda a: a["pubDate"], reverse=True)
+                got.sort(key=lambda a: (kw_score(a.get("queries", []), strong), a["pubDate"]), reverse=True)
                 for a in got[: int(cfg.get("max_per_paper", 40))]:
                     results.append({"title": a["title"], "link": a["link"], "originallink": a["link"],
                                     "summary": a.get("summary", ""), "pubDate": a["pubDate"].isoformat(),
@@ -288,7 +290,7 @@ def main():
                     errors.append({"query": f"{name} ({'/'.join(group[:2])}…)", "error": str(e)[:150]})
                     print(f"[WARN] {name} {group[:2]}: {e}", file=sys.stderr)
                 time.sleep(1.5)
-            got.sort(key=lambda a: a["pubDate"], reverse=True)
+            got.sort(key=lambda a: (kw_score(a.get("queries", []), strong), a["pubDate"]), reverse=True)
             for a in got[: int(cfg.get("max_per_paper", 40))]:
                 results.append({"title": a["title"], "link": a["link"], "originallink": a["link"],
                                 "summary": "", "pubDate": a["pubDate"].isoformat(),
