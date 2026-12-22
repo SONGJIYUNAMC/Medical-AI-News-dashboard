@@ -245,6 +245,13 @@ const IMP_RULES = [
   ["노이즈", -2, /주가|증시|목표주가|투자\s?유치|지분|공모|코스닥|수주|채용|이벤트|할인|프로모션|분양|부동산|화장품|뷰티|건기식/]
 ];
 
+// 주요 일간지 기사 가중치: AI·기술, 데이터, 규제·법안, 수가·급여 주제를 끌어올린다
+const PRESS_W = [
+  ["AI·기술", /(?<![A-Za-z])AI(?![A-Za-z])|인공지능|생성형|LLM|알고리즘|디지털|기술|로봇|반도체|클라우드|플랫폼|소프트웨어|자동화/i],
+  ["데이터", /데이터|빅데이터|의료정보|전자의무기록|EMR|EHR|정보화|마이데이터|개인정보|가명정보|표준화/i],
+  ["규제·법안", /규제|법안|입법|법률|개정|제정|시행령|시행규칙|고시|지침|제도|가이드라인|허가|인증|심의|국회|상임위|복지위|과방위|정책|샌드박스/],
+  ["수가·급여", /수가|급여|비급여|건강보험|실손|보험\s?적용|심사|청구|진료비|재정|예산|지원금|등재|신의료기술/]];
+
 // ---- 직접 지정(중요도·대표 기사·카테고리): 이 브라우저에 저장, 내보내기 파일(data/overrides.json)로 공유 ----
 const OV_KEY = "newsOverrides";
 state.ov = { t: 0, imp: {}, pin: {}, cat: {}, nl: {}, ti: {}, wk: {}, ww: {} };
@@ -375,6 +382,14 @@ function impAuto(it) {
   for (const [name, w, rx] of IMP_RULES) {
     const v = rx.test(t) ? 2 : rx.test(s) ? 1 : 0;
     if (v) { const c = w * v / 2; sc += c; if (c > 0) hit.push([name, c]); }
+  }
+  if (it.press) {                       // 주요 일간지: 핵심 주제면 가산, 그 외 일반 기사면 소폭 감산
+    const pw = PRESS_W.filter(([, rx]) => rx.test(t) || rx.test(s));
+    const med = REL.test(t) || REL.test(s);         // 의료와 닿아 있으면 가산을 온전히, 아니면 절반만
+    if (pw.length) {
+      const c = Math.min(4, 1.5 + 1.5 * pw.length) * (med ? 1 : 0.5);
+      sc += c; hit.push(["일간지 " + pw.map(x => x[0]).join("·") + (med ? "" : "(의료 외)"), c]);
+    } else sc -= 1;
   }
   hit.sort((a, b) => b[1] - a[1]);
   return (it._imp = { sc, lv: sc >= 7 ? 3 : sc >= 5 ? 2 : 0, why: hit.slice(0, 3).map(h => h[0]).filter(n => n !== "AI명시") });
