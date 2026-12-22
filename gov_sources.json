@@ -6,19 +6,22 @@
       "agency": "과학기술정보통신부",
       "board": "보도자료",
       "url": "https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94",
-      "health_context": false
+      "health_context": false,
+      "fallback_site": "msit.go.kr"
     },
     {
       "agency": "과학기술정보통신부",
       "board": "보도설명",
       "url": "https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=86",
-      "health_context": false
+      "health_context": false,
+      "fallback_site": "msit.go.kr"
     },
     {
       "agency": "과학기술정보통신부",
       "board": "주간동향",
       "url": "https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=81",
-      "health_context": false
+      "health_context": false,
+      "fallback_site": "msit.go.kr"
     },
     {
       "agency": "보건복지부",
@@ -59,13 +62,15 @@
       "agency": "국가데이터처",
       "board": "보도자료",
       "url": "https://mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss",
-      "health_context": false
+      "health_context": false,
+      "fallback_site": "mods.go.kr"
     },
     {
       "agency": "국가데이터처",
       "board": "공지사항",
       "url": "https://mods.go.kr/board.es?mid=a10306020000&bid=a103060100&act=rss",
-      "health_context": false
+      "health_context": false,
+      "fallback_site": "mods.go.kr"
     }
   ],
   "gnews_queries": [
@@ -212,7 +217,8 @@
       "url": "https://apis.data.go.kr/1721000/msitpressreleaseinfo/pressReleaseList",
       "health_context": false,
       "rows": 10,
-      "max_pages": 8
+      "max_pages": 8,
+      "fallback_site": "msit.go.kr"
     }
   ],
   "policy_pass": [

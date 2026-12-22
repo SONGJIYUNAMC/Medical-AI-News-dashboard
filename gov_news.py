@@ -11,6 +11,37 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 
 import requests
+import ssl
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+
+class GovAdapter(HTTPAdapter):
+    """정부 사이트(*.go.kr)는 오래된 TLS 설정을 쓰는 곳이 많아, 최신 OpenSSL 기본값으로는
+    연결 자체가 거부된다. 암호화 수준을 낮추고 legacy renegotiation 을 허용해 접속한다."""
+
+    def init_poolmanager(self, *a, **kw):
+        ctx = ssl.create_default_context()
+        ctx.minimum_version = ssl.TLSVersion.TLSv1          # 인증서 검증은 그대로 유지
+        try:
+            ctx.options |= ssl.OP_LEGACY_SERVER_CONNECT
+        except AttributeError:
+            ctx.options |= 0x4
+        try:
+            ctx.set_ciphers("DEFAULT@SECLEVEL=1")
+        except ssl.SSLError:
+            pass
+        kw["ssl_context"] = ctx
+        return super().init_poolmanager(*a, **kw)
+
+
+def gov_session():
+    s = requests.Session()
+    retry = Retry(total=4, connect=4, read=3, backoff_factor=1.5,
+                  status_forcelist=[429, 500, 502, 503, 504], allowed_methods=None)
+    s.mount("https://", GovAdapter(max_retries=retry))
+    s.mount("http://", HTTPAdapter(max_retries=retry))
+    return s
 
 KST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -322,7 +353,13 @@ def main():
         msg = str(e)
         if api_key:
             msg = msg.replace(api_key, "***").replace(quote(api_key, safe=""), "***")
-        return re.sub(r"serviceKey=[^&\s]+", "serviceKey=***", msg)
+        msg = re.sub(r"serviceKey=[^&\s]+", "serviceKey=***", msg)
+        m = re.search(r"Caused by (.+?)(?:\)\)|$)", msg, re.S)     # 긴 URL 대신 실제 원인을 남긴다
+        if m:
+            cause = re.sub(r"\s+", " ", m.group(1))[:110]
+            host = re.search(r"host='([^']+)'", msg)
+            msg = (host.group(1) + ": " if host else "") + cause
+        return msg
 
     items, seen, errors = [], set(), []
     dropped = 0
@@ -350,7 +387,7 @@ def main():
                       "pubDate": a["pubDate"].isoformat(), "agency": agency,
                       "kind": kind_of(text, cfg["kinds"]), "via": mode, "official": True})
 
-    with requests.Session() as s:
+    with gov_session() as s:
         # 1) 공식 API (공공데이터포털) — 먼저 처리해 같은 기사의 우선 출처가 되도록 함
         for api in cfg.get("apis", []):
             label = api["agency"] + (" " + api["board"] if api.get("board") else "")
