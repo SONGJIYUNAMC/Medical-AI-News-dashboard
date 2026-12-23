@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-24T07:57:09.958155+09:00",
+ "generated_at": "2026-12-24T08:48:13.170158+09:00",
  "prev_month": "2026-11",
  "collected_days": 24,
  "first_day": "2026-12-01",
  "last_day": "2026-12-24",
- "total": 7168,
+ "total": 7200,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4065,
-  "일간지": 2078,
-  "해외": 832,
+  "국내": 4075,
+  "일간지": 2098,
+  "해외": 834,
   "정부": 193
  },
  "weekly": {
@@ -33,54 +33,54 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 772,
-   "일간지": 920,
-   "해외": 104,
+   "국내": 782,
+   "일간지": 940,
+   "해외": 106,
    "정부": 42
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1266,
+   "count": 1268,
    "prev": 1237,
-   "delta": 29
+   "delta": 31
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1061,
+   "count": 1062,
    "prev": 1103,
-   "delta": -42
+   "delta": -41
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 585,
+   "count": 587,
    "prev": 717,
-   "delta": -132
+   "delta": -130
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 520,
+   "count": 524,
    "prev": 551,
-   "delta": -31
+   "delta": -27
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 423,
+   "count": 426,
    "prev": 0,
-   "delta": 423
+   "delta": 426
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 350,
+   "count": 352,
    "prev": 400,
-   "delta": -50
+   "delta": -48
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 317,
+   "count": 318,
    "prev": 407,
-   "delta": -90
+   "delta": -89
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -90,9 +90,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 292,
+   "count": 296,
    "prev": 111,
-   "delta": 181
+   "delta": 185
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -102,26 +102,32 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 260,
+   "count": 263,
    "prev": 116,
-   "delta": 144
+   "delta": 147
   },
   {
    "name": "일간지 · KBS",
-   "count": 212,
+   "count": 215,
    "prev": 0,
-   "delta": 212
+   "delta": 215
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 210,
+   "count": 213,
    "prev": 96,
-   "delta": 114
+   "delta": 117
   },
   {
    "name": "일간지 · 한국일보",
    "count": 148,
    "prev": 96,
+   "delta": 52
+  },
+  {
+   "name": "일간지 · 경향신문",
+   "count": 120,
+   "prev": 68,
    "delta": 52
   },
   {
@@ -131,22 +137,16 @@
    "delta": 33
   },
   {
-   "name": "일간지 · 경향신문",
-   "count": 119,
-   "prev": 68,
-   "delta": 51
-  },
-  {
    "name": "일간지 · JTBC",
-   "count": 115,
+   "count": 117,
    "prev": 52,
-   "delta": 63
+   "delta": 65
   },
   {
    "name": "일간지 · SBS",
-   "count": 114,
+   "count": 115,
    "prev": 0,
-   "delta": 114
+   "delta": 115
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -230,7 +230,7 @@
   },
   {
    "word": "식약처",
-   "count": 247,
+   "count": 248,
    "prev": 202,
    "status": ""
   },
@@ -242,25 +242,25 @@
   },
   {
    "word": "국회",
-   "count": 120,
+   "count": 121,
    "prev": 100,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 111,
+   "count": 112,
    "prev": 114,
    "status": ""
   },
   {
    "word": "루닛",
-   "count": 99,
+   "count": 100,
    "prev": 105,
    "status": ""
   },
   {
    "word": "아산병원",
-   "count": 99,
+   "count": 100,
    "prev": 106,
    "status": ""
   },
@@ -272,7 +272,7 @@
   },
   {
    "word": "세브란스",
-   "count": 77,
+   "count": 78,
    "prev": 112,
    "status": ""
   },
@@ -290,7 +290,7 @@
   },
   {
    "word": "상급종합병원",
-   "count": 66,
+   "count": 67,
    "prev": 38,
    "status": ""
   },
@@ -326,7 +326,7 @@
   },
   {
    "word": "질병관리청",
-   "count": 59,
+   "count": 60,
    "prev": 18,
    "status": "급증"
   },
