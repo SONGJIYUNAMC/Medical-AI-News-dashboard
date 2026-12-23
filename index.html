@@ -196,10 +196,10 @@
 
 <div class="content">
   <div class="meta" id="meta">불러오는 중…</div>
-  <div id="notice"></div>
   <section class="hotgrid" id="hot"></section>
   <details class="trend" id="trendBox"><summary>기간 요약 (카테고리별 건수)</summary><div id="trend"></div></details>
   <main id="list"></main>
+  <div id="notice"></div>
 </div>
 </div>
 
@@ -1705,6 +1705,9 @@ function showRunNotices(lr) {
     if (v.errors && v.errors.length)
       $("notice").append(el("div", { className: "notice",
         textContent: `[${r}] 마지막 수집에서 ${v.errors.length}건 실패: ` + v.errors.join(", ") }));
+    if (v.transient)
+      $("notice").append(el("div", { className: "notice",
+        textContent: `[${r}] 마지막 수집에서 ${v.transient}곳에 일시적으로 접속하지 못했습니다. 해당 사이트의 기사는 ${fmtDate(v.transient_ok)} 수집분까지 반영돼 있습니다.` }));
   });
 }
 

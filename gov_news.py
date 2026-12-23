@@ -11,37 +11,31 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 
 import requests
-import ssl
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 
 
-class GovAdapter(HTTPAdapter):
-    """정부 사이트(*.go.kr)는 오래된 TLS 설정을 쓰는 곳이 많아, 최신 OpenSSL 기본값으로는
-    연결 자체가 거부된다. 암호화 수준을 낮추고 legacy renegotiation 을 허용해 접속한다."""
+class GovSession(requests.Session):
+    """정부 사이트가 수집 서버의 접속을 받지 않을 때(접속 시간 초과) 오래 매달리지 않는다.
+    같은 사이트에서 두 번 연속 접속하지 못하면 그 사이트는 이번 수집에서 바로 건너뛴다."""
 
-    def init_poolmanager(self, *a, **kw):
-        ctx = ssl.create_default_context()
-        ctx.minimum_version = ssl.TLSVersion.TLSv1          # 인증서 검증은 그대로 유지
-        try:
-            ctx.options |= ssl.OP_LEGACY_SERVER_CONNECT
-        except AttributeError:
-            ctx.options |= 0x4
-        try:
-            ctx.set_ciphers("DEFAULT@SECLEVEL=1")
-        except ssl.SSLError:
-            pass
-        kw["ssl_context"] = ctx
-        return super().init_poolmanager(*a, **kw)
+    def __init__(self):
+        super().__init__()
+        self.blocked = {}
 
+    def get(self, url, **kw):
+        host = urlparse(url).hostname or ""
+        t = kw.get("timeout")
+        if not isinstance(t, tuple):
+            kw["timeout"] = (10, t or 30)
+        while True:
+            if self.blocked.get(host, 0) >= 2:
+                raise requests.exceptions.ConnectTimeout(f"{host}: 접속 시간 초과")
+            try:
+                r = super().get(url, **kw)
+                self.blocked.pop(host, None)
+                return r
+            except requests.exceptions.ConnectTimeout:
+                self.blocked[host] = self.blocked.get(host, 0) + 1
 
-def gov_session():
-    s = requests.Session()
-    retry = Retry(total=4, connect=4, read=3, backoff_factor=1.5,
-                  status_forcelist=[429, 500, 502, 503, 504], allowed_methods=None)
-    s.mount("https://", GovAdapter(max_retries=retry))
-    s.mount("http://", HTTPAdapter(max_retries=retry))
-    return s
 
 KST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
@@ -351,6 +345,8 @@ def main():
 
     def clean_err(e):  # 인증키가 오류 문구(URL)에 섞여 저장소에 기록되지 않도록 제거
         msg = str(e)
+        if isinstance(e, requests.exceptions.ConnectTimeout):
+            return msg
         if api_key:
             msg = msg.replace(api_key, "***").replace(quote(api_key, safe=""), "***")
         msg = re.sub(r"serviceKey=[^&\s]+", "serviceKey=***", msg)
@@ -360,6 +356,13 @@ def main():
             host = re.search(r"host='([^']+)'", msg)
             msg = (host.group(1) + ": " if host else "") + cause
         return msg
+
+    # 출처별 마지막 성공 시각: 한 번 접속이 안 돼도 최근에 받아 둔 출처는 오류로 올리지 않기 위해 이어서 기록
+    try:
+        last_ok = json.loads(Path(args.out).read_text(encoding="utf-8")).get("last_ok", {})
+    except Exception:
+        last_ok = {}
+    now_s = datetime.now(KST).isoformat()
 
     items, seen, errors = [], set(), []
     dropped = 0
@@ -387,7 +390,7 @@ def main():
                       "pubDate": a["pubDate"].isoformat(), "agency": agency,
                       "kind": kind_of(text, cfg["kinds"]), "via": mode, "official": True})
 
-    with gov_session() as s:
+    with GovSession() as s:
         # 1) 공식 API (공공데이터포털) — 먼저 처리해 같은 기사의 우선 출처가 되도록 함
         for api in cfg.get("apis", []):
             label = api["agency"] + (" " + api["board"] if api.get("board") else "")
@@ -398,8 +401,9 @@ def main():
             try:
                 for a in fetch_msit_api(api, api_key, cutoff, s):
                     add(a, api["agency"], api.get("health_context", False), "api")
+                last_ok[label] = now_s
             except Exception as e:
-                errors.append({"query": f"{label} (공공데이터포털 API)", "error": clean_err(e)[:120]})
+                errors.append({"query": f"{label} (공공데이터포털 API)", "error": clean_err(e)[:120], "label": label})
                 print(f"[WARN] {label}: {clean_err(e)}", file=sys.stderr)
 
         # 2) 게시판(HTML) 직접 수집 — RSS 가 없는 기관
@@ -409,8 +413,9 @@ def main():
                 got = fetch_board(bd, cutoff, s)
                 for a in got:
                     add(a, bd["agency"], bd.get("health_context", False), "board")
+                last_ok[label] = now_s
             except Exception as e:
-                errors.append({"query": f"{label} ({bd['url']})", "error": clean_err(e)[:120] + (" → 사이트 검색으로 대체" if bd.get("fallback_site") else "")})
+                errors.append({"query": f"{label} ({bd['url']})", "error": clean_err(e)[:120] + (" → 사이트 검색으로 대체" if bd.get("fallback_site") else ""), "label": label})
                 print(f"[WARN] {label}: {clean_err(e)}", file=sys.stderr)
                 if bd.get("fallback_site"):
                     for q in (f"site:{bd['fallback_site']} 인공지능", f"site:{bd['fallback_site']} AI"):
@@ -431,14 +436,25 @@ def main():
             try:
                 for a in parse_items(get_xml(url, s)):
                     add(a, agency, hc, mode)
+                if mode == "rss":
+                    last_ok[label] = now_s
             except Exception as e:
                 note = " → 사이트 검색으로 대체" if fb else ""
-                errors.append({"query": f"{label} ({url})", "error": clean_err(e)[:120] + note})
+                errors.append({"query": f"{label} ({url})", "error": clean_err(e)[:120] + note, "label": label})
                 print(f"[WARN] {label} {url}: {clean_err(e)}{note}", file=sys.stderr)
                 if fb:  # 부처 RSS 실패 시 해당 부처 사이트를 Google News 에서 검색
                     for q in (f"site:{fb} 인공지능", f"site:{fb} AI 의료"):
                         queue.append((agency, gnews_url(q), hc, "gnews", None, agency))
             time.sleep(0.5)
+        blocked = sorted(h for h, n in s.blocked.items() if n >= 2)
+
+    # 24시간 안에 성공한 적이 있는 출처의 실패는 '일시 실패'로 따로 적는다(그때 받은 기사는 주간 파일에 남아 있음)
+    day_ago = (datetime.now(KST) - timedelta(hours=24)).isoformat()
+    transient = [{**e, "last_ok": last_ok[e["label"]]} for e in errors if last_ok.get(e["label"], "") >= day_ago]
+    errors = [e for e in errors if last_ok.get(e["label"], "") < day_ago]
+    if os.getenv("GITHUB_OUTPUT"):          # 접속이 막혔으면 워크플로가 다른 서버에서 다시 수집한다
+        with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+            fh.write(f"blocked={'1' if blocked else '0'}\n")
 
     items.sort(key=lambda a: a["pubDate"], reverse=True)
     agencies = []
@@ -447,10 +463,10 @@ def main():
             agencies.append(a["agency"])
     out = {"generated_at": datetime.now(KST).isoformat(), "window_hours": cfg.get("hours", 168),
            "count": len(items), "filtered_out": dropped, "category_order": agencies,
-           "errors": errors, "items": items}
+           "errors": errors, "transient": transient, "last_ok": last_ok, "items": items}
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"{len(items)}건 저장 → {args.out} (필터 제외 {dropped}건, 실패한 출처 {len(errors)}곳)")
+    print(f"{len(items)}건 저장 → {args.out} (필터 제외 {dropped}건, 실패한 출처 {len(errors)}곳, 일시 실패 {len(transient)}곳)")
 
 
 if __name__ == "__main__":

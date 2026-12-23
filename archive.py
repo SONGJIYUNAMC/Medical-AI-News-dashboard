@@ -94,7 +94,9 @@ def main():
             incoming.append({**it, "region": "정부", "category": it.get("agency"), "originallink": it.get("link"),
                              "score": 0, "queries": [it.get("kind")], "source_type": ""})
         order += gv.get("category_order", [])
-        runinfo["정부"] = {"generated_at": gv.get("generated_at"), "errors": [e["query"].split(" (")[0] + " - " + e.get("error", "") for e in gv.get("errors", [])]}
+        runinfo["정부"] = {"generated_at": gv.get("generated_at"), "errors": [e["query"].split(" (")[0] + " - " + e.get("error", "") for e in gv.get("errors", [])],
+                         "transient": len(gv.get("transient", [])),
+                         "transient_ok": min((e["last_ok"] for e in gv.get("transient", [])), default="")}
 
     if pr:
         for it in pr.get("items", []):
