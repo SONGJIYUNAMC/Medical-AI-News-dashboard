@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T06:56:46.507291+09:00",
+  "generated_at": "2026-12-24T07:25:07.124523+09:00",
   "window_hours": 48,
   "count": 49,
-  "filtered_out": 509,
+  "filtered_out": 503,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
@@ -58,14 +58,31 @@
       "category": "해외 연구·학술",
       "queries": [
         "Nature Medicine artificial intelligence",
-        "JAMA large language model clinical",
-        "randomized trial AI clinical decision support"
+        "JAMA large language model clinical"
       ],
       "sources": [
         "Nature"
       ],
       "preferred": true,
-      "score": 5
+      "score": 4
+    },
+    {
+      "title": "AI In Healthcare: End Of Year Report",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0JHR0dyQXNmVlQxWVlzT21rVWxhVThUMXMtMEFFVXBJc2JpRWdJcVI2SGM5MmxZQUZCdXd3eGpwYjhYS3VoVk5zOTg5NjFlRUNmOXBIbFk4aTctVWlTUV9pbFpadTZ3Vk1pLWw1bjJ0em9kRF9sZUJkaXpuYWZlSThVUjhGVnluUkhhb09LMkowNjRoaEdlNTBDdXVoT284TWRkOGgzTFN5LVpmSm9ZTkg4dGZDLWR4UVFGM250WHI?oc=5",
+      "source": "Legal 500",
+      "source_url": "https://www.legal500.com",
+      "pubDate": "2026-12-24T04:56:06+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA AI-enabled medical devices",
+        "FDA artificial intelligence guidance medical",
+        "CMS artificial intelligence health"
+      ],
+      "sources": [
+        "Legal 500"
+      ],
+      "preferred": false,
+      "score": 3
     },
     {
       "title": "AI could mean more work for physicians, researchers warn",
@@ -297,22 +314,6 @@
       ],
       "sources": [
         "The Des Moines Register"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdWpmamJDemhwcWZrMExMYUdjamQ2XzhSRmlieG5VQ21kTHd3bFpBak5pYjRHV2pWREdGT3JROV93S2Y0d29zMXZvYU9SODlORnAtQ3hmazVhd0hSckdTWnVGRHlORlozUWNoak5FcmJzTFdGUGxsdUhzNEVhY01RR2ItckZzQl9CN0pZUHFCSUpBckZvZXN3LV9semhsdGRZMFBveVJLcnlVQVBsUDZmcjVOTHM0TkJVdnUxbl82Y3JEbWxUTUVvX21hZm54bTZmbXRTV0ttUGRYVEdQczlsMEJCdVB3bFZLekJDYURrcy1OcTNhd2Vpbm9XX3FSLXNJS3ExcXMzbE5QLU5OdFE?oc=5",
-      "source": "The Courier-Journal",
-      "source_url": "https://www.courier-journal.com",
-      "pubDate": "2026-12-23T23:02:04+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA artificial intelligence guidance medical"
-      ],
-      "sources": [
-        "The Courier-Journal"
       ],
       "preferred": false,
       "score": 1
