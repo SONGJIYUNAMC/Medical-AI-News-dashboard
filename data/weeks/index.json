@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:05:33.221575+09:00",
+ "generated_at": "2026-12-23T09:24:09.775274+09:00",
  "weeks": [
   {
    "week": "2026-W42",
@@ -343,34 +343,34 @@
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "count": 1249,
+   "count": 1304,
    "by_region": {
-    "국내": 550,
-    "일간지": 584,
+    "국내": 563,
+    "일간지": 626,
     "해외": 82,
     "정부": 33
    },
    "by_category": {
     "해외": 1,
-    "국내 정책·규제": 177,
-    "국내 의료 AI 기업": 126,
-    "국내 의료기관": 101,
+    "국내 정책·규제": 179,
+    "국내 의료 AI 기업": 132,
+    "국내 의료기관": 104,
     "해외 의료기관·정책·규제": 43,
-    "학술·연구·행사": 46,
-    "AI 거버넌스·보안": 56,
-    "조선일보": 84,
-    "동아일보": 70,
-    "경향신문": 24,
-    "KBS": 68,
-    "연합뉴스": 94,
+    "학술·연구·행사": 47,
+    "AI 거버넌스·보안": 57,
+    "조선일보": 98,
+    "동아일보": 77,
+    "경향신문": 25,
+    "KBS": 70,
+    "연합뉴스": 103,
     "해외 의료기관 AI 도입·운영": 32,
-    "JTBC": 31,
+    "JTBC": 35,
     "한겨레": 35,
     "중앙일보": 70,
-    "SBS": 38,
-    "한국일보": 49,
+    "한국일보": 51,
+    "SBS": 40,
     "해외 정책·규제 (미국)": 28,
-    "MBC": 21,
+    "MBC": 22,
     "해외 연구·학술": 13,
     "해외 정책·규제 (유럽·영국)": 9,
     "보건복지부": 14,
@@ -383,19 +383,31 @@
  ],
  "last_run": {
   "국내": {
-   "generated_at": "2026-12-23T08:01:34.490643+09:00",
+   "generated_at": "2026-12-23T08:49:24.436016+09:00",
    "errors": []
   },
   "해외": {
-   "generated_at": "2026-12-23T08:02:40.993753+09:00",
+   "generated_at": "2026-12-23T08:49:54.836543+09:00",
    "errors": []
   },
   "정부": {
-   "generated_at": "2026-12-23T08:03:22.830431+09:00",
-   "errors": []
+   "generated_at": "2026-12-23T09:22:01.548189+09:00",
+   "errors": [
+    "과학기술정보통신부 보도자료(공식 API) - apis.data.go.kr: ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7ffa27072540>, 'Connection ",
+    "과학기술정보통신부 보도자료 - www.msit.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.msit.go.kr', port=443) at 0x7ffa27073890>, 'Connection to → 사이트 검색으로 대체",
+    "과학기술정보통신부 보도설명 - www.msit.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.msit.go.kr', port=443) at 0x7ffa27073ad0>, 'Connection to → 사이트 검색으로 대체",
+    "과학기술정보통신부 주간동향 - www.msit.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.msit.go.kr', port=443) at 0x7ffa270c43b0>, 'Connection to → 사이트 검색으로 대체",
+    "보건복지부 보도자료 - www.mohw.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.mohw.go.kr', port=443) at 0x7ffa270c4dd0>, 'Connection to → 사이트 검색으로 대체",
+    "보건복지부 보도자료(목록 주소) - www.mohw.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.mohw.go.kr', port=443) at 0x7ffa270c5670>, 'Connection to → 사이트 검색으로 대체",
+    "보건복지부 공지사항 - www.mohw.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.mohw.go.kr', port=443) at 0x7ffa27073b30>, 'Connection to → 사이트 검색으로 대체",
+    "보건복지부 훈령·예규·고시·지침 - www.mohw.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.mohw.go.kr', port=443) at 0x7ffa270c5370>, 'Connection to → 사이트 검색으로 대체",
+    "식품의약품안전처 보도자료 - www.mfds.go.kr: ConnectTimeoutError(<HTTPSConnection(host='www.mfds.go.kr', port=443) at 0x7ffa270c4da0>, 'Connection to → 사이트 검색으로 대체",
+    "국가데이터처 보도자료 - mods.go.kr: ConnectTimeoutError(<HTTPSConnection(host='mods.go.kr', port=443) at 0x7ffa270c5b50>, 'Connection to mods.go → 사이트 검색으로 대체",
+    "국가데이터처 공지사항 - mods.go.kr: ConnectTimeoutError(<HTTPSConnection(host='mods.go.kr', port=443) at 0x7ffa270739e0>, 'Connection to mods.go → 사이트 검색으로 대체"
+   ]
   },
   "일간지": {
-   "generated_at": "2026-12-23T08:05:33.054658+09:00",
+   "generated_at": "2026-12-23T09:24:09.627320+09:00",
    "errors": [
     "KBS RSS"
    ]
