@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T06:19:16.223920+09:00",
+  "generated_at": "2026-12-24T06:56:46.507291+09:00",
   "window_hours": 48,
-  "count": 48,
-  "filtered_out": 517,
+  "count": 49,
+  "filtered_out": 509,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
@@ -58,13 +58,14 @@
       "category": "해외 연구·학술",
       "queries": [
         "Nature Medicine artificial intelligence",
-        "JAMA large language model clinical"
+        "JAMA large language model clinical",
+        "randomized trial AI clinical decision support"
       ],
       "sources": [
         "Nature"
       ],
       "preferred": true,
-      "score": 4
+      "score": 5
     },
     {
       "title": "AI could mean more work for physicians, researchers warn",
@@ -296,6 +297,22 @@
       ],
       "sources": [
         "The Des Moines Register"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdWpmamJDemhwcWZrMExMYUdjamQ2XzhSRmlieG5VQ21kTHd3bFpBak5pYjRHV2pWREdGT3JROV93S2Y0d29zMXZvYU9SODlORnAtQ3hmazVhd0hSckdTWnVGRHlORlozUWNoak5FcmJzTFdGUGxsdUhzNEVhY01RR2ItckZzQl9CN0pZUHFCSUpBckZvZXN3LV9semhsdGRZMFBveVJLcnlVQVBsUDZmcjVOTHM0TkJVdnUxbl82Y3JEbWxUTUVvX21hZm54bTZmbXRTV0ttUGRYVEdQczlsMEJCdVB3bFZLekJDYURrcy1OcTNhd2Vpbm9XX3FSLXNJS3ExcXMzbE5QLU5OdFE?oc=5",
+      "source": "The Courier-Journal",
+      "source_url": "https://www.courier-journal.com",
+      "pubDate": "2026-12-23T23:02:04+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA artificial intelligence guidance medical"
+      ],
+      "sources": [
+        "The Courier-Journal"
       ],
       "preferred": false,
       "score": 1
