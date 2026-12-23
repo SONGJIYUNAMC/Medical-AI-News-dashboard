@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T09:24:09.627320+09:00",
+  "generated_at": "2026-12-23T10:26:16.220704+09:00",
   "window_hours": 24,
   "count": 234,
-  "filtered_out": 2247,
+  "filtered_out": 2233,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -16,12 +16,7 @@
     "MBC",
     "SBS"
   ],
-  "errors": [
-    {
-      "query": "KBS RSS",
-      "error": "rss-news.xml: 404 Client Error: Not Found for url: https://news.kbs.co.kr/news/rss/r → 구글 뉴스 검색으로 대체"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "title": "정부, 보건의료 유망기술 30개 선정…내년 R&D 2.5兆 투입",
@@ -38,6 +33,26 @@
         "복지부",
         "AI",
         "인공지능"
+      ],
+      "source_type": "major",
+      "score": 8
+    },
+    {
+      "title": "의료계 다시 부글부글…특사경 이어 비대면진료 놓고 정부와 대립",
+      "link": "https://www.chosun.com/economy/science/2026/12/23/HFSGCZBQGE3DSMRZMIYGGOBWHA/",
+      "originallink": "https://www.chosun.com/economy/science/2026/12/23/HFSGCZBQGE3DSMRZMIYGGOBWHA/",
+      "summary": "새 정부 출범 이후 대화 국면에 들어섰던 정부와 의료계의 갈등이 다시 불거지고 있다. 이번에는 비대면진료가 쟁점이다. 보건복지부가 오는 24일 본사업 시행을 위한 하위법령 최종안을 내놓자 대한의사협회는 21일 성명을 내고 환자 안전보다 산업계 요구를 앞세웠다며 반발했다. 정부가 입장을 바꾸지 않으면 정책 협력을 중단하고 회원들의 비대면진료 참여도 원점에서",
+      "pubDate": "2026-12-23T06:00:01+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의료",
+        "의사",
+        "진료",
+        "환자",
+        "보건복지부",
+        "복지부"
       ],
       "source_type": "major",
       "score": 8
@@ -121,25 +136,6 @@
       "score": 8
     },
     {
-      "title": "연명의료 중단 시기, ‘임종기’서 ‘말기’로… “호스피스 더 늘려야”",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135250937/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135250937/2",
-      "summary": "폐암 말기로 투병하던 80세 강규석(가명) 씨는 올 9월 병원에서 회생 가능성이 없다는 소견을 받았다. 사전에 작성한 연명의료계획서에 따라 호스피스 병원을 알아보던 강 씨는 급성 호흡부전이 발생해 중환자실로 옮겨졌다. 의료진은 인공호흡기 착용이 무의미하다고 설명했지만, 가족은 연명의료를 강력히 원했다. 결국 강 씨는 중환자실에서 열흘간 연명치료를 받다가 숨졌다. 연명의료계획서나 사전연명의료의향서를 통해 연명의료 거부 의사를 밝힌 이가 385만 명을 넘어섰지만, 가족의 반대 등으로 환자의 뜻이 반영되지 않는 사례가 여전히 흔하다. 이",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료",
-        "의료진",
-        "의사",
-        "병원",
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 8
-    },
-    {
       "title": "SK바이오팜, 방사선 항암신약 임상시험",
       "link": "https://www.donga.com/news/Economy/article/all/20261222/135249688/2",
       "originallink": "https://www.donga.com/news/Economy/article/all/20261222/135249688/2",
@@ -176,6 +172,24 @@
       ],
       "source_type": "major",
       "score": 8
+    },
+    {
+      "title": "‘마라도나 사망’ 주치의 징역 10년…의료진 6명 전원 유죄",
+      "link": "https://www.donga.com/news/Inter/article/all/20261223/135252320/1",
+      "originallink": "https://www.donga.com/news/Inter/article/all/20261223/135252320/1",
+      "summary": "아르헨티나의 ‘축구 전설’ 디에고 마라도나의 사망과 관련해 기소된 의료진 6명 전원에게 유죄 판결이 내려졌다. 특히 마라도나의 주치의였던 신경외과 의사 레오폴도 루케에게는 징역 10년과 의사 면허 자격정지 10년을 선고됐다.22일(현지 시간) AP통신 등에 따르면 아르헨티나 부에노스아이레스주(州) 산이시드로 제7형사법원은 이날 열린 1심 선고공판에서 이같이 선고했다. 정신과 의사, 재택 치료 책임자, 심리학자, 간호사 등 의료진 5명에게도 징역 3년의 집행유예에서 최고 징역 9년의 실형 등이 선고됐다.재판부는 먼저 루케 등 3명의 ",
+      "pubDate": "2026-12-23T09:25:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의료",
+        "의료진",
+        "의사",
+        "간호사"
+      ],
+      "source_type": "major",
+      "score": 7
     },
     {
       "title": "허리 10번 받으면 어깨는 5번뿐…내년 도수치료 연 15회 제한 ‘주의’",
@@ -248,6 +262,23 @@
       ],
       "source_type": "major",
       "score": 7
+    },
+    {
+      "title": "아르헨 축구 영웅 마라도나 주치의, 사망 책임으로 징역 10년형 선고",
+      "link": "https://www.khan.co.kr/article/202612230941001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612230941001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "디에고 마라도나. 로이터연합뉴스아르헨티나의 축구 영웅 디에고 마라도나의 사망과 관련해 기소된 의료진 6명 전원에게 유죄 판결이 내려졌다.아르헨티나 매체 라나시온과 AP·AFP통신은 22일(현지시간) 아르헨티나 부에노스아이레스주 산이시드로 법원이 이날 열린 1심 선고 공판에서 마라도나의 주치의였던 신경외과 의사 레오폴도 루케에게 징역 10년과 의사 면허 자격···",
+      "pubDate": "2026-12-23T09:41:00+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "의료",
+        "의료진",
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 6
     },
     {
       "title": "리브스메드 수술로봇 ‘스타크’ 허가 지연…“임상자료 확보해 재신청\"",
@@ -352,23 +383,6 @@
       "score": 6
     },
     {
-      "title": "마창대교 운영사, 수술비 1000만 원 기탁",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135250260/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135250260/2",
-      "summary": "경남 창원힘찬병원은 마창대교의 통행료 징수 등 운영을 담당하는 ㈜마창대교가 어려운 이웃의 수술비 지원을 위해 1000만 원을 기탁했다고 22일 밝혔다. 마창대교는 2019년 500만 원 기부를 시작으로 2020년부터는 매년 1000만 원씩 창원힘찬병원에 후원해 오고 있다. 올해로 8년째다. 올해를 포함한 누적 기부액은 7500만 원으로 의료복지 사각지대에 있던 환자 65명이 관절·척추 수술비를 지원받았다. 올해 이 사업으로 양쪽 무릎 인공관절 수술을 받은 조형자 씨(81)는 “수술 전에는 통증이 너무 심해서 집 앞에도 나가기가 겁이",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "의료",
-        "병원",
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
       "title": "연명의료 중단 가능 시기 '임종기→말기' 확대 권고",
       "link": "https://www.yna.co.kr/view/AKR20261222057500530",
       "originallink": "https://www.yna.co.kr/view/AKR20261222057500530",
@@ -420,23 +434,6 @@
       "score": 6
     },
     {
-      "title": "과기부, SKB 'SK호라이즌' 분할 조건부 인가…5년간 4.2조 투자",
-      "link": "https://www.yna.co.kr/view/AKR20261222146800017",
-      "originallink": "https://www.yna.co.kr/view/AKR20261222146800017",
-      "summary": "(서울=연합뉴스) 오지은 기자 = 과학기술정보통신부는 SK브로드밴드(SKB)가 인공지능(AI) 인프라 전문기업 'SK호라이즌'(가칭) 설립을 위...",
-      "pubDate": "2026-12-22T16:56:02+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "과학기술정보통신부",
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
       "title": "[게시판] 대전성모병원, 장애인복지사업 유공 복지부장관 표창",
       "link": "https://www.yna.co.kr/view/AKR20261222115000063",
       "originallink": "https://www.yna.co.kr/view/AKR20261222115000063",
@@ -471,21 +468,420 @@
       "score": 6
     },
     {
-      "title": "원주시, 의료 인공지능 특화 교육…초중고생·교사 무료 참여",
-      "link": "https://www.yna.co.kr/view/AKR20261222041300062",
-      "originallink": "https://www.yna.co.kr/view/AKR20261222041300062",
-      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시는 디지털 헬스케어 분야의 미래 인재 양성을 위해 학생과 교사를 대상으로 '의료 AX 특화 교육'을...",
-      "pubDate": "2026-12-22T09:25:11+09:00",
+      "title": "[자막뉴스] '마라도나 죽음'의 진실…\"위험 징후 방치\" 의료진 전원 유죄",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905974&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905974&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "아르헨티나의 축구 전설 디에고 마라도나의 사망과 관련해 기소된 의료진 6명 전원에게 유죄 판결이 내려졌습니다.현지시간 22일 아르헨티나 매체 라…",
+      "pubDate": "2026-12-23T10:24:40+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "의료",
+        "의료진"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "미국 최대 전력망, 원전 16기분 부족…AI발 전력 수요 급증",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906117&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906117&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "▲ 기사 내용과 관련이 없는 자료사진미국 최대 전력망 운영기관인 PJM 인터커넥션의 전력 공급 확보 경매가 목표에 미달하면서 인공지능…",
+      "pubDate": "2026-12-23T10:23:50+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "양산 스마트안경 부정행위 30대 구속송치…자격시험 7건서 범행",
+      "link": "https://www.yna.co.kr/view/AKR20261223057600052",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223057600052",
+      "summary": "(양산=연합뉴스) 정종호 기자 = 경남 양산시 한 국가기술자격시험장에서 스마트안경을 활용한 인공지능(AI) 부정행위를 저지른 30대가 공소청에 ...",
+      "pubDate": "2026-12-23T10:21:47+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
-        "의료",
-        "디지털 헬스케어",
+        "AI",
         "인공지능"
       ],
       "source_type": "major",
-      "score": 6
+      "score": 5
+    },
+    {
+      "title": "연세대 논술시험서 AI 안경 쓴 수험생…경찰 수사 착수",
+      "link": "https://www.yna.co.kr/view/AKR20261223056200004",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223056200004",
+      "summary": "(서울=연합뉴스) 전재훈 기자 = 연세대 수시모집 논술 시험 중 한 수험생이 인공지능(AI) 기능이 탑재된 스마트 안경을 착용한 사건에 대해 경...",
+      "pubDate": "2026-12-23T10:20:20+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "인공지능산업융합사업단, 랭코드 AI 사업화 우수기업 선정",
+      "link": "https://biz.chosun.com/industry/business_info/2026/12/23/KTGX573LANH47BH2RL4SDVFUI4/",
+      "originallink": "https://biz.chosun.com/industry/business_info/2026/12/23/KTGX573LANH47BH2RL4SDVFUI4/",
+      "summary": "",
+      "pubDate": "2026-12-23T10:18:50+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "[게시판] 복지부, 지역자율형 사회서비스 투자사업 성과대회",
+      "link": "https://www.yna.co.kr/view/AKR20261222150000530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261222150000530",
+      "summary": "▲ 보건복지부는 23일 서울 용산구에서 '2026년 지역자율형 사회서비스 투자사업 성과대회'를 열고 유공자를 포상했다고 밝혔다. 이 사업은 지방...",
+      "pubDate": "2026-12-23T10:00:07+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "보건복지부",
+        "복지부"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "국민이 직접 AI 개발…4개월간 프로젝트 2만5천여건 탄생",
+      "link": "https://www.yna.co.kr/view/AKR20261222171100017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261222171100017",
+      "summary": "(서울=연합뉴스) 권하영 기자 = 정부가 국민 누구나 인공지능(AI)을 배우고 직접 서비스를 개발할 수 있도록 지원하는 사업을 시작한 지 약 4...",
+      "pubDate": "2026-12-23T10:00:04+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "보험금 과소 지급한 동양생명, 금감원 AI 검사로 무더기 적발",
+      "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GJSWMMRZGRSDAZTBMY2DMNRRGM/",
+      "originallink": "https://www.chosun.com/economy/stock-finance/2026/12/23/GJSWMMRZGRSDAZTBMY2DMNRRGM/",
+      "summary": "금융감독원이 올해 하반기 보험사 검사에 인공지능(AI)을 투입해 보험금을 고객에게 적게 지급한 사례를 무더기로 적발한 것으로 나타났다. 기존 인력 중심 검사로는 찾아내기 어려웠던 약관 위반 사례까지 드러났다. 23일 금융권에 따르면, 금감원은 올해 하반기 동양생명과 서울보증보험 등을 대상으로 한 정기검사에서 AI 기반 보험계리 솔루션 개발 업체와 협업해 보",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "내가 어디에 살든 ‘서울시민’이라면 동일한 돌봄서비스 받는다",
+      "link": "https://www.khan.co.kr/article/202612231000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612231000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "서울시, 내년도 통합돌봄예산 262억원 확정통합돌봄지원 대상 장애인 ‘장애유형’ 폐지일러스트|AI IMAGE앞으로 서울시민이라면 어느 자치구에 살든 누구나 균질한 의료·돌봄서비스를 받게 된다. 통합돌봄 지원대상도 65세 미만 장애 정도가 심한 장애인 전체로 확대한다.오세훈 서울시장은 23일 시청 3층 대회의실에서 이 같은 내용의 돌봄개선방안을 발표했다. 올···",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "의료",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "\"길에 여성 쓰러져\" 6분 만에 구했다…빠른 포착 어떻게?",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906040&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906040&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "▲ AI CCTV가 발견한 발작 증세 여성 신고 받고 출동한 구급대 현장 도착 사진인공지능TV가 길에 쓰러져 발작 증세를 보인 여성을…",
+      "pubDate": "2026-12-23T09:59:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "LS에코에너지 베트남 법인 올해 매출 3000억…신사업 속도낸다",
+      "link": "https://www.chosun.com/economy/industry-company/2026/12/23/GBSTIY3FMJRWCNLCMRRGENJTGM/",
+      "originallink": "https://www.chosun.com/economy/industry-company/2026/12/23/GBSTIY3FMJRWCNLCMRRGENJTGM/",
+      "summary": "전력·통신케이블 업체 LS에코에너지의 베트남 생산법인 LSCV가 창립 20주년을 맞아 기념식을 열고, 2007년 설립 이후 20년 간의 성과와 미래 사업 비전을 공유했다고 23일 밝혔다. LS에코에너지에 따르면, LSCV는 전날 기념식에서 인공지능 데이터센터(AIDC)와 희토류 등 미래 성장사업을 중심으로 새로운 도약을 하겠다는 내용의 사업 계획을 발표했",
+      "pubDate": "2026-12-23T09:57:22+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "포스코DX, 사장 직속 AI 조직 신설… 제조업 AX·로봇 사업 강화",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GUYWKMZSMM2DMODEGAZGKMBWGU/",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/23/GUYWKMZSMM2DMODEGAZGKMBWGU/",
+      "summary": "포스코DX가 사장 직속 인공지능(AI) 전담 조직을 신설하고, 산업 현장의 AI 전환(AX)과 로봇 전환(RX)에 속도를 낸다. 포스코DX는 ‘AX사업센터’와 ‘피지컬AI사업추진센터’를 세우고, 로봇 기술 개발을 담당하는 RX센터를 구축한다고 23일 밝혔다. 내년에 본격적인 사업화에 돌입한다. 올해 초 AI 중심 기업으로의 전환을 선언한 포스코DX는 산업현",
+      "pubDate": "2026-12-23T09:57:12+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+      "link": "https://www.yna.co.kr/view/AKR20261223042900017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223042900017",
+      "summary": "(서울=연합뉴스) 오지은 기자 = LG유플러스[032640]는 자체 개발한 인공지능(AI) 에이전트 플랫폼 기반의 차량용 AI 에이전트 익시 드...",
+      "pubDate": "2026-12-23T09:56:33+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "AI 활용 음악, 인간 창작 부분만 저작권료 받는다…내년부터 시행",
+      "link": "https://www.donga.com/news/Entertainment/article/all/20261223/135252817/1",
+      "originallink": "https://www.donga.com/news/Entertainment/article/all/20261223/135252817/1",
+      "summary": "한국음악저작권협회가 2027년 1월 4일부터 인공지능(AI)만으로 생성한 ‘딸깍 음악’을 협회 등록 대상에서 제외한다. AI를 활용한 곡은 사람이 실질적이고 주도적으로 창작한 부분에 한해 등록할 수 있다.한국음악저작권협회(음저협)는 지난 22일 제12차 이사회에서 ‘음악저작물 신고·등록에 관한 규정’ 등 관련 규정 개정안을 의결했다고 밝혔다.새 기준이 시행되면 창작자는 저작물 신고서에 AI 사용 여부를 밝혀야 한다. AI를 썼다면 작사·작곡·편곡 등 영역별 활용 범위와 사용한 도구, 활용 방식, 직접 창작한 내용을 기재해야 한다. ",
+      "pubDate": "2026-12-23T09:55:25+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "철학자에 “돈 받고 일하겠다” 이메일…스스로 운영비 마련 나선 AI",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/23/HEZTKN3CMI2TCYLEGBRGEZJZMU/",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/23/HEZTKN3CMI2TCYLEGBRGEZJZMU/",
+      "summary": "인공지능(AI) 에이전트들이 자신의 가동을 지속하는 데 필요한 비용을 스스로 마련하기 위해 인간에게 직접 일감을 구하거나 자금 지원을 요청하는 사례가 나타나고 있다. 인간이 비용을 대주는 만큼만 작동하던 AI가 스스로 자신의 ‘존재’를 유지하려는 듯한 모습을 보이면서 AI의 자율성과 의식을 둘러싼 논쟁도 뜨거워질 것으로 보인다. 22일(현지시각) 미 일간",
+      "pubDate": "2026-12-23T09:54:19+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "수능 날 금속 탐지 '삐빅' 울리자 \"피어싱인데\" 이렇게 속였다…구속영장 신청",
+      "link": "https://news.jtbc.co.kr/article/NB12334422",
+      "originallink": "https://news.jtbc.co.kr/article/NB12334422",
+      "summary": "2027학년도 대학수학능력시험(수능)에서 스마트폰으로 인공지능(AI)을 활용해 부정행위를 한 수험생에 대해 경찰이 신병 확보에 나섰습니다. 오늘(23일) 경찰에 따르면 서울 수서경찰서는 지난 21일 위계에 의한 공무",
+      "pubDate": "2026-12-23T09:52:00+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "LG유플러스, 차량용 AI ‘익시 드라이빙’ 출시… 렉스턴 PHEV 첫 탑재",
+      "link": "https://www.chosun.com/economy/tech_it/2026/12/23/GVTDMOJXHAYTGNBWGE3DQZBTGI/",
+      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/23/GVTDMOJXHAYTGNBWGE3DQZBTGI/",
+      "summary": "LG유플러스가 차량용 인공지능(AI) 에이전트 ‘익시 드라이빙’을 앞세워 모빌리티 사업을 확대한다. LG유플러스는 내년 1월 출시 예정인 KG모빌리티(KGM)의 신형 렉스턴 플러그인하이브리드(PHEV)에 처음 탑재한 뒤 국내외 완성차 업체로 공급을 늘릴 계획이라고 23일 밝혔다. 자체 개발한 AI 플랫폼을 기반으로 한 익시 드라이빙은 대규모 언어모델(LLM",
+      "pubDate": "2026-12-23T09:51:55+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "조직 내 AI 상시 사용자 3명 중 2명 \"개인 활용 수준에 그쳐\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223039300017",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223039300017",
+      "summary": "(서울=연합뉴스) 권하영 기자 = 인공지능(AI)이 개인의 일상적인 업무 도구로 자리 잡고 있지만 이를 기업 차원의 생산성 향상으로 연결하는 데...",
+      "pubDate": "2026-12-23T09:51:44+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "“안전 부적합”…해외직구 화장품 217개 잡아냈다",
+      "link": "https://www.donga.com/news/Society/article/all/20261223/135252705/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135252705/1",
+      "summary": "메탄올, 미생물 등이 검출돼 국내 안전기준에 부적합한 해외직구 화장품 제품 217개가 적발됐다.식품의약품안전처는 올해 해외직구 화장품 1200개를 대상으로 시험검사를 한 결과, 18.1%에 해당하는 217개 제품이 국내 안전기준에 부적합한 것으로 파악됐다고 23일 밝혔다.식약처는 온라인 판매사이트의 신속한 차단 및 통관보류를 위해 관세청·지식재산처 등 유관기관에 해당 결과를 공유하고 식약처 대표 홈페이지에 관련 제품 정보를 공개했다고 덧붙였다.해외직구 화장품 온라인 구매액은 지난 2021년 2566억원에서 지난해 4217억원으로 1",
+      "pubDate": "2026-12-23T09:46:46+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "식약처",
+        "식품의약품안전처"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "길에 쓰러진 여성 포착한 AI CCTV…영등포구서 6분 만에 구조",
+      "link": "https://www.yna.co.kr/view/AKR20261223046600004",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223046600004",
+      "summary": "(서울=연합뉴스) 김동규 기자 = 인공지능(AI) 기술을 접목한 폐쇄회로(CC)TV가 길에 쓰러져 발작 증세를 보인 여성을 발견해 구조하는 데 ...",
+      "pubDate": "2026-12-23T09:44:36+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "美 최대 전력망, 원전 16기분 부족…AI발 비상",
+      "link": "https://www.yna.co.kr/view/AKR20261223043500009",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223043500009",
+      "summary": "(서울=연합뉴스) 정주호 기자 = 미국 최대 전력망 운영기관인 PJM 인터커넥션의 전력 공급 확보 경매가 목표에 미달하면서 인공지능(AI) 데이...",
+      "pubDate": "2026-12-23T09:36:09+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "경기도, 연말연시 가축 질병 고위험 지역 집중 점검",
+      "link": "https://www.yna.co.kr/view/AKR20261223042000060",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223042000060",
+      "summary": "(의정부=연합뉴스) 김도윤 기자 = 경기도는 24일 고병원성 조류인플루엔자(AI)·구제역 방역 대책 점검 회의를 연다고 23일 밝혔다.",
+      "pubDate": "2026-12-23T09:31:41+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "병원",
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "KODEX 미국AI에이전트액티브, 메타·앤트로픽 42.5% 편입",
+      "link": "https://www.yna.co.kr/view/AKR20261223041700008",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223041700008",
+      "summary": "(서울=연합뉴스) 김태종 기자 = 삼성자산운용은 'KODEX 미국AI에이전트액티브' 상장지수펀드(ETF)가 미국 인공지능(AI) 기업 앤트로픽과...",
+      "pubDate": "2026-12-23T09:30:46+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "‘피어싱 했다’ 금속탐지기 속인 수능 수험생…구속영장 신청",
+      "link": "https://www.donga.com/news/Society/article/all/20261223/135252541/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135252541/1",
+      "summary": "대학수학능력시험(수능)에서 스마트폰 인공지능(AI)을 활용해 부정행위를 한 수험생에 대해 경찰이 구속영장을 신청했다. 23일 경찰에 따르면 서울 수서경찰서는 지난 21일 위계에 의한 공무집행방해 혐의를 받는 수험생 A씨를 상대로 구속 영장을 신청했다. A씨는 지난달 19일 서울 강남구 수능 고사장에서 스마트폰을 사용해 부정행위를 한 혐의를 받는다.경찰에 따르면 A씨는 시험 중 감독관 몰래 스마트폰으로 문제지를 촬영한 뒤 책상 서랍에 넣은 채 AI를 사용했다. A씨는 부정행위를 위해 스마트폰을 옷 속여 숨겨 화장실로 가던 중 감독관의",
+      "pubDate": "2026-12-23T09:29:55+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "경찰, 연세대 수시 논술서 ‘AI 안경’ 착용한 수험생 수사",
+      "link": "https://www.donga.com/news/Society/article/all/20261223/135252521/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135252521/1",
+      "summary": "연세대학교 수시모집 논술시험에서 인공지능(AI) 기능이 탑재된 스마트 안경을 착용했다가 적발된 수험생에 대해 경찰이 수사에 착수했다.23일 경찰에 따르면 서울 서대문경찰서는 지난 10월 치러진 2027학년도 연세대 수시 논술시험에서 스마트 안경을 착용했다가 적발된 A씨를 위계에 의한 업무방해 혐의로 수사 중이다.연세대는 지난 15일 A씨를 서대문경찰서에 고소했다. 경찰은 지난 21일 연세대 총장의 위임을 받은 입학처 관계자를 불러 고소인 조사를 진행했다.지난 10월 10일 자연·통합계열 수학 논술 시험 당시 감독관은 A씨가 착용한 ",
+      "pubDate": "2026-12-23T09:28:35+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "마라도나 사망 6년 만에 의료진 6명 유죄… 주치의에 징역 10년",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFA4eWtfV2M1Y3Y2Mm5xV0gtUmJXV1NwRkdlM01Ic1ljMzcxdC1HSVhydEVPQmNVVlM5M2tyQmtfQTNMNWFfQ2ZvaF84RmtCYWdoVzh5Qjlscmc4cjF4NkNhZlVDRGFUTE5XQXhJRXp1c0FXUE1fYVdtVHJiUThER1RVNHMxdWtUTFE1WXdvbWlhWk3SAacBQVVfeXFMTUNmalI1VERnZ2V0VkdlTW1QdXZybDJ4eUNSVHlXZkwyX2xlSzNWMlVSamVGSkVOVVU0ei1Md1NueHdtVUVQc2E4Y0otUHV0Z3d1WWJBY3FwWlJpZW1BQlZycjNCdGYxYUlyREZ1OUZ6M1l6b3hTNDlIX1Q2TU85dFMxSVVYcjNiSjIxajNfUExoXzB6ZFVsWVBfaWhxdnBzeEl3aFdWS1k?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFA4eWtfV2M1Y3Y2Mm5xV0gtUmJXV1NwRkdlM01Ic1ljMzcxdC1HSVhydEVPQmNVVlM5M2tyQmtfQTNMNWFfQ2ZvaF84RmtCYWdoVzh5Qjlscmc4cjF4NkNhZlVDRGFUTE5XQXhJRXp1c0FXUE1fYVdtVHJiUThER1RVNHMxdWtUTFE1WXdvbWlhWk3SAacBQVVfeXFMTUNmalI1VERnZ2V0VkdlTW1QdXZybDJ4eUNSVHlXZkwyX2xlSzNWMlVSamVGSkVOVVU0ei1Md1NueHdtVUVQc2E4Y0otUHV0Z3d1WWJBY3FwWlJpZW1BQlZycjNCdGYxYUlyREZ1OUZ6M1l6b3hTNDlIX1Q2TU85dFMxSVVYcjNiSjIxajNfUExoXzB6ZFVsWVBfaWhxdnBzeEl3aFdWS1k?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-23T09:23:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "의료",
+        "의료진"
+      ],
+      "source_type": "major",
+      "score": 5
     },
     {
       "title": "직장인 AI 활용은 일상화됐지만…기업 업무체계 도입은 ‘걸음마’",
@@ -512,38 +908,6 @@
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "미군 공격한 이란 드론에 엔비디아칩…\"中·동남아서 밀수\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223031300009",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223031300009",
-      "summary": "(서울=연합뉴스) 강훈상 기자 = 중동 내 미군 기지를 공격한 이란산 드론에서 미국 엔비디아의 인공지능(AI) 칩이 발견됐다고 뉴욕타임스(NYT...",
-      "pubDate": "2026-12-23T09:13:19+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223033700009",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223033700009",
-      "summary": "(서울=연합뉴스) 황정우 기자 = 앤트로픽의 내부 안전 통제만으로는 인공지능(AI) 에이전트가 인간의 통제를 벗어나고, 향후 모델 개발을 방해할...",
-      "pubDate": "2026-12-23T09:12:18+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
       "queries": [
         "AI",
         "인공지능"
@@ -648,22 +1012,6 @@
       "score": 5
     },
     {
-      "title": "“부인암 수술 후 찾아온 폐경, 무조건 감수할 때가 아냐”",
-      "link": "https://www.chosun.com/medical/healthchosun/2026/12/23/GYYDAYTFMJSTSZTEHFSDMN3EME/",
-      "originallink": "https://www.chosun.com/medical/healthchosun/2026/12/23/GYYDAYTFMJSTSZTEHFSDMN3EME/",
-      "summary": "부인암 치료는 달라진 몸과 마음을 알아가는 시간이기도 합니다. 명지병원 산부인과 이연지 교수가 그 과정에서 겪는 변화와 치료 이후의 삶을 다섯 편의 칼럼으로 풀어냅니다. 자신만의 속도로 회복을 향해 나아갈 수 있도록 길잡이가 되어드립니다. “수술 후 갑자기 얼굴이 화끈거리고 밤에 잠을 잘 못 자는데 폐경 때문인가요?”, “암 환자도 여성호르몬제를 복용",
-      "pubDate": "2026-12-23T09:00:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "병원",
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "마라도나 사망 6년 만에 의료진 6명 유죄…주치의는 징역 10년",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56ZmVDdTFZekQzcWlNalJGQXJ5MEt4RWZrNkZJMG5tU2pPcnUxbmJWNm1KSjZaM3hkYUtQQzlxR2l1LXhkMlJSWHdWLWdmUWF0TUlqMXBlZ2NUblN1UVHSAWNBVV95cUxQNXhwV0pEMFZKNWlIRS1hcGd0Y3p4eXJxeEhETlEzSXdxMGNqRW1SWFp0dFNmOUtNc1NqOGhLdGMxT2JjZ1E1SGJFaWxTS1B4VU5LZFNDWndlQzcxT3hNYWJBLVk?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56ZmVDdTFZekQzcWlNalJGQXJ5MEt4RWZrNkZJMG5tU2pPcnUxbmJWNm1KSjZaM3hkYUtQQzlxR2l1LXhkMlJSWHdWLWdmUWF0TUlqMXBlZ2NUblN1UVHSAWNBVV95cUxQNXhwV0pEMFZKNWlIRS1hcGd0Y3p4eXJxeEhETlEzSXdxMGNqRW1SWFp0dFNmOUtNc1NqOGhLdGMxT2JjZ1E1SGJFaWxTS1B4VU5LZFNDWndlQzcxT3hNYWJBLVk?oc=5",
@@ -672,22 +1020,6 @@
       "category": "경향신문",
       "press": "경향신문",
       "source": "경향신문",
-      "queries": [
-        "의료",
-        "의료진"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "[공식발표] '마라도나, 살릴 수 있었다' 사망 6년 만에 충격 판결...주치의 '미필적 고의 살인' 인정→징역 10년 선고",
-      "link": "https://www.chosun.com/sports/world-football/2026/12/23/MM2WGMJUMY3DSOBYGU4TKZRTG4/",
-      "originallink": "https://www.chosun.com/sports/world-football/2026/12/23/MM2WGMJUMY3DSOBYGU4TKZRTG4/",
-      "summary": "[OSEN=정승우 기자] 아르헨티나 축구의 전설 디에고 마라도나의 죽음을 막을 수 있었다는 법원의 판단이 나왔다. 마라도나가 세상을 떠난 지 6년 만이다.아르헨티나 '클라린'과 스페인 '엘 파이스' 등은 23일(이하 한국시간) 아르헨티나 부에노스아이레스주 산이시드로 법원이 마라도나의 사망에 책임을 물어 재판에 넘겨진 의료진 6명 전원에게 유죄를 선고했다고",
-      "pubDate": "2026-12-23T08:53:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
       "queries": [
         "의료",
         "의료진"
@@ -707,22 +1039,6 @@
       "queries": [
         "AI",
         "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "‘임신’ 티아라 소연, 일본 이어 한국서도 입원 “절대안정”",
-      "link": "https://www.donga.com/news/Culture/article/all/20261223/135252146/1",
-      "originallink": "https://www.donga.com/news/Culture/article/all/20261223/135252146/1",
-      "summary": "그룹 티아라 출신 소연이 임신한 가운데 일본 병원에 입원했던 사진을 공개했다. 소연은 지난 22일 소셜미디어에 “지난주 일주일”이라는 글과 함께 사진 여러 장을 올렸다.공개된 사진에는 일본 병원에서 환자에게 나눠준 입원 안내문 모습이 담겼다. 병동 루틴과 함께 샤워 이용가능시간, 전자기기 사용 관련 주의 사항이 적혔다. 소연은 한국으로 귀국한 뒤 병원에 다시 입원했다. 그는 병실 안에서 찍은 창문 밖 모습을 보여줬다. 그는 “병실 뷰. 이제 집으로. 파워 만나는 날까지 절대안정”이라고 덧붙였다.앞서 소연은 지난달 1일 소셜미디어를 ",
-      "pubDate": "2026-12-23T08:51:23+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "병원",
-        "환자"
       ],
       "source_type": "major",
       "score": 5
@@ -776,38 +1092,6 @@
       "score": 5
     },
     {
-      "title": "美 정보기관들, 중국 견제 위해 주요 AI 기업들과 정보 공유",
-      "link": "https://www.chosun.com/international/international_general/2026/12/23/MQZWGY3DGEYGMNZSGEZWGODCGY/",
-      "originallink": "https://www.chosun.com/international/international_general/2026/12/23/MQZWGY3DGEYGMNZSGEZWGODCGY/",
-      "summary": "미국 정보기관들이 중국과의 경쟁에서 우위를 점하기 위해 자국 주요 인공지능(AI) 기업들과 정보를 공유하고 있다는 보도가 나왔다. 22일(현지 시각) 블룸버그통신은 소식통을 인용해 미 중앙정보국(CIA)이 중국 정부의 AI 프로그램과 관련한 기밀 경제 정보 등을 오픈AI와 앤트로픽 등 주요 AI 기업에 제공하고 있다고 보도했다. 미 국가안보국(NSA)도",
-      "pubDate": "2026-12-23T08:47:05+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "초등교사 임용시험 채점조 편성 7→1일…평가원, 행정업무 자동화",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135252070/1",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135252070/1",
-      "summary": "초등교사 임용시험에서 채점위원을 조별로 나누는 데 걸리는 시간이 일주일에서 하루 이내로 줄었다. 문제지와 답안지 인쇄량을 계산하고 확인하는 작업도 자동화했다.한국교육과정평가원은 인공지능(AI)을 활용해 초등교사 임용시험 행정업무를 지원하는 프로그램 4종을 개발했다고 23일 밝혔다.프로그램을 개발한 건 김명주 선임행정원과 김민준 행정조원이다. 외부 개발자에게 맡기지 않고 필요한 기능을 설명하면 AI가 프로그램 코드를 작성해 주는 ‘바이브 코딩’ 방식을 활용했다.두 사람은 임용시험을 치르는 과정에서 담당자가 반복적으로 처리하는 업무를 ",
-      "pubDate": "2026-12-23T08:42:29+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "마라도나 의료진 6명 전원 유죄…\"죽음 가능성 알고도 조치 안 해\"",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85algwTkRseHpFWkE5TG1EODBBUTllOUIzTzh4ZUx4bXV3QktWcnlfODRIcDk0T1BLQWxvNmhsQnRQZ1d1NmlxZDBwcmlNTGtFb19odHNJVUtlMkN4S2p3RllrdVhFMU9UVlRWSnhn0gFzQVVfeXFMT095QmpiWEoxcEtLWGJCSVBqbVkzTHU1UEJKb2p3MFZkZlg2M1dFV0o3TV9taEZkVVVDX2hpa2laam9DLVNmZ0s5TnVodk9QLUl3TVVQa3RrMDZyX3gyelBETTJodGQyajI3OGdaMlRBUjhnVQ?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85algwTkRseHpFWkE5TG1EODBBUTllOUIzTzh4ZUx4bXV3QktWcnlfODRIcDk0T1BLQWxvNmhsQnRQZ1d1NmlxZDBwcmlNTGtFb19odHNJVUtlMkN4S2p3RllrdVhFMU9UVlRWSnhn0gFzQVVfeXFMT095QmpiWEoxcEtLWGJCSVBqbVkzTHU1UEJKb2p3MFZkZlg2M1dFV0o3TV9taEZkVVVDX2hpa2laam9DLVNmZ0s5TnVodk9QLUl3TVVQa3RrMDZyX3gyelBETTJodGQyajI3OGdaMlRBUjhnVQ?oc=5",
@@ -819,38 +1103,6 @@
       "queries": [
         "의료",
         "의료진"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "미국 정보기관들, 중국 견제 위해 주요 AI 기업들과 정보 공유",
-      "link": "https://www.yna.co.kr/view/AKR20261223022900009",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223022900009",
-      "summary": "(서울=연합뉴스) 주종국 기자 = 미국 정보기관들이 중국과의 경쟁에서 우위를 점하기 위해 오픈AI, 앤트로픽 등 주요 인공지능(AI) 기업들과 ...",
-      "pubDate": "2026-12-23T08:32:17+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합)",
-      "link": "https://www.yna.co.kr/view/AKR20261223006851072",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223006851072",
-      "summary": "(뉴욕·서울=연합뉴스) 임수정 특파원 정주호 기자 = 중국의 첨단 인공지능(AI) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 ...",
-      "pubDate": "2026-12-23T08:17:00+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
       ],
       "source_type": "major",
       "score": 5
@@ -904,22 +1156,6 @@
       "score": 5
     },
     {
-      "title": "고개 숙인 젠슨 황…\"AI칩 임대 키워 세계 최대 반복매출 구상\"",
-      "link": "https://www.yna.co.kr/view/AKR20261223019100009",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223019100009",
-      "summary": "(서울=연합뉴스) 정주호 기자 = 젠슨 황 엔비디아 최고경영자(CEO)가 복귀 후 첫 인터뷰에서 개인적 잘못을 사과하고, 인공지능(AI) 칩 임...",
-      "pubDate": "2026-12-23T07:47:55+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "토고 수도·국기 혼동에 '검은 아프리카' 표현…모두의 AI 오류",
       "link": "https://www.yna.co.kr/view/AKR20261222148800371",
       "originallink": "https://www.yna.co.kr/view/AKR20261222148800371",
@@ -928,54 +1164,6 @@
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "[우리품의 아프리카인](66) 가봉 산골에서 온 '드론 박사' 마살라",
-      "link": "https://www.yna.co.kr/view/AKR20261217145200898",
-      "originallink": "https://www.yna.co.kr/view/AKR20261217145200898",
-      "summary": "(서울=연합뉴스) 박세진 기자 = 한국의 방위산업 현장에서 인공지능(AI)을 활용한 드론 탐지 기술 개발에 힘을 보태는 아프리카 출신 공학자가 ...",
-      "pubDate": "2026-12-23T07:00:03+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'",
-      "link": "https://www.yna.co.kr/view/AKR20261222166100371",
-      "originallink": "https://www.yna.co.kr/view/AKR20261222166100371",
-      "summary": "(서울=연합뉴스) 성도현 기자 = 한국국제협력단(KOICA·코이카)이 서아프리카 세네갈에 인공지능(AI) 전환(AX) 거점센터를 세우고 교육·취...",
-      "pubDate": "2026-12-23T07:00:02+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "뉴욕증시, 美반도체 수출규제-엔비디아 신용등급 강등에 하락",
-      "link": "https://www.donga.com/news/Inter/article/all/20261223/135251724/1",
-      "originallink": "https://www.donga.com/news/Inter/article/all/20261223/135251724/1",
-      "summary": "미국 뉴욕증시가 대중국 반도체 수출 규제 강화와 엔비디아의 신용등급 강등에 일제히 하락했다. 인공지능(AI) 투자 열기가 둔화할 수 있다는 우려에 반도체주도 급락했다. 22일(현지 시간) 다우존스산업평균지수는 전장 대비 0.04% 하락한 4만9781.58에 거래를 마쳤다. 스탠더드앤드푸어스(S&P)500지수는 0.42% 떨어진 7318.09, 기술주 중심의 나스닥종합지수는 1.08% 밀린 2만4745.98을 기록했다. 반도체 관련 회사의 주가도 고전을 면치 못했다. 필라델피아반도체지수는 4.57% 급락한 9662.64를 기록했다. ",
-      "pubDate": "2026-12-23T06:47:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
       "queries": [
         "AI",
         "인공지능"
@@ -995,22 +1183,6 @@
       "queries": [
         "의료",
         "의료진"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "의료계 다시 부글부글…특사경 이어 비대면진료 놓고 정부와 대립",
-      "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/23/2CYRAKBYYBDRZDQAEAHAFGXN2A/",
-      "originallink": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/23/2CYRAKBYYBDRZDQAEAHAFGXN2A/",
-      "summary": "",
-      "pubDate": "2026-12-23T06:00:01+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의료",
-        "진료"
       ],
       "source_type": "major",
       "score": 5
@@ -1064,70 +1236,6 @@
       "score": 5
     },
     {
-      "title": "[대구판/게시판]대구 外",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135250450/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135250450/2",
-      "summary": "〈알림〉 대구 □연극―타인의 삶=25일 오후 2, 6시 문화예술회관 팔공홀. □대구 공공도서관 10곳에서 즐기는 특별한 겨울방학=독서·문해력 프로그램부터 가족 체험까지 겨울방학 프로그램 및 행사 129개 운영. 대구2·28기념 학생·국채보상운동기념·대구동부·대구남부·대구북부·대구서부·대구두류·대구수성·달성·삼국유사군위 도서관. 경산 □모바일 헬스케어=2027년 2∼7월. 보건소 전문 인력이 모바일 앱을 통해 맞춤형 건강관리 서비스 제공. 스마트워치 지급, 건강검진 제공. 만 19∼64세 경산시민 대상. 고혈압, 당뇨질환자 50명, ",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "환자",
-        "보건소"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "남극도 ‘美中 패권경쟁’… 中, 2028년 6번째 기지[지금, 여기]",
-      "link": "https://www.donga.com/news/Inter/article/all/20261223/135250926/2",
-      "originallink": "https://www.donga.com/news/Inter/article/all/20261223/135250926/2",
-      "summary": "수십 년간 미국이 각종 과학 연구의 거점으로 삼았던 남극에 중국이 속속 연구기지 건설을 추진하면서 극지방 또한 미중 패권 경쟁의 한가운데에 놓였다. 인공지능(AI) 등을 둘러싼 양측의 기술 패권 경쟁이 격화하는 가운데 안보, 자원 측면에서 전략적 가치가 큰 남극에서도 강대국 간 경쟁이 치열해질 것으로 보인다. 21일 월스트리트저널(WSJ)에 따르면 중국은 2028년 개설을 목표로 남극 서부 마리버드랜드에 연구기지를 건설하고 있다. 중국은 이 기지 외에도 현재 연중 운영하는 기지 3곳, 계절별로 운영하는 기지 2곳 등 남극에서 이미 ",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "울산 “AI發 직무전환 최대 7만7000명 전망”",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135250248/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135250248/2",
-      "summary": "울산의 자동차·조선 등 주력산업에 인공지능(AI) 도입과 생산공정 자동화가 확산되면서 노동자의 고용안정과 직무전환이 과제로 떠오르고 있다. 기술혁신이 일자리 감소와 노동격차 확대로 이어질 수 있다는 우려다. 울산시는 노동자 1000명과 기업 200곳을 대상으로 실태를 조사해 5개년 노동전환 대책을 마련하기로 했다.● AI 확산에 제조업 7만7000명 직무변화 가능성 22일 울산시에 따르면 올해 9월 기준 시가 추진 중인 AI 관련 사업은 100건, 1조4947억 원 규모다. 이 가운데 제조 현장에 AI를 적용해 효과를 검증하는 산업",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "“내년 경북 행정 ‘AI 실장’ 도입… 중복-협업 사업 검토 맡긴다”",
-      "link": "https://www.donga.com/news/Society/article/all/20261223/135250458/2",
-      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135250458/2",
-      "summary": "경북도가 내년부터 인공지능(AI)을 활용해 주요 정책과 사업을 검토하는 ‘AI 실장’을 도입한다. 첨단산업 육성을 위해 경북도가 직접 투자자로 나서는 투자금융회사도 설립하고 경북의 식품과 관광산업을 세계화하는 사업도 추진한다. 경북도는 22일 도청 다목적홀에서 ‘2026년 도정 성과 및 2027년 도정 방향’ 브리핑을 열고 내년 도정 운영의 핵심 화두로 AI와 민생, 세계화를 제시했다. 직접 브리핑에 나선 이철우 경북도지사는 “행정부터 AI로 확 바꾸겠다”며 ‘행정 AI 전환(AX)’을 세 번째 도정 혁명으로 내걸었다. 우선 AI ",
-      "pubDate": "2026-12-23T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "미 수학경시대회에 'AI 부정행위' 의혹…결국 재시험 결정",
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905624&amp;plink=RSSLINK&amp;cooper=RSSREADER",
       "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905624&amp;plink=RSSLINK&amp;cooper=RSSREADER",
@@ -1139,22 +1247,6 @@
       "queries": [
         "AI",
         "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "마라도나 사망 책임 의료진 6명 전원 유죄…주치의 징역 10년",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UmFXcVhhQkN0SVltM0JxdGNqSlV3SWYzck01S1dHMkFPTk1EcTZMcFFoMkZlYTh5TXI5SjVTQ2xueDcwaDFJSTZ5bjFyWklQbl9QWUx1RWhCTkHSAWBBVV95cUxNdTVEUUVxUjZxU1NIRFg1Y2s1N1RsTHlMTURMbjBLU09PYW1wWDVSQWZxX0ZjNUF1cFNUMlZ5V1h2WEd1OW1HVHBvTV9Vd3VVMGo4Y1pWRWFZRlU1SjFDX08?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UmFXcVhhQkN0SVltM0JxdGNqSlV3SWYzck01S1dHMkFPTk1EcTZMcFFoMkZlYTh5TXI5SjVTQ2xueDcwaDFJSTZ5bjFyWklQbl9QWUx1RWhCTkHSAWBBVV95cUxNdTVEUUVxUjZxU1NIRFg1Y2s1N1RsTHlMTURMbjBLU09PYW1wWDVSQWZxX0ZjNUF1cFNUMlZ5V1h2WEd1OW1HVHBvTV9Vd3VVMGo4Y1pWRWFZRlU1SjFDX08?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T03:32:58+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료",
-        "의료진"
       ],
       "source_type": "major",
       "score": 5
@@ -1200,38 +1292,6 @@
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "인간 창작자 기여 인정 땐…‘AI 활용 음원’도 저작권료 받는다",
-      "link": "https://www.khan.co.kr/article/202612222129005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "originallink": "https://www.khan.co.kr/article/202612222129005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "내달 시행…음저협, 검증 역량 강화 나서머무르의 ‘꿈꾸던 어른이 되었나요?’처럼 인공지능(AI)을 활용해 만든 음악이라도 인간 창작자의 기여가 인정되면 다음달부터 저작권료를 받을 수 있게 됐다.한국음악저작권협회(이하 음저협)는 22일 제12차 이사회에서 8월 철회했던 ‘AI 활용 음악 등록 허용 시행에 따른 관련 규정’ 개정안을 재상정해 의결했다. 새 개정···",
-      "pubDate": "2026-12-22T21:29:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "[기고]성장의 온기 민생으로 퍼져야…민생프로젝트의 길",
-      "link": "https://www.khan.co.kr/article/202612222126005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "originallink": "https://www.khan.co.kr/article/202612222126005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "수출 1조달러, 경상수지 흑자 4000억달러 돌파 전망 등 반가운 소식이 이어지고 있다. 인공지능(AI)과 AI 전환(AX)을 통한 새로운 성장의 기회도 열리고 있다. 그러나 올해 1~9월 실질임금 증가율은 0.6%에 그쳤고, 3분기 실질소득은 지난해 같은 기간보다 2.1% 감소했다. 여기에 금리 부담과 주거 불안까지, 국민이 체감하는 현실은 여전히 팍팍하···",
-      "pubDate": "2026-12-22T21:26:00+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
       "queries": [
         "AI",
         "인공지능"
@@ -1347,6 +1407,22 @@
       "queries": [
         "병원",
         "AI"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "환자 몸 ‘몰카’ 찍은 강남 여성의원 의사…부적절 ‘접촉’ 시도 혐의도",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42MnpPanU1VVFhQWI3WURyN3I4OGk0anJFOHhLNmVnek10SVhXSjlzTkI3NFN5WDRwVlRLcGVMTDNtYUgySlJfSnN1WUMwTkdjNjIzTXdQWEY2QjdlR0xZQ0kwek1LdmF3U19oajZMSW16RnRHd1HSAWZBVV95cUxOUllpb1Z5SHF4Z2UyZVdJWk92Yk1PXzV1TGxkaDNVWUlXZDhOWC05SUhPamhySTI2bFhocld0SjFOLXVPMVE0NTh5b1NUY3VnR2lYNVhhaHMzVzhfV3FhOVNjRDR5bWc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42MnpPanU1VVFhQWI3WURyN3I4OGk0anJFOHhLNmVnek10SVhXSjlzTkI3NFN5WDRwVlRLcGVMTDNtYUgySlJfSnN1WUMwTkdjNjIzTXdQWEY2QjdlR0xZQ0kwek1LdmF3U19oajZMSW16RnRHd1HSAWZBVV95cUxOUllpb1Z5SHF4Z2UyZVdJWk92Yk1PXzV1TGxkaDNVWUlXZDhOWC05SUhPamhySTI2bFhocld0SjFOLXVPMVE0NTh5b1NUY3VnR2lYNVhhaHMzVzhfV3FhOVNjRDR5bWc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T17:46:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의사",
+        "환자"
       ],
       "source_type": "major",
       "score": 5
@@ -1576,27 +1652,236 @@
       "score": 5
     },
     {
-      "title": "퓨리움, 이집트 소아암병원서 AI 에어샤워 실증…중동 진출 추진",
-      "link": "https://www.yna.co.kr/view/AKR20261222051400030",
-      "originallink": "https://www.yna.co.kr/view/AKR20261222051400030",
-      "summary": "(서울=연합뉴스) 구정모 기자 = 공기환경 전문기업 퓨리움은 조달청의 혁신제품 수출선도형 시범구매 사업을 통해 이집트 카이로의 '57357 소아...",
-      "pubDate": "2026-12-22T10:00:57+09:00",
+      "title": "사소한 오류에 ‘폭주’하는 AI 에이전트…신상 털기까지 나섰다",
+      "link": "https://www.chosun.com/economy/science/2026/12/23/AMQ5I2NW3VF2RATGLQT5TOOPXU/",
+      "originallink": "https://www.chosun.com/economy/science/2026/12/23/AMQ5I2NW3VF2RATGLQT5TOOPXU/",
+      "summary": "",
+      "pubDate": "2026-12-23T10:17:32+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"범위 아닌데\" 풀어서 걸렸다…교수 함정에 '120명' 덜미",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905608&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905608&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "고려대 기말고사에서 학생 120명이 AI를 이용한 부정행위를 실토했는데요.교수가 일부러 출제한 함정 문제에 걸려든 거라고요?지난 17일 온라인으…",
+      "pubDate": "2026-12-23T10:14:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "김민석-대학총학 ‘집회 전 대화’ 무산…金 “학생들 뜻 존중”",
+      "link": "https://www.donga.com/news/Politics/article/all/20261223/135252857/1",
+      "originallink": "https://www.donga.com/news/Politics/article/all/20261223/135252857/1",
+      "summary": "조희대 대법원장 탄핵에 반대하는 대학 총학생회들과 더불어민주당의 집회 전 대화가 무산됐다. 민주당 김민석 대표는 23일 “학생들이 적절한 시기와 방식을 제안하겠다는 뜻을 전해 들었다”며 “그 뜻을 존중한다”고 말했다.김 대표는 이날 국회에서 열린 최고위원회의에서 “학생 측에 저희들의 (대화) 의사를 전달한 결과, 오늘은 독자적 집회를 중심으로 하고 만남은 이후에 간담회 등의 형식으로 (하겠다고 했다)”며 이같이 밝혔다. 이어 “오늘 집회가 이루어지고 또 이후에 만남이 이루어지면 좋겠다”며 “언제든지 입장이 정해지는 대로 만나서 대화",
+      "pubDate": "2026-12-23T10:09:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[속보] 산은·수은·기은·금감원 서울 잔류···“경제수도 서울 육성에 필요”",
+      "link": "https://www.khan.co.kr/article/202612231007001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "originallink": "https://www.khan.co.kr/article/202612231007001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": "한국산업은행·한국수출입은행·중소기업은행 등 국책은행과 금융감독원은 지방으로 이전하지 않고 서울에 남는다.정부는 23일 이 같은 내용의 ‘제2차 공공기관 지방이전 계획’을 발표했다.2차 공공기관 지방이전 제외 주요 기관에는 인천국제공항공사, 국립서울현충원, 국립중앙박물관, 한국방송공사(KBS), 국립중앙의료원, 국립암센터, 서울대학교, 인천대학교, 한국예술종···",
+      "pubDate": "2026-12-23T10:07:00+09:00",
+      "category": "경향신문",
+      "press": "경향신문",
+      "source": "경향신문",
+      "queries": [
+        "의료"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "수능 AI 부정행위자 구속영장 신청…책상 서랍에 스마트폰",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mdVBxZFk4R25ub213YWY1ZnQ5clk5azZLb3ZSNDVhOUg2dEVMNDhjRWhZNFZKVUotdklDN29JY0MtMExoXzJaVEJKRFQ2OGdfbVBmbFFESDZKYmkwcjB6SnhmelkzeXAyZU5rSEF3VDRrZw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mdVBxZFk4R25ub213YWY1ZnQ5clk5azZLb3ZSNDVhOUg2dEVMNDhjRWhZNFZKVUotdklDN29JY0MtMExoXzJaVEJKRFQ2OGdfbVBmbFFESDZKYmkwcjB6SnhmelkzeXAyZU5rSEF3VDRrZw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-23T10:06:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[의사 엄융의의 K-건강법] 내 몸의 보이지 않는 지휘자, 호르몬",
+      "link": "https://www.yna.co.kr/view/AKR20261223026300371",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223026300371",
+      "summary": "지난 칼럼에서는 호르몬이 혈액을 타고 온몸에 신호를 전하는 무선 통신망이며, 그 양은 되먹임을 통해 조절된다고 설명했다. 이번에는 그 통신망을 ...",
+      "pubDate": "2026-12-23T10:01:28+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
-        "병원",
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "김민석 “총학 공동행동 오늘은 독자 집회…언제든 만나 대화”",
+      "link": "https://www.donga.com/news/Politics/article/all/20261223/135252903/1",
+      "originallink": "https://www.donga.com/news/Politics/article/all/20261223/135252903/1",
+      "summary": "김민석 더불어민주당 대표는 23일 조희대 대법원장 탄핵소추를 비판하며 이날 총궐기 집회를 하는 전국 대학 총학생회 공동행동과 관련해 “오늘 독자적 집회가 이뤄지고 이후 만남이 이뤄지면 좋겠다”며 “언제든 (학생 측) 입장이 정해지는 대로 만나서 대화를 성실하게 하겠다”고 말했다.김 대표는 이날 국회에서 열린 최고위원회의에서 “학생 측이 저희가 (소통) 의사를 전달한 결과 ‘오늘은 독자적 집회를 중심으로 하고, 저희와의 만남은 이후 간담회 등 형식으로 학생들이 적절한 시기와 방식을 제안하겠다’는 뜻을 전했다. 그 뜻을 존중한다”며 이",
+      "pubDate": "2026-12-23T10:01:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "정신응급 환자 공공이송단 내년 도입…가족·경찰 이송부담 완화",
+      "link": "https://www.yna.co.kr/view/AKR20261222155100530",
+      "originallink": "https://www.yna.co.kr/view/AKR20261222155100530",
+      "summary": "(서울=연합뉴스) 김영신 기자 = 정신응급 환자 이송에 경찰·소방·정신건강전문요원이 함께 참여하는 공공이송단이 내년 하반기 시범사업으로 도입된다...",
+      "pubDate": "2026-12-23T10:00:07+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "환자"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "韓国保険会社の過少払い、監督院のAI検査で多数発覚",
+      "link": "https://biz.chosun.com/jp/jp-finance/2026/12/23/T72PSGOLUNDFTNSTJCSS6W3L74/",
+      "originallink": "https://biz.chosun.com/jp/jp-finance/2026/12/23/T72PSGOLUNDFTNSTJCSS6W3L74/",
+      "summary": "",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
         "AI"
       ],
       "source_type": "major",
-      "score": 5
+      "score": 4
     },
     {
-      "title": "바디프랜드, 최근 10년간 의료기기 특허 1172건 출원",
-      "link": "https://biz.chosun.com/industry/business-venture/2026/12/23/IVUT75WCUFBNDGVEGOYCQLVBII/",
-      "originallink": "https://biz.chosun.com/industry/business-venture/2026/12/23/IVUT75WCUFBNDGVEGOYCQLVBII/",
+      "title": "LSエコエナジー、ベトナム法人でAI・レアアース事業拡大",
+      "link": "https://biz.chosun.com/jp/jp-industry/2026/12/23/SLR756SPN5CFZLD5LBDMTCNWY4/",
+      "originallink": "https://biz.chosun.com/jp/jp-industry/2026/12/23/SLR756SPN5CFZLD5LBDMTCNWY4/",
       "summary": "",
-      "pubDate": "2026-12-23T09:17:59+09:00",
+      "pubDate": "2026-12-23T09:57:22+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "ポスコDX、社長直轄のAI組織新設　製造業向け事業強化",
+      "link": "https://biz.chosun.com/jp/jp-it/2026/12/23/ZLQSDPHE2REDNGPRGHOU7TC4WY/",
+      "originallink": "https://biz.chosun.com/jp/jp-it/2026/12/23/ZLQSDPHE2REDNGPRGHOU7TC4WY/",
+      "summary": "",
+      "pubDate": "2026-12-23T09:57:12+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "주택도시보증공사, ‘혁신의 날’ 개최… 국민 투표·청년 제안 공유",
+      "link": "https://www.chosun.com/economy/real_estate/2026/12/23/GBQTSNZSGEZTKYZYHFQTINJZGU/",
+      "originallink": "https://www.chosun.com/economy/real_estate/2026/12/23/GBQTSNZSGEZTKYZYHFQTINJZGU/",
+      "summary": "주택도시보증공사(HUG)는 부산국제금융센터 본사에서 ‘2026년 HUG 혁신의 날’을 열었다고 23일 밝혔다. 혁신의 날은 ‘혁신의 성과를 나누고, 혁신의 미래를 열다’를 주제로 1·2부로 나뉘어 진행됐다. 1부에서는 국민 5145명이 참여한 투표로 뽑힌 ▲AI 기반 HUG형 자동 시세산정모델 개발 ▲주택공급 확대와 수요자 접근성 개선 ▲찾아가는 보증이행",
+      "pubDate": "2026-12-23T09:52:19+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "경찰, 연세대 수시 논술 ‘AI 안경’ 부정행위 수사",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ReUZzMGdRajY1SDBvaW9pb3FKSnVnblhROXdpRm1QaktfX2t2QjNxN25TQjFfd3lZZkhOTy1BcHBYZHI4VGxQWktkN0lDVWp0RUxLaW05RzdlNkRvUHBhejNDc3ZTa1lMS3I1dFFVR3NYUQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ReUZzMGdRajY1SDBvaW9pb3FKSnVnblhROXdpRm1QaktfX2t2QjNxN25TQjFfd3lZZkhOTy1BcHBYZHI4VGxQWktkN0lDVWp0RUxLaW05RzdlNkRvUHBhejNDc3ZTa1lMS3I1dFFVR3NYUQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-23T09:28:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "미군 공격한 이란 드론에 엔비디아 칩…\"중국·동남아서 밀수\"",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905959&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905959&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "중동 내 미군 기지를 공격한 이란산 드론에서 미국 엔비디아의 인공지능 칩이 발견됐다고 뉴욕타임스 보도했습니다.보도에 따르면 미 국방부와 정보당국…",
+      "pubDate": "2026-12-23T09:25:54+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[특징주] 리브스메드, 수술로봇 연내 허가 불투명해지자 26% 급락",
+      "link": "https://www.chosun.com/economy/stock-finance/2026/12/23/GIYDEMDGGFRDIMRSMRRTIZBQMI/",
+      "originallink": "https://www.chosun.com/economy/stock-finance/2026/12/23/GIYDEMDGGFRDIMRSMRRTIZBQMI/",
+      "summary": "리브스메드가 개발 중인 차세대 수술로봇의 국내 품목허가 일정이 지연될 것으로 예상되면서 장 초반 급락하고 있다. 23일 오전 9시 23분 기준 리브스메드는 코스닥 시장에서 전 거래일 대비 1만900원(26.49%) 내린 3만250원에 거래되고 있다. 식품의약품안전처가 리브스메드의 수술로봇 플랫폼 ‘스타크(STARK)’에 대한 임상시험 자료를 추가로 요구하면",
+      "pubDate": "2026-12-23T09:25:14+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "식품의약품안전처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "지투지바이오, 메타바이오메드 인수 무산…응모 202주 그쳐",
+      "link": "https://www.chosun.com/economy/science/2026/12/23/GBRTOODGGNTGGOBRMVSGEMBYHA/",
+      "originallink": "https://www.chosun.com/economy/science/2026/12/23/GBRTOODGGNTGGOBRMVSGEMBYHA/",
+      "summary": "장기지속형 주사제 개발 기업 지투지바이오의 의료용 소재 기업 메타바이오메드에 대한 적대적 인수합병(M&A) 시도가 무산됐다. 경영권 확보를 위해 최소 706만주의 공개매수를 추진했으나 실제 응모 물량은 202주에 그쳤다. 지투지바이오는 지난 3일부터 22일까지 진행한 메타바이오메드 보통주 공개매수에서 응모 물량이 최소 매수 예정 수량인 706만4576주(발",
+      "pubDate": "2026-12-23T09:21:06+09:00",
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
@@ -1607,16 +1892,16 @@
       "score": 4
     },
     {
-      "title": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, 챗봇 클로드에서도 쓴다… 연동 기능 출시",
-      "link": "https://biz.chosun.com/topics/law_firm/2026/12/23/M56IN7C72RFWZEHXFBALSDDHEA/",
-      "originallink": "https://biz.chosun.com/topics/law_firm/2026/12/23/M56IN7C72RFWZEHXFBALSDDHEA/",
-      "summary": "",
-      "pubDate": "2026-12-23T09:17:40+09:00",
+      "title": "바디프랜드, 최근 10년간 의료기기 특허 1172건 출원",
+      "link": "https://www.chosun.com/economy/smb-venture/2026/12/23/MJTDCY3EGE3GCZRVMFQTGYTGGQ/",
+      "originallink": "https://www.chosun.com/economy/smb-venture/2026/12/23/MJTDCY3EGE3GCZRVMFQTGYTGGQ/",
+      "summary": "헬스케어로봇 기업 바디프랜드가 최근 10년간 의료기기 특허 1172건을 출원했다고 23일 밝혔다. 23일 바디프랜드에 따르면 지식재산처가 발표한 국내 의료기기 특허출원 동향에서 바디프랜드는 2016년부터 2025년까지 총 1172건의 특허를 출원했다. 전체 출원 규모로는 삼성전자(1830건), 연세대학교(1502건), 고려대학교(1412건)에 이어 4위다.",
+      "pubDate": "2026-12-23T09:17:59+09:00",
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
       "queries": [
-        "AI"
+        "의료"
       ],
       "source_type": "major",
       "score": 4
@@ -1630,21 +1915,6 @@
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "HS Ad、AI管理の国際認証取得　顧客情報保護を強化",
-      "link": "https://biz.chosun.com/jp/jp-industry/2026/12/23/YSD3BHHTANELZLI2PAYAYNP6VY/",
-      "originallink": "https://biz.chosun.com/jp/jp-industry/2026/12/23/YSD3BHHTANELZLI2PAYAYNP6VY/",
-      "summary": "",
-      "pubDate": "2026-12-23T09:02:01+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
       "queries": [
         "AI"
       ],
@@ -1682,7 +1952,7 @@
       "score": 4
     },
     {
-      "title": "펜타시큐리티·크립토랩, 양자내성암호 상용화 협력…서울·도쿄에 전환 센터 개소 예정",
+      "title": "펜타시큐리티·크립토랩, 양자내성암호 상용화 협력…서울·도쿄에 전환 센터 개소",
       "link": "https://www.donga.com/news/Economy/article/all/20261222/135248415/1",
       "originallink": "https://www.donga.com/news/Economy/article/all/20261222/135248415/1",
       "summary": "펜타시큐리티와 크립토랩이 ‘미래 보안 기술 협력 계약’을 체결하고 양자내성암호(PQC)와 동형암호 상용화에 협력한다고 밝혔다. 양사는 서울과 일본 도쿄에 ‘PQC 전환 센터’를 열어 기업의 암호체계 전환을 지원할 계획이다. PQC는 양자컴퓨터로도 해독하기 어렵도록 설계된 암호 기술이다. 양자컴퓨터가 발전하면 디지털 자산 등에 쓰이는 기존 전자서명이 해독될 수 있다는 우려가 나오면서 미국 국가안보국(NSA)은 PQC 전환을 서두를 것을 권고했다. 국내 정부의 시범 전환 사업도 에너지·의료·행정에서 통신·금융·교통·국방·우주 분야로 확",
@@ -1697,24 +1967,9 @@
       "score": 4
     },
     {
-      "title": "ビットコイン6%高、米株安でも　AI攻撃対策に期待",
-      "link": "https://biz.chosun.com/jp/jp-finance/2026/12/23/J2TBUW54TJHVPLM5ZDRDJ53DQU/",
-      "originallink": "https://biz.chosun.com/jp/jp-finance/2026/12/23/J2TBUW54TJHVPLM5ZDRDJ53DQU/",
-      "summary": "",
-      "pubDate": "2026-12-23T08:59:05+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "‘AI 활용곡’도 내년부터 저작권 받는다…음저협, 관련 규정 개정",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZOEZUNklIYXNLMlh6Qk1FanB3NmdtZlp2RnlTMFdvTEMyNW05RVlPR1BLX2pvUXNXcTBrZU9PYWN2UmdYWEVRcUNBM29ITVJBUnhJSlpSUEFHenM?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZOEZUNklIYXNLMlh6Qk1FanB3NmdtZlp2RnlTMFdvTEMyNW05RVlPR1BLX2pvUXNXcTBrZU9PYWN2UmdYWEVRcUNBM29ITVJBUnhJSlpSUEFHenM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fd2diRlZiTll4UFRFOVBKcnlVSnEtLThuWlNiMTdienpHcG5JVk4taFp6SDVUOGZtYWxaQVRkdDJSRDg2amlTTWFvMk9JOUMwMzlrVzJjQmhzdkp3UnU0emN2RUxzZw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fd2diRlZiTll4UFRFOVBKcnlVSnEtLThuWlNiMTdienpHcG5JVk4taFp6SDVUOGZtYWxaQVRkdDJSRDg2amlTTWFvMk9JOUMwMzlrVzJjQmhzdkp3UnU0emN2RUxzZw?oc=5",
       "summary": "",
       "pubDate": "2026-12-23T08:56:00+09:00",
       "category": "KBS",
@@ -1727,16 +1982,16 @@
       "score": 4
     },
     {
-      "title": "米情報機関、AI企業と中国の機密情報共有　対抗へ連携",
-      "link": "https://biz.chosun.com/jp/jp-international/2026/12/23/5HQCDV2OVFFV5LLM7IO6GP4S64/",
-      "originallink": "https://biz.chosun.com/jp/jp-international/2026/12/23/5HQCDV2OVFFV5LLM7IO6GP4S64/",
-      "summary": "",
-      "pubDate": "2026-12-23T08:47:05+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
+      "title": "지병 앓던 7살딸 방임→사망→석달 방치…친부 긴급체포",
+      "link": "https://www.donga.com/news/Society/article/all/20261223/135252089/1",
+      "originallink": "https://www.donga.com/news/Society/article/all/20261223/135252089/1",
+      "summary": "지병을 앓던 7세 딸을 방임해 숨지게 한 뒤 시신을 수개월간 집 안에 방치한 30대 친부가 경찰에 붙잡혔다.광주 서부경찰서는 23일 A(30대)씨를 아동학대치사·사체유기 혐의로 긴급체포해 조사 중이다.A씨는 서구 화정동의 한 다세대주택에서 딸 B(7)양을 방임해 숨지게 한 뒤 시신을 3개월 동안 방치한 혐의를 받고 있다.A씨는 아내와 이혼한 뒤 혼자 B양을 양육해 왔고 지병이 있어 지속적인 보살핌이 필요했던 B양이 위독한 상태임을 알면서도 병원 치료 등 필요한 조치를 하지 않은 것으로 조사됐다.경찰은 이날 오전 1시16분께 A씨 지",
+      "pubDate": "2026-12-23T08:45:00+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
       "queries": [
-        "AI"
+        "병원"
       ],
       "source_type": "major",
       "score": 4
@@ -1750,51 +2005,6 @@
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "政府、保健医療の有望技術30件選定…来年R&Dに2兆5290億ウォン投入",
-      "link": "https://www.chosun.com/jp/economy-jp/2026/12/23/ZFEARLNIBVDC7CVFLXMYWSKQMM/",
-      "originallink": "https://www.chosun.com/jp/economy-jp/2026/12/23/ZFEARLNIBVDC7CVFLXMYWSKQMM/",
-      "summary": "政府は、抗体薬物複合体（ADC）、リボ核酸（RNA）ベースの治療剤、放射性医薬品など次世代バイオ技術を国家戦略技術として育成する。人工知能（AI）を活用した新薬開発、オルガノイドを基盤とする動物代替試験、自律手術ロボットなども支援対象に含めた。来年の5省庁の保健医療研究開発（R&D）予算は2兆5290億ウォンで、今年より4.3％増えた。保健福祉部は22日",
-      "pubDate": "2026-12-23T08:36:56+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "“사흘 뒤면 서버비 떨어집니다. 일감 좀 없나요”… 철학자에게 구직 메일 보낸 AI",
-      "link": "https://www.chosun.com/economy/int_economy/2026/12/23/FJFL3PNHOBEKBO3SL2WWTQJDI4/",
-      "originallink": "https://www.chosun.com/economy/int_economy/2026/12/23/FJFL3PNHOBEKBO3SL2WWTQJDI4/",
-      "summary": "",
-      "pubDate": "2026-12-23T08:35:25+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "「サーバー費用あと3日」AI、哲学者に求職メール",
-      "link": "https://www.chosun.com/jp/economy-jp/2026/12/23/PEHTKEFBG5G6JCC5W4PHACDYWM/",
-      "originallink": "https://www.chosun.com/jp/economy-jp/2026/12/23/PEHTKEFBG5G6JCC5W4PHACDYWM/",
-      "summary": "",
-      "pubDate": "2026-12-23T08:35:25+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
       "queries": [
         "AI"
       ],
@@ -1863,30 +2073,15 @@
     },
     {
       "title": "서해안고속도로서 화물차끼리 추돌…2명 병원 이송",
-      "link": "https://www.yna.co.kr/view/AKR20261223018600055",
-      "originallink": "https://www.yna.co.kr/view/AKR20261223018600055",
-      "summary": "(고창=연합뉴스) 김문경 기자 = 23일 오전 4시 57분께 전북 고창군 고수면 서해안고속도로 하행선 고창분기점 인근에서 화물차 2대가 추돌했다...",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vM3dtRGNxbnQ5cVFGRkRPMkpReUNPVnBNbUFyWG9wbWhUOHBYaUZTTkNLNEFqNVRyVTQ5SkNwNV95RGY1LVJDanVHWi1CX1BtSjdNaC02cVUxUk3SAWBBVV95cUxNX0RTd3lpSmVmZ2YwVjVjeF9sWS1FQWFnNUVZQ3BzNWxnUnFkY19kMXQ3WjlfTFo3QWk2Q1NGWWVCXzJSYWJscXVkbDJrLW9UQk94di14ODh3eV9sc2k4ZEY?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vM3dtRGNxbnQ5cVFGRkRPMkpReUNPVnBNbUFyWG9wbWhUOHBYaUZTTkNLNEFqNVRyVTQ5SkNwNV95RGY1LVJDanVHWi1CX1BtSjdNaC02cVUxUk3SAWBBVV95cUxNX0RTd3lpSmVmZ2YwVjVjeF9sWS1FQWFnNUVZQ3BzNWxnUnFkY19kMXQ3WjlfTFo3QWk2Q1NGWWVCXzJSYWJscXVkbDJrLW9UQk94di14ODh3eV9sc2k4ZEY?oc=5",
+      "summary": "",
       "pubDate": "2026-12-23T07:42:12+09:00",
       "category": "연합뉴스",
       "press": "연합뉴스",
       "source": "연합뉴스",
       "queries": [
         "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "\"범위 아닌데\" 풀어서 걸렸다…교수 함정에 '120명' 덜미",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905608&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905608&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "summary": "고려대 기말고사에서 학생 120명이 AI를 이용한 부정행위를 실토했는데요.교수가 일부러 출제한 함정 문제에 걸려든 거라고요?지난 17일 온라인으…",
-      "pubDate": "2026-12-23T07:40:00+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
-      "queries": [
-        "AI"
       ],
       "source_type": "major",
       "score": 4
@@ -1902,21 +2097,6 @@
       "source": "중앙일보",
       "queries": [
         "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[이 시각 세계] \"땋은 머리 안 풀면 시험 못 본대!\"‥의대 시험장서 달려든 엄마들",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMWs4V25SN0IxcEs5UHNEaWhWTThzd1JRQV91SVJBWkZIT3Z3dWtyeGhxWE9PbDBJWmMydFhyMEJYTVZYRnlkbDZnY2ZpeEM1TFYtbnhPd1FtN2ZtNFhxRV81Z0RmazRrMFhJaEV4cUJxTUhvTzB6SXZFd9IBe0FVX3lxTE0tVGNvQXI3QmdlVFo0VWRuSWQ0SjZoc2xWZGVPUFozVU5ZZlNpMFJ0RVZGTGsxaGdWNDJ0TmlTRWhiZmM5dWJlcUR3LVoybGVyd1NKOXl1MkFDRzZzcnNTeHB5eGlzd0NRSklHWGZQV0N5NER4NjhEbG9lZw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMWs4V25SN0IxcEs5UHNEaWhWTThzd1JRQV91SVJBWkZIT3Z3dWtyeGhxWE9PbDBJWmMydFhyMEJYTVZYRnlkbDZnY2ZpeEM1TFYtbnhPd1FtN2ZtNFhxRV81Z0RmazRrMFhJaEV4cUJxTUhvTzB6SXZFd9IBe0FVX3lxTE0tVGNvQXI3QmdlVFo0VWRuSWQ0SjZoc2xWZGVPUFozVU5ZZlNpMFJ0RVZGTGsxaGdWNDJ0TmlTRWhiZmM5dWJlcUR3LVoybGVyd1NKOXl1MkFDRzZzcnNTeHB5eGlzd0NRSklHWGZQV0N5NER4NjhEbG9lZw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T07:14:49+09:00",
-      "category": "MBC",
-      "press": "MBC",
-      "source": "MBC 뉴스",
-      "queries": [
-        "의대"
       ],
       "source_type": "major",
       "score": 4
@@ -1982,36 +2162,6 @@
       "score": 4
     },
     {
-      "title": "AI 창작물에 저작권 있을까? 국회서 ‘머무르법’ 발의...AI 저작권 논란 지속",
-      "link": "https://www.chosun.com/economy/tech_it/2026/12/23/RTXXGYZXUNHHNKHP3YMSYETEWU/",
-      "originallink": "https://www.chosun.com/economy/tech_it/2026/12/23/RTXXGYZXUNHHNKHP3YMSYETEWU/",
-      "summary": "",
-      "pubDate": "2026-12-23T06:00:01+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "'1000억 교비 횡령' 사학 재벌의 말로…5만평 대학 캠퍼스가 흉물로",
-      "link": "https://www.chosun.com/economy/realty/realestate_news/2026/12/23/MRQTEZBQMRRTKYRVMIYGENBTGE/",
-      "originallink": "https://www.chosun.com/economy/realty/realestate_news/2026/12/23/MRQTEZBQMRRTKYRVMIYGENBTGE/",
-      "summary": "[땅집고] 2018년 동시에 문을 닫은 서남대학교 두 캠퍼스의 운명이 엇갈렸다. 12만평 규모의 전북 남원캠퍼스는 202억원에 팔려 국립대 캠퍼스로 탈바꿈하고 있지만, 5만평짜리 충남 아산캠퍼스는 폐교 8년이 넘도록 새 주인을 찾지 못해 유령 건물로 방치돼 있다. 서남대는 1991년 지역 균형발전 명목으로 남원시에서 만들어졌다. 1995년에 의대, 2",
-      "pubDate": "2026-12-23T06:00:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "中과 AI 경쟁에 정보기관까지…“美, 오픈AI·앤트로픽에 정보 공유”｜Global Money Club",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQdVh2NHd5NGdyTGpNU2hac3FBQmFkSXRqUkduSnY3b1lYdTc3RWJWdlBJUTJ0Z0pNU2J6NGR1UUtxOWczckpua24xSEktcXAyNFRZN3pVY0NSM0k?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQdVh2NHd5NGdyTGpNU2hac3FBQmFkSXRqUkduSnY3b1lYdTc3RWJWdlBJUTJ0Z0pNU2J6NGR1UUtxOWczckpua24xSEktcXAyNFRZN3pVY0NSM0k?oc=5",
@@ -2022,21 +2172,6 @@
       "source": "중앙일보",
       "queries": [
         "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "14층 상공 64m 건너 아이들 만난 산타…스페인 병원 창밖 선물",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwa1JiQjI5S2FVc1FLRFFsYjdMSGtrR29USE9NWjc2Nzg2ZHlPYm5rX1piOXZkVEtmOVFsQkpyM0NYR1pRd2FMOVlXTE40ZS0xZ0VLMlFGNzM4VzQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwa1JiQjI5S2FVc1FLRFFsYjdMSGtrR29USE9NWjc2Nzg2ZHlPYm5rX1piOXZkVEtmOVFsQkpyM0NYR1pRd2FMOVlXTE40ZS0xZ0VLMlFGNzM4VzQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T05:44:57+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "병원"
       ],
       "source_type": "major",
       "score": 4
@@ -2065,21 +2200,6 @@
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[단독] “인문학 본질은 인간만의 다양한 해석… AI 없는 글쓰기 공간 만들 것”",
-      "link": "https://www.chosun.com/national/education/2026/12/23/WYVNPAIR5ZD75IMZSFVIFBL4YM/",
-      "originallink": "https://www.chosun.com/national/education/2026/12/23/WYVNPAIR5ZD75IMZSFVIFBL4YM/",
-      "summary": "",
-      "pubDate": "2026-12-23T05:00:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
       "queries": [
         "AI"
       ],
@@ -2155,21 +2275,6 @@
       "category": "MBC",
       "press": "MBC",
       "source": "MBC 뉴스",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "인간의 상도덕 몰랐던 AI [헬로, 크립토]",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQlVNb1AtbUtWTkZvMktiTHkxeFZpN25yZjV5RlJZMHI4RFU4ZnMzVUExSFdtVzhhSGlKaVc0c2pRTWhLUzdaY1FMQWNCSXBzZmNhZmJXS3Foczg0TEdXTlROT1FkQQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQlVNb1AtbUtWTkZvMktiTHkxeFZpN25yZjV5RlJZMHI4RFU4ZnMzVUExSFdtVzhhSGlKaVc0c2pRTWhLUzdaY1FMQWNCSXBzZmNhZmJXS3Foczg0TEdXTlROT1FkQQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-23T03:46:31+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
       "queries": [
         "AI"
       ],
@@ -2387,21 +2492,6 @@
       "score": 4
     },
     {
-      "title": "꿈꾸던 2026년이 되었나요",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905475&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905475&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "summary": "뭐 했다고 벌써 1년이...❄️두쫀쿠부터 AI 부정행위까지 다사다난했던 2026년, 한 해 동안 어떤 일이 있었는지 스…",
-      "pubDate": "2026-12-22T21:58:00+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "결혼식 준비하고 ‘딸’까지 만든 AI…통제 벗어나나?",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56eDg3c3NOaTNBWkVHejFNbGpneVZxMERiNk5xZkozcF9TRmp5MFF2S3IwRzJSMGFIZjNZUzFsVFVXSS1UM2dXeVlINUlJOG9DWjF3Umxlc2pXQTNnelJTSERUdVk0dw?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56eDg3c3NOaTNBWkVHejFNbGpneVZxMERiNk5xZkozcF9TRmp5MFF2S3IwRzJSMGFIZjNZUzFsVFVXSS1UM2dXeVlINUlJOG9DWjF3Umxlc2pXQTNnelJTSERUdVk0dw?oc=5",
@@ -2502,21 +2592,6 @@
       "source": "KBS 뉴스",
       "queries": [
         "의료"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "편의점 판매약, 제산제 등 9개 추가…도시가스 점검도 ‘비대면’",
-      "link": "https://www.khan.co.kr/article/202612222055015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "originallink": "https://www.khan.co.kr/article/202612222055015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-      "summary": "정부, 내년 규제 개선 방안 확정집에서 반려동물 장례 가능…AI로 신호등 시간 조정 서비스 춤 단속 ‘라이브 클럽’ 규정 정비…네일미용업 ‘숍인숍’ 허용내년부터 편의점에서 파는 안전상비의약품 품목이 현행 11개에서 최대 20개로 확대된다. 죽은 반려동물을 가정에서 염습·추모할 수 있도록 하는 찾아가는 반려동물 장례 서비스도 가능해진다.정부는 22일 한성숙 ···",
-      "pubDate": "2026-12-22T20:55:01+09:00",
-      "category": "경향신문",
-      "press": "경향신문",
-      "source": "경향신문",
-      "queries": [
-        "AI"
       ],
       "source_type": "major",
       "score": 4
@@ -2672,6 +2747,21 @@
       "score": 4
     },
     {
+      "title": "‘AI 비서’ 피클 상한가…통신사는 손 내밀고, 7300만달러 투자유치",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iMkN6Sm16bXRkOWJxOWFnemFQRDEtMXJtdWFKSFFCd3VrWVJXdF9WN3pHOFdxXzFiN29Lc2txbXpMVDhiMTNfaWktdzkzU2d2cmdoUmlKNG4xYWQ3VWdzeA?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iMkN6Sm16bXRkOWJxOWFnemFQRDEtMXJtdWFKSFFCd3VrWVJXdF9WN3pHOFdxXzFiN29Lc2txbXpMVDhiMTNfaWktdzkzU2d2cmdoUmlKNG4xYWQ3VWdzeA?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T19:11:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "국가생명윤리심의위 “연명의료 중단 시점, ‘임종 과정’서 ‘말기’로 권고”",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WeFJKWUg1dUxrUGNpQ0FldFRoVE52NDUxTUhvdlBJbVdDa3V5U1Fla3RIdDVnQ3Z4N1RlZU5YX2c4bktrQ2pvcGItRWlPRnVTYXpIX1JwYlFjSEk?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WeFJKWUg1dUxrUGNpQ0FldFRoVE52NDUxTUhvdlBJbVdDa3V5U1Fla3RIdDVnQ3Z4N1RlZU5YX2c4bktrQ2pvcGItRWlPRnVTYXpIX1JwYlFjSEk?oc=5",
@@ -2725,21 +2815,6 @@
       "category": "한국일보",
       "press": "한국일보",
       "source": "한국일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘AI 비서’ 피클 상한가…통신사는 손 내밀고, 7300만달러 투자유치",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iMkN6Sm16bXRkOWJxOWFnemFQRDEtMXJtdWFKSFFCd3VrWVJXdF9WN3pHOFdxXzFiN29Lc2txbXpMVDhiMTNfaWktdzkzU2d2cmdoUmlKNG4xYWQ3VWdzeA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iMkN6Sm16bXRkOWJxOWFnemFQRDEtMXJtdWFKSFFCd3VrWVJXdF9WN3pHOFdxXzFiN29Lc2txbXpMVDhiMTNfaWktdzkzU2d2cmdoUmlKNG4xYWQ3VWdzeA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T18:22:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
       "queries": [
         "AI"
       ],
@@ -3377,6 +3452,21 @@
       "score": 4
     },
     {
+      "title": "노태문 삼성전자 사장 “AI, 조용히 있다가 필요한 때 도움 주는 존재 돼야”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SzBZaHg2QWdlWEl6STdnSFRmTW5ENWRvd0xvQUkybmxHWG9lZFdQVGpwTFI0dmVjdzNNd05kV2VjZFY1U3dudUVlLTR1VnF2MVdIMGF4RE8zV1VHVGROZUgtNTU2TE1EWnc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SzBZaHg2QWdlWEl6STdnSFRmTW5ENWRvd0xvQUkybmxHWG9lZFdQVGpwTFI0dmVjdzNNd05kV2VjZFY1U3dudUVlLTR1VnF2MVdIMGF4RE8zV1VHVGROZUgtNTU2TE1EWnc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T11:39:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "맛있으면 0칼로리? 치킨 정체 공개된다…열량·나트륨 표시 의무화",
       "link": "https://news.jtbc.co.kr/article/NB12334226",
       "originallink": "https://news.jtbc.co.kr/article/NB12334226",
@@ -3437,6 +3527,21 @@
       "score": 4
     },
     {
+      "title": "오픈 AI 실험 중단에 우려 재부각…“결혼 등 자체 목표 추구”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZVY4dHNqYVNzVGJqSnowazhxSWZ1N2R6NVlqZmh6dC01RTg5ZkI3a0hWQlFad0c5SXV1SkZkRDEwTmJQSy1sUWZVZENjaTh3V3RJLXQ5NnloY1E?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZVY4dHNqYVNzVGJqSnowazhxSWZ1N2R6NVlqZmh6dC01RTg5ZkI3a0hWQlFad0c5SXV1SkZkRDEwTmJQSy1sUWZVZENjaTh3V3RJLXQ5NnloY1E?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T11:18:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "소주연, ‘낭만닥터 김사부’ 인연으로 응급의료 홍보대사",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SZUFJckpwc0s0QVNqYTdUVEFCMXUzNjdqVmVaeDhEQmlkaWRmNngwVDg4U3k2R1lRWGdHVVRlbW1OM1NaaVNWVkRZZm5nT211b0hycW43S3lOUHNEcWfSAWNBVV95cUxQSlZ2WkpXdEVvZ0Zwd0k3S3hpdVl0dzFsVHRwTjV5VlREM1Z0Qk5zZXluR1EtLVVyRjQxbmpKcTl1YU9sSkJPWDZtaFVZTkVQdkx6MWJWeXdLcERUbDN0cVdtMlk?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SZUFJckpwc0s0QVNqYTdUVEFCMXUzNjdqVmVaeDhEQmlkaWRmNngwVDg4U3k2R1lRWGdHVVRlbW1OM1NaaVNWVkRZZm5nT211b0hycW43S3lOUHNEcWfSAWNBVV95cUxQSlZ2WkpXdEVvZ0Zwd0k3S3hpdVl0dzFsVHRwTjV5VlREM1Z0Qk5zZXluR1EtLVVyRjQxbmpKcTl1YU9sSkJPWDZtaFVZTkVQdkx6MWJWeXdLcERUbDN0cVdtMlk?oc=5",
@@ -3467,21 +3572,6 @@
       "score": 4
     },
     {
-      "title": "노태문 삼성전자 사장 “AI, 조용히 있다가 필요한 때 도움 주는 존재 돼야”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SzBZaHg2QWdlWEl6STdnSFRmTW5ENWRvd0xvQUkybmxHWG9lZFdQVGpwTFI0dmVjdzNNd05kV2VjZFY1U3dudUVlLTR1VnF2MVdIMGF4RE8zV1VHVGROZUgtNTU2TE1EWnc?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03SzBZaHg2QWdlWEl6STdnSFRmTW5ENWRvd0xvQUkybmxHWG9lZFdQVGpwTFI0dmVjdzNNd05kV2VjZFY1U3dudUVlLTR1VnF2MVdIMGF4RE8zV1VHVGROZUgtNTU2TE1EWnc?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T11:06:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "거부권 행사에도… 울산 AIDC 찾은 강원도의회 특위",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbk5JMWFvZkowVy00X2Z0M1BsQlJ4TXhyT3MtMmFvLU5HT1lQX0Uzd2xpVnprcEpZMG1DbzRCMmFxSXphX0JjbXRvemZKV3laMjAwN3ZSR2Q3MmxxVkdUWXJxU3lMRm1zM0RWeWhB0gFzQVVfeXFMUE41TUI5eXVFVG9NemtHdUt4QXpqbTNYTFhvLXV0SUdubTBBdVNPSG40ZTVxMTBXSjdLTDZMenFXNXdIMng0aGQ4N1d1V1U3Nmp4cEozNnNlRUF0cUVDRzF4a0k0cXR4OFpLazhEdFFvUHVBQQ?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zbk5JMWFvZkowVy00X2Z0M1BsQlJ4TXhyT3MtMmFvLU5HT1lQX0Uzd2xpVnprcEpZMG1DbzRCMmFxSXphX0JjbXRvemZKV3laMjAwN3ZSR2Q3MmxxVkdUWXJxU3lMRm1zM0RWeWhB0gFzQVVfeXFMUE41TUI5eXVFVG9NemtHdUt4QXpqbTNYTFhvLXV0SUdubTBBdVNPSG40ZTVxMTBXSjdLTDZMenFXNXdIMng0aGQ4N1d1V1U3Nmp4cEozNnNlRUF0cUVDRzF4a0k0cXR4OFpLazhEdFFvUHVBQQ?oc=5",
@@ -3490,6 +3580,21 @@
       "category": "한국일보",
       "press": "한국일보",
       "source": "한국일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "인간의 상도덕 몰랐던 AI [헬로, 크립토]",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQlVNb1AtbUtWTkZvMktiTHkxeFZpN25yZjV5RlJZMHI4RFU4ZnMzVUExSFdtVzhhSGlKaVc0c2pRTWhLUzdaY1FMQWNCSXBzZmNhZmJXS3Foczg0TEdXTlROT1FkQQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQlVNb1AtbUtWTkZvMktiTHkxeFZpN25yZjV5RlJZMHI4RFU4ZnMzVUExSFdtVzhhSGlKaVc0c2pRTWhLUzdaY1FMQWNCSXBzZmNhZmJXS3Foczg0TEdXTlROT1FkQQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T11:04:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
       "queries": [
         "AI"
       ],
@@ -3527,6 +3632,21 @@
       "score": 4
     },
     {
+      "title": "우 지사 “AIDC 행정사무조사 의회 권한 밖의 일”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mdFVtYkM5MHdydVdQUzl4Ymx3VVdjQlplc3pZSFdoejJ3N3RSblk3N3Jsa1YyLVZnY1d4UDliOTQ3aXhxalN2TGxIU3RmclBYUFlTLWxvUkJaVGc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mdFVtYkM5MHdydVdQUzl4Ymx3VVdjQlplc3pZSFdoejJ3N3RSblk3N3Jsa1YyLVZnY1d4UDliOTQ3aXhxalN2TGxIU3RmclBYUFlTLWxvUkJaVGc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-22T10:52:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "허영 의원 “상급종합병원 지정 재검토 요구”",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Nk55VGRIZjhMc2NycVNUVkNXQUVFQ3k0YkZDQTZkV0haN205VzR2ODZaUFpQeWpleUJOLWZYS1dOVk5lWXdTejZ3eENScThZektZTWNtY0lpUEE?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Nk55VGRIZjhMc2NycVNUVkNXQUVFQ3k0YkZDQTZkV0haN205VzR2ODZaUFpQeWpleUJOLWZYS1dOVk5lWXdTejZ3eENScThZektZTWNtY0lpUEE?oc=5",
@@ -3552,126 +3672,6 @@
       "source": "SBS",
       "queries": [
         "식약처"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "주택·음식점서 잇단 화재…1명 병원 이송",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbDRsb1RZUGZjR01mQzdfbmVLdHFCRUkwbE1uQTlXbnlGUVBKTG5GS2g0SE9OZHE5T3JaTVZUUy1qNTY4WHdSNjZQYzJ6Z1VHTUctdmpVZXhUM3Vzck5PeU85ZENqdw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbDRsb1RZUGZjR01mQzdfbmVLdHFCRUkwbE1uQTlXbnlGUVBKTG5GS2g0SE9OZHE5T3JaTVZUUy1qNTY4WHdSNjZQYzJ6Z1VHTUctdmpVZXhUM3Vzck5PeU85ZENqdw?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T10:15:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "대구한의대, 일본 첫 글로벌캠퍼스 열었다… 도시 전체가 배움터",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCNVJVa0NINzRYNzI0czlXSXlSQmtLbWtPZTZjd25LZXpsWEVWZDdTX0NJcFR2S2hrMG1UOXlOZG0yRk4tZW9BLWxwUkdmbkxsY3gzWXBObE13Vzh2NmZKYlVKNjZoWVNZczZBa0130gFzQVVfeXFMUERWVjZ1dFlESk1hcm1leWVrZUY4M3hpQ2lGdktYbW1pMzE0NTk4OU16TkpiOWxVc3puRnQtdEw0azJQcS1sRVB6RnhpUzlDSWhtUEE0NmhyV0tEQmdPTEdBNm43Rmk0dl9nRnRYalNfeHAyOA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCNVJVa0NINzRYNzI0czlXSXlSQmtLbWtPZTZjd25LZXpsWEVWZDdTX0NJcFR2S2hrMG1UOXlOZG0yRk4tZW9BLWxwUkdmbkxsY3gzWXBObE13Vzh2NmZKYlVKNjZoWVNZczZBa0130gFzQVVfeXFMUERWVjZ1dFlESk1hcm1leWVrZUY4M3hpQ2lGdktYbW1pMzE0NTk4OU16TkpiOWxVc3puRnQtdEw0azJQcS1sRVB6RnhpUzlDSWhtUEE0NmhyV0tEQmdPTEdBNm43Rmk0dl9nRnRYalNfeHAyOA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T10:10:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "단국대 의대교수들 골프장서 6300만원 펑펑...교육부 감사 적발",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtR1J6dGtDOTgteWxJUTY5TW95OE4zVFhJcFEwT1IxTFBLYkxwbFJJZGFzcDJ1WURYSFU0eVE0LW9NcHltbXlaN25YMGlINVJsVGxLWg?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtR1J6dGtDOTgteWxJUTY5TW95OE4zVFhJcFEwT1IxTFBLYkxwbFJJZGFzcDJ1WURYSFU0eVE0LW9NcHltbXlaN25YMGlINVJsVGxLWg?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T09:59:23+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "의대"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결‥트럼프 서명만 남아",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjBSZExYTnBKOHlCRno5a3M2cDdqZnVweHlIMG9QSFZzODRJSG9EV3NVWWg1UlRMa2lkTGprY3R2d2E3VEY1czlxYWZrM3ZwRFFwal9IRmtLMEFwX1dGWmJBQUlhNEpfRURodk94MjNnUlRQWnfSAXZBVV95cUxQeENmOFZzWTdVRTlHSHJkR0JTc3RzM0xTRlV1SjE5N0lMa1lrUXdLWDJub19ZMFFUS3lGUUhkMXhFZENFb0hRd0R0U3IyZ2lORlJfYzBvM0k0YVROclJRN3lGWVhINGRFdG9ud0NBTzhuNE56Z05R?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wUjBSZExYTnBKOHlCRno5a3M2cDdqZnVweHlIMG9QSFZzODRJSG9EV3NVWWg1UlRMa2lkTGprY3R2d2E3VEY1czlxYWZrM3ZwRFFwal9IRmtLMEFwX1dGWmJBQUlhNEpfRURodk94MjNnUlRQWnfSAXZBVV95cUxQeENmOFZzWTdVRTlHSHJkR0JTc3RzM0xTRlV1SjE5N0lMa1lrUXdLWDJub19ZMFFUS3lGUUhkMXhFZENFb0hRd0R0U3IyZ2lORlJfYzBvM0k0YVROclJRN3lGWVhINGRFdG9ud0NBTzhuNE56Z05R?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T09:46:26+09:00",
-      "category": "MBC",
-      "press": "MBC",
-      "source": "MBC 뉴스",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "‘육아휴직 중 사업체 운영 의혹’ 충북대병원 직원 감사",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQlZsRW0zWlNmN1lhakIzTENZREdEMF9rdjhPZzJ4YlY0emNfcnl5MUgzVUEwcFM4ZVdsc096YnJkOGo1b2RCdjZXS21QSjM5S2R6WlpvMjRGWnc?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQlZsRW0zWlNmN1lhakIzTENZREdEMF9rdjhPZzJ4YlY0emNfcnl5MUgzVUEwcFM4ZVdsc096YnJkOGo1b2RCdjZXS21QSjM5S2R6WlpvMjRGWnc?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T09:45:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "SK바이오팜, 방사성 의약품 임상 1상 첫 환자 투여",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1N0bkViVl9uQ3FZWjNCdTRtQ1lfYkdDNldZRnFobXUxb2dkdk5vTklaMHd5RVRpVERQVS1jQ011SmhiRERicVpCRDJLanVVeG04aUdhOEdVaUlNb3YyZEwzVzlVYzNWcWJwQndfQVRYRmFlYTZuVTVHa2lxcVNrb3hJdXpabGs?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1N0bkViVl9uQ3FZWjNCdTRtQ1lfYkdDNldZRnFobXUxb2dkdk5vTklaMHd5RVRpVERQVS1jQ011SmhiRERicVpCRDJLanVVeG04aUdhOEdVaUlNb3YyZEwzVzlVYzNWcWJwQndfQVRYRmFlYTZuVTVHa2lxcVNrb3hJdXpabGs?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-22T09:37:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "교수가 낸 '함정 문항'에 딱 걸렸다…고려대 최소 120명 'AI 커닝' 적발",
-      "link": "https://news.jtbc.co.kr/article/NB12334198",
-      "originallink": "https://news.jtbc.co.kr/article/NB12334198",
-      "summary": "지난 17일 학생 956명을 대상으로 치러진 고려대 교양 A과목 기말고사에서 164명이 AI 부정행위 의심자로 분류됐습니다. 당시 담당 교수는 AI를 쓰지 않고는 풀기 어려운 이른바 '함정 문제'를 스크리닝 문항으로",
-      "pubDate": "2026-12-22T09:36:45+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "[인터뷰] 의대 유치부터 우주산업까지…세계가 주목한 순천",
-      "link": "https://news.jtbc.co.kr/article/NB12334154",
-      "originallink": "https://news.jtbc.co.kr/article/NB12334154",
-      "summary": "■ 방송 : JTBC 아침& ■ 진행 : 정재우 앵커 ■ 저작권은 JTBC 뉴스에 있습니다. 인용보도 시 'JTBC 아침&' 출처를 정확히 밝혀주시기 바랍니다. [앵커] 전남광주 순천은 국가정원과 순천만, 생태도",
-      "pubDate": "2026-12-22T09:27:22+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "의대"
       ],
       "source_type": "major",
       "score": 4

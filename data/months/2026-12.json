@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-23T09:24:12.135283+09:00",
+ "generated_at": "2026-12-23T10:26:18.911869+09:00",
  "prev_month": "2026-11",
  "collected_days": 23,
  "first_day": "2026-12-01",
  "last_day": "2026-12-23",
- "total": 6634,
+ "total": 6707,
  "prev_total": 6006,
  "by_region": {
-  "국내": 3856,
-  "일간지": 1784,
-  "해외": 810,
-  "정부": 184
+  "국내": 3877,
+  "일간지": 1829,
+  "해외": 814,
+  "정부": 187
  },
  "weekly": {
   "2026-W49": {
@@ -33,84 +33,84 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 563,
-   "일간지": 626,
-   "해외": 82,
-   "정부": 33
+   "국내": 584,
+   "일간지": 671,
+   "해외": 86,
+   "정부": 36
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1217,
+   "count": 1220,
    "prev": 1237,
-   "delta": -20
+   "delta": -17
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 998,
+   "count": 1005,
    "prev": 1103,
-   "delta": -105
+   "delta": -98
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 550,
+   "count": 553,
    "prev": 717,
-   "delta": -167
+   "delta": -164
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 494,
+   "count": 497,
    "prev": 551,
-   "delta": -57
+   "delta": -54
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 382,
+   "count": 394,
    "prev": 0,
-   "delta": 382
+   "delta": 394
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 336,
+   "count": 339,
    "prev": 400,
-   "delta": -64
+   "delta": -61
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 300,
+   "count": 302,
    "prev": 407,
-   "delta": -107
+   "delta": -105
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 292,
+   "count": 295,
    "prev": 439,
-   "delta": -147
+   "delta": -144
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 266,
+   "count": 267,
    "prev": 238,
-   "delta": 28
+   "delta": 29
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 248,
+   "count": 261,
    "prev": 111,
-   "delta": 137
+   "delta": 150
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 219,
+   "count": 228,
    "prev": 116,
-   "delta": 103
+   "delta": 112
   },
   {
    "name": "일간지 · KBS",
-   "count": 184,
+   "count": 185,
    "prev": 0,
-   "delta": 184
+   "delta": 185
   },
   {
    "name": "일간지 · 중앙일보",
@@ -132,21 +132,27 @@
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 103,
+   "count": 105,
    "prev": 87,
-   "delta": 16
-  },
-  {
-   "name": "일간지 · JTBC",
-   "count": 102,
-   "prev": 52,
-   "delta": 50
+   "delta": 18
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 101,
+   "count": 104,
    "prev": 68,
-   "delta": 33
+   "delta": 36
+  },
+  {
+   "name": "일간지 · JTBC",
+   "count": 103,
+   "prev": 52,
+   "delta": 51
+  },
+  {
+   "name": "정부 · 보건복지부",
+   "count": 102,
+   "prev": 12,
+   "delta": 90
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -155,16 +161,10 @@
    "delta": -17
   },
   {
-   "name": "정부 · 보건복지부",
-   "count": 100,
-   "prev": 12,
-   "delta": 88
-  },
-  {
    "name": "일간지 · SBS",
-   "count": 90,
+   "count": 94,
    "prev": 0,
-   "delta": 90
+   "delta": 94
   },
   {
    "name": "일간지 · MBC",
@@ -174,9 +174,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 30,
+   "count": 31,
    "prev": 8,
-   "delta": 22
+   "delta": 23
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -224,13 +224,13 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 278,
+   "count": 282,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 239,
+   "count": 242,
    "prev": 202,
    "status": ""
   },
@@ -242,13 +242,13 @@
   },
   {
    "word": "국회",
-   "count": 107,
+   "count": 109,
    "prev": 100,
    "status": ""
   },
   {
    "word": "FDA",
-   "count": 105,
+   "count": 106,
    "prev": 114,
    "status": ""
   },
@@ -266,7 +266,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 80,
+   "count": 79,
    "prev": 42,
    "status": ""
   },
@@ -295,21 +295,21 @@
    "status": ""
   },
   {
-   "word": "상급종합병원",
-   "count": 61,
-   "prev": 38,
-   "status": ""
-  },
-  {
    "word": "구글",
-   "count": 61,
+   "count": 62,
    "prev": 54,
    "status": ""
   },
   {
    "word": "학술대회",
-   "count": 61,
+   "count": 62,
    "prev": 117,
+   "status": ""
+  },
+  {
+   "word": "상급종합병원",
+   "count": 61,
+   "prev": 38,
    "status": ""
   },
   {
@@ -320,7 +320,7 @@
   },
   {
    "word": "질병관리청",
-   "count": 55,
+   "count": 56,
    "prev": 18,
    "status": "급증"
   },
@@ -338,7 +338,7 @@
   },
   {
    "word": "심포지엄",
-   "count": 46,
+   "count": 48,
    "prev": 63,
    "status": ""
   }
@@ -568,6 +568,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "[보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50631",
+   "date": "2026-12-23",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
   {
    "title": "2027년도 의사자 유족에 대한 보상금 고시",
    "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493164&act=view",
@@ -1176,6 +1187,28 @@
  ],
  "government_other": [
   {
+   "title": "지역이 주도하는 사회서비스 혁신, 국민의 일상 바꾸다",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493174&act=view",
+   "date": "2026-12-23",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
+   "title": "정은경 장관, 지역 정신건강 현장 찾아 공적 대응체계 점검",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493175&act=view",
+   "date": "2026-12-23",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "국가생명윤리심의위, 환자가 의료진과 미리 생애 말 의료·돌봄 계획하는 사전돌봄계획 권고",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVlQaFBJVjFneHlkdHRWYVl0ZjNpWUE0M2RYSmRacGNyTUhDQVI4SGFfMU9SQXRqMm5vMnlMM21XbkNoeGU1a3pKMW4tem5GMzZPekc1d1pqcFRLeHFicC0zMmdhYWg0a3M1UDAwUjNPTjFHUjM1VHl5RFF3MkZmQl9tUWc0TGYwVm9reHNxekpIbVJPalI2VHBDQQ?oc=5",
    "date": "2026-12-22",
@@ -1482,28 +1515,6 @@
    "similar_count": 0,
    "source": "과학기술정보통신부",
    "importance": 0
-  },
-  {
-   "title": "('26.12.22.) 대통령 직속 위원회 합동 워크숍",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nLUJ3d0VaVHQwYnk4U1ZLZFZ6bWQ5ai1oejRXR1dMY3pMdWw0aTg4OElPaTFNQ2l1ZWRHOURsQUMxeGxSTFdhY1Z1OTlfd2dBdG5hMXlUWDV0dUtiUUpDUHJR?oc=5",
-   "date": "2026-12-16",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "국가인공지능전략위원회",
-   "importance": 0
-  },
-  {
-   "title": "('26. 12. 16.) 국가AI전략위, 부산·거제서 ‘중소기업·항만·조선 AX’ 정책현장 방문",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NGtRM3FVb1R1RHJVZW5hOFdfcV8xRlI3VXNhNGNVZWt2MFlmdjVmQVh3WUxpV3Q2RWhOeE1LUkx0S2doZUtfMUVBMlVScEhPMWF2ZDZwdUlka0tfTnBZWHZ6Zl9zQQ?oc=5",
-   "date": "2026-12-16",
-   "category": "국가인공지능전략위원회",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "국가인공지능전략위원회",
-   "importance": 2
   }
  ],
  "important_domestic": [
