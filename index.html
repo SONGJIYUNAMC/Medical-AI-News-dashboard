@@ -975,7 +975,7 @@ function usedLine(it) {
   b.onclick = () => { if (confirm(frozen ? `${nlLabel(u.w)} 확정을 해제하면 그 주차 대시보드가 다시 수정 가능한 상태가 되고, 이 표시도 사라집니다.`
     : `${nlLabel(u.w)} 확정 기록을 지웁니다. 이 표시도 사라집니다.`)) snapSet(u.w, []); };
   return [el("div", { className: "usedline" }, [
-    el("span", { className: "u-tag", textContent: u.nl ? "기사로 씀" : "확정본 포함" }),
+    el("span", { className: "u-tag", textContent: "기사로 씀" }),
     el("span", { className: "u-wk", textContent: nlLabel(u.w) + (snapFrozen(u.w) ? " 확정" : " 뉴스레터 발행") }), b])];
 }
 const pressLine = it => (it.press
@@ -1100,14 +1100,13 @@ function csvRow(it, day) {
 // ---------- 주간 확정(스냅샷) ----------
 const snapWeek = () => state.nlWeek || "";
 const snapOf = w => (w && state.snap[w] && state.snap[w].rows && state.snap[w].rows.length ? state.snap[w] : null);
-// 확정본에 들어간 기사 = 이미 뉴스레터로 쓴 기사. 링크로 찾을 수 있게 모아 둔다
+// 확정본의 뉴스레터 후보 = 이미 뉴스레터로 쓴 기사. 링크로 찾을 수 있게 모아 둔다
 function usedMap() {
   if (state._used) return state._used;
   const m = {};
   Object.values(state.snap || {}).forEach(sn => (sn.rows || []).forEach(r => {
-    const k = r[5]; if (!k) return;
-    const cur = m[k];
-    if (!cur || (!cur.nl && r[8] === "Y") || cur.w < sn.w) m[k] = { w: sn.w, nl: r[8] === "Y" };
+    const k = r[5]; if (!k || r[8] !== "Y") return;      // 뉴스레터 후보였던 기사만 표시
+    if (!m[k] || m[k].w < sn.w) m[k] = { w: sn.w };
   }));
   return (state._used = m);
 }
