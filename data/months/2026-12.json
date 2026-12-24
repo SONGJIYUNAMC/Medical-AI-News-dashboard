@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-25T07:27:31.408318+09:00",
+ "generated_at": "2026-12-25T07:57:08.682949+09:00",
  "prev_month": "2026-11",
  "collected_days": 25,
  "first_day": "2026-12-01",
  "last_day": "2026-12-25",
- "total": 7698,
+ "total": 7707,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4229,
-  "일간지": 2414,
-  "해외": 856,
-  "정부": 199
+  "국내": 4230,
+  "일간지": 2420,
+  "해외": 857,
+  "정부": 200
  },
  "weekly": {
   "2026-W49": {
@@ -33,18 +33,18 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 936,
-   "일간지": 1256,
-   "해외": 128,
-   "정부": 48
+   "국내": 937,
+   "일간지": 1262,
+   "해외": 129,
+   "정부": 49
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1319,
+   "count": 1320,
    "prev": 1237,
-   "delta": 82
+   "delta": 83
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -96,9 +96,9 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 304,
+   "count": 305,
    "prev": 116,
-   "delta": 188
+   "delta": 189
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -107,16 +107,16 @@
    "delta": 39
   },
   {
+   "name": "일간지 · KBS",
+   "count": 245,
+   "prev": 0,
+   "delta": 245
+  },
+  {
    "name": "일간지 · 중앙일보",
    "count": 244,
    "prev": 96,
    "delta": 148
-  },
-  {
-   "name": "일간지 · KBS",
-   "count": 244,
-   "prev": 0,
-   "delta": 244
   },
   {
    "name": "일간지 · 한국일보",
@@ -126,15 +126,15 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 151,
+   "count": 152,
    "prev": 68,
-   "delta": 83
+   "delta": 84
   },
   {
    "name": "일간지 · SBS",
-   "count": 142,
+   "count": 143,
    "prev": 0,
-   "delta": 142
+   "delta": 143
   },
   {
    "name": "일간지 · 한겨레",
@@ -162,15 +162,15 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 103,
+   "count": 104,
    "prev": 117,
-   "delta": -14
+   "delta": -13
   },
   {
    "name": "일간지 · MBC",
-   "count": 84,
+   "count": 86,
    "prev": 0,
-   "delta": 84
+   "delta": 86
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -186,9 +186,9 @@
   },
   {
    "name": "정부 · 과학기술정보통신부",
-   "count": 19,
+   "count": 20,
    "prev": 10,
-   "delta": 9
+   "delta": 10
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
@@ -224,7 +224,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 324,
+   "count": 325,
    "prev": 118,
    "status": "급증"
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 88,
+   "count": 90,
    "prev": 42,
    "status": "급증"
   },
@@ -1286,6 +1286,17 @@
    "importance": 0
   },
   {
+   "title": "과기정통부, ‘인공지능 안전성 정상회의' 참석 성과 발표",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTW9qX00yZ2VyVXA0STE4WUZ6SkVDMW55TDlnQjVuLXNwbWNnaS05dG9NRXJMVV8xSDdpcFJtMTZHWmZBcVlTQzRpWlZpbEdYeEp6OTFjMDBESm5JRlpoUTdNYnZBLWN2a0NTbFA3UXF0UUtkU0ZpSVJNd092Q09tQ3UtNmcwV0M2OU1aVTAyZ3llZDhRQ0E?oc=5",
+   "date": "2026-12-23",
+   "category": "과학기술정보통신부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 1,
+   "source": "과학기술정보통신부",
+   "importance": 2
+  },
+  {
    "title": "지역이 주도하는 사회서비스 혁신, 국민의 일상 바꾸다",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493174&act=view",
    "date": "2026-12-23",
@@ -1559,17 +1570,6 @@
    "similar_count": 0,
    "source": "과학기술정보통신부",
    "importance": 0
-  },
-  {
-   "title": "[관계부처 합동] 인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
-   "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188118",
-   "date": "2026-12-18",
-   "category": "과학기술정보통신부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 1,
-   "source": "과학기술정보통신부",
-   "importance": 2
   }
  ],
  "important_domestic": [
