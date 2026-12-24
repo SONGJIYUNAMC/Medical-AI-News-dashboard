@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T06:19:54.045926+09:00",
+  "generated_at": "2026-12-25T07:02:28.352054+09:00",
   "window_hours": 24,
-  "count": 282,
-  "filtered_out": 2587,
+  "count": 277,
+  "filtered_out": 2558,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -16,7 +16,12 @@
     "MBC",
     "SBS"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "한국일보 (의료/병원…)",
+      "error": "HTTP 429"
+    }
+  ],
   "items": [
     {
       "title": "[건강포커스] \"안전한 의료 조언했던 AI, 환자 반박에 권고 철회\"",
@@ -195,10 +200,10 @@
     },
     {
       "title": "효성 조석래 회장 살해 의혹…서울대병원 압수수색",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909282&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909282&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "summary": "경찰이 고 조석래 효성그룹 명예회장의 사망과 관련해 서울대병원 의료진을 살인 혐의로 입건하고, 병원을 압수수색했던 사실이 알려졌습니다. 경찰은 …",
-      "pubDate": "2026-12-25T00:28:00+09:00",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909363&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909363&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "경찰이 고 조석래 효성그룹 명예회장의 사망과 관련해 서울대병원 의료진을 살인 혐의로 입건하고 병원을 압수수색한 사실이 알려졌습니다. 조 명예회장…",
+      "pubDate": "2026-12-25T06:27:00+09:00",
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
@@ -279,24 +284,6 @@
         "환자",
         "서울대병원",
         "서울대학교병원"
-      ],
-      "source_type": "major",
-      "score": 7
-    },
-    {
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "link": "https://www.yna.co.kr/view/AKR20261224150600011",
-      "originallink": "https://www.yna.co.kr/view/AKR20261224150600011",
-      "summary": "■ 故조석래 효성 명예회장 살해 의혹…서울대병원 의료진 수사",
-      "pubDate": "2026-12-24T18:00:01+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "의료",
-        "의료진",
-        "병원",
-        "서울대병원"
       ],
       "source_type": "major",
       "score": 7
@@ -518,6 +505,24 @@
       "score": 7
     },
     {
+      "title": "[이슈K] 비대면 진료 확대…환자 편의냐, 의료 안전이냐",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kMzJ1dEhzOE5rckczSy1LMnlaVWE3SjRXNEQtLUcwNzJLaGt0ejdjdG1IWXdQd0JyeHZqME05OG1rdExkZ1FIMUtoV2tFaVhGTGhuYzZPT3FpNGM?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kMzJ1dEhzOE5rckczSy1LMnlaVWE3SjRXNEQtLUcwNzJLaGt0ejdjdG1IWXdQd0JyeHZqME05OG1rdExkZ1FIMUtoV2tFaVhGTGhuYzZPT3FpNGM?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T13:05:00+09:00",
+      "category": "KBS",
+      "press": "KBS",
+      "source": "KBS 뉴스",
+      "queries": [
+        "의료",
+        "진료",
+        "환자",
+        "비대면 진료"
+      ],
+      "source_type": "major",
+      "score": 7
+    },
+    {
       "title": "순천향대천안병원, 상급종합병원 재진입…\"중증의료 중심으로\"",
       "link": "https://www.yna.co.kr/view/AKR20261224041500063",
       "originallink": "https://www.yna.co.kr/view/AKR20261224041500063",
@@ -685,23 +690,6 @@
         "과학기술정보통신부",
         "AI",
         "인공지능"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
-      "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "summary": "배우 신민아가 나눔을 실천하며 2026년을 선행으로 마무리했다.신민아는 연말을 맞아 한림화상재단, 서울아산병원, 좋은 벗들에 총 2억 6천만 원의 기부금을 전달했다.",
-      "pubDate": "2026-12-24T16:19:55+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
-      "queries": [
-        "병원",
-        "서울아산병원",
-        "아산병원"
       ],
       "source_type": "major",
       "score": 6
@@ -909,6 +897,22 @@
       ],
       "source_type": "major",
       "score": 6
+    },
+    {
+      "title": "[새만금 새도약] ② 피지컬AI가 그릴 새 미래…'하늘길' 숙제",
+      "link": "https://www.yna.co.kr/view/AKR20261223142700055",
+      "originallink": "https://www.yna.co.kr/view/AKR20261223142700055",
+      "summary": "(군산=연합뉴스) 김진방 임채두 기자 = 내년 3월 착공하는 현대자동차그룹 인공지능(AI) 데이터센터가 2029년 완공되면 새만금의 산업·생활 ...",
+      "pubDate": "2026-12-25T06:01:12+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
     },
     {
       "title": "공부 잘하는 아이가 AI도 더 쓴다···취약계층과 AI 이용 격차도 커져",
@@ -1440,8 +1444,8 @@
     },
     {
       "title": "[사설]빅5 쏠림 깬 상급병원 재편, 세밀한 보완책 서둘러야",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HTXRsUDFIdjBMb0NzT0JtQVB3anVjNUFoelBxcTl4MHlwOFNaVTlTX0Nsb054ZjQxVmxQczg4enBXVmZjUVc4a05rVzB4Zld3OXNOaFp5R3o1d9IBX0FVX3lxTE16S3k1UWRuRGdMVmY1MjloQWFFWU5TZVJJMzZuRHBWa1V1LVRLZzdpa0RaTXAtallOQ2Iwa1lJbHRUTnlNLU0tbmppWXYzR2Y2eWZnNUl0TTdFZzVObnFB?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HTXRsUDFIdjBMb0NzT0JtQVB3anVjNUFoelBxcTl4MHlwOFNaVTlTX0Nsb054ZjQxVmxQczg4enBXVmZjUVc4a05rVzB4Zld3OXNOaFp5R3o1d9IBX0FVX3lxTE16S3k1UWRuRGdMVmY1MjloQWFFWU5TZVJJMzZuRHBWa1V1LVRLZzdpa0RaTXAtallOQ2Iwa1lJbHRUTnlNLU0tbmppWXYzR2Y2eWZnNUl0TTdFZzVObnFB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16S3k1UWRuRGdMVmY1MjloQWFFWU5TZVJJMzZuRHBWa1V1LVRLZzdpa0RaTXAtallOQ2Iwa1lJbHRUTnlNLU0tbmppWXYzR2Y2eWZnNUl0TTdFZzVObnFB0gFfQVVfeXFMTXpLeTVRZG5EZ0xWZjUyOWhBYUVZTlNlUkkzNm5EcFZrVXUtVEtnN2lrRFpNcC1qWU5DYjBrWUlsdFROeU0tTS1uamlZdjNHZjZ5Zmc1SXRNN0VnNU5ucUE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16S3k1UWRuRGdMVmY1MjloQWFFWU5TZVJJMzZuRHBWa1V1LVRLZzdpa0RaTXAtallOQ2Iwa1lJbHRUTnlNLU0tbmppWXYzR2Y2eWZnNUl0TTdFZzVObnFB0gFfQVVfeXFMTXpLeTVRZG5EZ0xWZjUyOWhBYUVZTlNlUkkzNm5EcFZrVXUtVEtnN2lrRFpNcC1qWU5DYjBrWUlsdFROeU0tTS1uamlZdjNHZjZ5Zmc1SXRNN0VnNU5ucUE?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T18:21:00+09:00",
       "category": "경향신문",
@@ -1482,38 +1486,6 @@
       "queries": [
         "AI",
         "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "50초 만에 끝난 진료, '한 달 치' 약이 내 손에... 비대면진료 첫날, 의사마다 달랐다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14SzRJVk5lS2NLOUNWOWtGenRRNlYxWkxiVm9ZZDlEbmlLVlB5WUd4WW03c19udkduQzR2TURzSDktbTlOOHQ3VGQ5ZHpWTmtzbHhCbUZQNTU1cG9Wd1lLTXpvRWJHb3hxUmZmNzZTSWxyMTjSAXNBVV95cUxNeEs0SVZOZUtjSzlDVjlrRnp0UTZWMVpMYlZvWWQ5RG5pS1ZQeVlHeFltN3NfbnZHbkM0dk1Ec0g5LW05Tjh0N1RkOWR6Vk5rc2x4Qm1GUDU1NXBvVndZS016b0ViR294cVJmZjc2U0lscjE4?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14SzRJVk5lS2NLOUNWOWtGenRRNlYxWkxiVm9ZZDlEbmlLVlB5WUd4WW03c19udkduQzR2TURzSDktbTlOOHQ3VGQ5ZHpWTmtzbHhCbUZQNTU1cG9Wd1lLTXpvRWJHb3hxUmZmNzZTSWxyMTjSAXNBVV95cUxNeEs0SVZOZUtjSzlDVjlrRnp0UTZWMVpMYlZvWWQ5RG5pS1ZQeVlHeFltN3NfbnZHbkM0dk1Ec0g5LW05Tjh0N1RkOWR6Vk5rc2x4Qm1GUDU1NXBvVndZS016b0ViR294cVJmZjc2U0lscjE4?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T17:53:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의사",
-        "진료"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "이스라엘 反아랍 극우 폭력 확산… 버스기사·의료진 항의 파업",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0SEJhcnh3ZVAyTzRydVhOUVYwR25sXy0wa0J2Vmlka2NzTEhIbUZybjBOSWkyNlp6enVKVDVSVEpPRkM2WFhfZkdiSVQ0VXlKWUJ0NFdVdDRJc1lGc3ZIQ1dEYjRRdTBjbjNMSzRR0gFzQVVfeXFMTk5IYmVlc0tpc09HWmx6U013MS1jbko2UlNFSGJ5ckRBOWNvTXRpVW55dmdMSy1DN05hei1scFpRVlJLZmh2YUtpN01MaWhvbzVHaDJTWnV1VUZTWktVbHVISk5PM3lfVVg4NVo2eEpGdFp5QQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0SEJhcnh3ZVAyTzRydVhOUVYwR25sXy0wa0J2Vmlka2NzTEhIbUZybjBOSWkyNlp6enVKVDVSVEpPRkM2WFhfZkdiSVQ0VXlKWUJ0NFdVdDRJc1lGc3ZIQ1dEYjRRdTBjbjNMSzRR0gFzQVVfeXFMTk5IYmVlc0tpc09HWmx6U013MS1jbko2UlNFSGJ5ckRBOWNvTXRpVW55dmdMSy1DN05hei1scFpRVlJLZmh2YUtpN01MaWhvbzVHaDJTWnV1VUZTWktVbHVISk5PM3lfVVg4NVo2eEpGdFp5QQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T17:49:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의료",
-        "의료진"
       ],
       "source_type": "major",
       "score": 5
@@ -1642,22 +1614,6 @@
       "queries": [
         "병원",
         "서울대병원"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "칠곡경북대병원, 4회 연속 상급종합병원 지정... \"필수의료 거점\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z2FVeTdRSjVCRDNYNTlfbkZjcUdJTUZ0QXkwNnoxN04tanFwU2xuSC02cjBVelU2U0cxalNscENVVkpIUVFHQnpmbk9wUDZ1dVl6NlcwYlVsd2RkWk1jZkc0b0FWSkxmWm93Z0t30gFzQVVfeXFMTk1IZnFIai05VzN6YXY2NWhaX2JIalZaaHpLMEVVTW5fWUZYUE8wa1RXZGZWZG5VanpuYmZlRjV1Vzc5aEhNNmZyeU5JZE11MFFYUWN6T1l2TmE3MzVJU2dfUXVoeXBrR1NQMUNXaDREamlLNA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1Z2FVeTdRSjVCRDNYNTlfbkZjcUdJTUZ0QXkwNnoxN04tanFwU2xuSC02cjBVelU2U0cxalNscENVVkpIUVFHQnpmbk9wUDZ1dVl6NlcwYlVsd2RkWk1jZkc0b0FWSkxmWm93Z0t30gFzQVVfeXFMTk1IZnFIai05VzN6YXY2NWhaX2JIalZaaHpLMEVVTW5fWUZYUE8wa1RXZGZWZG5VanpuYmZlRjV1Vzc5aEhNNmZyeU5JZE11MFFYUWN6T1l2TmE3MzVJU2dfUXVoeXBrR1NQMUNXaDREamlLNA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T16:50:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "의료",
-        "병원"
       ],
       "source_type": "major",
       "score": 5
@@ -2015,22 +1971,6 @@
       "score": 5
     },
     {
-      "title": "“제주도민 원정진료 줄어들까”… 제주대병원 상급종합병원 지정",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PeTJEdUtaZlZaZS1UNHlzZFJ1eVJacmVrc3hTSkQzenV4WWxCYmJmbDBDZzR2NldjSk5scE00RDhaUktaLVdpUGZyWmttRUpLeXAtTEdQTTc0S1RTQmNPSEwyUDVSaXJ0SnpYRXZn0gFzQVVfeXFMT0phX2syS2gteDhmclI0SVppdUYtMnh1Z0N1b3ZtZjFEM3g0bjhZcm1WODMtQmNXQjhYVGM1bEFueWxZUkxMWlpZT2tjVW5ROUl2c2oyZDQzLXFFTGJYQkJkRy1GT2p6SkpRYTJjQWJLanlBOA?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PeTJEdUtaZlZaZS1UNHlzZFJ1eVJacmVrc3hTSkQzenV4WWxCYmJmbDBDZzR2NldjSk5scE00RDhaUktaLVdpUGZyWmttRUpLeXAtTEdQTTc0S1RTQmNPSEwyUDVSaXJ0SnpYRXZn0gFzQVVfeXFMT0phX2syS2gteDhmclI0SVppdUYtMnh1Z0N1b3ZtZjFEM3g0bjhZcm1WODMtQmNXQjhYVGM1bEFueWxZUkxMWlpZT2tjVW5ROUl2c2oyZDQzLXFFTGJYQkJkRy1GT2p6SkpRYTJjQWJLanlBOA?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T13:18:00+09:00",
-      "category": "한국일보",
-      "press": "한국일보",
-      "source": "한국일보",
-      "queries": [
-        "병원",
-        "진료"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "합금 52종 만들어 AI에 학습시켰더니···포스텍, 더 강한 합금 개발",
       "link": "https://www.khan.co.kr/article/202612241311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
       "originallink": "https://www.khan.co.kr/article/202612241311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=science_news",
@@ -2095,7 +2035,7 @@
       "score": 5
     },
     {
-      "title": "경기북부·제주에 첫 상급종합병원…강남세브란스·이대목동 등 5곳 탈락",
+      "title": "강남세브란스·이대목동 등 5곳, 상급종합병원 탈락… 경기북부·제주에 첫 지정",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xcHV6amZ0X29YNzdhZHpMc0pwMWhUU193RDdtWFE0eXFqblNRSUhwSFRzdm5UR09BWElfV3BHbnZtWkR4RUh5TWNmdjFFVkhfQmw1aS1Kd2J5eXdjU3RWRUNJWUFYbW02cnNmY2J30gFzQVVfeXFMTTZyNENpWWo3a0NrOVQ1bnFGWDl6VmFkSDNSZVZhQ1ZhelZGSllVODBfZG5lQVliVm8wWHkzMDNEOVplbV9DbDRON1czd1lRN2Vxd240R2pWSEg5bkdTYVJGZVBCMkU0WGtBeGEyNEhWclpHQQ?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xcHV6amZ0X29YNzdhZHpMc0pwMWhUU193RDdtWFE0eXFqblNRSUhwSFRzdm5UR09BWElfV3BHbnZtWkR4RUh5TWNmdjFFVkhfQmw1aS1Kd2J5eXdjU3RWRUNJWUFYbW02cnNmY2J30gFzQVVfeXFMTTZyNENpWWo3a0NrOVQ1bnFGWDl6VmFkSDNSZVZhQ1ZhelZGSllVODBfZG5lQVliVm8wWHkzMDNEOVplbV9DbDRON1czd1lRN2Vxd240R2pWSEg5bkdTYVJGZVBCMkU0WGtBeGEyNEhWclpHQQ?oc=5",
       "summary": "",
@@ -2335,6 +2275,36 @@
       "score": 5
     },
     {
+      "title": "한강 '풍덩' 소리에 출동하는 AI 구조 드론",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909372&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909372&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "한강에 사람이 빠졌을 때 어디에 있는지, 위치를 빠르게 찾지 못해 골든타임이 지나가는 경우가 많습니다. 사람이 물에 빠지는 소리가 나면 AI가 즉각 감지하고, 드론이 출동해 위치를 찾아 구명 튜브까지 떨어트리는 서비스가 활용될 계획입니다.김민정 기자입니다.",
+      "pubDate": "2026-12-25T06:57:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-25T06:26:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유",
       "link": "https://www.khan.co.kr/article/202612250600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
       "originallink": "https://www.khan.co.kr/article/202612250600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -2388,21 +2358,6 @@
       "category": "중앙일보",
       "press": "중앙일보",
       "source": "중앙일보",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "트럼프, ‘대중 AI 칩 통제법’ 서명 방침…“거부권 행사 안 할 것”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-25T05:27:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
       "queries": [
         "AI"
       ],
@@ -2665,21 +2620,6 @@
       "score": 4
     },
     {
-      "title": "경찰, 관세사 수석 합격자 ‘AI 부정’ 의혹 수사 착수",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5peHlkVXZUUUF0czJvSTN5b0p5VDlqWF9rTkRTN3VoZ01zNHdCSDhwRlNvalBablNNUUJuTUlHODhVNlZZaDNJMEYyVG9BbG5pcWlfMDE3UGY5U1hsdTd2RUZxbHRUUEJmWkw4SU5lOXFEQQ?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE5peHlkVXZUUUF0czJvSTN5b0p5VDlqWF9rTkRTN3VoZ01zNHdCSDhwRlNvalBablNNUUJuTUlHODhVNlZZaDNJMEYyVG9BbG5pcWlfMDE3UGY5U1hsdTd2RUZxbHRUUEJmWkw4SU5lOXFEQQ?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T21:47:00+09:00",
-      "category": "한겨레",
-      "press": "한겨레",
-      "source": "한겨레",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "화순전남대병원 상급종합병원 최종 탈락",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWWt2cTNjX05HVlVCR3Bock9mQmtXYXNBTDh3S1BkZlBvdS1XWlNYRnhwOHItTkNyTXN0NDNJQURqUVZYdWR5NHFnVE5fcmpkWV9PLWljRVkwMUU?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWWt2cTNjX05HVlVCR3Bock9mQmtXYXNBTDh3S1BkZlBvdS1XWlNYRnhwOHItTkNyTXN0NDNJQURqUVZYdWR5NHFnVE5fcmpkWV9PLWljRVkwMUU?oc=5",
@@ -2705,6 +2645,21 @@
       "source": "한국일보",
       "queries": [
         "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "경찰, 관세사 수석 합격자 ‘AI 부정’ 의혹 수사 착수",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5peHlkVXZUUUF0czJvSTN5b0p5VDlqWF9rTkRTN3VoZ01zNHdCSDhwRlNvalBablNNUUJuTUlHODhVNlZZaDNJMEYyVG9BbG5pcWlfMDE3UGY5U1hsdTd2RUZxbHRUUEJmWkw4SU5lOXFEQQ?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMickFVX3lxTE5peHlkVXZUUUF0czJvSTN5b0p5VDlqWF9rTkRTN3VoZ01zNHdCSDhwRlNvalBablNNUUJuTUlHODhVNlZZaDNJMEYyVG9BbG5pcWlfMDE3UGY5U1hsdTd2RUZxbHRUUEJmWkw4SU5lOXFEQQ?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T21:32:00+09:00",
+      "category": "한겨레",
+      "press": "한겨레",
+      "source": "한겨레",
+      "queries": [
+        "AI"
       ],
       "source_type": "major",
       "score": 4
@@ -3445,21 +3400,6 @@
       "score": 4
     },
     {
-      "title": "\"실패는 없다고 생각해요\"…'영재발굴단' 7인이 보여준 호기심과 집념",
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908869&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908869&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-      "summary": "과학 영재 7인의 질문과 도전을 따라간 SBS '영재발굴단 더 사이언티스트'가 미래 과학 인재를 발굴하고 응원해야 하는 이유를 되새기며 4부작 여정을 마쳤다.'영재발굴단 더 사이언티스트'는 물리학, 천문학, 화학, 비행기, 인공지능, 전자공학, 생물 등 각기 다른 분야에서 두각을 나타내는 아이들의 일상과 성장 과정을 담았다.",
-      "pubDate": "2026-12-24T16:43:44+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
-      "queries": [
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "한국산단공단 R&D 입주기업 정부포상 역대 최다… 내년 제조 AI 지원 강화",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4taUZLUzlFWTRyNXRYTHVKVF9HeDRva1JGSjFHLWJZQ05ILS1XR0hLdHV3WHNpLW5hSGpuMEs3SVVqeWZwcnVmX1doTWU5S0lYYThYZGNaeUM0U0hYOUxFbndmbUd6UXJHekw5Y2VB0gFzQVVfeXFMT0NwMVNWWjNIT2JId0dzaXFzVjNPcDB0WmpDbUROUThMYVBJTUtGcHVTdHVXT2ppRDR5Ml9HNjFDa09PeU92SVlXRnczT2U5YlBDTGlpMWtvQzhFZzJqU09QSE0xQ3lDaVNiR1RDV1RhSjcwVQ?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4taUZLUzlFWTRyNXRYTHVKVF9HeDRva1JGSjFHLWJZQ05ILS1XR0hLdHV3WHNpLW5hSGpuMEs3SVVqeWZwcnVmX1doTWU5S0lYYThYZGNaeUM0U0hYOUxFbndmbUd6UXJHekw5Y2VB0gFzQVVfeXFMT0NwMVNWWjNIT2JId0dzaXFzVjNPcDB0WmpDbUROUThMYVBJTUtGcHVTdHVXT2ppRDR5Ml9HNjFDa09PeU92SVlXRnczT2U5YlBDTGlpMWtvQzhFZzJqU09QSE0xQ3lDaVNiR1RDV1RhSjcwVQ?oc=5",
@@ -3911,25 +3851,10 @@
     },
     {
       "title": "‘AI 활용 음원’도 저작권 등록…검증은 어떻게?",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GZGoyQWloX3VGMlp5M0haaHBFeU15QVJNUzB0amJxZFZZaE5seE9qUVh5b0Z3dVlJZ21wZ3pJQ0xrRk16NDJYd1AtU0dQYmdtMFNkM3FRMUVkSTNqTTFNZ1hmZmtFZw?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GZGoyQWloX3VGMlp5M0haaHBFeU15QVJNUzB0amJxZFZZaE5seE9qUVh5b0Z3dVlJZ21wZ3pJQ0xrRk16NDJYd1AtU0dQYmdtMFNkM3FRMUVkSTNqTTFNZ1hmZmtFZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUktxUmxQYlM1UkZ1aExpazdOdVBBZkVGSkppNURWS2pzRjdLSEtOejRyUGhNTDFHUTY2SWxQVlpBamlJem11SXpyT05rWkJmalp2NmloZllrTVk?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUktxUmxQYlM1UkZ1aExpazdOdVBBZkVGSkppNURWS2pzRjdLSEtOejRyUGhNTDFHUTY2SWxQVlpBamlJem11SXpyT05rWkJmalp2NmloZllrTVk?oc=5",
       "summary": "",
       "pubDate": "2026-12-24T12:48:00+09:00",
-      "category": "KBS",
-      "press": "KBS",
-      "source": "KBS 뉴스",
-      "queries": [
-        "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "“중국 생성형AI 사용자 7.1억명…숏폼드라마 시청자 7.7억명”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMmgzTWstZzJJVEpjZTZlTjUxd0NkZUNXbUx0a3ZzVzlGSkdaUjh5OHJCc3JRMEJJYkVHOThOSkVPak14TUp1dDVoY1hMVm9YQzBuWFFuNVRZNms?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMmgzTWstZzJJVEpjZTZlTjUxd0NkZUNXbUx0a3ZzVzlGSkdaUjh5OHJCc3JRMEJJYkVHOThOSkVPak14TUp1dDVoY1hMVm9YQzBuWFFuNVRZNms?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T12:45:00+09:00",
       "category": "KBS",
       "press": "KBS",
       "source": "KBS 뉴스",
@@ -4225,6 +4150,21 @@
       "score": 4
     },
     {
+      "title": "식약처 \"생리대 무해\" 발표했지만…소비자들 \"안심 못해\"",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyU29yZm9TdVZrRFVnMnZSRW9DSDRoYzJ5X0IwdUU4d1dPQVlJQjVlUkRfYlY5WUh0VVEyNE5XbzNxNW4xbmxMM1JBZk0wZFUtWmtxdXRrSlBIN19uMEEwUEFHT2VyYW9WYzVSdVhucFRMdVpxRG1B?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyU29yZm9TdVZrRFVnMnZSRW9DSDRoYzJ5X0IwdUU4d1dPQVlJQjVlUkRfYlY5WUh0VVEyNE5XbzNxNW4xbmxMM1JBZk0wZFUtWmtxdXRrSlBIN19uMEEwUEFHT2VyYW9WYzVSdVhucFRMdVpxRG1B?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-24T10:08:40+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "식약처"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "국토차관 “한은과 직간접적 소통 충분히 했다···혁신도시 의료·교육 파격 지원”",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4a28yVGo5RjJweER3ZmFERV95WVdDcnFYeE1wc2ctRFc4QnBWVHY1dHVIal9UMm9kUzlGNlVqRGF6SkV0SVdYQkc1MWFnbVJONVZHLTFUU0NyQdIBX0FVX3lxTE1zN29HV0I4LUFVemxaZnBSSklYWjZGbTlGRnp6cWxwdmlJa2gybGtleE9meEJXRzQ2cXpabnlzWjdqMEk2VllNTkZmUk1YdWhwbkt6cldvc3hiZ2FNTDJv?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4a28yVGo5RjJweER3ZmFERV95WVdDcnFYeE1wc2ctRFc4QnBWVHY1dHVIal9UMm9kUzlGNlVqRGF6SkV0SVdYQkc1MWFnbVJONVZHLTFUU0NyQdIBX0FVX3lxTE1zN29HV0I4LUFVemxaZnBSSklYWjZGbTlGRnp6cWxwdmlJa2gybGtleE9meEJXRzQ2cXpabnlzWjdqMEk2VllNTkZmUk1YdWhwbkt6cldvc3hiZ2FNTDJv?oc=5",
@@ -4458,21 +4398,6 @@
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
-      "queries": [
-        "병원"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "간판도 없는데 7,600억 몰아주기…아주대병원 조사",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsbEpDMkJMSkZmbjdjTFBRMjJmSFIyTnVpMlU3UUVkSUlWaFVXN3Fub21nT1RkeGZwN0I0M2tKd3dUMGdkVXU4bzdZM2p6dGpLVkxDR20tV0FXN1ZwUEZnUi0zMnVhV0dSOWfSAWZBVV95cUxQODV1M2U1dUg1bHVPak1TRGpUZDVWaXI5dnF3TEV4STNnM3Bmam1reTBoZHltUXNIRlhlNnFJQnFpa0RaTGxyeGx0UDFucTV6TFNUQkZJaFgwYW5KcUhhX2VEWXRaQXc?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsbEpDMkJMSkZmbjdjTFBRMjJmSFIyTnVpMlU3UUVkSUlWaFVXN3Fub21nT1RkeGZwN0I0M2tKd3dUMGdkVXU4bzdZM2p6dGpLVkxDR20tV0FXN1ZwUEZnUi0zMnVhV0dSOWfSAWZBVV95cUxQODV1M2U1dUg1bHVPak1TRGpUZDVWaXI5dnF3TEV4STNnM3Bmam1reTBoZHltUXNIRlhlNnFJQnFpa0RaTGxyeGx0UDFucTV6TFNUQkZJaFgwYW5KcUhhX2VEWXRaQXc?oc=5",
-      "summary": "",
-      "pubDate": "2026-12-24T06:54:35+09:00",
-      "category": "SBS",
-      "press": "SBS",
-      "source": "SBS",
       "queries": [
         "병원"
       ],
