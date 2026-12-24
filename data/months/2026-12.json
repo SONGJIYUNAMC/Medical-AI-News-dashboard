@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-24T08:48:13.170158+09:00",
+ "generated_at": "2026-12-24T10:30:52.053652+09:00",
  "prev_month": "2026-11",
  "collected_days": 24,
  "first_day": "2026-12-01",
  "last_day": "2026-12-24",
- "total": 7200,
+ "total": 7287,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4075,
-  "일간지": 2098,
-  "해외": 834,
-  "정부": 193
+  "국내": 4099,
+  "일간지": 2159,
+  "해외": 835,
+  "정부": 194
  },
  "weekly": {
   "2026-W49": {
@@ -33,66 +33,72 @@
    "정부": 54
   },
   "2026-W52": {
-   "국내": 782,
-   "일간지": 940,
-   "해외": 106,
-   "정부": 42
+   "국내": 806,
+   "일간지": 1001,
+   "해외": 107,
+   "정부": 43
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1268,
+   "count": 1276,
    "prev": 1237,
-   "delta": 31
+   "delta": 39
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1062,
+   "count": 1066,
    "prev": 1103,
-   "delta": -41
+   "delta": -37
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 587,
+   "count": 595,
    "prev": 717,
-   "delta": -130
+   "delta": -122
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 524,
+   "count": 525,
    "prev": 551,
-   "delta": -27
+   "delta": -26
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 426,
+   "count": 444,
    "prev": 0,
-   "delta": 426
+   "delta": 444
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 352,
+   "count": 353,
    "prev": 400,
-   "delta": -48
+   "delta": -47
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 318,
+   "count": 319,
    "prev": 407,
-   "delta": -89
+   "delta": -88
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 311,
+   "count": 313,
    "prev": 439,
-   "delta": -128
+   "delta": -126
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 296,
+   "count": 304,
    "prev": 111,
-   "delta": 185
+   "delta": 193
+  },
+  {
+   "name": "일간지 · 동아일보",
+   "count": 277,
+   "prev": 116,
+   "delta": 161
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -101,52 +107,46 @@
    "delta": 35
   },
   {
-   "name": "일간지 · 동아일보",
-   "count": 263,
-   "prev": 116,
-   "delta": 147
-  },
-  {
    "name": "일간지 · KBS",
-   "count": 215,
+   "count": 216,
    "prev": 0,
-   "delta": 215
+   "delta": 216
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 213,
+   "count": 215,
    "prev": 96,
-   "delta": 117
+   "delta": 119
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 148,
+   "count": 150,
    "prev": 96,
-   "delta": 52
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 120,
-   "prev": 68,
-   "delta": 52
+   "delta": 54
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 120,
+   "count": 126,
    "prev": 87,
-   "delta": 33
+   "delta": 39
   },
   {
-   "name": "일간지 · JTBC",
-   "count": 117,
-   "prev": 52,
-   "delta": 65
+   "name": "일간지 · 경향신문",
+   "count": 123,
+   "prev": 68,
+   "delta": 55
   },
   {
    "name": "일간지 · SBS",
-   "count": 115,
+   "count": 119,
    "prev": 0,
-   "delta": 115
+   "delta": 119
+  },
+  {
+   "name": "일간지 · JTBC",
+   "count": 118,
+   "prev": 52,
+   "delta": 66
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -156,9 +156,9 @@
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 106,
+   "count": 107,
    "prev": 12,
-   "delta": 94
+   "delta": 95
   },
   {
    "name": "해외 · 해외 연구·학술",
@@ -168,9 +168,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 65,
+   "count": 67,
    "prev": 0,
-   "delta": 65
+   "delta": 67
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -224,25 +224,25 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 299,
+   "count": 305,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 248,
+   "count": 249,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 177,
+   "count": 178,
    "prev": 208,
    "status": ""
   },
   {
    "word": "국회",
-   "count": 121,
+   "count": 122,
    "prev": 100,
    "status": ""
   },
@@ -253,28 +253,34 @@
    "status": ""
   },
   {
-   "word": "루닛",
-   "count": 100,
-   "prev": 105,
-   "status": ""
-  },
-  {
    "word": "아산병원",
-   "count": 100,
+   "count": 102,
    "prev": 106,
    "status": ""
   },
   {
-   "word": "과기정통부",
-   "count": 83,
-   "prev": 42,
+   "word": "루닛",
+   "count": 101,
+   "prev": 105,
    "status": ""
   },
   {
+   "word": "과기정통부",
+   "count": 85,
+   "prev": 42,
+   "status": "급증"
+  },
+  {
    "word": "세브란스",
-   "count": 78,
+   "count": 83,
    "prev": 112,
    "status": ""
+  },
+  {
+   "word": "상급종합병원",
+   "count": 77,
+   "prev": 38,
+   "status": "급증"
   },
   {
    "word": "포럼",
@@ -289,15 +295,21 @@
    "status": ""
   },
   {
-   "word": "상급종합병원",
+   "word": "건보공단",
    "count": 67,
    "prev": 38,
    "status": ""
   },
   {
-   "word": "건보공단",
-   "count": 66,
-   "prev": 38,
+   "word": "구글",
+   "count": 64,
+   "prev": 54,
+   "status": ""
+  },
+  {
+   "word": "학술대회",
+   "count": 64,
+   "prev": 117,
    "status": ""
   },
   {
@@ -307,39 +319,27 @@
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 63,
-   "prev": 54,
-   "status": ""
-  },
-  {
-   "word": "학술대회",
-   "count": 63,
-   "prev": 117,
-   "status": ""
-  },
-  {
-   "word": "심평원",
-   "count": 60,
-   "prev": 58,
-   "status": ""
-  },
-  {
    "word": "질병관리청",
-   "count": 60,
+   "count": 63,
    "prev": 18,
    "status": "급증"
   },
   {
+   "word": "심평원",
+   "count": 62,
+   "prev": 58,
+   "status": ""
+  },
+  {
    "word": "오픈AI",
-   "count": 57,
+   "count": 60,
    "prev": 38,
    "status": ""
   },
   {
-   "word": "의료법",
+   "word": "삼성서울병원",
    "count": 52,
-   "prev": 28,
+   "prev": 95,
    "status": ""
   }
  ],
@@ -568,6 +568,17 @@
   }
  ],
  "policy_announcements": [
+  {
+   "title": "2027년 공용윤리위원회 신규 지정 신청 안내(연장)",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493294&act=view",
+   "date": "2026-12-24",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
   {
    "title": "제6기(’27~’29) 상급종합병원 47개소 지정",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493290&act=view",
@@ -2353,9 +2364,9 @@
     "importance": 10
    },
    {
-    "title": "창원경상국립대병원 안종화 교수, 공공의료 발전 공로 장관 표창",
-    "link": "https://www.yna.co.kr/view/AKR20261222113900052",
-    "date": "2026-12-22",
+    "title": "순천향대천안병원, 상급종합병원 재진입…\"중증의료 중심으로\"",
+    "link": "https://www.yna.co.kr/view/AKR20261224041500063",
+    "date": "2026-12-24",
     "category": "연합뉴스",
     "region": "일간지",
     "score": 7,
