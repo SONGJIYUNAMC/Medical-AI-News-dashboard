@@ -8,7 +8,7 @@ service cloud.firestore {
       allow create, update: if request.auth != null
         && request.resource.data.keys().hasOnly(['k', 'imp', 'nl', 'cat', 'ti', 'wk', 'ww', 't'])
         && request.resource.data.k is string && request.resource.data.k.size() < 1200
-        && (!('imp' in request.resource.data) || request.resource.data.imp in ['', '0', '2', '3'])
+        && (!('imp' in request.resource.data) || request.resource.data.imp in ['', '0', '1', '2', '3'])
         && (!('nl' in request.resource.data) || request.resource.data.nl is bool)
         && (!('wk' in request.resource.data) || request.resource.data.wk is bool)
         && (!('ww' in request.resource.data) || (request.resource.data.ww is string && request.resource.data.ww.size() < 20))

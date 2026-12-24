@@ -151,7 +151,7 @@
 .pressline .pl-tag{background:var(--navy);color:#fff;font-weight:700;font-size:14px;letter-spacing:-.2px;padding:3px 12px;border-radius:8px}
 .pressline .pl-name{font-weight:600;font-size:14px;color:var(--navy)}
 @media (prefers-color-scheme: dark){.pressline .pl-tag{background:#3d6ea8}.pressline .pl-name{color:#9dc2ea}}
-.chip.imp3{background:#fff1e0;color:#b45309;font-weight:700}.chip.imp2{background:#fef9e0;color:#8a6d00;font-weight:600}
+.chip.imp3{background:#fff1e0;color:#b45309;font-weight:700}.chip.imp2{background:#fef9e0;color:#8a6d00;font-weight:600}.chip.imp0{opacity:.65}
 .navlist .tab.sub{margin-left:14px;width:calc(100% - 14px);font-size:13px}
 </style>
 </head>
@@ -176,7 +176,8 @@
     <div class="field"><label class="cap">정렬</label>
       <select id="sort" aria-label="정렬"><option value="imp">중요도순</option><option value="score">관련도순</option><option value="date">최신순</option></select></div>
     <div class="field"><label class="cap">검색</label><input type="search" id="q" placeholder="제목·요약 검색"></div>
-    <label class="toggle"><input type="checkbox" id="impOnly"> 중요도 중 이상 기사만</label>
+    <div class="field"><label class="cap">중요도</label><select id="impSel" aria-label="중요도">
+      <option value="">전체</option><option value="3">상</option><option value="2">중</option><option value="1">하</option><option value="0">관련없음</option><option value="2+">중 이상</option><option value="1+">관련없음 빼고</option></select></div>
     <label class="toggle"><input type="checkbox" id="rel"> 의료·병원·헬스 관련어 포함 기사만</label>
     <label class="toggle"><input type="checkbox" id="aiT"> 제목에 AI 포함 기사만</label>
     <label class="toggle"><input type="checkbox" id="mergeCo" checked> 같은 기업·같은 날 기사 합치기</label>
@@ -209,7 +210,7 @@
 <script>
 const REL = /의료|병원|헬스|환자|진료|임상|의사|간호|보건|의약|바이오|건강|health|hospital|clinic|medical|patient/i;
 const AI_T = /(^|[^A-Za-z])AI(?![A-Za-z])|인공지능|딥러닝|머신러닝|생성형|LLM|언어\s?모델|챗\s?GPT|파운데이션\s?모델|디지털의료기기/i;
-const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impOnly: false, sort: "imp", today: true, home: false, cats: false, wkMode: "wk", wkReg: "국내", mergeCo: true, allSrc: false, pressOnly: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
+const state = { items: [], order: [], hotOpen: window.innerWidth >= 700, period: "", day: "전체", weeksLoaded: [], manifest: null, region: "국내", cat: "전체", q: "", rel: false, aiT: false, impSel: "", sort: "imp", today: true, home: false, cats: false, wkMode: "wk", wkReg: "국내", mergeCo: true, allSrc: false, pressOnly: false, todayDay: "", nlWeek: "", nlItems: [], nlLoaded: "" };
 function setView(v) { state.today = v === "today"; state.home = v === "weekly"; state.cats = v === "cats"; }
 const $ = id => document.getElementById(id);
 
@@ -231,7 +232,7 @@ function el(tag, props, children) {
 
 // 내 기준 중요도: 일일동향 보고 13일분(102건) 대비 사이트 기사 비교로 가중치 산출(로지스틱 회귀 → 정수화)
 const IMP_RULES = [
-  ["선호 키워드", 2, /의료\s?데이터|국회|인프라|진단|정확도?|구축|확대|개최|의사|활용|기업|의료\s?AI|현장|환자|시대|규제|심평원/i],
+  ["선호 키워드", 2, /의료\s?데이터|인프라|정확도|의료\s?AI|심평원/i],
   ["국가 사업", 1, /국가/],
   ["허가·제도 설명회", 4, /(허가|심사|인증|제도|가이드라인|규제|급여|수가)[^,…]{0,14}(설명회|교육|워크숍)|디지털\s?의료(기기|제품)[^,…]{0,10}(설명회|교육|허가|가이드)/],
   ["정책기관", 2, /보건복지부|복지부|식약처|식품의약품안전|심평원|건강보험심사평가원|건보공단|국민건강보험|과기정통부|과학기술정보통신부|산업통상부|질병관리청|보건산업진흥원|한국보건의료연구원|국회|국감|국정감사|세계보건기구|WHO|FDA|MHRA|NHS|CMS|지식재산처|공정위|개인정보위|개인정보보호위원회/],
@@ -246,7 +247,7 @@ const IMP_RULES = [
   ["임상적용", 1, /진단|판독|예측|조기|환자|진료|수술|영상|심전도|CT|MRI|병동|중환자/],
   ["해외정책", 1, /미국|캘리포니아|유럽|EU|영국|일본|중국|해외|글로벌|세계/],
   ["AI명시", 2, /(?<![A-Za-z])AI(?![A-Za-z])|인공지능/],
-  ["노이즈", -2, /주가|증시|목표주가|투자\s?유치|지분|공모|코스닥|수주|채용|이벤트|할인|프로모션|분양|부동산|화장품|뷰티|건기식/]
+  ["노이즈", -2, /알립니다|건강강좌|결혼식|화환|캠프|후원|봉사|기부|비만치료제|바이오스냅|주가|증시|목표주가|투자\s?유치|지분|공모|코스닥|수주|채용|이벤트|할인|프로모션|분양|부동산|화장품|뷰티|건기식/]
 ];
 
 // 주요 일간지 기사 가중치: AI·기술, 데이터, 규제·법안, 수가·급여 주제를 끌어올린다
@@ -326,23 +327,57 @@ function toks(title) {
   });
   return out;
 }
+// 학습 단위: 제목 낱말 + 주제(#정책기관, #연구·학술지 …). 주제로도 배우므로 처음 보는 낱말의 기사에도 적용된다
+function feats(it) {
+  if (it._ft) return it._ft;
+  const t = it.title || "", out = [...toks(t)];
+  IMP_RULES.forEach(([n, , rx]) => { if (rx.test(t)) out.push("#" + n); });
+  out.push(MED_T.test(t) ? (AI_T.test(t) ? "#의료+AI" : "#의료(AI 없음)") : AI_T.test(t) ? "#AI(의료 없음)" : "#의료·AI 모두 없음");
+  if (CARE_T.test(t)) out.push("#병원 제도");
+  return (it._ft = out);
+}
+// 낱말·주제 하나의 가중치. ownU·ownD 는 그 기사 자신의 몫을 빼고 계산할 때 쓴다(자동 분류 점검용)
+function featW(M, f, ownU, ownD) {
+  const u = Math.max(0, (M.up.get(f) || 0) - ownU), d = Math.max(0, (M.dn.get(f) || 0) - ownD);
+  if (u + d < 1.6) return 0;                                   // 한 번의 선택으로는 바꾸지 않는다
+  const p = Math.max(0.02, (M.bg.get(f) || 0) / (M.n + 1)), A = 10;   // 선택이 적은 낱말일수록 약하게 반영
+  const lift = (c, n) => (n > 0 ? Math.log((c + A * p) / (n + A) / p) : 0);
+  return Math.max(-1.5, Math.min(1.5, 0.6 * (lift(u, M.nUp - ownU) - lift(d, M.nDn - ownD))));
+}
+function learnedAdj(it, own) {
+  const L = learn(), hit = []; let adj = 0;
+  if (!L.m || L.m.nUp + L.m.nDn < 5) return { adj: 0, hit };
+  feats(it).forEach(f => { const w = own ? featW(L.m, f, own[0], own[1]) : (L.adj.get(f) || 0); if (w) { adj += w; hit.push([f, w]); } });
+  return { adj: Math.max(-3, Math.min(3, adj)), hit };
+}
 let LEARN = null, LEARN_VER = "";
 function learn() {
   const ov = state.ov;
-  const ver = [ov.t, state.items.length, Object.keys(ov.imp).length, Object.keys(ov.nl).length, Object.keys(ov.cat).length].join("|");
+  const ver = [ov.t, state.items.length, Object.keys(ov.imp).length, Object.keys(ov.nl).length, Object.keys(ov.cat).length, Object.keys(ov.wk || {}).length, Object.values(ov.imp).join("")].join("|");
   if (LEARN && LEARN_VER === ver) return LEARN;
-  LEARN_VER = ver; LEARN = { adj: new Map(), rules: [], stats: { up: 0, mid: 0, nl: 0, none: 0, moved: 0 }, pos: [], neg: [] };
+  LEARN_VER = ver; LEARN = { adj: new Map(), rules: [], stats: { up: 0, mid: 0, low: 0, nl: 0, wk: 0, none: 0, moved: 0 }, pos: [], neg: [] };
   const byKey = new Map(), df = new Map();
   state.items.forEach(it => { byKey.set(ovKey(it), it); toks(it.title).forEach(t => df.set(t, (df.get(t) || 0) + 1)); });
   const N = state.items.length, common = (t, lim) => N >= 50 && (df.get(t) || 0) / N > lim;   // 너무 흔한 단어(의료·AI 등)는 제외
   const title = k => (ov.ti && ov.ti[k]) || (byKey.get(k) || {}).title || "";
-  const val = new Map(), cnt = new Map(), st = LEARN.stats, seen = new Set();
-  const add = (k, w) => { const t = title(k); if (!t) return; toks(t).forEach(x => { val.set(x, (val.get(x) || 0) + w); cnt.set(x, (cnt.get(x) || 0) + 1); }); };
-  Object.entries(ov.imp).forEach(([k, v]) => { seen.add(k); if (v === "3") { st.up++; add(k, 1); } else if (v === "2") { st.mid++; add(k, 0.5); } else if (v === "0") { st.none++; add(k, -2); } });
-  Object.keys(ov.nl).forEach(k => { st.nl++; if (!seen.has(k)) add(k, 1); });
-  val.forEach((v, t) => { if (cnt.get(t) >= 2 && !common(t, 0.08) && v !== 0) LEARN.adj.set(t, Math.max(-2, Math.min(2, v * 0.5))); });
+  // 상으로 고른 기사(상 지정·뉴스레터 후보·주간 올림)와 관련없음으로 고른 기사에, 전체 기사보다 얼마나 더 자주 나오는지로 가중치를 정한다.
+  // 흔해서 어디에나 나오는 낱말(환자·확대 등)은 저절로 0에 가까워진다.
+  const st = LEARN.stats, M = LEARN.m = { up: new Map(), dn: new Map(), nUp: 0, nDn: 0, bg: new Map(), n: 0, own: new Map() };
+  state.items.forEach(it => { M.n++; feats(it).forEach(f => M.bg.set(f, (M.bg.get(f) || 0) + 1)); });
+  const marks = new Set([...Object.keys(ov.imp), ...Object.keys(ov.nl), ...Object.keys(ov.wk || {})]);
+  marks.forEach(k => {
+    const v = ov.imp[k]; let u = 0, d = 0;
+    if (v === "3") { st.up++; u = 1; } else if (v === "2") { st.mid++; u = 0.4; }
+    else if (v === "1") { st.low++; d = 0.4; } else if (v === "0") { st.none++; d = 1; }
+    else if (ov.nl[k]) u = 1; else u = 0.7;
+    if (ov.nl[k]) st.nl++; if ((ov.wk || {})[k]) st.wk++;
+    const t = title(k); if (!t) return;
+    M.nUp += u; M.nDn += d; M.own.set(k, [u, d]);
+    feats({ title: t }).forEach(f => { if (u) M.up.set(f, (M.up.get(f) || 0) + u); if (d) M.dn.set(f, (M.dn.get(f) || 0) + d); });
+  });
+  new Set([...M.up.keys(), ...M.dn.keys()]).forEach(f => { const w = featW(M, f, 0, 0); if (Math.abs(w) >= 0.1) LEARN.adj.set(f, w); });
   const ent = [...LEARN.adj.entries()].sort((a, b) => b[1] - a[1]);
-  LEARN.pos = ent.filter(e => e[1] > 0).slice(0, 12); LEARN.neg = ent.filter(e => e[1] < 0).reverse().slice(0, 12);
+  LEARN.pos = ent.filter(e => e[1] > 0).slice(0, 16); LEARN.neg = ent.filter(e => e[1] < 0).reverse().slice(0, 16);
   const mv = new Map();
   Object.entries(ov.cat).forEach(([k, c]) => { st.moved++; const t = title(k); if (!t || !c) return; toks(t).forEach(x => { if (x.length < 3) return; const m = mv.get(x) || {}; m[c] = (m[c] || 0) + 1; mv.set(x, m); }); });
   mv.forEach((m, t) => { const cs = Object.keys(m), n = cs.reduce((a, c) => a + m[c], 0); if (cs.length === 1 && n >= 2 && !common(t, 0.05)) LEARN.rules.push({ t, c: cs[0], n }); });
@@ -350,13 +385,24 @@ function learn() {
   return LEARN;
 }
 function learnBox() {
-  const L = learn(), st = L.stats, box = el("details", { className: "addbox" }, [el("summary", { textContent: `내 수정 반영 현황 (중요도 ${st.up + st.mid + st.none} · 후보 ${st.nl} · 카테고리 이동 ${st.moved})` })]);
+  const L = learn(), st = L.stats, box = el("details", { className: "addbox" }, [el("summary", { textContent: `내 수정 반영 현황 (중요도 ${st.up + st.mid + st.low + st.none} · 주간 올림 ${st.wk} · 후보 ${st.nl} · 카테고리 이동 ${st.moved})` })]);
   const line = (t, arr) => el("div", { className: "why", textContent: t + (arr.length ? arr.join(", ") : "아직 없음 (같은 단어가 2건 이상의 선택에 나와야 반영)") });
-  box.append(line("선호 키워드(가점): ", L.pos.map(e => e[0])), line("제외 키워드(감점): ", L.neg.map(e => e[0])),
+  const nm = e => e[0].replace("#", "주제:") + (e[1] > 0 ? " +" : " ") + e[1].toFixed(1);
+  // 점검: 내가 고른 기사를, 그 기사 자신의 선택은 빼고 자동 분류하면 몇 등급이 나오는지
+  const chk = { up: [0, 0, 0, 0], none: [0, 0, 0, 0] };
+  state.items.forEach(it => {
+    const k = ovKey(it), own = L.m.own.get(k); if (!own || it.manual) return;
+    const g = own[0] >= 0.7 ? "up" : own[1] === 1 ? "none" : ""; if (!g) return;
+    chk[g][lvOf(finalSc(it, learnedAdj(it, own).adj))]++;
+  });
+  const row = (n, a) => el("div", { className: "why", textContent: `${n} ${a.reduce((x, y) => x + y, 0)}건을 자동 분류하면 → 상 ${a[3]} · 중 ${a[2]} · 하 ${a[1]} · 관련없음 ${a[0]}` });
+  box.append(el("div", { className: "why", textContent: `배운 선택: 상 ${st.up} · 중 ${st.mid} · 하 ${st.low} · 관련없음 ${st.none} · 주간 올림 ${st.wk} · 뉴스레터 후보 ${st.nl}` }),
+    row("상·주간·후보로 고른 기사", chk.up), row("관련없음으로 고른 기사", chk.none),
+    line("가점: ", L.pos.map(nm)), line("감점: ", L.neg.map(nm)),
     line("카테고리 규칙: ", L.rules.slice(0, 12).map(r => `${r.t} → ${r.c}`)));
   const cp = el("button", { type: "button", className: "tab", textContent: "서버 분류 기준용 제안 복사" });
   cp.onclick = () => {
-    const txt = ["[keywords.json 반영 제안]", "선호 키워드(weak_terms 후보): " + L.pos.map(e => e[0]).join(", "), "제외 키워드(exclude_words 후보): " + L.neg.map(e => e[0]).join(", "),
+    const txt = ["[keywords.json 반영 제안]", "선호 키워드(weak_terms 후보): " + L.pos.map(e => e[0]).filter(t => t[0] !== "#").join(", "), "제외 키워드(exclude_words 후보): " + L.neg.map(e => e[0]).filter(t => t[0] !== "#").join(", "),
       "카테고리 규칙: " + L.rules.map(r => `${r.t} → ${r.c}`).join(" / ")].join("\n");
     (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => alert("복사했습니다."), () => prompt("아래 내용을 복사하세요", txt));
   };
@@ -370,15 +416,38 @@ function ovExport() {
 function impOf(it) {
   const o = state.ov.imp[ovKey(it)];
   if (o === undefined && it.manual) return { sc: 50, lv: 3, why: ["직접 등록"] };
-  if (o !== undefined) return { sc: o === "3" ? 99 : o === "2" ? 6 : -1, lv: +o, why: ["직접 지정"] };
-  const a = impAuto(it), L = learn();
-  if (!L.adj.size) return a;
-  let adj = 0; const hit = [];
-  toks(it.title).forEach(t => { const w = L.adj.get(t); if (w) { adj += w; hit.push([t, w]); } });
+  if (o !== undefined) return { sc: o === "3" ? 99 : o === "2" ? 6 : o === "1" ? 3 : -1, lv: +o, why: ["직접 지정"] };
+  const a = impAuto(it), { adj, hit } = learnedAdj(it);
   if (!adj) return a;
-  adj = Math.max(-3, Math.min(3, adj));
-  const sc = a.sc + adj, pos = hit.filter(h => h[1] > 0).map(h => h[0]).slice(0, 2);
-  return { sc, lv: sc >= 7 ? 3 : sc >= 5 ? 2 : 0, why: [...a.why, pos.length ? "내 선택: " + pos.join("·") : "내 선택 반영(감점)"].slice(0, 4) };
+  const sc = finalSc(it, adj), pos = hit.filter(h => h[1] > 0).sort((x, y) => y[1] - x[1]).map(h => h[0].replace("#", "")).slice(0, 2);
+  return { sc, lv: lvOf(sc), why: [...a.why, adj > 0 && pos.length ? "내 선택: " + pos.join("·") : "내 선택 반영(" + (adj > 0 ? "가점" : "감점") + ")"].slice(0, 4) };
+}
+// 학습은 순위를 바꿀 뿐 '상'의 개수를 늘리지 않는다: 학습 전과 같은 수만 '상'이 되도록 기준선을 올린다
+function finalSc(it, adj) {
+  const L = learn(), sc = gradeCap(it, impAuto(it).sc + adj);
+  if (it.global || sc < 7) return sc;
+  if (L.shift === undefined) {
+    const pool = state.items.filter(i => !i.global && !i.manual), n = pool.filter(i => impAuto(i).sc >= 7).length;
+    const v = pool.map(i => gradeCap(i, impAuto(i).sc + learnedAdj(i).adj)).sort((x, y) => y - x);
+    L.shift = n ? Math.max(0, v[n - 1] - 7) : 0;
+  }
+  return sc >= 7 + L.shift ? sc - L.shift : 6 + 0.9 * (sc - 7) / L.shift;
+}
+// 등급: 3 상 · 2 중 · 1 하 · 0 관련없음
+const lvOf = sc => (sc >= 7 ? 3 : sc >= 5 ? 2 : sc >= 2.5 ? 1 : 0);
+// 정부 발표·해외는 이미 의료 AI로 걸러 모은 것이라 '하' 아래로 내리지 않는다. 학습 가점으로도 의료·AI와 무관한 기사가 '상'이 되지는 않는다
+const gradeCap = (it, sc) => (it.gov || it.global ? Math.max(sc, 2.5) : Math.min(sc, impAuto(it).cap >= 99 ? 99 : 6.9));
+// '상'의 조건: 의료 기사이면서(제목 기준) AI·디지털·데이터 이야기이거나, 병원에 직접 영향을 주는 의료 제도 이야기
+const MED_T = /의료|병원|헬스|환자|진료|임상|의사(?!당|일정|진행|결정)|의대|간호|간병|보건|복지부|식약처|심평원|건보공단|질병청|질병관리청|의약|약사|바이오|건강보험|검진|판독|신약|치료제|health|hospital|clinic|medical|medicine|patient|doctor|physician|nurse|drug|FDA|NHS|CMS/i;
+const TECH_T = /디지털|데이터|원격|EMR|EHR|CDSS|스마트병원|전산|정보시스템|소프트웨어|로봇|웨어러블/i;
+const CARE_T = /수가|비급여|급여화|신의료기술|비대면\s?진료|의료법|의료기기법|건강보험|심사\s?체계|청구|상급종합|의료개혁|전공의|간호법|마약류|의무화/;
+const AIPOL_T = /AI\s?기본법|국가\s?AI|국가인공지능|규제|법안|가이드라인|거버넌스|안전|개인정보|과기정통부|과기부|윤리|신뢰성|책임/;
+function impGate(it, t, s) {
+  if (it.global) return 99;
+  const ai = AI_T.test(t), tech = ai || TECH_T.test(t) || AI_T.test(s);
+  if (MED_T.test(t)) return tech || CARE_T.test(t) ? 99 : 4.9;   // 의료 기사라도 AI·데이터·제도와 무관하면 '하'까지
+  if (ai && ((AIPOL_T.test(t) && !/칩|반도체|희토류|데이터센터/.test(t)) || MED_T.test(s))) return 6.5;       // 의료 언급은 없지만 AI 정책·안전 이야기면 '중'까지
+  return ai || (MED_T.test(s) && tech) ? 4.5 : 2.4;               // 일반 AI 기사는 '하', 의료도 AI도 아니면 '관련없음'
 }
 function impAuto(it) {
   if (it._imp) return it._imp;
@@ -392,12 +461,17 @@ function impAuto(it) {
     const pw = PRESS_W.filter(([, rx]) => rx.test(t) || rx.test(s));
     const med = REL.test(t) || REL.test(s);         // 의료와 닿아 있으면 가산을 온전히, 아니면 절반만
     if (pw.length) {
-      const c = Math.min(4, 1.5 + 1.5 * pw.length) * (med ? 1 : 0.5);
+      const c = Math.min(2.5, 1 + 0.5 * pw.length) * (med ? 1 : 0.5);
       sc += c; hit.push(["일간지 " + pw.map(x => x[0]).join("·") + (med ? "" : "(의료 외)"), c]);
     } else sc -= 1;
   }
+  if (MED_T.test(t) && AI_T.test(t)) { sc += 1.5; hit.push(["의료+AI", 1.5]); }
+  if (it.gov && (CARE_T.test(t) || AI_T.test(t))) { sc += 2; hit.push(["정부 직접 발표", 2]); }
+  const cap = impGate(it, t, s);
+  sc = Math.min(sc, cap);
+  if (it.gov || it.global || cap === 99) sc = Math.max(sc, 2.5);   // 의료+AI·제도 기사는 점수가 낮아도 '하'
   hit.sort((a, b) => b[1] - a[1]);
-  return (it._imp = { sc, lv: sc >= 7 ? 3 : sc >= 5 ? 2 : 0, why: hit.slice(0, 3).map(h => h[0]).filter(n => n !== "AI명시") });
+  return (it._imp = { sc, cap, lv: lvOf(sc), why: hit.slice(0, 3).map(h => h[0]).filter(n => n !== "AI명시") });
 }
 
 function clearSearch() { state.q = ""; $("q").value = ""; }
@@ -411,7 +485,7 @@ function filtered() {
     const text = (it.title + " " + it.summary);
     if (state.rel && !REL.test(text)) return false;
     if (state.aiT && !AI_T.test(it.title)) return false;
-    if (state.impOnly && impOf(it).lv < 2) return false;
+    if (state.impSel) { const lv = impOf(it).lv, n = +state.impSel[0]; if (state.impSel[1] ? lv < n : lv !== n) return false; }
     if (q && !text.toLowerCase().includes(q)) return false;
     return true;
   });
@@ -801,12 +875,12 @@ function markSet(k, f, v, ti) {
 function pinSet(pk, arr) { state.ov.pin[pk] = arr; ovSave(); fbWrite("pins", pk, { k: pk, keys: arr }); render(); }
 
 // ================= 중요도·뉴스레터 후보·대표 고정 =================
-const LV_LABEL = { 3: "상", 2: "중", 0: "없음" };
+const LV_LABEL = { 3: "상", 2: "중", 1: "하", 0: "관련없음" };
 function ovChanged() { ovSave(); render(); }
 function impSelect(it) {
-  const k = ovKey(it), auto = impAuto(it).lv;
+  const k = ovKey(it), auto = lvOf(finalSc(it, learnedAdj(it).adj));
   const sel = el("select", { ariaLabel: "중요도" });
-  [["", "중요도: 자동(" + (LV_LABEL[it.manual ? 3 : auto] || "없음") + ")"], ["3", "중요도: 상"], ["2", "중요도: 중"], ["0", "중요도: 없음"]]
+  [["", "중요도: 자동(" + LV_LABEL[it.manual ? 3 : auto] + ")"], ["3", "중요도: 상"], ["2", "중요도: 중"], ["1", "중요도: 하"], ["0", "중요도: 관련없음"]]
     .forEach(([v, t]) => sel.append(el("option", { value: v, textContent: t })));
   sel.value = state.ov.imp[k] ?? "";
   sel.onchange = () => markSet(k, "imp", sel.value, it.title);
@@ -988,7 +1062,7 @@ function newsCard(it, pk, pinnable, dayChip) {
   const im = impOf(it), pins = pinsOf(pk), pinned = pins.includes(ovKey(it));
   const a = el("a", { href: safeUrl(it.originallink || it.link), target: "_blank", rel: "noopener noreferrer", textContent: it.title });
   const meta = [
-    ...(im.lv ? [el("span", { className: "chip imp" + im.lv, textContent: "중요도 " + (im.lv === 3 ? "상" : "중") })] : []),
+    el("span", { className: "chip imp" + im.lv, textContent: im.lv ? "중요도 " + LV_LABEL[im.lv] : "관련없음" }),
     ...(dayChip ? [el("span", { className: "chip score", textContent: "선정 " + md(dayChip) })] : []),
     ...(pinnable && isWk(it) ? [el("span", { className: "chip imp3", textContent: "주간 등록됨" })] : []),
     ...(it._co ? [el("span", { className: "chip score", title: it._co.srcs.join(", "), textContent: `${it._co.name} 관련 ${it._co.n}건` })] : []),
@@ -1035,8 +1109,8 @@ function addLinkBox() {
 }
 // 하루치 기사에서 카테고리별 상위 2건(직접 고정한 기사 우선) — "오늘의 주요 뉴스"이자 주간 대시보드로 자동 누적되는 선정분
 // 주요 일간지 기사 중 의료와 전혀 닿지 않는 것은 '오늘의 주요 뉴스'에서 제외(목록에서는 그대로 보임)
-const pickable = it => !it.press || state.ov.imp[ovKey(it)] || isWk(it)
-  || REL.test(it.title || "") || REL.test((it.summary || "").slice(0, 160));
+const pickable = it => state.ov.imp[ovKey(it)] === "0" ? false : state.ov.imp[ovKey(it)] || isWk(it) ? true
+  : impOf(it).lv === 0 ? false : !it.press || REL.test(it.title || "") || REL.test((it.summary || "").slice(0, 160));
 // 같은 사안을 두 신문사가 쓴 경우: 제목이 비슷하면 한 건만 올린다(글자 2개씩 겹치는 비율)
 const bigr = s0 => { const t = (s0 || "").replace(/[^0-9a-zA-Z가-힣]/g, ""), g = new Set(); for (let i = 0; i < t.length - 1; i++) g.add(t.slice(i, i + 2)); return g; };
 function titleAlike(a, b) {
@@ -1095,7 +1169,7 @@ const CSV_HEAD = ["구분", "선정일", "카테고리", "제목", "출처", "�
 function csvRow(it, day) {
   const lv = impOf(it).lv;
   return [regionOf(it), day, catOf(it), it.title, it.gov ? it.agency : it.press ? (it.source || it.category) : it.global ? (it.sources || []).join("/") : host(it.originallink || it.link),
-    it.originallink || it.link, (it.pubDate || "").slice(0, 10), lv === 3 ? "상" : lv === 2 ? "중" : "", state.ov.nl[ovKey(it)] ? "Y" : "", it.summary || ""];
+    it.originallink || it.link, (it.pubDate || "").slice(0, 10), LV_LABEL[lv], state.ov.nl[ovKey(it)] ? "Y" : "", it.summary || ""];
 }
 // ---------- 주간 확정(스냅샷) ----------
 const snapWeek = () => state.nlWeek || "";
@@ -1387,7 +1461,7 @@ function renderWeekly(list) {
           el("h3", {}, [el("a", { href: safeUrl(r[5]), target: "_blank", rel: "noopener noreferrer", textContent: r[3] })]),
           (r[9] ? el("p", { textContent: r[9] }) : ""),
           el("div", { className: "foot" }, [
-            ...(r[7] ? [el("span", { className: "chip imp" + (r[7] === "상" ? 3 : 2), textContent: "중요도 " + r[7] })] : []),
+            ...(r[7] ? [el("span", { className: "chip imp" + ({ "상": 3, "중": 2, "하": 1 }[r[7]] || 0), textContent: r[7] === "관련없음" ? r[7] : "중요도 " + r[7] })] : []),
             ...(r[8] === "Y" ? [el("span", { className: "chip", textContent: "뉴스레터 후보" })] : []),
             el("span", { className: "chip score", textContent: "선정 " + md(r[1]) }),
             el("span", { textContent: r[4] }), el("span", { textContent: r[6] })])])))]));
@@ -1477,8 +1551,8 @@ function render() {
     const im = impOf(it);
     // 목록에서는 제목·요약·중요도만 보여주고, 나머지 정보와 수정 기능은 '편집'을 눌렀을 때만
     const head = el("div", { className: "foot" }, [
-      ...(im.lv ? [el("span", { className: "chip imp" + im.lv, title: "중요도 점수 " + im.sc.toFixed(1) + " · " + im.why.join(", "),
-        textContent: (im.lv === 3 ? "중요도 상" : "중요도 중") })] : [el("span", { className: "chip", textContent: "중요도 없음" })]),
+      el("span", { className: "chip imp" + im.lv, title: "중요도 점수 " + im.sc.toFixed(1) + " · " + im.why.join(", "),
+        textContent: im.lv ? "중요도 " + LV_LABEL[im.lv] : "관련없음" }),
       el("span", { className: "chip", textContent: catOf(it) }),
       ...(it._co ? [el("span", { className: "chip score", title: it._co.srcs.join(", "), textContent: `${it._co.name} 관련 ${it._co.n}건` })] : []),
       el("span", { textContent: fmtDate(it.pubDate) }),
@@ -1793,7 +1867,7 @@ fbInit();
 if (!fbDb) getJson("data/overrides.json").catch(() => null).then(o => { ovLoad(o); if (state.items.length) render(); });
 
 $("q").addEventListener("input", e => { state.q = e.target.value; render(); });
-$("impOnly").addEventListener("change", e => { state.impOnly = e.target.checked; render(); });
+$("impSel").addEventListener("change", e => { state.impSel = e.target.value; render(); });
 $("rel").addEventListener("change", e => { state.rel = e.target.checked; render(); });
 $("aiT").addEventListener("change", e => { state.aiT = e.target.checked; render(); });
 try { if (localStorage.getItem("mergeCo") === "0") { state.mergeCo = false; $("mergeCo").checked = false; } } catch (e) {}
