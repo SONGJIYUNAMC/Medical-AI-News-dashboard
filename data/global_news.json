@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T10:09:12.913650+09:00",
+  "generated_at": "2026-12-27T05:06:31.814802+09:00",
   "window_hours": 48,
-  "count": 29,
-  "filtered_out": 260,
+  "count": 21,
+  "filtered_out": 249,
   "category_order": [
     "해외 정책·규제 (미국)",
     "해외 정책·규제 (유럽·영국)",
@@ -37,47 +37,33 @@
       "source": "STAT",
       "source_url": "https://www.statnews.com",
       "pubDate": "2026-12-25T08:24:10+09:00",
-      "category": "해외 연구·학술",
+      "category": "해외 정책·규제 (미국)",
       "queries": [
+        "FDA artificial intelligence guidance medical",
         "Nature Medicine artificial intelligence"
       ],
       "sources": [
         "STAT"
       ],
       "preferred": true,
-      "score": 3
+      "score": 4
     },
     {
-      "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5",
-      "source": "Politico",
-      "source_url": "https://www.politico.com",
-      "pubDate": "2026-12-24T19:00:00+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
+      "title": "AI can help detect cancer earlier — for patients who can afford it",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGFhMzdXSGM5ekVzMVh4VDF0WVB2QnQxdW5BeEtuY1BObW5QM1VtZTZIbGV2a1BMSUNHYkxvcVpDUGlybGxkRGhpMUE4WW5fYlJmcUYxZm1zbEZaekUwRHdScjFVX3pzUDdQZ2N0RWNvNGVYUGQ5OVJCTkh6LWxhcXVNQmh5ZG5ZbWduWnVycVBTclZYdk1TZE84MV8?oc=5",
+      "source": "Times Union",
+      "source_url": "https://www.timesunion.com",
+      "pubDate": "2026-12-26T20:11:25+09:00",
+      "category": "해외 정책·규제 (미국)",
       "queries": [
-        "health system AI governance"
+        "FDA AI-enabled medical devices",
+        "FDA artificial intelligence guidance medical"
       ],
       "sources": [
-        "Politico"
+        "Times Union"
       ],
-      "preferred": true,
-      "score": 3
-    },
-    {
-      "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHVadEdpWkZ1ZFZTblJWdTBRNjNtQ2hoMDFJM202em13TWZ5MTNQMjFjOTYyVVJXSVR4a1hXU0xpblZNS3IyS1p4V3ZSbXVsZ3EzTHBHY09fUXJHaXF5SlZtd3BabFppWHVYTmUtcWM2TVFoM1M1ZjhwelVQWmNDcl9DZ0xCUkx2eXNtVXFod1JFX2JUWk5vY2VzUXBMeU04QVBab0VtczE5QQ?oc=5",
-      "source": "MedCity News",
-      "source_url": "https://medcitynews.com",
-      "pubDate": "2026-12-24T17:04:50+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI"
-      ],
-      "sources": [
-        "MedCity News"
-      ],
-      "preferred": true,
-      "score": 3
+      "preferred": false,
+      "score": 2
     },
     {
       "title": "In 2027, hospitals will want proof that healthcare AI stays safe and secure",
@@ -97,68 +83,145 @@
       "score": 2
     },
     {
-      "title": "Human oversight should be the first feature of any AI health tool",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGptcGRPZ2dDODVxbVZueVo0Ri1JQ0RldnNTLXFxWGFIbnhnN21OLXFIVUlRQ2RBbmhweEQ3X2ZQd1FXQzJYYV9tWldkNlhkZE53ZmwyMUhZbTVMcGFYODdiSE40eW5zSTRneHRwNVROZUtjOXk5UDRTVFhhdTFCWmZqbmxUS0hBX083RVBKX1prcUJ1Y3dyWDc3ZDNvM3hjUlJneUVXc2J1dw?oc=5",
-      "source": "Arab News",
-      "source_url": "https://www.arabnews.com",
-      "pubDate": "2026-12-25T00:26:57+09:00",
+      "title": "AI chatbots and medical advice safety in conversations",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDJaRkstdFZUVjg2WVltQ2o3dVlOWFJFNy1YLUhRaE1lT3ZGXzFkaE9QQUZVSVZ5aUtaaWlBQ0E0bXZVcGlRUGxBTm5ZWGFkXzVVa3pkeDdpYnpGaERxNUgzSklxRUFERHNnMlVHM1VpeWM4Q0NjSFhQNENXUVJRNGRzZU14cjEySkttVnM3V2tXMVRBV3hZeURmanpLVVVWMnFDdHlEY0VLRmoydFBzLVZwLXdKSkR2ZXpkS0lR?oc=5",
+      "source": "KarloBag.eu",
+      "source_url": "https://karlobag.eu",
+      "pubDate": "2026-12-27T04:28:42+09:00",
       "category": "해외 정책·규제 (유럽·영국)",
       "queries": [
-        "EU AI Act medical devices",
-        "Nature Medicine artificial intelligence"
+        "European Health Data Space AI"
       ],
       "sources": [
-        "Arab News"
+        "KarloBag.eu"
       ],
       "preferred": false,
-      "score": 2
+      "score": 1
     },
     {
-      "title": "Pulmonary Nodule AI Review Separates Decisions From Patient Outcomes",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdi1NWF9CblJEbkxoWF8zX3YxZmlnV0VYSkpjMWo4Z0dEQVRnY2FzNW1yR3ZscENYSGVaWVhWcHBHVzdUcUUzS3IwMkhaMl9IempSWU9UZGtUcFJDOWs2djZMTWg2Z2NfWGRBVzBQYnNmVXRhVlAxbndxT3NZWk1kVFBCcHdycDY2OElINXhEWmFva25YLUVXeA?oc=5",
-      "source": "Bioengineer.org",
-      "source_url": "https://bioengineer.org",
-      "pubDate": "2026-12-24T22:49:29+09:00",
+      "title": "AI Claims a Proof of the Riemann Hypothesis in 17 Million Lines. No Human Understands It",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlAwcl9EQTlqX3ktM251dWNBSGhvUkN4bTZJQkJiTkhBVjdqd0ZpcU4zY2VlTC1objBUTUV5Z05xaWF5dlREN2c4cU9IdUZWUFE2dllGUWtRcG95blN5Y2dSbzFaVThLSmNOX0gwcU1xMERVUUhjaG1Cak9mRWNQb193eFRHTTVycVR3OHVuQlNPcjBreU0xSFc5d0NwYWp1M3JzQlFRei1EWmY3MkRuLXRn?oc=5",
+      "source": "Around Prague",
+      "source_url": "https://aroundprague.cz",
+      "pubDate": "2026-12-27T03:53:06+09:00",
       "category": "해외 의료기관 AI 도입·운영",
       "queries": [
-        "Mayo Clinic AI",
-        "randomized trial AI clinical decision support"
+        "Mayo Clinic AI"
       ],
       "sources": [
-        "Bioengineer.org"
+        "Around Prague"
       ],
       "preferred": false,
-      "score": 2
+      "score": 1
     },
     {
-      "title": "How AI means more work for physicians",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JUzhlVnZJWk12ODJNblM4dEt2YVVseW9sakpCeUlQaUdqUG14Mnp4a1k3UEdMME9UN0QtQXdFRzFHaS1kZlZfWHlmMnJVNEsyc0NLZkN5bTRZWXB2NFFxeUs5ODZaODliZ1NJOEw4Wm5BZGM?oc=5",
-      "source": "Medical Buyer",
-      "source_url": "https://medicalbuyer.co.in",
-      "pubDate": "2026-12-24T21:49:43+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Mayo Clinic AI",
-        "health system ambient AI scribe"
-      ],
-      "sources": [
-        "Medical Buyer"
-      ],
-      "preferred": false,
-      "score": 2
-    },
-    {
-      "title": "Florida woman arrested after demanding $300,000 from Miami lawyer, threatening to release AI-generated fa",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPN1VQUzdDcE1oUkoxc3ZlOW1vc2dfY0RhSnRvSloyb1BSMTNrNWdaUUdLa01ubUNUOWkteF9YMTdVOE44ck9hRFh2Uk1LTmxLd3lOMnBoSnpXM2xhd3p4Z21uRUVqQ2FMWC1aVmxhajJRb3c1NndISXJvcnZRX2FyQ0RsNFJYcDRjQkVOLUgzY3NLRlk2NFdTZzB4YzRqY2wxRm50NVhWQmZ4TGpJX0pReVUwUC02T0hCYkVrUmtOT3ZKMkY4NElOUVJvRktZN25yMWtEZDczc09Yb1hia3NaMFYxRXhvdVhyaFZ2NlB2QjdIX0NjajgxdUdZd3psbnR1Unpub05uV1B6LWNDUngxOXQ3NWJtN1lHckJXOEtIZG9hMXI4b3F6OU9UNVFPQTRJX0liYXUxelNlTmVHekp4SlJvN2RfdW1xSUlidUlBakNBUURlODhfTjdUOW9TNU3SAeQCQVVfeXFMUEpWWmIwbVFwSy1jdHZ4MzJQZVdYZms3TDZYYjI2U1lrMlR3eDI3V0RJMFl4VEJaZnZ3V0p6VS1FTGpDQmxraDJlejNhMFR1d0xVV0hxMUFfTmgtek11UzBHZVdPSzBIMDBhUS1SdlNUS1hENUZNcjJzZnlEd1RBRjEwRjdGUzRDc3dRTXc0VlVRd0xpZVVWdFh3bFR1SjNnSlREeERINW5XNzVaaE1tT0kwRS1HdnM5M0RiX1YzTXF3R1VJM2tLS0I4Z2RnelROVHpOenN2eWtyOVREazE4Vko0R05kZ2k5R3FwdG01UG5PUDlrYkJTRkZXYzNTb1JvN014WUdnQ09USFFqRVBhVlJEWHhkLU5LaHYtZmRzckJlNHR3NWJCSG9UTjVuaW5LRjgtVmY1YkhoaEdpdXg5UWlxNFhDU2UyZElKemxiQ01rZWhxMmJ1LXVDNWpBRmpOVjZ2Tkw?oc=5",
+      "title": "IIT Kharagpur pushes AI-based healthcare solutions for remote areas in Tripura",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWlwVEQzWUJTb0VGTUVQNmhjYTV4Vkszem40VHdHTWRqclp3U3Q2aVZwSEtWR19xUEtFZWdHOHE4M2NUaUZOaGF6YS1vZlQ5TTA2NUIzbkNJTWx1RHRTYmh2bTNtVkVhMVpoRUtueHJDMWo4MjdCS3J5MkE1S1NCN2lqaHJEelpsRUNDZ0FnWEgyU0tZd2M5cDREY2U3a3BFV21KdzVzWHoyaUgxTnZUYlJFQmk1MGdneGlHdWtIN090UnVlNFpzWjFxWmRXRlZWVGtLbGlOZjdybmFyOGZpNWxkQ2p1dW83dXfSAe8BQVVfeXFMT3hOREZjVUxLNURmeXNJM2tQWVNlS2Jqa3llS2hrekRFVFFoLXJGZzBiS25yelJqUFIxZHBOeGNYSVlYcDlMMHpRRGNCYWY2UXN1TWhQV20wWS1OdVdTTkxhZng4eWR1aHRyNGpJRVY1NnBDM0VWMUhZUXJLZzFHWXZxQUhtSVo2NUNBLWRDWHpsSldwdlAxeEZZRDFVTTJMdmZrMUU1U3R5dU9WaGVnNy1ydjVVVS1xUzBsbWgzQWhJc2tMZlVqZ1pvQ0tWSlpycmJXd2ppanJiT01mcHIzOTY1b0ZBdmpNd1FNUlJLUkE?oc=5",
       "source": "The Times of India",
       "source_url": "https://timesofindia.indiatimes.com",
-      "pubDate": "2026-12-26T06:15:00+09:00",
+      "pubDate": "2026-12-27T03:31:00+09:00",
       "category": "해외 정책·규제 (미국)",
       "queries": [
         "CMS artificial intelligence health"
       ],
       "sources": [
         "The Times of India"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Novartis Advances AI Speech-to-Text Governance Framework to Support Data-Driven Patient Support Operations",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZURRZWJoZHRfc1pVX296a3ppbkZqRG9SQ2s3X1VBMFJvdjVsU05VQjVGQkhQVDJwdGIyZW0xUGNpUzBLSl93eklTc2xKLUU1LXlkX3gxTjlaQjJXaVR6S1JWeW84S1ZuV0J0TlgyWXI0bTZoXzhrVk1Sb2VXOU9OeHY4X1VNRkQ2ZUxrdFhiaVExZnJya0g5X0RHTlZ5Znl2RnlwWG9QVUE5aW5aVnI3T2NfVQ?oc=5",
+      "source": "The National Law Review",
+      "source_url": "https://natlawreview.com",
+      "pubDate": "2026-12-26T23:13:48+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system AI governance"
+      ],
+      "sources": [
+        "The National Law Review"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Ragav AI Launches to Makes Health Information Accessible Through Guided AI Assessments",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTRodGFQSUNqZGFaWHZrbWtjRE5wQjlZTGRRQ2lpZ0E3ZUNEOGtMSVktSkFUWW84Mkl6V0lVNm01VG5zRG1OUkxfbGtkWUZqR19FdjQ2NkNUNHg0YUpHSkFiS1ZsRXRocDJiaUVaODRYN041blVOVFVjbGszSDk1aGQxVW9CUE1uRGI0UjNBamVLV1Z5VHkyNGNzRm5UNDNxYUxtY3ZiQkVXbmtiYVpXVXl6YmtkYVB4R1BWZEIxYXhfeFJ6eDJzX1NWUHI?oc=5",
+      "source": "Big News Network.com",
+      "source_url": "https://www.bignewsnetwork.com",
+      "pubDate": "2026-12-26T22:10:00+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA artificial intelligence guidance medical"
+      ],
+      "sources": [
+        "Big News Network.com"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Nelson Advisors: Is a Healthcare AI Crash coming in 2027?",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekZPUTZvRmhLS2VlZ2pJQkpiTi0wYS05d1M5UjV2R1lYcDVhMnJyQzJYMkdOWjFrOVNicnUySkdpNVIxRjg0ZHNpSlV1a1hkTnNKdGR2dzRrOVJhMVotelNrWEpqTmxuVnpBYjIwcXdxUVducm91aTNLdXFHemRiczFMa3JPRlAxYVJjMi1EajJ3Y21zQ1BaNlVLcDVHd28?oc=5",
+      "source": "https://www.healthcare.digital/",
+      "source_url": "https://www.healthcare.digital",
+      "pubDate": "2026-12-26T21:02:37+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "health system ambient AI scribe"
+      ],
+      "sources": [
+        "https://www.healthcare.digital/"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Study Finds Chatbots Weaken Medical Advice Under Pushback",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HWlg4REFtaXhHdk9Jc2VxS1hRRDdUeExiQ3dEYkx3WHd1a2gxZHVaTW9UWE5HME5Nbkd3Zld5WTRralN5RC1NYzNJd1ljMWZXOUZIU0wxTzh5TXNNRUsyaUJ2dUlHLXdXdUxLZA?oc=5",
+      "source": "cwibc.co.id",
+      "source_url": "https://cwibc.co.id",
+      "pubDate": "2026-12-26T19:23:32+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA artificial intelligence guidance medical"
+      ],
+      "sources": [
+        "cwibc.co.id"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "Study Finds AI Chatbots Reverse Safe Medical Advice Under Pressure",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11M05heGlMQ0lmbWxMSWRCay1maDc5NFVuWjRxTWpuMkZTa1F1cFdFUjNOa29vRHVCalFMZTJEclVhWUtGb2NlcmZYVnZ0MWQ0UjdabVZEOElFOTVZdkt6TklIV1dyd1ROVVB4eDNsTQ?oc=5",
+      "source": "Demokratis.co.id",
+      "source_url": "https://demokratis.co.id",
+      "pubDate": "2026-12-26T17:41:58+09:00",
+      "category": "해외 정책·규제 (미국)",
+      "queries": [
+        "FDA artificial intelligence guidance medical"
+      ],
+      "sources": [
+        "Demokratis.co.id"
+      ],
+      "preferred": false,
+      "score": 1
+    },
+    {
+      "title": "LoopPlus.ai Opens Additional National Expert Panels Offering Up To $300/hr For All Professionals, Healthcare Providers, And Students For Paid Remote Work Training AI",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPYm9YNHdRMEp5Zmd5RDJKc1BTTFdkN0dsem1zUTM1R0k3ZV9UV0xEZmNyNDU1eHZ6S2FpOG1UXy05VXBSR2k4Q2NYbVFXandFQUlJdHl1eXZpeExBR3k5YnhQclRwcUN3NnB2ZWMydmpGTjlyekQ2SjJScWJoWnowR1czdUswczJVTDgtZ0h6aWk2SDVNVUhJbTRyRXIxb3BJNDRQRVB4Z195VzR4OXl3dVJuSEpoTEQ3UnQxb3A5bWdCbnhSdEI0NmlWOU45bzVCSWRjTU9hc09iTmQ3aUhXdWlILXlSNEdSQ1dKNUY0aVBhNGtPck80c1ktamJLVEx0OGVfbkFyOUR2ajZpZUJBMm40TUY0OXRTVlpEREx1ZjdKSkxTc3NiaWh6c0dJTHBXTHgwcDE0MjV5QQ?oc=5",
+      "source": "24-7PressRelease.com",
+      "source_url": "https://www.24-7pressrelease.com",
+      "pubDate": "2026-12-26T16:04:11+09:00",
+      "category": "해외 의료기관 AI 도입·운영",
+      "queries": [
+        "Mayo Clinic AI"
+      ],
+      "sources": [
+        "24-7PressRelease.com"
       ],
       "preferred": false,
       "score": 1
@@ -175,22 +238,6 @@
       ],
       "sources": [
         "CircleID"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "UAE launches AI-powered medical clinics initiative, targets 10 million beneficiaries",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNF9LOUVRMTRPVGN4Wi0wV3Q0S2h6TjZZcHVjRW82VkJTOEM4MHc4Z3g1MzVOR3FsdXBUbTRIazBwM05JX3FTZHRGOGViRmRIaU00ekhpU1BwNUxqZnUyUkJUUjUxbjQ2clREeU5uMDVyLUNya0JGaUl0dFEyaUZrczRjbXBpOWRqS2c2aXZLSjhzQTBOLUhFYmp1VFVMaEU4VTlIQXI3ODN4ajE4SWdWNXlfaGpiNFk1ODF3Nm5KU1Q5aXlNZ2fSAdgBQVVfeXFMUDJCV0lCUERvWjJZVDhRUHBDNWRBU2ZBd0ZmRnV1U29fY1NkbktWeGRLNzdKSFdCbGpvalVBWGJYWHExTTRGYnczaGRyeFlHSWl2NzhIR2RqQ1V6WnJvbm5XaHNRRDM1VFA2MXI3WkdGUjlNUVRXLS01cXRkRjRCZnVudVFHQW1EQTctNzZFMElTWldkc21xaUo2VzJIOUxzcWdzYzZTN0NwNVAyN2tiX3Z1X0dpX2ZYRGgtMUxCc3F1MDE0Q3dqc09Zd290a1FFOWozTWhXREVH?oc=5",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com",
-      "pubDate": "2026-12-26T00:04:24+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "Cleveland Clinic AI"
-      ],
-      "sources": [
-        "Gulf News"
       ],
       "preferred": false,
       "score": 1
@@ -303,182 +350,6 @@
       ],
       "sources": [
         "24/7 Wall St."
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "AI Drops Safe Medical Advice When Patients Object",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vTWVPWXM3dnJqMzBsdHU1UkQ0cWR6bzBaaURKNkZ0azhONGJRTGRhaUxRUlBhUzl2R0NvNGoxTjY4dGpWckZWbWJHU2Z2Nk1RVmRfN2Z2RURQMXBDTGtoRmF5X1BzZ2FZVWtwclJ0emlPUzktbDZmS0lyZw?oc=5",
-      "source": "CASRAI",
-      "source_url": "https://casrai.org",
-      "pubDate": "2026-12-25T05:01:32+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "CASRAI"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "AI Chatbots Give Bad Medical Advice After Users Push Back",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSGdqRVN1UmtabHJTUFgzdkdJZkRaSEg0ZGhaSmRVVUh1UFZ4b25XSEp1ZTZ2dE91R2tvUzlERU1mTnFaR3lWY00zYWZoNU8zNFpMVGd4NFdRTWN5Y2hScnlzSXpMTk9aZ3hzS19XQTdvQjNjRnFvV0YxdjJ1ZXFIamV3?oc=5",
-      "source": "MedPage Today",
-      "source_url": "https://www.medpagetoday.com",
-      "pubDate": "2026-12-25T04:00:23+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA artificial intelligence guidance medical"
-      ],
-      "sources": [
-        "MedPage Today"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "As AI hacking hit 4 New York City bodies exposing health pension data, NYC comptroller issues warning: ‘T",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPaE9GNE5TZDZpUGlmczV6cEd1Q0dFaENDbXlfV1dJUlBybFVqdGNkdWZVanJ3SmJiUkhWemRmTWhzeHpaeV9HT3Jjalp5NXJVZjB3aGtWdUxCRExHakFiNjRDaTVkNGN0RlJlQ29HWVpmOURLbS1UN2JfZVdJMjZlSWJMZ1FONmhZcGNGQ2tiZDg5WjNyaXJiNjVWbzVBNUVJZHk4dEo3WUx3SWZ0NjA4cUNnbVczZGxJX2hHdEFtMUdsdVdMbVFjWXloQjBpSFY2M1l3dExLSlNGR1doUFhoMllZclAzdmtCeE5KY1N1LS1wQ3pPdGVOSC1wTzc0SW5XbFdCdlp3VkctcHUxY1NyU01ydVV5dkVYcUpGWWJBdXZnNHQ3NUdLdXAwSXF0X3B6OWVJeHhIYnBYS0drZ2fSAcMCQVVfeXFMTS13Z1lscU9tc0FDQnZBVU9MT3pTUEVHc3JNV1V2QjgyLWtQZXhSOURnMVBIWG1UaUU2NG9DWnVZLWZVVGVETkVQd1hmTzhhNHZheDRUNkY5cGF6Mk90S0ZpZFZCc3V4dVdKUVJUemUtUld4RU1lckN6Z3VXdV9DV2lkTmFkSDU0Ti1QTS1SaFMzaExfT3V2a3BBYzJYVkYwSXphVENFQ29Oc2V3bkd2b3hVa3NDLUFYOUp6WkZDOV9WLUZkTkVhZm85elQwS19MYWZLek52dTZEY0luT0tKVDFUM0FKelY0YnlXVUJPVUV1bHFPV2U4cGNKNkk0c0MtOXBmWmRIb01yaUs1WEtpOGplcURjS1NiRXdqek1GZjNZcllTaWZFdVdvSVZfbmNwTmNIT2ZDS3ZQQUdmOGwwQmk0MmM?oc=5",
-      "source": "The Times of India",
-      "source_url": "https://timesofindia.indiatimes.com",
-      "pubDate": "2026-12-25T02:37:00+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "CMS artificial intelligence health"
-      ],
-      "sources": [
-        "The Times of India"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Ambient Scribes Proved Themselves In Primary Care. Specialty Clinics Should Test Them Differently.",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2RSSUM5cHJ4MWJwLTdMdUwzZkZtWmYzYXFOTmgwUHphLWJ0MW1Zb0RFX1NHNHBsbXRuRGduUEUyRndTSUg0by13cWtjRVNUQzJrMHFodExUNXN4bzZnekM5cmhzRklHY1A5bjZOQl9lMTFNdVRXNTNNNVh4N3JET2lkcm5pQk1LYU9DRzZmeDlhX1lKYk1JbjY5RU91R2RkR01EVmpKSG55Qm43TnU4VWhfZG50bmF3MkdXdmZ3OWthT1gtTWdEV3BuS0d5V2t1eU9aTnZJMmdnUQ?oc=5",
-      "source": "Healthcare IT Today",
-      "source_url": "https://www.healthcareittoday.com",
-      "pubDate": "2026-12-25T02:33:46+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system ambient AI scribe"
-      ],
-      "sources": [
-        "Healthcare IT Today"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Kaiser and Nurses Dispute Return to Work After AI Strike",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSnYya0d0eWl5eFhkdzE1MmRHbkptd1Brbk9vMlhKNnBRemVnNTY1U3EwR05GMGIzX09yaEx2NUtqcHY4RTlXeDk0c1FVdEtWclBGaDl2TVhTdThXMFdBMkxjNXRIWmR1U1hPWTBDcHNXZlh4ejZmOUhad1dIWWd4UVNNaE5faTJTa2VQWHF2dXc3czFRdHNESXYyWjgtYi1pcjNPVUV3?oc=5",
-      "source": "Health Data Management",
-      "source_url": "https://www.healthdatamanagement.com",
-      "pubDate": "2026-12-24T23:02:45+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "hospital generative AI deployment"
-      ],
-      "sources": [
-        "Health Data Management"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Singapore minister suspects AI tools in breach of 1.1 million people’s data at public hospital group",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN1dSLUNndTUwYlVZaGRHanF5cEhPUk14QW9jX2FQZlFBTXNOUEdWT0dhckVKZE1VTGpwa052bGVnTXJIcmlabDk1ZVhTUXUxdGMwc2JmaEdZa29OSE5QVl9WWTk1Z1FpYjhKbGNPU015cDludVF6Yk1JX1BsVm1HUWZfdw?oc=5",
-      "source": "CASRAI",
-      "source_url": "https://casrai.org",
-      "pubDate": "2026-12-24T20:31:26+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "CASRAI"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Santiniketan Medical College to open four-day festival on Christmas Day, launch 'AI Maa' Mission",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUVmdGRqSGNnTHZHb1hXam1aUEExS0lPWnphel9YR0V6NExaQ3JJZFFMbXgyVkxva3Zrd2Z6VGVudHBVeFVOMkUtWm1tTlJRdjVwZUF1Z09qb0FwVlRxQy0yZE1VZEJMVVJpZ192V1FJNjlOY3lxMlRwYS1EbWJrZFIzZnViSXV4NEVkOFJiM2V6UThDdmRQektRTjFKZURKZFUwRDYwLTcyZ2VDS3dCY3ExVnVHTVZ5aUs1X3RlLXUwRW1mR2VpTjcwZERuU1Zl?oc=5",
-      "source": "India's News.Net",
-      "source_url": "https://www.indiasnews.net",
-      "pubDate": "2026-12-24T20:03:00+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "India's News.Net"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "Helfgott Joins Advarra AI Council, Warns Against Tool-First Approach in Clinical Trials",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVV0cG82NXZSc1dzMlc3NldaSHBYNTNlTHNiZmc1eDUtYmdvUU1DZ3JUTGhHWTl5Zk5sNTg1eXNiNFBKUi0zVHYwekhLcjF2YmJkbVBRaS1KclBxUHhfc2JnaDdkNERINUh6QUtyQnBzSDZ3ZWxiQmgzTFRlUFRJRWpPMXlmTDUwYzlJU19Yd1dENXNTbXlBZjBzT2VZaXVVUnk1NnZTeG00UlpXc0NpaUc5Si1id2pEeUdpWHI3WTBOT0ozVkNXMmp3?oc=5",
-      "source": "The Clinical Trial Vanguard",
-      "source_url": "https://www.clinicaltrialvanguard.com",
-      "pubDate": "2026-12-24T16:46:22+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA artificial intelligence guidance medical"
-      ],
-      "sources": [
-        "The Clinical Trial Vanguard"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "ASUS Advances Physical and Agentic AI at Healthcare+ Expo Taiwan 2026",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaGh3S25PMHVndjhBd2FGYzB0WW4wQm9YaExkVVRXMHlVREtSSUZnSC1iN3ZDTDl2RExTN3M1bi1DWE5DNmJzODN1MExWSGRMSWpPT0JVeU9FYVdiVThyOXU0d1BPc2xQVi1HN3dLYVBnRXNIa0VaY0RDbkJDVkVsYldaOHctSXNHcnFUblZyd2tmZw?oc=5",
-      "source": "ASUS Pressroom",
-      "source_url": "https://press.asus.com",
-      "pubDate": "2026-12-24T16:05:20+09:00",
-      "category": "해외 의료기관 AI 도입·운영",
-      "queries": [
-        "health system AI governance"
-      ],
-      "sources": [
-        "ASUS Pressroom"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "One Face Photo Could Help AI Predict Risk Of Death In Patients, Study Reveals",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE9UZGtXbGQ5dVNteWRpc3QxYjc5WGhyUzhXdHpZU1FsSVVRY0tYYklpemgtYTRvM2JRZGhTYy1nWGRxMk04aHRuelRTNXlzUnZnbFhhTHU5bm9HWWJDMm5XaTctNWhYYkw3dUVvRUROY1FaYVdncTlQOXlCS3d1MXJXS0NrQ04tRnhCRExIMUduQnJvTnVOZVllbkRzOFJOcWhLbWs3WnhGd2RhenNCUkVEZnDSAbwBQVVfeXFMT0dGTUo2WGpQbDQ5OHNSN1NPS1dfdXN2Q3JLbWFRTUZRM01nNWVmN29rdmZITV9GSndwOVJYRlYtb3NGZ3FwTkZiRUtrM0xhYnlRdER0TllnYndnRV9DNl9xNDZIN2Q2Q3FkT3ZlUXRmQWdjUXhVQk9OS1UxU3JBUkpEWWdleFA2bnpKYTBjMDBrbHhmYllqYkxvUHA2cWI4YUpFOVFNa0tRcGxwN3k4Q1k4M3N5NWtqRzd5QnE?oc=5",
-      "source": "NDTV",
-      "source_url": "https://www.ndtv.com",
-      "pubDate": "2026-12-24T15:30:12+09:00",
-      "category": "해외 연구·학술",
-      "queries": [
-        "Nature Medicine artificial intelligence"
-      ],
-      "sources": [
-        "NDTV"
-      ],
-      "preferred": false,
-      "score": 1
-    },
-    {
-      "title": "AI In Cancer Diagnosis Statistics By Industry Growth And Adoption (2026)",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFMTFpakxJSlMxaXJEZkRiOS1wTG9QQndROUJaRVk0aVVqZi1SUXJmcmlBNDhvM243cUlUMXlKVGtyMDRkcnNSWGt2SFZJYU9mQm9mQ21wZVFwSFhmZG5DczFROFRReHFZclR2MklrQjg1cVd2X2lHWGZWMA?oc=5",
-      "source": "Sci-Tech Today",
-      "source_url": "https://www.sci-tech-today.com",
-      "pubDate": "2026-12-24T15:26:00+09:00",
-      "category": "해외 정책·규제 (미국)",
-      "queries": [
-        "FDA AI-enabled medical devices"
-      ],
-      "sources": [
-        "Sci-Tech Today"
       ],
       "preferred": false,
       "score": 1
