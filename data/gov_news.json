@@ -1,146 +1,79 @@
 {
-  "generated_at": "2026-12-26T08:35:43.034583+09:00",
+  "generated_at": "2026-12-26T10:09:57.483145+09:00",
   "window_hours": 168,
-  "count": 20,
-  "filtered_out": 543,
+  "count": 40,
+  "filtered_out": 300,
   "category_order": [
-    "식품의약품안전처",
-    "과학기술정보통신부",
     "보건복지부",
-    "국가인공지능전략위원회"
+    "국가인공지능전략위원회",
+    "식품의약품안전처",
+    "과학기술정보통신부"
   ],
   "errors": [],
-  "transient": [
-    {
-      "query": "과학기술정보통신부 보도자료(공식 API) (공공데이터포털 API)",
-      "error": "apis.data.go.kr: 접속 시간 초과",
-      "label": "과학기술정보통신부 보도자료(공식 API)",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "과학기술정보통신부 보도자료 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94)",
-      "error": "www.msit.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "과학기술정보통신부 보도자료",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "과학기술정보통신부 보도설명 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=86)",
-      "error": "www.msit.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "과학기술정보통신부 보도설명",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "과학기술정보통신부 주간동향 (https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=81)",
-      "error": "www.msit.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "과학기술정보통신부 주간동향",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "보건복지부 보도자료 (https://www.mohw.go.kr/rss/board.es?mid=a10503000000&bid=0027&info)",
-      "error": "www.mohw.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "보건복지부 보도자료",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "보건복지부 보도자료(목록 주소) (https://www.mohw.go.kr/rss/board.es?mid=a10503010100&bid=0027)",
-      "error": "www.mohw.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "보건복지부 보도자료(목록 주소)",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "보건복지부 공지사항 (https://www.mohw.go.kr/rss/board.es?mid=a10501010000&bid=0003&cg_code=C01&info)",
-      "error": "www.mohw.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "보건복지부 공지사항",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "보건복지부 훈령·예규·고시·지침 (https://www.mohw.go.kr/rss/board.es?mid=a10409020000&update=&cg_code=&bid=0026)",
-      "error": "www.mohw.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "보건복지부 훈령·예규·고시·지침",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "식품의약품안전처 보도자료 (https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021)",
-      "error": "www.mfds.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "식품의약품안전처 보도자료",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "국가데이터처 보도자료 (https://mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss)",
-      "error": "mods.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "국가데이터처 보도자료",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    },
-    {
-      "query": "국가데이터처 공지사항 (https://mods.go.kr/board.es?mid=a10306020000&bid=a103060100&act=rss)",
-      "error": "mods.go.kr: 접속 시간 초과 → 사이트 검색으로 대체",
-      "label": "국가데이터처 공지사항",
-      "last_ok": "2026-12-26T07:55:38.181778+09:00"
-    }
-  ],
+  "transient": [],
   "last_ok": {
-    "과학기술정보통신부 보도자료(공식 API)": "2026-12-26T07:55:38.181778+09:00",
-    "국가인공지능전략위원회 위원회 소식": "2026-12-26T08:33:33.109069+09:00",
-    "과학기술정보통신부 보도자료": "2026-12-26T07:55:38.181778+09:00",
-    "과학기술정보통신부 보도설명": "2026-12-26T07:55:38.181778+09:00",
-    "과학기술정보통신부 주간동향": "2026-12-26T07:55:38.181778+09:00",
-    "보건복지부 보도자료": "2026-12-26T07:55:38.181778+09:00",
-    "보건복지부 보도자료(목록 주소)": "2026-12-26T07:55:38.181778+09:00",
-    "보건복지부 공지사항": "2026-12-26T07:55:38.181778+09:00",
-    "보건복지부 훈령·예규·고시·지침": "2026-12-26T07:55:38.181778+09:00",
-    "식품의약품안전처 보도자료": "2026-12-26T07:55:38.181778+09:00",
-    "국가데이터처 보도자료": "2026-12-26T07:55:38.181778+09:00",
-    "국가데이터처 공지사항": "2026-12-26T07:55:38.181778+09:00"
+    "과학기술정보통신부 보도자료(공식 API)": "2026-12-26T10:09:13.069038+09:00",
+    "국가인공지능전략위원회 위원회 소식": "2026-12-26T10:09:13.069038+09:00",
+    "과학기술정보통신부 보도자료": "2026-12-26T10:09:13.069038+09:00",
+    "과학기술정보통신부 보도설명": "2026-12-26T10:09:13.069038+09:00",
+    "과학기술정보통신부 주간동향": "2026-12-26T10:09:13.069038+09:00",
+    "보건복지부 보도자료": "2026-12-26T10:09:13.069038+09:00",
+    "보건복지부 보도자료(목록 주소)": "2026-12-26T10:09:13.069038+09:00",
+    "보건복지부 공지사항": "2026-12-26T10:09:13.069038+09:00",
+    "보건복지부 훈령·예규·고시·지침": "2026-12-26T10:09:13.069038+09:00",
+    "식품의약품안전처 보도자료": "2026-12-26T10:09:13.069038+09:00",
+    "국가데이터처 보도자료": "2026-12-26T10:09:13.069038+09:00",
+    "국가데이터처 공지사항": "2026-12-26T10:09:13.069038+09:00"
   },
   "items": [
     {
-      "title": "민원인안내서",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPM1pNeDgtemNfelhpSk1ZZk1tWHg3TFcyZjk4V2dsTGxyMHozb29RbVpoMFc1SDFZTXUzUDdBQVJPZU5DYmtYNWFVaVd3N3FUZzZHa3FGalEzZnVpMEEyamtub2g0UzhIZFIzUzlyNjNrQXF1aXc5NmF4RlRTVHFSeW5EVFJWQm1MdEdjNjlNRS16c1c1aUExOGxDMUU1dzlVb1JIOWR4Ri1vNmpOVEtyTWZJVmtyQmRkYS1ZNnN0TU5SX2RUaG05WXFKOXprdHhidFhPTUxmTG1LdElpaHZ2UDBoU255eVN2R1VVNXlYMkJxSk5uYnRaSWJId1l4U2R2SVo1Nzh6cGh4a3hxeTZmajJqMEVqdTBzdHFfN1QyVzIxY01uY1hIcmtDVjA2R25xNVhremZpLUs4NGM?oc=5",
-      "summary": "민원인안내서 식품의약품안전처",
-      "pubDate": "2026-12-25T18:43:56+09:00",
-      "agency": "식품의약품안전처",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "title": "「요양급여의 적용기준 및 방법에 관한 세부사항」 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493310&act=view",
+      "summary": "보건복지부 고시 제2026 - 278호 「국민건강보험법」제41조제3항 및 제4항, 「국민건강보험법 시행령」제19조제1항 관련 별표2 및 「국민건강보험 요양급여의 기준에 관한 규칙」제5조제2항에 의한 「요양급여의 적용기준 및 방법에 관한 세부사항」을 다음과 같이 개정·발령합니다. 2026년 12월 24일 보건복지부장관 요양급여의 적용기준 및 방법에 관한 세부사항 일부개정고시 □ 주요내용 ○ FGFR3 Gene 세부검사 항목 신설 ○ 스캐노그램 급여기준 신설 ○ 휴대용(일회용) 지속 주입재료 급여기준 확대(피하주사용 항암제 다잘렉스 추",
+      "pubDate": "2026-12-24T17:13:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "제1회 ｢인공지능 안전 주간｣ 개최",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXZGVGNIMnFvUEdDd2k4OEQwME1HdENqdmxvdnRMQko0ejJVcWdjeUQ3RzQ5Y3lsZDZWSEhJczFJZW9vQzFUMHV4N2pGMUxQS2VveGZUZ09XM0c1VWQxMVR1YUJ5dmpkVVZTQ1NVNFBKV3Y5MHA3SC1zTUpyVlVhcllpaUtPMWNmN2lMZDIwdFdGREJPMEE?oc=5",
-      "summary": "제1회 ｢인공지능 안전 주간｣ 개최 과학기술정보통신부",
-      "pubDate": "2026-12-25T16:52:16+09:00",
-      "agency": "과학기술정보통신부",
-      "kind": "기타 발표",
-      "via": "gnews",
-      "official": true
-    },
-    {
-      "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hM1RqeUFUS3RVcTZMTXZ5WHB2X1ZCbE9xWGZ2RjMycThnTVJsWVh1V3BpRFEwdk5VdmpRSDQwTzZFUnUxbjRaRHZ5LUxFRUl5MnhnNDZOYzRPV1IwTldtaFJNYnJQNUFJZkF6eUF4NTZBOE1BaGIyUFg2YkhVbDA?oc=5",
-      "summary": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자 과학기술정보통신부",
-      "pubDate": "2026-12-24T15:15:11+09:00",
-      "agency": "과학기술정보통신부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "title": "지방의료기관 간호사 지원 시범사업 참여기관 선정 결과",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493305&act=view",
+      "summary": "보건복지부 공고 제2026 - 1045호 보건복지부 공고 제2026-831호(2026. 11. 2.)에 따라 「지방의료기관 간호사 지원 시범사업」 참여기관 선정결과를 아래와 같이 공고합니다. 2026년 12월 24일 보건복지부장관 □ 선정기관 ㅇ 총 2개소(군지역 2개소) - 의료법인 일암의료재단 고려병원(전북 완주군) - 의료법인 영제의료재단 영남제일병원(경북 의성군) □ 시범사업 참여일 : ’27. 1. 1. (금)",
+      "pubDate": "2026-12-24T14:43:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
       "title": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUktlUkxLOUxRTEtDdmg2ZVdCRXFibWpMRVBfWUczdlRrOUxtUTEyWDZXM0VPYW92ZEVNREFXQk1sUXpKa0owZU1FU1FpejhmdVlUN2lLNks2dnlGLTV0VElLZE9xS1FyYUg3YU50Nld0aGpwbTRQel9VSHgzWnEwSUppcjJ1YkNkVE1iN1p2RE1VQm5XQW9EaGhRNA?oc=5",
-      "summary": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493304&act=view",
+      "summary": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표 - 제13차 의료혁신위원회(12.24.) 논의 거쳐 3대 분야 10대 의제 제시 - - 2027년 연중 사회적 대화 추진, 결과 바탕으로 「의료혁신 2045 백서」 마련 - - 국민 중 ‘현재 의료에 만족’ 75.8%, 20년 뒤 ‘나아질 것’은 36.7% - 정부는 12월 24일(목) 오전 10시 정부서울청사에서 정기현 위원장 주재로 제13차 의료혁신위원회*(위원장 정기현)를 개최하고, 「의료혁신 2045 녹서**」(이하 ‘녹서(綠書, Green Paper)’)를 발",
       "pubDate": "2026-12-24T14:05:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
       "title": "건강보험 검체검사 위·수탁 제도 27년 만에 개편",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazN4ZkUyRG5XRC0yR0dYeHRtRDJnX3pRMktmTWxhOXdLWGJ3OXdJdlZVZTJnbl9rMGZSNDE1X3dvY2MtWnFwMTdGODJBSGEyQl9BbVJ3bjItRllNOFFBWkxOWEZvajBzZnNJQWFQcFVTSmtIMHk0eEctTE5jQl9MaFJ3ZFdoZFUtU0JmUjN5SXRGVldfWmFha2tOUQ?oc=5",
-      "summary": "건강보험 검체검사 위·수탁 제도 27년 만에 개편 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493303&act=view",
+      "summary": "건강보험 검체검사 위·수탁 제도 27년 만에 개편 - 「검체검사 위탁에 관한 기준」 고시 개정·발령, 2027년 1월 1일 시행 - - 검사료는 건보공단이 검사를 맡긴 위탁기관과 검사한 수탁기관에 각각 지급 -- 검사 결과 분석·상담, 고난도 검사, 질 향상 성과에 2년간 조건부 보상 - 보건복지부(장관 정은경)는 12월 24일(목) 「검체검사 위탁에 관한 기준」 고시를 개정·발령하고, 2027년 1월 1일부터 의원 등이 환자의 혈액, 조직 등 검체를 전문 검사기관에 맡기는 검체검사* 위·수탁** 제도를 개편한다고 밝혔다. * 혈액",
       "pubDate": "2026-12-24T13:25:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "전문약사 수련 교육기관 지정 일부개정고시",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493299&act=view",
+      "summary": "보건복지부고시 제2026-276호 「약사법」 제83조의3, 「전문약사의 자격 인정 등에 관한 규칙」 제3조에 따른 「전문약사 수련 교육기관 지정」고시를 다음과 같이 개정ㆍ발령합니다. 2026년 12월 24일 보건복지부장관",
+      "pubDate": "2026-12-24T10:49:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
@@ -154,63 +87,153 @@
       "official": true
     },
     {
-      "title": "제6기(’27~’29) 상급종합병원 47개소 지정",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXBiVHpfX2lHT0JoZUo0R0xhMVVQOGJsYXE0R1FYVG83WDcyV3h4T2dfclBpWnA2eEIycTNVTUVKMVFKdDFNUUlueTd6cUlVcm9pU3RCQUtVN0E0ellBcV9UVnFDTDI5QWVZY2hvbDl2d2NSb3NWeXRiVUFpX0d6RnB6dXBINkNMYXhQNkk2TEtBUHNjeEZINWtEcw?oc=5",
-      "summary": "제6기(’27~’29) 상급종합병원 47개소 지정 보건복지부 대표홈페이지",
-      "pubDate": "2026-12-24T06:05:00+09:00",
+      "title": "비대면진료 실시 및 관리에 관한 고시 제정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493296&act=view",
+      "summary": "보건복지부 고시 제2026-275호 「의료법」개정 (법률 제21238호, 2025. 12. 23. 공포, 2026. 12. 24. 시행)에 의한 「비대면진료 실시 및 관리에 관한 고시」(2026.12.24. 발령, 2026.12.24. 시행)를 다음과 같이 제정합니다. 2026년 12월 24일 보건복지부장관 비대면진료 실시 및 관리에 관한 고시 비대면진료 실시 및 관리에 관한 고시를 다음과 같이 제정한다. ㅇ 개정 주요 내용 가. 비대면진료 시 진료·처방이력 확인방법 및 처방제한 의약품의 구체적 범위 마련(안 제3조 및 제4조, 별",
+      "pubDate": "2026-12-24T09:54:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "[보도참고] 인공지능기본법 시행 관련 추가 설명",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96MnY1VzNQLXJOWXhlQ0czMnZ6aW5FRldSVVk4dFc2X3lVYXpySTNMN2F2NW9DUGRReTVGVzlsSW1SMlBaU2V6bTlTN1dvOU1hOG5aOHJQVlBoNEdFM0lUZXQ0LTV6WEFibGszRWwtcDNiQXozWlVUa1EwcmRONHc?oc=5",
-      "summary": "[보도참고] 인공지능기본법 시행 관련 추가 설명 과학기술정보통신부",
-      "pubDate": "2026-12-23T22:49:57+09:00",
-      "agency": "과학기술정보통신부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "title": "2027년 공용윤리위원회 신규 지정 신청 안내(연장)",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493294&act=view",
+      "summary": "⊙ 보건복지부공고 제 2026 - 1036호 2027년 공용윤리위원회 신규 지정 신청 안내 「호스피스ㆍ완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률」 제14조제6항에 따라 2027년도 공용윤리위원회 신규 지정을 위한 공모기간을 연장하오니, 참여를 희망하는 의료기관은 기간 내에 신청하여 주시기 바랍니다. 2026년 12월 24일 보건복지부장관",
+      "pubDate": "2026-12-24T09:31:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정 고시",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493293&act=view",
+      "summary": "보건복지부 고시 제2026-273호 「국민건강보험법 시행규칙」제19조제3항의 규정에 의한 「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」(보건복지부 고시 제2026-249호, 2026.11.30.)을 다음과 같이 개정·발령합니다. 2026년 12월 24일 보건복지부장관 요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령 일부개정고시안 요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령 일부를 다음과 같이 개정한다. ㅇ 개정 주요 내용: 검체검사 위·수탁 보상체계 개편 및 구분지급 기준 마련에 관한 「건강보험 ",
+      "pubDate": "2026-12-24T09:07:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」 (부록) 검체검사 위탁에 관한 기준 고시 일부개정 및 검체검사 위·수탁 조건부보상 운영 지침 안내",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493292&act=view",
+      "summary": "보건복지부 고시 제2026 - 272호 「국민건강보험법 시행령」 제21조제2항·3항 및 「국민건강보험 요양급여의 기준에 관한 규칙」 제8조제2항부터 제5항까지, 제9조제1항, 제11조제1항, 제12조제2항 및 제13조 제1항·제3항에 의한 「건강보험 행위 급여·비급여 목록표 및 급여 상대가치점수」(보건복지부 고시 제2026-262호, 2026.12.17.)를 다음과 같이 개정ㆍ발령합니다. 2026년 12월 24일 보건복지부장관 ㅇ 주요 개정 내용: 검체검사 위·수탁 보상체계 개편 및 구분지급 기준 마련, 문구 정비 등 ㅇ 시행일 :",
+      "pubDate": "2026-12-24T09:04:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "제6기(’27~’29) 상급종합병원 47개소 지정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493290&act=view",
+      "summary": "제6기(’27~’29) 상급종합병원 47개소 지정 - 경기북부권·제주권 상급종합병원 최초 지정 등 지역의료 강화 -- 중증진료 기준 강화하고 응급의료 기여도 지표 신설하여 필수의료 확충 - 보건복지부(장관 정은경)는 제6기(’27~’29) 상급종합병원으로 47개 기관을 지정(2027.1.1.~2029.12.31.)한다고 발표하였다. 상급종합병원은 ‘중증질환에 대하여 난이도가 높은 의료행위를 전문적으로 하는 종합병원’으로, 보건복지부는 인력·시설·장비, 진료, 교육 등의 항목을 종합적으로 평가하고 산정된 소요병상 수를 기반으로 진료권",
+      "pubDate": "2026-12-24T06:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "가이드라인·기준",
+      "via": "rss",
       "official": true
     },
     {
       "title": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZUdXd1hpSnBZUkxUSGZmYlZWTWp6bzNkdFlqREVIaTdmd0xNd3JvVllUYmtOdlVGNDIwRVhJMUs0OXIzYlN4dE0xdUNFeVM3Qk5nX3UxdWN2WE9ybDA0ZnllNXNkZ2k0T3FCQllJbXhfQkhtZ1VCbUY4VGdTMFlNbHE2SURld2JKd0pULWRDWjJUMDJwNU9OeWxaMA?oc=5",
-      "summary": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493289&act=view",
+      "summary": "1급 응급구조사 아나필락시스 쇼크에 앰플 주사, 중증외상 진료체계 개편 방안 등 논의 - 2026년 제6차 중앙응급의료위원회 개최 - 중앙응급의료위원회*(위원장: 정은경 보건복지부장관, 이하 응급위)는 12월 23일(수) 오후 4시 서울 중구 T타워에서 2026년도 제6차 회의를 개최하였다. * (중앙응급의료위원회) 보건복지부장관(위원장), 소방청장, 중앙응급의료센터장 등 당연직 위원(6명), 민·관 응급의료 전문가 등 위촉 위원(9명)으로 구성 이번 응급위에서는 ①응급구조사의 업무범위 조정(안), ②2026년 응급의료기금 운용계획",
       "pubDate": "2026-12-23T18:08:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "암검진 실시기준 고시 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493285&act=view",
+      "summary": "보건복지부고시 제2026-271호 「암관리법」 제11조, 같은 법 시행령 제6조 등에 따른 「암검진 실시기준」을 다음과 같이 개정ㆍ발령합니다. 2026년 12월 23일 보건복지부장관",
+      "pubDate": "2026-12-23T16:16:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「선별급여 지정 및 실시 등에 관한 기준」 고시 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493284&act=view",
+      "summary": "보건복지부고시 제2026-269호 「국민건강보험법」제41조의4, 같은 법 시행령 제18조의4 및 별표 2 제4호, 「국민건강보험 요양급여의 기준에 관한 규칙」제14조의7부터 제14조의9까지의 규정에 의한 「선별급여 지정 및 실시 등에 관한 기준」(보건복지부 고시 제2026-246호, 2026.11.30.)을 다음과 같이 개정ㆍ발령합니다. 2026년 12월 23일 보건복지부장관 가. 개정 주요 내용 ○「국민건강보험 요양급여의 기준에 관한 규칙」 일부개정(2026.11.13.)에 따른 인용 조문번호 변경 - 제14조의3 ~ 제14조의5",
+      "pubDate": "2026-12-23T15:58:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「요양급여내역 확인시스템 운영 등에 관한 고시」 제정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493283&act=view",
+      "summary": "보건복지부 고시 제2026-270호 환자의 안전 확보 및 과도한 의료 이용의 방지를 위해 요양급여내역 확인시스템 운영에 필요한 세부사항(보건복지부 고시 제2026-270호, 2026.12.23.)을 다음과 같이 제정ㆍ발령합니다. 2026년 12월 23일 보건복지부 장관",
+      "pubDate": "2026-12-23T15:48:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "“지팡이에서 희망으로, 다시 걷는 아버지와 아들” 의료급여 수급자 일상 복귀 우수사례 선정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493179&act=view",
+      "summary": "“지팡이에서 희망으로, 다시 걷는 아버지와 아들” 의료급여 수급자 일상 복귀 우수사례 선정 - 2026년 의료급여 사례관리 및 재가 의료급여 사업 우수사례 11편 선정 - - 재가 의료급여 참여자 1인당 연간 의료비 1,850만 원(57.4%) 감소 - 보건복지부(장관 정은경)는 「2026년 의료급여 사례관리 및 재가 의료급여사업 우수사례 공모전」을 실시하고, 총 11편을 수상작으로 선정하였다고 밝혔다. 이번 공모전에는 전국에서 총 60편이 접수(사례관리 35편, 재가 의료급여 25편) 되었으며, 전문가 심사를 거쳐 의료급여 사례관",
+      "pubDate": "2026-12-23T12:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "가이드라인·기준",
+      "via": "rss",
       "official": true
     },
     {
       "title": "의료용 마약류 처방 및 직접 조제 전 의약품안전사용정보시스템 확인 ‘의무화’",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRnNaVXlaU3BWUFlYRU5pZTYzS2l2cnY0SEZFclhPcVhqckdMTTJMUVpQcG5CT3BaMTVCdF96VkZRSmgySTVZSTRpUktyZHVVMi02RmJmaGdUWTU0V1RXVmk2V1VrTThidVQzdmVBb1ZPNERRdV92b0o4T3gzbVdVcFV0aGZPdVFDWkFBQW5KQlZXSC1zQ1F4bThXOA?oc=5",
-      "summary": "의료용 마약류 처방 및 직접 조제 전 의약품안전사용정보시스템 확인 ‘의무화’ 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493180&act=view",
+      "summary": "의료용 마약류 처방 및 직접 조제 전 의약품안전사용정보시스템 확인 ‘의무화’ - 제도 안착까지 ‘마약류 의약품정보 확인 안내 센터’ 운영으로 현장 애로사항 등 신속 대응 오는 12월 24일부터 의사와 치과의사는 마약류 처방 또는 직접 조제 시 의약품안전사용정보시스템(이하‘DUR 시스템’)을 통해 의약품정보를 미리 확인해야 하며, 보건복지부는 제도 운영 초기 현장 애로사항을 해소하기 위해 ‘마약류 의약품정보 확인 안내 센터’를 한시 운영한다. 보건복지부(장관 정은경)는 의료용 마약 및 향정신성의약품(이하‘마약류’)의 오남용을 예방하고",
       "pubDate": "2026-12-23T12:05:00+09:00",
       "agency": "보건복지부",
       "kind": "기타 발표",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "국가 통합 바이오 빅데이터 구축 사업 2 대 사업단장 공모",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2dHS0d3N1FuRzRsQ2VzZUJrSy0wMzh5aTlmR0I5dWhhTmFDM18xR2d3d3BUYUdFRm42aFVxVS0talg3S0xlU1ZvZ2lBSXJybndFZWtaQnlNRFUycHhaSk11ajczS3BuTi1xQkNNYzBpSDM1dmhwRjZOY3pXX2FFMnNJd1dXWlRCcTdVV21veE5kdzFZNXc?oc=5",
-      "summary": "국가 통합 바이오 빅데이터 구축 사업 2 대 사업단장 공모 과학기술정보통신부",
-      "pubDate": "2026-12-23T10:30:57+09:00",
-      "agency": "과학기술정보통신부",
+      "title": "「진료권역별 상급종합병원의 소요병상수」고시 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493177&act=view",
+      "summary": "보건복지부 고시 제2026-267호 「진료권역별 상급종합병원의 소요병상수」고시를 다음과 같이 일부 개정·발령합니다. 2026년 12월 23일 보건복지부장관",
+      "pubDate": "2026-12-23T10:59:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "2027년도 「필수의료 간호사 양성지원」 사업 참여기관 모집 공모",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493176&act=view",
+      "summary": "보건복지부 공고 2026-1039호 2027년도 「필수의료 간호사 양성지원」 사업 참여기관 모집 공모 2027년도 「필수의료 간호사 양성지원」 사업 참여 의료기관을 선정하고자 붙임과 같이 공모하오니 관련 기관의 적극적 참여를 바랍니다. 2026년 12월 23일 보건복지부장관 *자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "pubDate": "2026-12-23T10:39:00+09:00",
+      "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "과기정통부, ‘인공지능 안전성 정상회의' 참석 성과 발표",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTW9qX00yZ2VyVXA0STE4WUZ6SkVDMW55TDlnQjVuLXNwbWNnaS05dG9NRXJMVV8xSDdpcFJtMTZHWmZBcVlTQzRpWlZpbEdYeEp6OTFjMDBESm5JRlpoUTdNYnZBLWN2a0NTbFA3UXF0UUtkU0ZpSVJNd092Q09tQ3UtNmcwV0M2OU1aVTAyZ3llZDhRQ0E?oc=5",
-      "summary": "과기정통부, ‘인공지능 안전성 정상회의' 참석 성과 발표 과학기술정보통신부",
-      "pubDate": "2026-12-23T10:13:41+09:00",
-      "agency": "과학기술정보통신부",
+      "title": "지역이 주도하는 사회서비스 혁신, 국민의 일상 바꾸다",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493174&act=view",
+      "summary": "지역이 주도하는 사회서비스 혁신, 국민의 일상 바꾸다 - 농촌형 운동서비스부터 디지털 품질관리까지, 지역 맞춤형 사회서비스 모델 구축 - 보건복지부(장관 정은경)는 12월 23일(수) 오전 10시, 서울 드래곤시티 호텔(서울시 용산구 소재)에서 「2026년 지역자율형 사회서비스 투자사업 성과대회」를 개최하여 유공자를 포상하고 격려하였다. ‘지역자율형 사회서비스 투자사업*’은 지방정부가 주도적으로 지역의 다양한 특성과 수요에 부합하는 사회서비스를 발굴·기획하고 집행하는 사업이다. * 사업 개요 [붙임 2] 참조 사업 추진 과정에서 지",
+      "pubDate": "2026-12-23T10:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "정은경 장관, 지역 정신건강 현장 찾아 공적 대응체계 점검",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493175&act=view",
+      "summary": "정은경 장관, 지역 정신건강 현장 찾아 공적 대응체계 점검 - 안산시 정신건강복지센터 방문, 경찰·소방·의료진 등 현장 의견 청취 - - 정신 응급상황 현장 대응부터 퇴원 후 연계까지 단계별 점검 - 보건복지부(장관 정은경)는 정은경 장관이 12월 23일(수) 오전 10시 경기도 안산시 정신건강복지센터를 방문하여 지역 정신건강 대응체계 운영 현황을 점검하고, 경찰·소방, 위기개입팀, 지역 정신의료기관 의료진 등 현장 관계자들과 간담회를 가졌다고 밝혔다. 이번 현장 방문은 지난 12월 1일 국무회의에서 논의된 「정신건강 관리체계 강화",
+      "pubDate": "2026-12-23T10:05:00+09:00",
+      "agency": "보건복지부",
       "kind": "기타 발표",
-      "via": "gnews",
+      "via": "rss",
       "official": true
     },
     {
@@ -224,13 +247,43 @@
       "official": true
     },
     {
+      "title": "[보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50631",
+      "summary": "",
+      "pubDate": "2026-12-23T08:09:41+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188145",
+      "summary": "담당부서: 첨단바이오기술과",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "기타 발표",
+      "via": "api",
+      "official": true
+    },
+    {
+      "title": "국가생명윤리심의위, 환자가 의료진과 미리 생애 말 의료·돌봄 계획하는 사전돌봄계획 권고",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493167&act=view",
+      "summary": "국가생명윤리심의위, 환자가 의료진과 미리 생애 말 의료·돌봄 계획하는 사전돌봄계획 권고 - 국가생명윤리심의위원회 제2차 정기회의 개최(12.22.) -- 연명의료결정제도 개선 및 AI·보건의료데이터 관련 제도 개선 권고안 의결 - 보건복지부(장관 정은경)는 12월 22일(화) 16시 프레지던트호텔(서울 중구)에서 제7기 국가생명윤리심의위원회*(위원장 김옥주, 이하 ‘위원회’) 제2차 정기회의를 개최하여 연명의료결정제도 개선 및 인공지능(AI)·보건의료데이터 활용에 대한 권고안을 심의·의결하였다고 밝혔다. * 「생명윤리 및 안전에 관",
+      "pubDate": "2026-12-22T18:52:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
       "title": "난치질환 치료제 개발부터 AI기반 맞춤형 의료까지 국민 건강 증진 위한 ‘대표유망기술’ 30개 선정",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzI0SXluNHg3XzJuSVFjS2s0UUhGMVF3alBRU0pFdTB0VG1IWmc0c1Q3ZG9ybXFveEpVeGdEci1qRGNJZzhxdHNjLXhlUE41ZGJkWFFQeU44TTNONTNBOXFqT0VoQnhybURaVTYyWmM5RXFxRmEtVWpvbG1NRFFSX0Q2ZlFERVJwaHdNLTNFdkFReU1oV18tYWNhOA?oc=5",
-      "summary": "난치질환 치료제 개발부터 AI기반 맞춤형 의료까지 국민 건강 증진 위한 ‘대표유망기술’ 30개 선정 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493166&act=view",
+      "summary": "난치질환 치료제 개발부터 AI기반 맞춤형 의료까지 국민 건강 증진 위한 ‘대표유망기술’ 30개 선정 - 제4차 보건의료기술정책심의위원회 개최(12.22.) - - 보건의료 R&D 전주기 혁신 청사진 논의 - - 현장 현안 해결 및 난제 극복 기술 선정으로 의료 서비스 지능화 및 국민 생명 보호 -- 보건의료기술 연구개발사업에서 생산된 데이터는 보건의료연구자원정보센터(CODA)에 등록해 관리 - [국정과제] 32. 의료AI·제약·바이오헬스강국 실현 보건복지부(장관 정은경)는 12월 22일(화) 오후 16시, 서울시티타워에서 제4차 보",
       "pubDate": "2026-12-22T18:48:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "지원사업·정책",
+      "via": "rss",
       "official": true
     },
     {
@@ -244,53 +297,133 @@
       "official": true
     },
     {
-      "title": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmlrRHRfWmp1d2pCVVRmX3JYMUxHeHZuU3gwMkJZeHJyRUpuM2NzYWhYSWVzQzBnSnlPdzlfNGowSWhqclgyQWt5b0lJTDdVeTg1WEdXNDNTeFBZclhNcEtfN0dDcEdIWEs5NXMxNjBvRmRRcnZ2MzNZZlZEeHRjWUc3M1h5RExuZUMzUW1RZ0puVl8zQ0Q2SXJEOA?oc=5",
-      "summary": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화 보건복지부 대표홈페이지",
-      "pubDate": "2026-12-22T13:30:00+09:00",
+      "title": "2027년도 의사자 유족에 대한 보상금 고시",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493164&act=view",
+      "summary": "「의사상자 등 예우 및 지원에 관한 법률」 제8조 및 같은 법 시행령 제12조에 의한 「의사자 유족에 대한 보상금」을 다음과 같이 고시합니다. - 2027년도 의사자 유족에 대한 보상금 258,506,000원",
+      "pubDate": "2026-12-22T16:59:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "『국가 통합 바이오 빅데이터 구축 사업』 2대 사업단장 공모",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493162&act=view",
+      "summary": "『국가 통합 바이오 빅데이터 구축 사업』 2대 사업단장 공모 정부는 바이오 데이터 통합과 동의기반 데이터 수집, 생산 및 활용성 확대를 통한 정밀의료 실현 및 바이오헬스 산업 혁신성장의 기반을 마련하고자 국가 통합 바이오 빅데이터 구축 사업을 추진하고자 합니다. 이에 동 사업을 성공적으로 이끌어 나갈 능력을 갖춘 사업단장을 다음과 같이 공모하오니 관심 있는 연구자들의 많은 지원 바랍니다. 2026년 12월 22일 보건복지부장관, 과학기술정보통신부장관, 산업통상부장관, 질병관리청장",
+      "pubDate": "2026-12-22T16:53:00+09:00",
       "agency": "보건복지부",
       "kind": "지원사업·정책",
-      "via": "gnews",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493159&act=view",
+      "summary": "보건복지부 고시 제2026-264호 「국민건강보험법 시행규칙」제19조제3항에 따른 「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」(보건복지부 고시 제2026-249호, 2026.11.30.일부개정)을 다음과 같이 개정·발령합니다. 2026년 12월 22일 보건복지부장관 「요양급여비용 청구방법, 심사청구서·명세서서식 및 작성요령」 일부개정(안) 요양급여비용 청구방법, 심사청구서？명세서서식 및 작성요령 일부를 다음과 같이 개정한다. 별표6 Ⅷ. 기타의 구분 26의 대상란 중 “횟수가 365회를 초과하는”을 “횟수 초과”로 ",
+      "pubDate": "2026-12-22T14:41:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "고령화·기후위기 등으로 달라지는 건강위험, 한발 앞서 읽고 대비",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493147&act=view",
+      "summary": "고령화·기후위기 등으로 달라지는 건강위험, 한발 앞서 읽고 대비 - 보건복지부·한국건강증진개발원, 12월 22일 ‘제16차 미래 건강전략 포럼’ 개최 - - 새로운 건강위험 예측과 효과적 대응 위한 정책방향 논의 - 보건복지부(장관 정은경)와 한국건강증진개발원(원장 김헌주)은 12월 22일(화) 오후 2시, 서울 강남구 소재 보코 서울 강남에서 ‘모두의 건강, 미래를 준비하다’를 주제로 「제16차 미래 건강전략 포럼」을 개최했다고 밝혔다. 이번 포럼에서는 인구구조와 기후·환경의 변화, 인공지능(AI) 등 디지털 기술의 확산이 국민 ",
+      "pubDate": "2026-12-22T14:05:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "의약품·의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493145&act=view",
+      "summary": "의약품·의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화 - 「첨단의료복합단지 육성에 관한 특별법 시행령」 개정안 국무회의 의결 -- 생산시설 상한 바닥면적 합계 5천㎡ → 1만 5천㎡로 확대 - 보건복지부(장관 정은경)는 첨단의료복합단지(이하 첨복단지)에 입주한 연구개발기관의 연구개발 성과와 생산 기능 연계를 강화해 사업화를 촉진할 수 있도록 현장의 과도한 규제를 개선하는 내용을 담은 「첨단의료복합단지 육성에 관한 특별법 시행령」 일부개정령안이 12월 22일(화) 국무회의에서 의결되었다고 밝혔다. 그간 ",
+      "pubDate": "2026-12-22T13:30:00+09:00",
+      "agency": "보건복지부",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
       "title": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlAyNGxBS0V0SWZQU1c5bkcyX3FaMG1rMW8zT09BVkwzLTdsdEF5MnhuTm50NWc4NHlRSmFHTFk1dmktbFFnbHFsamVhZ05MMEJ0dWpzeUZZb0ZQdUlFbWs3ZkxZZmppT1FmZVJhbWtTV0FxNml1OUVXUjdQazJhODhzQ0FLMlNzSGdhY3JJXzZfNDNWOUNFN08tbw?oc=5",
-      "summary": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493144&act=view",
+      "summary": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보 - 12월 22일 국무회의서 노인장기요양보험법 시행령 일부개정령안 의결, 2027년 1월분 보험료부터 적용 - 보건복지부(장관 정은경)는 내년도 장기요양보험료율을 소득 대비 100만분의 9,994(0.9994%)로 확정하는 「노인장기요양보험법 시행령」 일부개정령안이 12월 22일(화) 국무회의에서 의결되었다고 밝혔다. 이번 시행령 개정안은 지난 10월 30일 제5차 장기요양위원회 의결사항을 반영한 것이다. 장기요양위원회는 초고령사회에 대비해 장기요양보험 ",
       "pubDate": "2026-12-22T13:29:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
       "title": "“흡연의 끝은 폐암”, 담뱃갑 건강경고 강화하고 새해 금연 지원",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPenk5VUhWMDQwSGxMc0VQVl9YMjZBb1ViNE03LVVwbUFtRUUwUks0bE1wY0tsMXRIcTFmTnpFWDVOUXBwd3c0R2h0UnhUUTAxNUtGTTU1ZDFvSDBhQ0tEVEZJTDNJQjdfeUxMTXU4blU0ZFl0TnlMOFRQUVZPSTlOTnUteGVVbHpVQWFZOHRjOFRScFd1QnFPbnc3aw?oc=5",
-      "summary": "“흡연의 끝은 폐암”, 담뱃갑 건강경고 강화하고 새해 금연 지원 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493143&act=view",
+      "summary": "“흡연의 끝은 폐암”, 담뱃갑 건강경고 강화하고 새해 금연 지원 - 건강경고 제도 시행 10주년, 12월 23일부터 제6기 담뱃갑 경고그림·문구 적용 -- 신장암 경고그림 신규 도입, 경고문구는 건강 피해 더욱 직접적으로 표현 - 보건복지부(장관 정은경)는 지난 6월 22일(월) 「담뱃갑포장지 경고그림등 표기내용」 고시 개정을 통해 최종 확정된 제6기 담뱃갑 건강경고를 6개월의 유예 기간을 거쳐 12월 23일(수)부터 적용한다고 밝혔다. * 국민건강증진법 제9조의2 및 동법 시행령 제16조에 따라, 24개월마다 경고그림·문구를 고시",
       "pubDate": "2026-12-22T12:05:00+09:00",
       "agency": "보건복지부",
-      "kind": "지원사업·정책",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     },
     {
-      "title": "Ministry of Food and Drug Safety>Information>News&Notice>News&Notice> View Details | Ministry of Food and Drug Safety",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbVpuWldFTHoySGxWalFDVkdzY0ltdmJjbGw5RXpGZFVpcjNQekdvUV81bXUyMnJmSTVhUV9EU3o4dXlDa0UyczhoTEgtY1poZVFFUTJBdW5ZSlAtNG1ISGFOMFlPQzZoOUR1MlBRVllZeGtsVnZGRTdTSWlVNkdRX1V5Y3VDTk1rMm1vOXMwZExJWUQ5V1JtS3UwODh6MUlIYlp6WWM3Q0MxVlJWQVpvR19YTzdvYndRTHhEdmhHT3JQRExlNjJiUVlfU29BVWRLWlFCcjVZelpfemtEREhRZERud0lWMWUxamszeg?oc=5",
-      "summary": "Ministry of Food and Drug Safety>Information>News&Notice>News&Notice> View Details | Ministry of Food and Drug Safety 식품의약품안전처",
-      "pubDate": "2026-12-21T23:25:43+09:00",
+      "title": "제1회 ｢인공지능 안전 주간｣ 개최",
+      "link": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188128",
+      "summary": "담당부서: 인공지능안전신뢰정책과",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "agency": "과학기술정보통신부",
+      "kind": "지원사업·정책",
+      "via": "api",
+      "official": true
+    },
+    {
+      "title": "제20회 암 예방의 날 숨은 유공자 공개추천 공고(2차)",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493131&act=view",
+      "summary": "보건복지부 공고 제 2026 - 1027호 제20회 암 예방의 날 숨은 유공자 공개추천 공고(2차) 제20회 암 예방의 날(매년 3월21일)을 기념하여 국가암관리사업(암의 예방, 검진, 진료, 연구 등) 발전에 기여한 유공자를 발굴하여 포상·격려하고자 하니, 어려운 여건 속에서도 국가암관리사업에 기여한 숨은 유공자(공무원 제외)를 적극 발굴·추천하여 주시기 바랍니다. 2026년 12월 21일 보건복지부장관",
+      "pubDate": "2026-12-21T17:32:00+09:00",
+      "agency": "보건복지부",
+      "kind": "지원사업·정책",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "보건복지부, 기업·학계 등 민간 참여 ‘제3기 보건의료 통상자문단’ 위원 위촉",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493109&act=view",
+      "summary": "보건복지부, 기업·학계 등 민간 참여 ‘제3기 보건의료 통상자문단’ 위원 위촉 - 의약품·통상법 전문가 신규 합류로 보건안보·통상 대응력 강화 기대 - 보건복지부(장관 정은경)는 12월 21일(월) 서울 롯데호텔에서 보건의료 분야 통상 협상의 전문성을 높이고 현장의 목소리를 교섭 과정에서 적극 반영하기 위해 「제3기 보건의료 통상자문단」을 구성하고, 민간위원 10명에 대한 위촉식을 진행하였다. 보건의료 통상자문단은 보호무역주의 강화 등 글로벌 통상질서의 불확실성에 대응하고자 2022년 8월 출범하였으며, 미국·유럽연합(EU) 등 지",
+      "pubDate": "2026-12-21T15:06:00+09:00",
+      "agency": "보건복지부",
+      "kind": "기타 발표",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "[보도참고] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50621",
+      "summary": "",
+      "pubDate": "2026-12-21T14:02:10+09:00",
       "agency": "식품의약품안전처",
       "kind": "기타 발표",
-      "via": "gnews",
+      "via": "rss",
+      "official": true
+    },
+    {
+      "title": "[보도참고] 식약처, 바이오의약품 공동심사 ‘OPEN’ 활성화 나선다",
+      "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50620",
+      "summary": "",
+      "pubDate": "2026-12-21T08:17:00+09:00",
+      "agency": "식품의약품안전처",
+      "kind": "가이드라인·기준",
+      "via": "rss",
       "official": true
     },
     {
       "title": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmhzT3RreUV4NXpkQk85VnhEeWV6eUdOTUg5TlRCSjFFZ0VTS3hHbTQ4N2hnckR6dkhvQ2xaUlBKM3VqVFVTWEFIeDlyU0UwUUdJVVpwbTdzZHhjblJPbldTeGtXai1lbVVLWnZQelVRdk13bEZuc3NwdzdYNnZpYWo4TFVkOXIycEE?oc=5",
-      "summary": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행 보건복지부 대표홈페이지",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493021&act=view",
+      "summary": "“병원 가지 않고 집에서 진료받는다” 비대면진료 제도화, 12월 24일부터 본격 시행 - 6개월 내 동일 의료기관 동일 증상 대면진료 시 지역·처방일수 별도 제한 없음 - - 국민 의료이용 편의와 환자 안전 간 균형 고려한 실시기준 마련 - - 환자·의료기관·약국별 이용·실시절차 안내 및 제도 시행 초기 6개월간 계도기간 운영 - 보건복지부(장관 정은경)는 개정 「의료법」에 따라 2026년 12월 24일부터 비대면진료 제도를 본격 시행한다고 밝혔다. 이번 제도화는 대면진료를 원칙으로 하되, 만성질환자와 의료취약계층의 편의성을 높이고",
       "pubDate": "2026-12-20T12:05:00+09:00",
       "agency": "보건복지부",
-      "kind": "기타 발표",
-      "via": "gnews",
+      "kind": "법령·입법",
+      "via": "rss",
       "official": true
     }
   ]
