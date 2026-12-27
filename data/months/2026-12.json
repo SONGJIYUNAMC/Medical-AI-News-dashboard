@@ -1,15 +1,15 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-28T06:29:17.842266+09:00",
+ "generated_at": "2026-12-28T07:26:27.270813+09:00",
  "prev_month": "2026-11",
  "collected_days": 28,
  "first_day": "2026-12-01",
  "last_day": "2026-12-28",
- "total": 8370,
+ "total": 8396,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4393,
-  "일간지": 2877,
+  "국내": 4403,
+  "일간지": 2893,
   "해외": 892,
   "정부": 208
  },
@@ -39,8 +39,8 @@
    "정부": 49
   },
   "2026-W53": {
-   "국내": 82,
-   "일간지": 157,
+   "국내": 92,
+   "일간지": 173,
    "해외": 10,
    "정부": 8
   }
@@ -48,9 +48,9 @@
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1377,
+   "count": 1378,
    "prev": 1237,
-   "delta": 140
+   "delta": 141
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -60,33 +60,33 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 651,
+   "count": 652,
    "prev": 717,
-   "delta": -66
+   "delta": -65
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 578,
+   "count": 582,
    "prev": 551,
-   "delta": 27
+   "delta": 31
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 537,
+   "count": 541,
    "prev": 0,
-   "delta": 537
+   "delta": 541
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 401,
+   "count": 404,
    "prev": 111,
-   "delta": 290
+   "delta": 293
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 393,
+   "count": 394,
    "prev": 116,
-   "delta": 277
+   "delta": 278
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -96,15 +96,15 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 339,
+   "count": 342,
    "prev": 407,
-   "delta": -68
+   "delta": -65
   },
   {
    "name": "국내 · 학술·연구·행사",
-   "count": 324,
+   "count": 325,
    "prev": 439,
-   "delta": -115
+   "delta": -114
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -114,9 +114,9 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 285,
+   "count": 287,
    "prev": 96,
-   "delta": 189
+   "delta": 191
   },
   {
    "name": "일간지 · KBS",
@@ -125,22 +125,22 @@
    "delta": 265
   },
   {
+   "name": "일간지 · SBS",
+   "count": 194,
+   "prev": 0,
+   "delta": 194
+  },
+  {
    "name": "일간지 · 한국일보",
    "count": 192,
    "prev": 96,
    "delta": 96
   },
   {
-   "name": "일간지 · SBS",
-   "count": 190,
-   "prev": 0,
-   "delta": 190
-  },
-  {
    "name": "일간지 · 경향신문",
-   "count": 184,
+   "count": 185,
    "prev": 68,
-   "delta": 116
+   "delta": 117
   },
   {
    "name": "일간지 · 한겨레",
@@ -174,9 +174,9 @@
   },
   {
    "name": "일간지 · MBC",
-   "count": 102,
+   "count": 103,
    "prev": 0,
-   "delta": 102
+   "delta": 103
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -248,7 +248,7 @@
   },
   {
    "word": "국회",
-   "count": 136,
+   "count": 137,
    "prev": 100,
    "status": ""
   },
@@ -259,15 +259,15 @@
    "status": "급증"
   },
   {
-   "word": "아산병원",
-   "count": 115,
-   "prev": 106,
+   "word": "FDA",
+   "count": 116,
+   "prev": 114,
    "status": ""
   },
   {
-   "word": "FDA",
+   "word": "아산병원",
    "count": 115,
-   "prev": 114,
+   "prev": 106,
    "status": ""
   },
   {
@@ -296,20 +296,20 @@
   },
   {
    "word": "오픈AI",
-   "count": 76,
+   "count": 77,
    "prev": 38,
    "status": "급증"
+  },
+  {
+   "word": "심평원",
+   "count": 75,
+   "prev": 58,
+   "status": ""
   },
   {
    "word": "분당서울대",
    "count": 75,
    "prev": 81,
-   "status": ""
-  },
-  {
-   "word": "심평원",
-   "count": 74,
-   "prev": 58,
    "status": ""
   },
   {
@@ -325,15 +325,15 @@
    "status": "급증"
   },
   {
-   "word": "건보공단",
+   "word": "세미나",
    "count": 69,
-   "prev": 38,
+   "prev": 68,
    "status": ""
   },
   {
-   "word": "세미나",
-   "count": 68,
-   "prev": 68,
+   "word": "건보공단",
+   "count": 69,
+   "prev": 38,
    "status": ""
   },
   {
@@ -1320,9 +1320,9 @@
    "category": "과학기술정보통신부",
    "region": "정부",
    "score": 0,
-   "similar_count": 0,
+   "similar_count": 1,
    "source": "과학기술정보통신부",
-   "importance": 0
+   "importance": 2
   },
   {
    "title": "내년 AI 신약 등 미래 바이오기술 선점에 8736억 원 투자",
