@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-28T05:54:55.430534+09:00",
+ "generated_at": "2026-12-28T06:29:17.842266+09:00",
  "prev_month": "2026-11",
  "collected_days": 28,
  "first_day": "2026-12-01",
  "last_day": "2026-12-28",
- "total": 8347,
+ "total": 8370,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4384,
-  "일간지": 2866,
+  "국내": 4393,
+  "일간지": 2877,
   "해외": 892,
-  "정부": 205
+  "정부": 208
  },
  "weekly": {
   "2026-W49": {
@@ -39,18 +39,18 @@
    "정부": 49
   },
   "2026-W53": {
-   "국내": 73,
-   "일간지": 146,
+   "국내": 82,
+   "일간지": 157,
    "해외": 10,
-   "정부": 5
+   "정부": 8
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1372,
+   "count": 1377,
    "prev": 1237,
-   "delta": 135
+   "delta": 140
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -60,33 +60,33 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 650,
+   "count": 651,
    "prev": 717,
-   "delta": -67
+   "delta": -66
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 575,
+   "count": 578,
    "prev": 551,
-   "delta": 24
+   "delta": 27
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 535,
+   "count": 537,
    "prev": 0,
-   "delta": 535
+   "delta": 537
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 396,
+   "count": 401,
    "prev": 111,
-   "delta": 285
+   "delta": 290
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 392,
+   "count": 393,
    "prev": 116,
-   "delta": 276
+   "delta": 277
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -138,9 +138,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 183,
+   "count": 184,
    "prev": 68,
-   "delta": 115
+   "delta": 116
   },
   {
    "name": "일간지 · 한겨레",
@@ -150,15 +150,15 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 152,
+   "count": 154,
    "prev": 52,
-   "delta": 100
+   "delta": 102
   },
   {
    "name": "정부 · 보건복지부",
-   "count": 113,
+   "count": 116,
    "prev": 12,
-   "delta": 101
+   "delta": 104
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -230,7 +230,7 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 336,
+   "count": 339,
    "prev": 118,
    "status": "급증"
   },
@@ -254,7 +254,7 @@
   },
   {
    "word": "상급종합병원",
-   "count": 125,
+   "count": 127,
    "prev": 38,
    "status": "급증"
   },
@@ -575,6 +575,17 @@
  ],
  "policy_announcements": [
   {
+   "title": "암 사망률 선진국 중 최저, 위·대장·폐암 등 주요 암 발생률 지역 격차 감소",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493325&act=view",
+   "date": "2026-12-27",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "건강보험 검체검사 위·수탁 제도 27년 만에 개편",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493303&act=view",
    "date": "2026-12-24",
@@ -628,6 +639,17 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
+  },
+  {
+   "title": "「진료권역별 상급종합병원의 소요병상수」고시 일부개정",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&list_no=1493177&act=view",
+   "date": "2026-12-23",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 7,
+   "source": "보건복지부",
+   "importance": 14
   },
   {
    "title": "[보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련",
@@ -1336,6 +1358,17 @@
    "importance": 0
   },
   {
+   "title": "2027년도 「필수의료 간호사 양성지원」 사업 참여기관 모집 공모",
+   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493176&act=view",
+   "date": "2026-12-23",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
+  },
+  {
    "title": "과기정통부, ‘인공지능 안전성 정상회의' 참석 성과 발표",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTW9qX00yZ2VyVXA0STE4WUZ6SkVDMW55TDlnQjVuLXNwbWNnaS05dG9NRXJMVV8xSDdpcFJtMTZHWmZBcVlTQzRpWlZpbEdYeEp6OTFjMDBESm5JRlpoUTdNYnZBLWN2a0NTbFA3UXF0UUtkU0ZpSVJNd092Q09tQ3UtNmcwV0M2OU1aVTAyZ3llZDhRQ0E?oc=5",
    "date": "2026-12-23",
@@ -1564,17 +1597,6 @@
    "score": 0,
    "similar_count": 0,
    "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "인공지능 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUVIQXZTNmVYRURobU1iZm9ia3lvT1AzN3VoczlJbmdqdjlEWmM1Qjg2Y3hWWUNOdDRUc09kd1QwSWtPQWtzeVBpYndBMWpnQkU5QVFheW9GWWptbkRkY3gzZXJWOTBMMXpjX3VVUFZiektwb1BfTF9MZGd4NUhaYkgxNEc3RXpHaFRuWlRJLXcyN25XNGc?oc=5",
-   "date": "2026-12-18",
-   "category": "과학기술정보통신부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "과학기술정보통신부",
    "importance": 0
   }
  ],
