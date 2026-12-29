@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-29T09:41:07.391918+09:00",
+ "generated_at": "2026-12-29T10:07:35.071561+09:00",
  "prev_month": "2026-11",
  "collected_days": 29,
  "first_day": "2026-12-01",
  "last_day": "2026-12-29",
- "total": 8965,
+ "total": 8986,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4637,
-  "일간지": 3200,
-  "해외": 914,
-  "정부": 214
+  "국내": 4641,
+  "일간지": 3211,
+  "해외": 919,
+  "정부": 215
  },
  "weekly": {
   "2026-W49": {
@@ -39,60 +39,60 @@
    "정부": 49
   },
   "2026-W53": {
-   "국내": 326,
-   "일간지": 480,
-   "해외": 32,
-   "정부": 14
+   "국내": 330,
+   "일간지": 491,
+   "해외": 37,
+   "정부": 15
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1463,
+   "count": 1465,
    "prev": 1237,
-   "delta": 226
+   "delta": 228
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1179,
+   "count": 1181,
    "prev": 1103,
-   "delta": 76
+   "delta": 78
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 690,
+   "count": 691,
    "prev": 717,
-   "delta": -27
+   "delta": -26
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 608,
+   "count": 607,
    "prev": 551,
-   "delta": 57
+   "delta": 56
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 598,
+   "count": 601,
    "prev": 0,
-   "delta": 598
+   "delta": 601
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 451,
+   "count": 456,
    "prev": 111,
-   "delta": 340
+   "delta": 345
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 433,
+   "count": 434,
    "prev": 116,
-   "delta": 317
+   "delta": 318
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 396,
+   "count": 400,
    "prev": 400,
-   "delta": -4
+   "delta": 0
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -108,15 +108,15 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 319,
+   "count": 321,
    "prev": 96,
-   "delta": 223
+   "delta": 225
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 295,
+   "count": 296,
    "prev": 238,
-   "delta": 57
+   "delta": 58
   },
   {
    "name": "일간지 · KBS",
@@ -180,9 +180,9 @@
   },
   {
    "name": "정부 · 식품의약품안전처",
-   "count": 32,
+   "count": 33,
    "prev": 8,
-   "delta": 24
+   "delta": 25
   },
   {
    "name": "정부 · 국가인공지능전략위원회",
@@ -236,7 +236,7 @@
   },
   {
    "word": "식약처",
-   "count": 277,
+   "count": 278,
    "prev": 202,
    "status": ""
   },
@@ -284,7 +284,7 @@
   },
   {
    "word": "과기정통부",
-   "count": 104,
+   "count": 105,
    "prev": 42,
    "status": "급증"
   },
@@ -314,7 +314,7 @@
   },
   {
    "word": "질병관리청",
-   "count": 78,
+   "count": 79,
    "prev": 18,
    "status": "급증"
   },
@@ -1325,6 +1325,17 @@
  ],
  "government_other": [
   {
+   "title": "AI가짜의사에 속지마세요!식약처 온라인 AI 생성 영상형 광고 365건 적발",
+   "link": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50640",
+   "date": "2026-12-29",
+   "category": "식품의약품안전처",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "식품의약품안전처",
+   "importance": 0
+  },
+  {
    "title": "제6기(&#x27;27~&#x27;29) 상급종합병원 지정 결과",
    "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493357&act=view",
    "date": "2026-12-28",
@@ -1641,17 +1652,6 @@
    "score": 0,
    "similar_count": 0,
    "source": "과학기술정보통신부",
-   "importance": 0
-  },
-  {
-   "title": "보건복지부 정신건강정책과 파견근무 희망자 모집 안내 재공고(지방자치단체 공무원 대상)",
-   "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493004&act=view",
-   "date": "2026-12-18",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
    "importance": 0
   }
  ],
