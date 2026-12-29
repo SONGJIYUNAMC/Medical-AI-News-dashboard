@@ -28,6 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main              # 대기했다가 시작해도 실행 시점의 최신 main 에서 출발(기본값은 요청 시점의 옛 커밋)
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -58,24 +59,7 @@ jobs:
         run: python monthly.py
       - name: Commit result
         if: always()
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/news.json
-          [ -f data/global_news.json ] && git add data/global_news.json || true
-          [ -f data/gov_news.json ] && git add data/gov_news.json || true
-          [ -f data/press_news.json ] && git add data/press_news.json || true
-          git add data/weeks
-          git add data/months || true
-          if git diff --staged --quiet; then echo "변경 사항 없음 - 커밋 생략"; exit 0; fi
-          git commit -m "chore: update news data"
-          # 그 사이 저장소가 바뀌었으면(다른 수집·직접 수정) 받아서 다시 올린다
-          for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main || true
-            if git push; then echo "푸시 완료"; exit 0; fi
-            echo "푸시 재시도 $i"; sleep $((i * 10))
-          done
-          echo "푸시 실패"; exit 1
+        run: bash push_data.sh
 
   # 정부 사이트가 이번 수집 서버의 접속을 받지 않았으면, 새 서버에서 정부 발표만 한 번 더 수집
   gov-retry:
@@ -100,21 +84,4 @@ jobs:
       - name: 월간 집계 (data/months)
         run: python monthly.py
       - name: Commit result
-        run: |
-          git config user.name "github-actions"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/news.json
-          [ -f data/global_news.json ] && git add data/global_news.json || true
-          [ -f data/gov_news.json ] && git add data/gov_news.json || true
-          [ -f data/press_news.json ] && git add data/press_news.json || true
-          git add data/weeks
-          git add data/months || true
-          if git diff --staged --quiet; then echo "변경 사항 없음 - 커밋 생략"; exit 0; fi
-          git commit -m "chore: update news data"
-          # 그 사이 저장소가 바뀌었으면(다른 수집·직접 수정) 받아서 다시 올린다
-          for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main || true
-            if git push; then echo "푸시 완료"; exit 0; fi
-            echo "푸시 재시도 $i"; sleep $((i * 10))
-          done
-          echo "푸시 실패"; exit 1
+        run: bash push_data.sh
