@@ -1,16 +1,16 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-29T07:27:56.159789+09:00",
+ "generated_at": "2026-12-29T09:41:07.391918+09:00",
  "prev_month": "2026-11",
  "collected_days": 29,
  "first_day": "2026-12-01",
  "last_day": "2026-12-29",
- "total": 8914,
+ "total": 8965,
  "prev_total": 6006,
  "by_region": {
-  "국내": 4626,
-  "일간지": 3163,
-  "해외": 911,
+  "국내": 4637,
+  "일간지": 3200,
+  "해외": 914,
   "정부": 214
  },
  "weekly": {
@@ -39,30 +39,30 @@
    "정부": 49
   },
   "2026-W53": {
-   "국내": 315,
-   "일간지": 443,
-   "해외": 29,
+   "국내": 326,
+   "일간지": 480,
+   "해외": 32,
    "정부": 14
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1458,
+   "count": 1463,
    "prev": 1237,
-   "delta": 221
+   "delta": 226
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 1177,
+   "count": 1179,
    "prev": 1103,
-   "delta": 74
+   "delta": 76
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 686,
+   "count": 690,
    "prev": 717,
-   "delta": -31
+   "delta": -27
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -72,27 +72,27 @@
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 584,
+   "count": 598,
    "prev": 0,
-   "delta": 584
+   "delta": 598
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 441,
+   "count": 451,
    "prev": 111,
-   "delta": 330
+   "delta": 340
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 432,
+   "count": 433,
    "prev": 116,
-   "delta": 316
+   "delta": 317
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 394,
+   "count": 396,
    "prev": 400,
-   "delta": -6
+   "delta": -4
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
@@ -108,9 +108,9 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 317,
+   "count": 319,
    "prev": 96,
-   "delta": 221
+   "delta": 223
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -120,9 +120,15 @@
   },
   {
    "name": "일간지 · KBS",
-   "count": 278,
+   "count": 279,
    "prev": 0,
-   "delta": 278
+   "delta": 279
+  },
+  {
+   "name": "일간지 · SBS",
+   "count": 219,
+   "prev": 0,
+   "delta": 219
   },
   {
    "name": "일간지 · 한국일보",
@@ -131,16 +137,10 @@
    "delta": 119
   },
   {
-   "name": "일간지 · SBS",
-   "count": 213,
-   "prev": 0,
-   "delta": 213
-  },
-  {
    "name": "일간지 · 경향신문",
-   "count": 207,
+   "count": 209,
    "prev": 68,
-   "delta": 139
+   "delta": 141
   },
   {
    "name": "일간지 · 한겨레",
@@ -150,9 +150,9 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 163,
+   "count": 164,
    "prev": 52,
-   "delta": 111
+   "delta": 112
   },
   {
    "name": "일간지 · MBC",
@@ -174,9 +174,9 @@
   },
   {
    "name": "해외 · 해외 연구·학술",
-   "count": 109,
+   "count": 110,
    "prev": 117,
-   "delta": -8
+   "delta": -7
   },
   {
    "name": "정부 · 식품의약품안전처",
@@ -230,19 +230,19 @@
  "keywords": [
   {
    "word": "보건복지부",
-   "count": 354,
+   "count": 356,
    "prev": 118,
    "status": "급증"
   },
   {
    "word": "식약처",
-   "count": 275,
+   "count": 277,
    "prev": 202,
    "status": ""
   },
   {
    "word": "서울대병원",
-   "count": 240,
+   "count": 241,
    "prev": 208,
    "status": ""
   },
@@ -254,37 +254,37 @@
   },
   {
    "word": "상급종합병원",
-   "count": 137,
+   "count": 138,
    "prev": 38,
    "status": "급증"
   },
   {
-   "word": "FDA",
-   "count": 120,
-   "prev": 114,
-   "status": ""
-  },
-  {
    "word": "루닛",
-   "count": 119,
+   "count": 122,
    "prev": 105,
    "status": ""
   },
   {
+   "word": "FDA",
+   "count": 121,
+   "prev": 114,
+   "status": ""
+  },
+  {
    "word": "아산병원",
-   "count": 118,
+   "count": 119,
    "prev": 106,
    "status": ""
   },
   {
    "word": "세브란스",
-   "count": 110,
+   "count": 112,
    "prev": 112,
    "status": ""
   },
   {
    "word": "과기정통부",
-   "count": 102,
+   "count": 104,
    "prev": 42,
    "status": "급증"
   },
@@ -301,26 +301,26 @@
    "status": "급증"
   },
   {
+   "word": "구글",
+   "count": 79,
+   "prev": 54,
+   "status": ""
+  },
+  {
    "word": "심평원",
    "count": 79,
    "prev": 58,
    "status": ""
   },
   {
-   "word": "구글",
-   "count": 78,
-   "prev": 54,
-   "status": ""
-  },
-  {
    "word": "질병관리청",
-   "count": 77,
+   "count": 78,
    "prev": 18,
    "status": "급증"
   },
   {
    "word": "분당서울대",
-   "count": 75,
+   "count": 76,
    "prev": 81,
    "status": ""
   },
@@ -344,7 +344,7 @@
   },
   {
    "word": "삼성서울병원",
-   "count": 62,
+   "count": 63,
    "prev": 95,
    "status": ""
   }
@@ -496,6 +496,17 @@
    "importance": 4
   },
   {
+   "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUdTandmdDc2bVpPQ3NJV0JvRWxaQjhtU3dDRTIzaWtjblZiaElldHY4Z05pVDM0c2YwOTZLSnB1UzhKb2VpdnNVX254dFpkRG5feHJjekliZnhRMmNwdnJYNk8wTEpvM0ZDSUhVNjdFQVNFWHNiT1dkOGJSajhCN1V3M2htWXpYSXY3N2FFUUlsYm9iQ2tuekwxZE45MXVBR042UW1NYjdZN19KQUFhNmxxSWJVRTNMdFl1eFgxMjBSNWRYMlhlamdQU2NLZ3dVQzQw?oc=5",
+   "date": "2026-12-29",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 4,
+   "similar_count": 0,
+   "source": "EIN News, DVIDS",
+   "importance": 4
+  },
+  {
    "title": "Tampa General Hospital to launch AI virtual primary care",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1JzUUpLS1g4Y0lMREFDbTBhUGl6M2dZUXR0VnhlZHkteGhhT1FzV3o1NjkwOFpNcEx0U2hhT2pscWRFcEZvRkVvV1d6LXNFQXhNeW80YXRkaFY4VnY3S1l6OTUtMVd3WUdleE1mb2drbFJwWlRpcGFTeTRPRVpoeElPbW9aSWZSNHpfaHFXb2VkbG51bmpUaEM5WkI?oc=5",
    "date": "2026-12-05",
@@ -560,17 +571,6 @@
    "similar_count": 0,
    "source": "PharmaLive, American Medical Association | AMA",
    "importance": 3
-  },
-  {
-   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3UyTy1LMTEydnFXT3A5LU80RGNydmFWVXF3TGRENmptMVB0aVlpRS1yQkdKa0wzX0hiX0RIWThtOTFWUjBINHZfU3Zwb2xveDY4YzhReWdobV9zOWw1dDdndGtVV2ZWaWxhV01BaC1lNWJtVmVPQ09VRHpfbWpZUWRPX2pCeGZwNC01Zk1kXzBvclRXRHlYZmJlT2Jfd3R6QzJ3Mg?oc=5",
-   "date": "2026-12-02",
-   "category": "해외 정책·규제 (유럽·영국)",
-   "region": "해외",
-   "score": 2,
-   "similar_count": 0,
-   "source": "The Guardian, Patient Safety Learning - the hub",
-   "importance": 2
   }
  ],
  "policy_announcements": [
