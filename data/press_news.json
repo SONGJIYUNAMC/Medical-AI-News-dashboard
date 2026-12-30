@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T07:04:53.118296+09:00",
+  "generated_at": "2026-12-31T07:34:36.880709+09:00",
   "window_hours": 24,
-  "count": 260,
-  "filtered_out": 2213,
+  "count": 263,
+  "filtered_out": 2214,
   "category_order": [
     "조선일보",
     "중앙일보",
@@ -16,7 +16,12 @@
     "MBC",
     "SBS"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "query": "JTBC RSS",
+      "error": "issue: HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Max retries ; newsflesh: HTTPSConnectionPool(host='news-ex.jtbc.co.kr', port=443): Ma → 구글 뉴스 검색으로 대체"
+    }
+  ],
   "items": [
     {
       "title": "도수치료, 추가 수술-골절땐 年 최대 48회까지 허용",
@@ -492,23 +497,6 @@
       "score": 6
     },
     {
-      "title": "내년부터 치아 없는 어르신도 비용 걱정 준다…임플란트 2개까지 지원 확대",
-      "link": "https://news.jtbc.co.kr/article/NB12335477",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335477",
-      "summary": "새해부터 치아가 없는 어르신들의 임플란트 비용 부담이 낮아질 전망입니다. 보건복지부는 내년 1월부터 치아가 없는 65세 노인에게 평생 2개의 임플란트를 건강보험으로 지원한다고 밝혔습니다. 지금까지 치아가 한 개도",
-      "pubDate": "2026-12-30T12:00:01+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "건강보험",
-        "보건복지부",
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 6
-    },
-    {
       "title": "\"중환자실 평가 '1등급' 병원 17%…그나마도 수도권 집중\"",
       "link": "https://www.yna.co.kr/view/AKR20261230060500530",
       "originallink": "https://www.yna.co.kr/view/AKR20261230060500530",
@@ -560,6 +548,54 @@
       "score": 6
     },
     {
+      "title": "'마운자로' 국내 매출 5천 억 훌쩍…건강보험 적용될까",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917303&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917303&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "비싼 가격에도 비만약 관련된 이야기가 참 많은데요.앞으로 건강보험 혜택을 받을 수 있을까요?정부가 고위험 비만 환자부터 건강보험을 적용하는 방안…",
+      "pubDate": "2026-12-31T07:26:33+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "환자",
+        "건강보험"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "[신년인터뷰] 이병선 속초시장 \"역점 사업, 관광 성장 동력으로\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230172200062",
+      "originallink": "https://www.yna.co.kr/view/AKR20261230172200062",
+      "summary": "(속초=연합뉴스) 류호준 기자 = 이병선 강원 속초시장은 31일 \"2027년에는 인공지능(AI) 기반 행정 혁신과 글로벌 관광도시 도약을 통해 ...",
+      "pubDate": "2026-12-31T07:11:00+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "[신년인터뷰] 이재영 증평군수 \"AI 콤팩트시티 조성 본격화할 것\"",
+      "link": "https://www.yna.co.kr/view/AKR20261230108900064",
+      "originallink": "https://www.yna.co.kr/view/AKR20261230108900064",
+      "summary": "(증평=연합뉴스) 박재천 기자 = 이재영 충북 증평군수는 31일 \"새해에는 인공지능(AI) 콤팩트시티 조성을 본격화해 군민의 삶의 질과 도시 경...",
+      "pubDate": "2026-12-31T07:10:07+09:00",
+      "category": "연합뉴스",
+      "press": "연합뉴스",
+      "source": "연합뉴스",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
       "title": "AI 위협 7가지 꼽은 日신생정당 대표…IAEA식 AI 검증기구 제안",
       "link": "https://www.yna.co.kr/view/AKR20261230120600073",
       "originallink": "https://www.yna.co.kr/view/AKR20261230120600073",
@@ -584,6 +620,22 @@
       "category": "경향신문",
       "press": "경향신문",
       "source": "경향신문",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감",
+      "link": "https://www.chosun.com/international/international_general/2026/12/31/MM4TGMLFGBRDMZTCMQYTEMBXMY/",
+      "originallink": "https://www.chosun.com/international/international_general/2026/12/31/MM4TGMLFGBRDMZTCMQYTEMBXMY/",
+      "summary": "미국 뉴욕증시의 3대 주요 지수가 사흘 연속 하락 마감했다. 미국 연방준비제도(Fed·연준)가 인플레이션(물가 상승) 장기화 가능성을 우려해 내년 추가 기준금리 인상에 무게를 실은 데다 인공지능(AI) 투자 지속성을 둘러싼 불확실성과 기술주 약세가 겹치면서 투자 심리가 위축된 것으로 보인다. 30일(현지 시각) 뉴욕증권거래소에서 다우존스30산업평균지수는",
+      "pubDate": "2026-12-31T06:59:24+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
       "queries": [
         "AI",
         "인공지능"
@@ -720,22 +772,6 @@
       "score": 5
     },
     {
-      "title": "구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수",
-      "link": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
-      "originallink": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
-      "summary": "‘해킹 잡는 인공지능(AI)’을 만든 구글이 해킹 공격을 당해 해당 AI 모델 ‘제미나이 4 카본’ 등을 빼앗겼다. 해킹에 악용될 수 있다는 우려로 초기에 일반 공개를 제한해 온 보안 특화 AI를 포함한 최신 AI 모델 2종의 코드가 유출 내용에 포함됐다. AI를 이용한 대규모 해킹이 잇따라 금융권과 정부 등을 덮친 가운데 세계 최고 수준의 AI 기업까지 표적이 되면서 AI발 사이버 위협이 전방위로 번지고 있다. 구글의 모회사 알파벳은 29일(현지 시간) 미국 증권거래위원회(SEC)에 자사의 첨단 AI 모델 ‘제미나이 4 하이드로젠",
-      "pubDate": "2026-12-31T04:30:00+09:00",
-      "category": "동아일보",
-      "press": "동아일보",
-      "source": "동아일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "오라클, 21조원 대출받아 오픈AI 칩 구매…엔비디아 의존 탈피",
       "link": "https://www.yna.co.kr/view/AKR20261231003700091",
       "originallink": "https://www.yna.co.kr/view/AKR20261231003700091",
@@ -768,22 +804,6 @@
       "score": 5
     },
     {
-      "title": "AI가 만든 가짜 문헌 논문 인용된 건수 작년 13만건 육박",
-      "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/GQYDCZJYGUYDINRYGA4WEMTDHA/",
-      "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/GQYDCZJYGUYDINRYGA4WEMTDHA/",
-      "summary": "생성형 인공지능(AI)이 지어낸 가짜 참고 문헌이 과학계에 광범위하게 퍼지고 있다. 세계 과학 논문 약 550만 편을 분석한 결과, 지난해에만 AI가 지어낸 것으로 추정되는 가짜 문헌의 인용 건수가 12만8000건을 넘는 것으로 나타났다. 존재하지 않는 논문을 인용했지만, 학술지의 동료 평가 과정에서 걸러지지 않은 사례도 상당수였다. 이렇게 만들어진 가짜",
-      "pubDate": "2026-12-31T00:37:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "의자에 앉을까 지나갈까… 사람 ‘다음 동작’ 예측하는 AI 개발",
       "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/MMZDEMRYGAZDAMZRGU4DMMJVGQ/",
       "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/MMZDEMRYGAZDAMZRGU4DMMJVGQ/",
@@ -800,11 +820,11 @@
       "score": 5
     },
     {
-      "title": "인간의 ‘아픔’ 학습시켜서 안전한 AI 실마리 찾는다",
-      "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/GRTGCMJTMRTDGOBUMRSGCNZQGU/",
-      "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/GRTGCMJTMRTDGOBUMRSGCNZQGU/",
-      "summary": "배가 고프면 먹이를 찾고, 목이 마르면 물을 찾으며, 다칠 위험이 있으면 피한다. 동물 이야기가 아니다. 국내 연구진이 개발 중인 인공지능(AI)이다. 기존 AI 개발이 인간처럼 보고, 듣고, 생각하는 능력을 구현하는 데 집중했다면, 이 연구진은 생명체처럼 아픔을 감지하고 조절하는 능력에 주목하고 있다. 안전한 AI를 만들 실마리가 여기에 있다고 보는 것이",
-      "pubDate": "2026-12-31T00:36:00+09:00",
+      "title": "AI가 만든 가짜 문헌 논문 인용된 건수 작년 13만건 육박",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/GQYDCZJYGUYDINRYGA4WEMTDHA/",
+      "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/GQYDCZJYGUYDINRYGA4WEMTDHA/",
+      "summary": "생성형 인공지능(AI)이 지어낸 가짜 참고 문헌이 과학계에 광범위하게 퍼지고 있다. 세계 과학 논문 약 550만 편을 분석한 결과, 지난해에만 AI가 지어낸 것으로 추정되는 가짜 문헌의 인용 건수가 12만8000건을 넘는 것으로 나타났다. 존재하지 않는 논문을 인용했지만, 학술지의 동료 평가 과정에서 걸러지지 않은 사례도 상당수였다. 이렇게 만들어진 가짜",
+      "pubDate": "2026-12-31T00:37:00+09:00",
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
@@ -820,6 +840,22 @@
       "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/G4YWKMJTGE4TONLEMZSDANZQGU/",
       "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/G4YWKMJTGE4TONLEMZSDANZQGU/",
       "summary": "2026년은 인류가 과학의 한계를 다시 쓴 해였다. 조선일보 과학팀이 선정한 올해 10대 과학 뉴스를 관통하는 키워드는 ‘한계 돌파’다. 반세기 넘게 지구 주변에 머물렀던 NASA(미 항공우주국)의 유인(有人) 우주 탐사는 다시 달로 향했고, 스페이스X는 우주로 보낸 대형 발사체의 1·2단을 모두 회수하는 데 성공했다. 인공지능(AI)은 인간이 100년 넘",
+      "pubDate": "2026-12-31T00:36:00+09:00",
+      "category": "조선일보",
+      "press": "조선일보",
+      "source": "조선일보",
+      "queries": [
+        "AI",
+        "인공지능"
+      ],
+      "source_type": "major",
+      "score": 5
+    },
+    {
+      "title": "인간의 ‘아픔’ 학습시켜서 안전한 AI 실마리 찾는다",
+      "link": "https://biz.chosun.com/science-chosun/science/2026/12/31/GRTGCMJTMRTDGOBUMRSGCNZQGU/",
+      "originallink": "https://biz.chosun.com/science-chosun/science/2026/12/31/GRTGCMJTMRTDGOBUMRSGCNZQGU/",
+      "summary": "배가 고프면 먹이를 찾고, 목이 마르면 물을 찾으며, 다칠 위험이 있으면 피한다. 동물 이야기가 아니다. 국내 연구진이 개발 중인 인공지능(AI)이다. 기존 AI 개발이 인간처럼 보고, 듣고, 생각하는 능력을 구현하는 데 집중했다면, 이 연구진은 생명체처럼 아픔을 감지하고 조절하는 능력에 주목하고 있다. 안전한 AI를 만들 실마리가 여기에 있다고 보는 것이",
       "pubDate": "2026-12-31T00:36:00+09:00",
       "category": "조선일보",
       "press": "조선일보",
@@ -912,22 +948,6 @@
       "score": 5
     },
     {
-      "title": "시뻘건 불길 옆 \"휠체어 태워!\"…긴박했던 대피 순간",
-      "link": "https://news.jtbc.co.kr/article/NB12335548",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335548",
-      "summary": "[앵커] 대전의 한 중고가전 판매점에서 큰 불이 났습니다. 문제는 바로 옆에 요양병원이 있다는 점인데요. 직원들이 거동이 불편한 환자를 부축했고, 병상에 누운 채 탈출하기도 했습니다. 이렇게 180명 모두 긴급 대",
-      "pubDate": "2026-12-30T20:01:28+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "병원",
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "‘10분 이상’ 심층진료, 종합병원·일부 의원급으로 확대",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16LVVoZVhYTU8tZkNmMndrdy1jVUdIUzFxcU92azk2LTg4ZTZhYkFPUXJhUGtmMDFqT3U5QlgyaWVxakFuMjNma2NjdE1tRzV5Rk5mN1UxOWt5TW8?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16LVVoZVhYTU8tZkNmMndrdy1jVUdIUzFxcU92azk2LTg4ZTZhYkFPUXJhUGtmMDFqT3U5QlgyaWVxakFuMjNma2NjdE1tRzV5Rk5mN1UxOWt5TW8?oc=5",
@@ -980,7 +1000,7 @@
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916975&amp;plink=RSSLINK&amp;cooper=RSSREADER",
       "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916975&amp;plink=RSSLINK&amp;cooper=RSSREADER",
       "summary": "▲ 기자회견 현장애인단체들은 올해 상반기 환자 4명이 사망한 인천 정신병원에서 최근 환자 간 폭행 사건까지 벌어진 것과 관련해 경찰의…",
-      "pubDate": "2026-12-30T17:37:00+09:00",
+      "pubDate": "2026-12-30T17:37:55+09:00",
       "category": "SBS",
       "press": "SBS",
       "source": "SBS",
@@ -1072,22 +1092,6 @@
       "score": 5
     },
     {
-      "title": "지난해 고독사 4천명 넘었는데…2명 중 1명은 5060 남성",
-      "link": "https://news.jtbc.co.kr/article/NB12335523",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335523",
-      "summary": "보건복지부가 오늘(30일) 발표한 '2025년 고독사 사망자 통계'에 따르면 지난해 고독사 사망자는 4011명으로 전년(3924명)보다 87명(2.2%) 늘어난 것으로 파악됐습니다. 성별로는 남성이 3394명(84.",
-      "pubDate": "2026-12-30T16:44:19+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "보건복지부",
-        "복지부"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "관절·안과·산부인과…복지부, 내년 전문 병원 120곳 운영",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmdEQjZBRklLTjVXcHQ4M3lCMENYcVdoLUp1NndqY0Zhekt3aDBodHI0ZGw4R0xnREVqQWFnZm1OakJSSWM4T3BPU3d2TnhXQjZXaW95VUhSTW1XQjFWUTlaRGh4em9fT0s4dlZ5M05QM2M4cHdxSzNaMmJSdE5JcGdYNndnSkXSAZsBQVVfeXFMTURwSkR0MVFyODE1Y0tyVElZSk5rQVJBMXl0U2hYRzRpYk5xMDRDQ256MzY4Y0Jma1ZkV1hkU01mbEwyeHJ2Q0xRaDdhVFJfclA2VGNTMzhMMXpyUG9PMEREVnliT2w5blh5Z3Yzc19EV0c3QWZvUGZPNExnLXdpTlZ3XzhKY3ZrcTVjNi1Wclctc0tYQzlnanduc0k?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmdEQjZBRklLTjVXcHQ4M3lCMENYcVdoLUp1NndqY0Zhekt3aDBodHI0ZGw4R0xnREVqQWFnZm1OakJSSWM4T3BPU3d2TnhXQjZXaW95VUhSTW1XQjFWUTlaRGh4em9fT0s4dlZ5M05QM2M4cHdxSzNaMmJSdE5JcGdYNndnSkXSAZsBQVVfeXFMTURwSkR0MVFyODE1Y0tyVElZSk5rQVJBMXl0U2hYRzRpYk5xMDRDQ256MzY4Y0Jma1ZkV1hkU01mbEwyeHJ2Q0xRaDdhVFJfclA2VGNTMzhMMXpyUG9PMEREVnliT2w5blh5Z3Yzc19EV0c3QWZvUGZPNExnLXdpTlZ3XzhKY3ZrcTVjNi1Wclctc0tYQzlnanduc0k?oc=5",
@@ -1131,22 +1135,6 @@
       "queries": [
         "병원",
         "환자"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "중증외상환자 2019년 이후 최다…절반은 교통사고, 4명 중 1명은 '집에서'",
-      "link": "https://news.jtbc.co.kr/article/NB12335489",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335489",
-      "summary": "지난해 교통사고나 추락 등으로 크게 다친 중증외상 환자가 8500명을 넘어 2019년 이후 가장 많았습니다. 질병관리청이 오늘(30일) 발표한 '2025년 중증손상 및 다수사상조사 통계'에 따르면 지난해 중증외상",
-      "pubDate": "2026-12-30T14:20:24+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "환자",
-        "질병관리청"
       ],
       "source_type": "major",
       "score": 5
@@ -1520,22 +1508,6 @@
       "score": 5
     },
     {
-      "title": "다리 사이 폰 놓고 '쓱'…연세대 편입 부정행위 20대에 구속영장",
-      "link": "https://news.jtbc.co.kr/article/NB12335452",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335452",
-      "summary": "연세대 편입학 시험장에서 생성형 인공지능 AI를 이용해 부정행위를 한 혐의를 받는 20대 남성에 대해 경찰이 구속영장을 신청했습니다. 서울 서대문경찰서는 지난 24일 위계에 의한 업무방해 혐의로 20대 A씨에 대한",
-      "pubDate": "2026-12-30T10:01:38+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "AI",
-        "인공지능"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
       "title": "[고양소식] 올해 보건복지부 평가 6개 분야 수상",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWnluYWhib3g0QnVVYVZlSENERDdiX05aMFNIWk5fZVM5cU9NTjA1cTNwaUtpUEFLdklmZlo0emFCUmZLOGZhaVZoN1lkZjRreUlxaHBxYzdjbGvSAWBBVV95cUxQbUZmWVdRa0lNdmFMUjFVbGFyYXJXdWdBM1hXWXFteFBCSDZXV2RXN1VqM1Q1blZpR1dSOVhqcW1mN1dqZ2E2clRjMERWcC1waWpqeUliZnBOWjVad1N2VjI?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWnluYWhib3g0QnVVYVZlSENERDdiX05aMFNIWk5fZVM5cU9NTjA1cTNwaUtpUEFLdklmZlo0emFCUmZLOGZhaVZoN1lkZjRreUlxaHBxYzdjbGvSAWBBVV95cUxQbUZmWVdRa0lNdmFMUjFVbGFyYXJXdWdBM1hXWXFteFBCSDZXV2RXN1VqM1Q1blZpR1dSOVhqcW1mN1dqZ2E2clRjMERWcC1waWpqeUliZnBOWjVad1N2VjI?oc=5",
@@ -1563,22 +1535,6 @@
       "queries": [
         "병원",
         "환자"
-      ],
-      "source_type": "major",
-      "score": 5
-    },
-    {
-      "title": "출처 확인하고 한 번 더 의심…초등학교에 등장한 'AI 탐정단'",
-      "link": "https://news.jtbc.co.kr/article/NB12335416",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335416",
-      "summary": "[앵커] 인공지능이 만든 사진이나 영상, 어디까지 믿어야 할지, 가짜 뉴스는 아닌지 걱정스러울 때가 많은데요. 아이들은 진짜와 가짜를 판별하는 데 취약한 경우가 많습니다. 쏟아지는 가짜 정보를 걸러내는 방법, 맞닥",
-      "pubDate": "2026-12-30T09:38:58+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "AI",
-        "인공지능"
       ],
       "source_type": "major",
       "score": 5
@@ -1648,6 +1604,36 @@
       "score": 5
     },
     {
+      "title": "김정은, 푸틴에 새해 축전…“모든 지원 제공 결심 확고부동”",
+      "link": "https://www.donga.com/news/Politics/article/all/20261231/135296134/1",
+      "originallink": "https://www.donga.com/news/Politics/article/all/20261231/135296134/1",
+      "summary": "김정은 북한 국무위원장은 새해를 맞아 블라디미르 푸틴 러시아 대통령에게 축전을 보내 러시아에 대한 지원 의사를 강조했다. 북한 대외매체 조선중앙통신은 김 위원장이 30일 푸틴 대통령에게 축전을 보냈다고 31일 보도했다.김 위원장은 “조로(북러) 사이의 포괄적인 전략적동반자 관계에 관한 조약에 기반하여 당신과 형제적 러시아 인민에 대한 흔들림없는 정치적 지지와 가능한 모든 지원을 제공하려는 나와 우리 정부의 결심은 확고부동하다”고 밝혔다.김 위원장은 “나는 현 조로관계의 긍정적인 발전추이를 공고히 하고 새로운 영역에로 점진적으로 확대",
+      "pubDate": "2026-12-31T07:14:44+09:00",
+      "category": "동아일보",
+      "press": "동아일보",
+      "source": "동아일보",
+      "queries": [
+        "의사"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "\"없던 병도 생길 듯\"…주사실 들어갔다 '경악'",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917299&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917299&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+      "summary": "병원, 위생이 가장 중요한 곳이잖아요.그런데 한 병원 주사실에 주사를 맞으러 들어갔다가 열악한 위생 상태에 충격을 받았다는 사연이 전해졌습니다.…",
+      "pubDate": "2026-12-31T07:10:00+09:00",
+      "category": "SBS",
+      "press": "SBS",
+      "source": "SBS",
+      "queries": [
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "NY株3日続落、FRB追加利上げ観測とAI懸念で",
       "link": "https://biz.chosun.com/jp/jp-international/2026/12/31/REPIDYJBLJFJHFOBYK6KPWU3S4/",
       "originallink": "https://biz.chosun.com/jp/jp-international/2026/12/31/REPIDYJBLJFJHFOBYK6KPWU3S4/",
@@ -1656,6 +1642,21 @@
       "category": "조선일보",
       "press": "조선일보",
       "source": "조선일보",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "AI 전화, 세 번 이상 반복하면 끊는다‥실효성은?",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51MXFBbXZNQ2EwYXNNaXp5RmpvaVMxQXJtNFRsUHhjTXhTMnhIU0lXbkplejJleTRnYWFEZXNXT2IwYXNwUjJ3VHRXRks1cWdaUFFXV0JJNHU3R3dNdmE5cW9lYkZKTlNKTTkxLVhlOGlQdm04SF9QbHZlMNIBe0FVX3lxTE9lbFY5bjdBUFZYRTNwZEY4VVFaQWlWZDlhaE5JTnpzRXpFVVIxTjZqM2JJcEdxQVFKUUFfeTJncnVOazZoZElnZ1ljUDVscEFNTmRkUWRrMDNnazRNdklDLVpBV0tqYUN0enhoemNkUzlUU25PeW13akt2bw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51MXFBbXZNQ2EwYXNNaXp5RmpvaVMxQXJtNFRsUHhjTXhTMnhIU0lXbkplejJleTRnYWFEZXNXT2IwYXNwUjJ3VHRXRks1cWdaUFFXV0JJNHU3R3dNdmE5cW9lYkZKTlNKTTkxLVhlOGlQdm04SF9QbHZlMNIBe0FVX3lxTE9lbFY5bjdBUFZYRTNwZEY4VVFaQWlWZDlhaE5JTnpzRXpFVVIxTjZqM2JJcEdxQVFKUUFfeTJncnVOazZoZElnZ1ljUDVscEFNTmRkUWRrMDNnazRNdklDLVpBV0tqYUN0enhoemNkUzlUU25PeW13akt2bw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-31T06:55:44+09:00",
+      "category": "MBC",
+      "press": "MBC",
+      "source": "MBC 뉴스",
       "queries": [
         "AI"
       ],
@@ -1753,10 +1754,10 @@
       "score": 4
     },
     {
-      "title": "답변서 제출 늦춰 달라는 카카오… TPG와 1.5조 국제중재 장기전 조짐",
-      "link": "https://www.chosun.com/economy/stock-finance/2026/12/31/HAZTONJSGYYTGODBHBRTAYRWMI/",
-      "originallink": "https://www.chosun.com/economy/stock-finance/2026/12/31/HAZTONJSGYYTGODBHBRTAYRWMI/",
-      "summary": "이 기사는 2026년 12월 29일 15시 04분 조선비즈 머니무브(MM) 사이트에 표출됐습니다. 카카오가 글로벌 사모펀드(PEF) 운용사 TPG와의 1조5000억원대 국제중재에서 시간 벌기에 나섰다. 대리인 선임 등 준비가 늦어지자 지난해 12월 10일까지였던 답변서 제출기한을 늦춰달라고 신청한 것이다. 카카오의 카카오AI 인적분할 재상장 심사에도 부담이",
+      "title": "カカオ、答弁書提出延期を申請…TPGと1兆5000億ウォン国際仲裁長期化か",
+      "link": "https://www.chosun.com/jp/economy-jp/2026/12/31/RPQBJ6MD7JFZPDHJBGRNKXNDQM/",
+      "originallink": "https://www.chosun.com/jp/economy-jp/2026/12/31/RPQBJ6MD7JFZPDHJBGRNKXNDQM/",
+      "summary": "この記事は2026年12月29日15時04分、朝鮮ビズのマネームーブ（MM）サイトに掲載されました。カカオが、世界的なプライベートエクイティファンド（PEF）運用会社TPGとの1兆5000億ウォン規模の国際仲裁で時間稼ぎに乗り出した。代理人の選任など準備が遅れたため、昨年12月10日までだった答弁書の提出期限を延ばすよう申請したものだ。カカオのカカオAI人的分割・再上場審査にも負担が",
       "pubDate": "2026-12-31T06:00:01+09:00",
       "category": "조선일보",
       "press": "조선일보",
@@ -2263,21 +2264,6 @@
       "score": 4
     },
     {
-      "title": "\"안 깨어날 걸 알았다\" 성현주, 8살 아들 떠나 보내며 결국 오열('A급 장영란')",
-      "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GA2DQMBVHAZGIM3GGE4GGZRUME/",
-      "originallink": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GA2DQMBVHAZGIM3GGE4GGZRUME/",
-      "summary": "'A급 장영란' 개그우먼 성현주가 다시 활동을 시작하면서 먹은 마음에 대해 밝혔다.30일 장영란의 유튜브에서는 ‘3년 투병 끝에 8살 아들 먼저 하늘로 보낸 개그우먼 성현주의 진심 최초고백 (너의 안부, 장영란 눈물)’이란 제목의 영상이 공개됐다. 성현주는 지난 2020년 아들을 먼저 떠나보냈다. 다섯 살 나이에 사고를 당한 아들은 중환자실에 머물렀고, 그",
-      "pubDate": "2026-12-30T23:46:00+09:00",
-      "category": "조선일보",
-      "press": "조선일보",
-      "source": "조선일보",
-      "queries": [
-        "환자"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "테슬라, 올해 주가 15% 하락…AI 기대 꺾이고 스페이스X 합병 무산｜Global Money Club",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbmZvU2QtM19kVThBQ2dmcG1IYWlnVE9jbF9ZbjFTQ2lZeWczS09ucG9pdEo1Ty05cV85eTgyUU1qQ21BdkREeW83dG00c0NFRF9vZnNsanZCUTA?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbmZvU2QtM19kVThBQ2dmcG1IYWlnVE9jbF9ZbjFTQ2lZeWczS09ucG9pdEo1Ty05cV85eTgyUU1qQ21BdkREeW83dG00c0NFRF9vZnNsanZCUTA?oc=5",
@@ -2338,6 +2324,21 @@
       "score": 4
     },
     {
+      "title": "\"인간은 저능아\" 메타 AI 수장 폭탄 발언…\"어리석고 잘못된 일\" 결국 사과",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JcjlEUW9kTFd4ZEFqVEt0VU9rWFkzN1BxMzVPM2hYc2ozWEhqNlhHYWZuOGhjVVpGc0FnQ1NRVWZZRXdGcTRqU3d0NFhpQklKNUhOUw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JcjlEUW9kTFd4ZEFqVEt0VU9rWFkzN1BxMzVPM2hYc2ozWEhqNlhHYWZuOGhjVVpGc0FnQ1NRVWZZRXdGcTRqU3d0NFhpQklKNUhOUw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T21:26:35+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "[포토뉴스]새해에는 ‘올바른 민주주의’로…",
       "link": "https://www.khan.co.kr/article/202612302124005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
       "originallink": "https://www.khan.co.kr/article/202612302124005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -2376,6 +2377,21 @@
       "category": "한겨레",
       "press": "한겨레",
       "source": "한겨레",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "[더in터뷰] ‘통제’ 벗어나는 AI, 의견은? \"연구자들, 핵무기 다루듯 해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LNWRMRnY4Ym1seEQ3NjdpWmZDdVVsdVR3WTNEcTBBYnd0Wm1zUDlwNVdLbDdoYU4tZXMzMUFJbjFwemk5SFJKTWJ0aXNGTmdSNFE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LNWRMRnY4Ym1seEQ3NjdpWmZDdVVsdVR3WTNEcTBBYnd0Wm1zUDlwNVdLbDdoYU4tZXMzMUFJbjFwemk5SFJKTWJ0aXNGTmdSNFE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T21:12:54+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
       "queries": [
         "AI"
       ],
@@ -2488,11 +2504,11 @@
       "score": 4
     },
     {
-      "title": "'한숨 푹푹' 상담원 괴롭히던 AI 비서 전화, 끊어도 된다",
-      "link": "https://news.jtbc.co.kr/article/NB12335544",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335544",
-      "summary": "[앵커] 요즘 상담원들이 AI비서 때문에 자괴감을 느낀다는 소식, 전해드렸는데요. AI비서가 한숨을 푹푹 쉬고, 조롱을 하는가 하면, 답이 나올 때까지 집요하게 물어보기 때문이죠. 정부가 긴급 가이드라인을 내놨습니",
-      "pubDate": "2026-12-30T20:07:06+09:00",
+      "title": "‘한숨 푹푹’ 상담원 괴롭히던 AI 비서 전화, 끊어도 된다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90NThCajBCcHpFUV8tWll0emhTaDZSOHBHejJPcTctZHZxT1RzOGE1WDhBV2hWVzctdzZmZkxlczBPTm05eHNVRFlJek5rRzlyNVdpRw?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90NThCajBCcHpFUV8tWll0emhTaDZSOHBHejJPcTctZHZxT1RzOGE1WDhBV2hWVzctdzZmZkxlczBPTm05eHNVRFlJek5rRzlyNVdpRw?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T20:07:00+09:00",
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
@@ -2503,11 +2519,11 @@
       "score": 4
     },
     {
-      "title": "다리 사이에 폰…'AI 부정' 연대 편입시험 응시생 구속기로",
-      "link": "https://news.jtbc.co.kr/article/NB12335553",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335553",
-      "summary": "[앵커] 대학 편입 시험에서 AI부정행위를 저지른 응시생들이 줄줄이 적발됐습니다. 연세대 편입 시험에서 챗GPT를 이용한 20대 남성에 대해 구속영장이 신청됐고, 같은 시험에서 초소형 카메라 등을 이용한 20대 여",
-      "pubDate": "2026-12-30T20:03:23+09:00",
+      "title": "다리 사이에 폰…‘AI 부정’ 연대 편입시험 응시생 구속기로",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZXA1NnVxUzlwN1NfeUdDNmt0RG1ueUpfQ2JKU0NYWHZSeVhCa1Q2QzJ5UUJsN0hwTWhjYXZoWHlyR18zM0FHWHZfYjBWNkhibVMtYg?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SZXA1NnVxUzlwN1NfeUdDNmt0RG1ueUpfQ2JKU0NYWHZSeVhCa1Q2QzJ5UUJsN0hwTWhjYXZoWHlyR18zM0FHWHZfYjBWNkhibVMtYg?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T20:03:00+09:00",
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
@@ -2818,21 +2834,6 @@
       "score": 4
     },
     {
-      "title": "靑 \"취약계층 귀환동포 건보료지원…해외출생자 주민등록 개선\"",
-      "link": "https://www.yna.co.kr/view/AKR20261230152700001",
-      "originallink": "https://www.yna.co.kr/view/AKR20261230152700001",
-      "summary": "(서울=연합뉴스) 최주성 기자 = 청와대는 30일 취약계층 귀환동포의 건강보험료 지원사업 추진 등 '범정부 동포정책 TF'의 주요 협업 성과를 ...",
-      "pubDate": "2026-12-30T17:36:16+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
-      "queries": [
-        "건강보험"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
       "title": "라잇웨잇, 기존 헬스기구를 AI 스마트 머신으로 전환… 일·유럽 진출 추진",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwSWVkeGZaQm9HQ281QUxYa20xaHVIUWJoZXRVMFBUZXRHbHpTeXVmTmZKcXc0WnF6Y3FXaDNseVNmX1hQVUtHal9odWpITTlBdzRRMzRsOE9QcFRQTlhVam1WWXNOeHpadWxteUJ30gFzQVVfeXFMUFM0cWdGVk5ITEY1b2JuUWtoN0JNcWpsVkR0RFEzMDZmVkVJNU9TVEU4NHk1N3ZoUXE5cXpYZVZxbUdZS2JZUXFjTUtGUm8wc0o0ZkRUeWFrVEo5bkNYc1FCcDBYTmRtdUdtQU5Zb2RJbUZDaw?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwSWVkeGZaQm9HQ281QUxYa20xaHVIUWJoZXRVMFBUZXRHbHpTeXVmTmZKcXc0WnF6Y3FXaDNseVNmX1hQVUtHal9odWpITTlBdzRRMzRsOE9QcFRQTlhVam1WWXNOeHpadWxteUJ30gFzQVVfeXFMUFM0cWdGVk5ITEY1b2JuUWtoN0JNcWpsVkR0RFEzMDZmVkVJNU9TVEU4NHk1N3ZoUXE5cXpYZVZxbUdZS2JZUXFjTUtGUm8wc0o0ZkRUeWFrVEo5bkNYc1FCcDBYTmRtdUdtQU5Zb2RJbUZDaw?oc=5",
@@ -2848,16 +2849,31 @@
       "score": 4
     },
     {
-      "title": "제23차 건강보험정책심의위원회",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTllWYjlUUFZWZkI1RmJsMmJoZGk3cEZQRW5nTjY0ejRsTFNHYVo2YU1RbGlLd2JzYlhTUkdWekNZTHF3NHdoX2RDcnhqQU96eEs0VnN1Ti1zV0XSAWBBVV95cUxPUmVMaFVnTDFoZEp3ZnNnUUVWQkQ3NFQ3eVV4RDVxNEptT202M09aU0dMckNRVV81Vlc0a3otMG0wVlNMckFoZm8xX2hJNEdJeDNYaHBob2JBbnFSTzBwYkY?oc=5",
-      "originallink": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTllWYjlUUFZWZkI1RmJsMmJoZGk3cEZQRW5nTjY0ejRsTFNHYVo2YU1RbGlLd2JzYlhTUkdWekNZTHF3NHdoX2RDcnhqQU96eEs0VnN1Ti1zV0XSAWBBVV95cUxPUmVMaFVnTDFoZEp3ZnNnUUVWQkQ3NFQ3eVV4RDVxNEptT202M09aU0dMckNRVV81Vlc0a3otMG0wVlNMckFoZm8xX2hJNEdJeDNYaHBob2JBbnFSTzBwYkY?oc=5",
+      "title": "[단독] 환풍기 고장 나도 ‘안전 인증’…집단감염 병원의 실체",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CZmh1emJ1T3VMSFdfdkZsYXQ5ZjI4VFo2dFFpR1lWMENDT0xsdHpUOUFQVmtVWG1CbkN2ZGJtQ0p1NTZCS2FibmQ2djBCYkFSLXQzQg?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CZmh1emJ1T3VMSFdfdkZsYXQ5ZjI4VFo2dFFpR1lWMENDT0xsdHpUOUFQVmtVWG1CbkN2ZGJtQ0p1NTZCS2FibmQ2djBCYkFSLXQzQg?oc=5",
       "summary": "",
-      "pubDate": "2026-12-30T17:26:14+09:00",
-      "category": "연합뉴스",
-      "press": "연합뉴스",
-      "source": "연합뉴스",
+      "pubDate": "2026-12-30T17:29:03+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
       "queries": [
-        "건강보험"
+        "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "구글 AI 핵심 코드 해킹에 털려…메타 임원 \"인간은 AI 못 이겨\" 발언 논란",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ENUF0MHJSTDItWG1hRVZlcnZYRU11ZmdKRHRhRGQyaUloaXJuTVV4ZW5rSHRnWk9qcVdRVC12Q3lxQUlLWjZxNGhHMDZSNnI0Z0E?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ENUF0MHJSTDItWG1hRVZlcnZYRU11ZmdKRHRhRGQyaUloaXJuTVV4ZW5rSHRnWk9qcVdRVC12Q3lxQUlLWjZxNGhHMDZSNnI0Z0E?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T17:26:40+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI"
       ],
       "source_type": "major",
       "score": 4
@@ -3128,21 +3144,6 @@
       "source": "한국일보",
       "queries": [
         "AI"
-      ],
-      "source_type": "major",
-      "score": 4
-    },
-    {
-      "title": "\"○○고 2학년 1명 집회 참여\"…나경원, 장학사 단톡방 공개하며 \"학생 사찰\"",
-      "link": "https://news.jtbc.co.kr/article/NB12335511",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335511",
-      "summary": "나경원 국민의힘 의원이 강원 지역 학생들의 집회 참여 여부를 파악한 장학사들의 대화 내용을 공개하며 '학생 사찰' 의혹을 다시 제기했습니다. 공개된 대화에는 경찰로부터 학생들의 집회 참여 의사를 전달받고, 각 학교에",
-      "pubDate": "2026-12-30T16:00:45+09:00",
-      "category": "JTBC",
-      "press": "JTBC",
-      "source": "JTBC",
-      "queries": [
-        "의사"
       ],
       "source_type": "major",
       "score": 4
@@ -3823,6 +3824,21 @@
       "score": 4
     },
     {
+      "title": "교수가 낸 ‘함정 문항’에 딱 걸렸다…고려대 최소 120명 ‘AI 커닝’ 적발",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NV3NPd0lBRHFyS3o2eExISzh5Qm9uc1VaUlJ0ckRGTHA5d0dBTmhzbm80TGxqdEpETVpfNkhVb2dQQ0M1eVBwS0RjajVFOHRZLUE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NV3NPd0lBRHFyS3o2eExISzh5Qm9uc1VaUlJ0ckRGTHA5d0dBTmhzbm80TGxqdEpETVpfNkhVb2dQQ0M1eVBwS0RjajVFOHRZLUE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T10:51:35+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
       "title": "다리 사이에 휴대폰 놓고 AI 커닝… 연대 편입학 응시생 구속 기로",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLUZ5UHNsQTcxQ3d0cDU0RG15bEJYRkRDOE1lODg1UW52X1l5ZGQzM3c5WkxiazZ1S1F3OVpyclFBQldYMVZIZUxNRHJKME1LZXBBbzY5NEMyWlphSHNrNThqTTRKUGlQYmxPNmhB0gFzQVVfeXFMTlI5LUt2dTJjMll6VTNjU0QyNl9LZ0Nka3JqQ3pET21YLV9KMGctSExKdzNpb1JEclU4ZlhSVmNubDVxVDg5NFRCQkdDU1VjZ3FWN0drSERkS0czYVJSZkxDQnd3VlUxMlF4N3lsRVdUU0t1OA?oc=5",
       "originallink": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FLUZ5UHNsQTcxQ3d0cDU0RG15bEJYRkRDOE1lODg1UW52X1l5ZGQzM3c5WkxiazZ1S1F3OVpyclFBQldYMVZIZUxNRHJKME1LZXBBbzY5NEMyWlphSHNrNThqTTRKUGlQYmxPNmhB0gFzQVVfeXFMTlI5LUt2dTJjMll6VTNjU0QyNl9LZ0Nka3JqQ3pET21YLV9KMGctSExKdzNpb1JEclU4ZlhSVmNubDVxVDg5NFRCQkdDU1VjZ3FWN0drSERkS0czYVJSZkxDQnd3VlUxMlF4N3lsRVdUU0t1OA?oc=5",
@@ -3878,6 +3894,21 @@
       "source": "MBC",
       "queries": [
         "병원"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "출처 확인하고 한 번 더 의심…초등학교에 등장한 ‘AI 탐정단’",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XVTZKMnZDdmUxMm5YdDVvRUl6a1JPekRHRy1FRnRQMTl0M0ZmRWU3dngtb0ZkWGRoZnRxLWVwQ09wNTVfNkFZWTNEMVZORWtnZEE?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XVTZKMnZDdmUxMm5YdDVvRUl6a1JPekRHRy1FRnRQMTl0M0ZmRWU3dngtb0ZkWGRoZnRxLWVwQ09wNTVfNkFZWTNEMVZORWtnZEE?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T10:19:58+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI"
       ],
       "source_type": "major",
       "score": 4
@@ -4033,16 +4064,31 @@
       "score": 4
     },
     {
-      "title": "'경희냥이'도 잡혔다…부정행위자 입학 취소 처분 [소셜픽]",
-      "link": "https://news.jtbc.co.kr/article/NB12335422",
-      "originallink": "https://news.jtbc.co.kr/article/NB12335422",
-      "summary": "올해는 여러 시험에서 인공지능 부정행위를 둘러싼 논란으로 혼란스러웠습니다. 경희대학교 편입학 시험에서 실제 부정행위가 확인됐습니다. 올해 초 한 온라인 커뮤니티에 경희대 편입학 시험에 나온 문제들을 빠짐없이 복기",
-      "pubDate": "2026-12-30T08:50:11+09:00",
+      "title": "AI가 바꾼 올해의 신조어…불안감도 담겼다 [소셜픽]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCUllPVVVXYkhnWE5SemxKd2tPUU0zQVRzT2ZBODFySkxQOEh1ZVEyRjQ1RUxnd0RaYm40Mjl5NzNscnNHaFlYUV8ybTZuM0dYM2c?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCUllPVVVXYkhnWE5SemxKd2tPUU0zQVRzT2ZBODFySkxQOEh1ZVEyRjQ1RUxnd0RaYm40Mjl5NzNscnNHaFlYUV8ybTZuM0dYM2c?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T09:26:45+09:00",
       "category": "JTBC",
       "press": "JTBC",
       "source": "JTBC",
       "queries": [
-        "인공지능"
+        "AI"
+      ],
+      "source_type": "major",
+      "score": 4
+    },
+    {
+      "title": "이 대통령 \"남의 집 대학생과 비교하면 안 돼…모두의 AI 함께 키워야\"",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTFMwNEd6WVJON0kxQURDYi1nSXdOSHpYX3hfcG5wWmhFNFNCQW1LcUhJWk5vRk1NMHlMYnI1aHk4SzIzdGlBNjJnMTlJMEJnbXc?oc=5",
+      "originallink": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTFMwNEd6WVJON0kxQURDYi1nSXdOSHpYX3hfcG5wWmhFNFNCQW1LcUhJWk5vRk1NMHlMYnI1aHk4SzIzdGlBNjJnMTlJMEJnbXc?oc=5",
+      "summary": "",
+      "pubDate": "2026-12-30T09:22:56+09:00",
+      "category": "JTBC",
+      "press": "JTBC",
+      "source": "JTBC",
+      "queries": [
+        "AI"
       ],
       "source_type": "major",
       "score": 4

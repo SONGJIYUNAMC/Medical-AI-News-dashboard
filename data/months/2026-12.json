@@ -1,17 +1,17 @@
 {
  "month": "2026-12",
- "generated_at": "2026-12-31T07:04:55.798093+09:00",
+ "generated_at": "2026-12-31T07:34:38.353340+09:00",
  "prev_month": "2026-11",
  "collected_days": 31,
  "first_day": "2026-12-01",
  "last_day": "2026-12-31",
- "total": 10050,
+ "total": 10065,
  "prev_total": 6006,
  "by_region": {
-  "국내": 5030,
-  "일간지": 3823,
-  "해외": 959,
-  "정부": 238
+  "국내": 5032,
+  "일간지": 3834,
+  "해외": 960,
+  "정부": 239
  },
  "weekly": {
   "2026-W49": {
@@ -39,18 +39,18 @@
    "정부": 49
   },
   "2026-W53": {
-   "국내": 719,
-   "일간지": 1103,
-   "해외": 77,
-   "정부": 38
+   "국내": 721,
+   "일간지": 1114,
+   "해외": 78,
+   "정부": 39
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 1624,
+   "count": 1625,
    "prev": 1237,
-   "delta": 387
+   "delta": 388
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
@@ -60,15 +60,15 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 756,
+   "count": 757,
    "prev": 717,
-   "delta": 39
+   "delta": 40
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 707,
+   "count": 709,
    "prev": 0,
-   "delta": 707
+   "delta": 709
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -78,15 +78,15 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 554,
+   "count": 556,
    "prev": 111,
-   "delta": 443
+   "delta": 445
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 517,
+   "count": 518,
    "prev": 116,
-   "delta": 401
+   "delta": 402
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -120,15 +120,15 @@
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
-   "count": 304,
+   "count": 305,
    "prev": 238,
-   "delta": 66
+   "delta": 67
   },
   {
    "name": "일간지 · SBS",
-   "count": 262,
+   "count": 264,
    "prev": 0,
-   "delta": 262
+   "delta": 264
   },
   {
    "name": "일간지 · 경향신문",
@@ -150,15 +150,15 @@
   },
   {
    "name": "일간지 · JTBC",
-   "count": 190,
+   "count": 193,
    "prev": 52,
-   "delta": 138
+   "delta": 141
   },
   {
    "name": "일간지 · MBC",
-   "count": 146,
+   "count": 147,
    "prev": 0,
-   "delta": 146
+   "delta": 147
   },
   {
    "name": "정부 · 보건복지부",
@@ -198,9 +198,9 @@
   },
   {
    "name": "정부 · 정부 보도자료 (검색)",
-   "count": 18,
+   "count": 19,
    "prev": 27,
-   "delta": -9
+   "delta": -8
   },
   {
    "name": "국내 · 정부 발표",
@@ -254,7 +254,7 @@
   },
   {
    "word": "상급종합병원",
-   "count": 154,
+   "count": 155,
    "prev": 38,
    "status": "급증"
   },
@@ -278,7 +278,7 @@
   },
   {
    "word": "FDA",
-   "count": 127,
+   "count": 128,
    "prev": 114,
    "status": ""
   },
@@ -290,7 +290,7 @@
   },
   {
    "word": "구글",
-   "count": 96,
+   "count": 97,
    "prev": 54,
    "status": ""
   },
@@ -1446,6 +1446,17 @@
    "importance": 0
   },
   {
+   "title": "행정안전부, 2027년 AI·첨단기술 기반 국민 생명 안전망 구축에 예산 집중 투입",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JZDlsdDJNcndOcVdOTDNRcWxQZkFscXpmbHFTSEhhdTNMTEZVeWRqVlZLQnFGTnZnTTB3dWdLaTV3Z3ZOYWp5WkMyZ2JNUkRvTndRS3lwM0dkZ0FVSHFfMzA5bmhHcGQyQ3lXQjY1cHpCcFhF?oc=5",
+   "date": "2026-12-30",
+   "category": "정부 보도자료 (검색)",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "정부 보도자료 (검색)",
+   "importance": 0
+  },
+  {
    "title": "의료법 위반자에 대한 간호조무사 자격정지 공시송달",
    "link": "https://www.mohw.go.kr/board.es?mid=a10501010000&bid=0003&list_no=1493385&act=view",
    "date": "2026-12-30",
@@ -1723,17 +1734,6 @@
   {
    "title": "정은경 장관, 지역 정신건강 현장 찾아 공적 대응체계 점검",
    "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493175&act=view",
-   "date": "2026-12-23",
-   "category": "보건복지부",
-   "region": "정부",
-   "score": 0,
-   "similar_count": 0,
-   "source": "보건복지부",
-   "importance": 0
-  },
-  {
-   "title": "국립재활원 한시임기제 공무원[언어재활사] 경력경쟁채용시험 공고",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTWxIXy0tU2xLajJYRHdVczFXMldZNThfejNKMWIxQW05d2lRTGk0T2VWOS1vN3NpUWIxdWMtVUlUSjNIT0tWSW9oc3BRZDhtNW5nOUxYdWpkTzdOd2YxRHJYajY5VWRiMW5qTkY4cFNmWjVHcEtmSzF2Y1pZLTM2cWt3QkhrTTJYc3JNcGdoUGZVZHNjODMxdndSNA?oc=5",
    "date": "2026-12-23",
    "category": "보건복지부",
    "region": "정부",
