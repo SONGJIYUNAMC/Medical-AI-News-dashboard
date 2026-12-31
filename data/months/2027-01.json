@@ -1,22 +1,22 @@
 {
  "month": "2027-01",
- "generated_at": "2027-01-01T06:54:40.696416+09:00",
+ "generated_at": "2027-01-01T07:27:54.673175+09:00",
  "prev_month": "2026-12",
  "collected_days": 1,
  "first_day": "2027-01-01",
  "last_day": "2027-01-01",
- "total": 322,
+ "total": 338,
  "prev_total": 10169,
  "by_region": {
-  "국내": 135,
-  "일간지": 163,
+  "국내": 140,
+  "일간지": 174,
   "해외": 18,
   "정부": 6
  },
  "weekly": {
   "2026-W53": {
-   "국내": 135,
-   "일간지": 163,
+   "국내": 140,
+   "일간지": 174,
    "해외": 18,
    "정부": 6
   }
@@ -30,9 +30,15 @@
   },
   {
    "name": "일간지 · 동아일보",
-   "count": 28,
+   "count": 31,
    "prev": 525,
-   "delta": -497
+   "delta": -494
+  },
+  {
+   "name": "일간지 · 연합뉴스",
+   "count": 31,
+   "prev": 729,
+   "delta": -698
   },
   {
    "name": "일간지 · 조선일보",
@@ -41,16 +47,10 @@
    "delta": -548
   },
   {
-   "name": "일간지 · 연합뉴스",
-   "count": 26,
-   "prev": 729,
-   "delta": -703
-  },
-  {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 21,
+   "count": 25,
    "prev": 1271,
-   "delta": -1250
+   "delta": -1246
   },
   {
    "name": "일간지 · KBS",
@@ -66,21 +66,21 @@
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 17,
+   "count": 18,
    "prev": 655,
-   "delta": -638
+   "delta": -637
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 17,
+   "count": 18,
    "prev": 391,
-   "delta": -374
+   "delta": -373
   },
   {
    "name": "일간지 · 한국일보",
-   "count": 16,
+   "count": 17,
    "prev": 256,
-   "delta": -240
+   "delta": -239
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -96,9 +96,9 @@
   },
   {
    "name": "일간지 · 경향신문",
-   "count": 9,
+   "count": 10,
    "prev": 259,
-   "delta": -250
+   "delta": -249
   },
   {
    "name": "일간지 · SBS",
@@ -247,6 +247,18 @@
    "status": ""
   },
   {
+   "word": "루닛",
+   "count": 2,
+   "prev": 128,
+   "status": ""
+  },
+  {
+   "word": "뷰노",
+   "count": 2,
+   "prev": 44,
+   "status": ""
+  },
+  {
    "word": "FDA",
    "count": 2,
    "prev": 129,
@@ -262,18 +274,6 @@
    "word": "생명윤리",
    "count": 2,
    "prev": 15,
-   "status": ""
-  },
-  {
-   "word": "OECD",
-   "count": 2,
-   "prev": 3,
-   "status": ""
-  },
-  {
-   "word": "의료분쟁",
-   "count": 2,
-   "prev": 3,
    "status": ""
   }
  ],
@@ -301,6 +301,17 @@
    "importance": 39
   },
   {
+   "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
+   "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "date": "2026-12-31",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 7,
+   "similar_count": 7,
+   "source": "biz.chosun.com",
+   "importance": 24
+  },
+  {
    "title": "최경숙 병원약사회장 \"국민이 체감하는 환자 중심 전문약료 실현\"",
    "link": "https://www.medipana.com/news/articleView.html?idxno=425229",
    "date": "2027-01-01",
@@ -312,15 +323,15 @@
    "importance": 22
   },
   {
-   "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
-   "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "date": "2026-12-31",
-   "category": "국내 의료 AI 기업",
+   "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출...",
+   "link": "https://view.asiae.co.kr/article/2026123121095399708",
+   "date": "2027-01-01",
+   "category": "국내 정책·규제",
    "region": "국내",
-   "score": 7,
-   "similar_count": 6,
-   "source": "biz.chosun.com",
-   "importance": 22
+   "score": 14,
+   "similar_count": 4,
+   "source": "view.asiae.co.kr",
+   "importance": 25
   },
   {
    "title": "고신대복음병원, 에코델타시티 병원 부지 계약",
@@ -332,17 +343,6 @@
    "similar_count": 4,
    "source": "busan.com",
    "importance": 15
-  },
-  {
-   "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출...",
-   "link": "https://view.asiae.co.kr/article/2026123121095399708",
-   "date": "2027-01-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 14,
-   "similar_count": 3,
-   "source": "view.asiae.co.kr",
-   "importance": 23
   },
   {
    "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업으로 살고 싶은 남원 만...",
@@ -484,6 +484,28 @@
    "importance": 39
   },
   {
+   "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출...",
+   "link": "https://view.asiae.co.kr/article/2026123121095399708",
+   "date": "2027-01-01",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 14,
+   "similar_count": 4,
+   "source": "view.asiae.co.kr",
+   "importance": 25
+  },
+  {
+   "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
+   "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "date": "2026-12-31",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 7,
+   "similar_count": 7,
+   "source": "biz.chosun.com",
+   "importance": 24
+  },
+  {
    "title": "메디스비, 상급종합병원 5곳에 재활로봇 공급",
    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/ZQS2AIAQKVHH7OJUBFS7CYC4ZE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "date": "2026-12-31",
@@ -495,17 +517,6 @@
    "importance": 23
   },
   {
-   "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출...",
-   "link": "https://view.asiae.co.kr/article/2026123121095399708",
-   "date": "2027-01-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 14,
-   "similar_count": 3,
-   "source": "view.asiae.co.kr",
-   "importance": 23
-  },
-  {
    "title": "최경숙 병원약사회장 \"국민이 체감하는 환자 중심 전문약료 실현\"",
    "link": "https://www.medipana.com/news/articleView.html?idxno=425229",
    "date": "2027-01-01",
@@ -514,17 +525,6 @@
    "score": 7,
    "similar_count": 6,
    "source": "medipana.com",
-   "importance": 22
-  },
-  {
-   "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
-   "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "date": "2026-12-31",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 7,
-   "similar_count": 6,
-   "source": "biz.chosun.com",
    "importance": 22
   },
   {
@@ -706,6 +706,17 @@
    "importance": 6
   },
   {
+   "title": "AI for Clinical Trials: The 2026 Reference Guide",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFBLV2FuSE43bTdKU1FES1h1RnctYk9IY05aeklKYU03X3lpMnNnQnBMMElwZkJjVmVZOHZOX1VkWWdCZ09MOHprVVZGWXRNMHZrWFJUWW85OGhBakYxRUF1MEJvSktmRVpwV2FEcG1RajF2SHpTcW9DNEtCYmxZWktFak9Vd2xB?oc=5",
+   "date": "2026-12-31",
+   "category": "해외 정책·규제 (유럽·영국)",
+   "region": "해외",
+   "score": 2,
+   "similar_count": 0,
+   "source": "Brief IA",
+   "importance": 2
+  },
+  {
    "title": "Orlando Health is fending off an AI cyberattack. What does that mean?",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMk14cDlXM0JySnhITlBiT3ExWjFyMjRPdXRTME9HRllpWW84bFBKMzBiM2toelJPR0dPMkRILVUwcDZNZVhsSHRQVkpjZ05oRkpmX3lsbGF3QkFxeEgtbVZOb3ZjT2dkdnZVVzdNVFFhYUlzcU04aGdrRmJscEl5Y2hWSUMzekYzV0kwNTdlXzZxS0RuWDNjUzNmUVE?oc=5",
    "date": "2027-01-01",
@@ -836,17 +847,6 @@
    "similar_count": 0,
    "source": "아시아경제",
    "importance": 1
-  },
-  {
-   "title": "AI for Clinical Trials: The 2026 Reference Guide",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFBLV2FuSE43bTdKU1FES1h1RnctYk9IY05aeklKYU03X3lpMnNnQnBMMElwZkJjVmVZOHZOX1VkWWdCZ09MOHprVVZGWXRNMHZrWFJUWW85OGhBakYxRUF1MEJvSktmRVpwV2FEcG1RajF2SHpTcW9DNEtCYmxZWktFak9Vd2xB?oc=5",
-   "date": "2026-12-31",
-   "category": "해외 정책·규제 (유럽·영국)",
-   "region": "해외",
-   "score": 1,
-   "similar_count": 0,
-   "source": "Brief IA",
-   "importance": 1
   }
  ],
  "top_by_category": {
@@ -880,9 +880,44 @@
     "category": "국내 정책·규제",
     "region": "국내",
     "score": 14,
-    "similar_count": 3,
+    "similar_count": 4,
     "source": "view.asiae.co.kr",
-    "importance": 23
+    "importance": 25
+   }
+  ],
+  "국내 · 국내 의료 AI 기업": [
+   {
+    "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
+    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "date": "2026-12-31",
+    "category": "국내 의료 AI 기업",
+    "region": "국내",
+    "score": 7,
+    "similar_count": 7,
+    "source": "biz.chosun.com",
+    "importance": 24
+   },
+   {
+    "title": "라셀릭, ‘대한민국사회공헌대상’ 수상… AI·재생의학 연구 추진",
+    "link": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500181?wlog_tag3=naver",
+    "date": "2026-12-31",
+    "category": "국내 의료 AI 기업",
+    "region": "국내",
+    "score": 5,
+    "similar_count": 1,
+    "source": "seoul.co.kr",
+    "importance": 10
+   },
+   {
+    "title": "데이터센터 전력 수요 폭증…HD현대일렉트릭·LS ELECTRIC 주목하라",
+    "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519831",
+    "date": "2027-01-01",
+    "category": "국내 의료 AI 기업",
+    "region": "국내",
+    "score": 9,
+    "similar_count": 0,
+    "source": "pinpointnews.co.kr",
+    "importance": 9
    }
   ],
   "국내 · 국내 의료기관": [
@@ -918,41 +953,6 @@
     "similar_count": 0,
     "source": "medipana.com",
     "importance": 12
-   }
-  ],
-  "국내 · 국내 의료 AI 기업": [
-   {
-    "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
-    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "date": "2026-12-31",
-    "category": "국내 의료 AI 기업",
-    "region": "국내",
-    "score": 7,
-    "similar_count": 6,
-    "source": "biz.chosun.com",
-    "importance": 22
-   },
-   {
-    "title": "라셀릭, ‘대한민국사회공헌대상’ 수상… AI·재생의학 연구 추진",
-    "link": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500181?wlog_tag3=naver",
-    "date": "2026-12-31",
-    "category": "국내 의료 AI 기업",
-    "region": "국내",
-    "score": 5,
-    "similar_count": 1,
-    "source": "seoul.co.kr",
-    "importance": 10
-   },
-   {
-    "title": "AI 투자에 美 , 2%대 성장 유지",
-    "link": "https://www.hankyung.com/article/2026123127861",
-    "date": "2026-12-31",
-    "category": "국내 의료 AI 기업",
-    "region": "국내",
-    "score": 6,
-    "similar_count": 0,
-    "source": "hankyung.com",
-    "importance": 9
    }
   ],
   "일간지 · 동아일보": [
@@ -992,6 +992,17 @@
   ],
   "일간지 · 조선일보": [
    {
+    "title": "[신년사] 오유경 식약처장 “AI로 허가 단축…K바이오·뷰티·푸드 성장 지원”",
+    "link": "https://biz.chosun.com/science-chosun/bio/2027/01/01/HWJGLMZ6NBEARG7I6EKQJGLGPU/",
+    "date": "2027-01-01",
+    "category": "조선일보",
+    "region": "일간지",
+    "score": 8,
+    "similar_count": 0,
+    "source": "biz.chosun.com",
+    "importance": 11
+   },
+   {
     "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화”",
     "link": "https://www.chosun.com/economy/science/2026/12/31/GA2DKNZSMRSTQOBXGY3TIMJVGA/",
     "date": "2026-12-31",
@@ -1005,17 +1016,6 @@
    {
     "title": "김선동 ‘아마존 연구상’",
     "link": "https://biz.chosun.com/science-chosun/science/2027/01/01/HFRDMMTCGU2TMMJRHBRWGOBTGI/",
-    "date": "2027-01-01",
-    "category": "조선일보",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "biz.chosun.com",
-    "importance": 8
-   },
-   {
-    "title": "미지의 천체 찾고, 난치병 치료제 설계… AI가 ‘과학 시계’ 앞당긴다",
-    "link": "https://biz.chosun.com/science-chosun/science/2027/01/01/GNSDQMBVGJSTKOLEMM2GCN3DMQ/",
     "date": "2027-01-01",
     "category": "조선일보",
     "region": "일간지",
@@ -1183,10 +1183,10 @@
     "date": "2026-12-31",
     "category": "해외 정책·규제 (유럽·영국)",
     "region": "해외",
-    "score": 1,
+    "score": 2,
     "similar_count": 0,
     "source": "Brief IA",
-    "importance": 1
+    "importance": 2
    }
   ],
   "일간지 · SBS": [
@@ -1237,8 +1237,8 @@
     "importance": 8
    },
    {
-    "title": "“AI 시대, 이 능력 필수” 뇌과학자 정재승이 꼽은 유망 분야",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pcXR5R0tPZWtBMjd4ZDVrVUo2Vkx6T3piX3ZHRmhDdGFHUFMwMUhzVnF3azlJeWQ0ZjNuUnRpaDlpb2kycGh0c0xra2Z0aDQzRFVLdzZn?oc=5",
+    "title": "[AI기자의 News Briefing] 1월1일 오늘의 주요 뉴스를 전해 드립니다.",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wNl9NWHJjSWhnN1I4aUtOSERiV0JUZ25aMzl2VnZDLUFyOVo5X2ttT0FfanFnTEp6NUhWZzZtU2V6MTk1NVNjNDhMY0hCRDR1TlJWOEg5UVRxczFDWGgwVTNkOGJXTDUtX1E?oc=5",
     "date": "2027-01-01",
     "category": "중앙일보",
     "region": "일간지",
@@ -1248,8 +1248,8 @@
     "importance": 7
    },
    {
-    "title": "“세상에 없던 직무 만들어라”…AI가 바꾼 채용 판",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjWWt4dDJVeVJqYWhWM1hRSjM4OTVCWVE3R1BKWkJaRmhYY044UnpiQ1lsWFIxMUowNmZMVlUxVF9fS25KTDVUVS1rV3VjdC1rMXZDLW5B?oc=5",
+    "title": "“AI 시대, 이 능력 필수” 뇌과학자 정재승이 꼽은 유망 분야",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pcXR5R0tPZWtBMjd4ZDVrVUo2Vkx6T3piX3ZHRmhDdGFHUFMwMUhzVnF3azlJeWQ0ZjNuUnRpaDlpb2kycGh0c0xra2Z0aDQzRFVLdzZn?oc=5",
     "date": "2027-01-01",
     "category": "중앙일보",
     "region": "일간지",
