@@ -1,23 +1,23 @@
 {
  "month": "2027-01",
- "generated_at": "2027-01-02T07:46:07.525828+09:00",
+ "generated_at": "2027-01-02T08:36:51.003404+09:00",
  "prev_month": "2026-12",
  "collected_days": 2,
  "first_day": "2027-01-01",
  "last_day": "2027-01-02",
- "total": 622,
+ "total": 631,
  "prev_total": 10169,
  "by_region": {
-  "국내": 209,
-  "일간지": 376,
-  "해외": 31,
+  "국내": 211,
+  "일간지": 382,
+  "해외": 32,
   "정부": 6
  },
  "weekly": {
   "2026-W53": {
-   "국내": 209,
-   "일간지": 376,
-   "해외": 31,
+   "국내": 211,
+   "일간지": 382,
+   "해외": 32,
    "정부": 6
   }
  },
@@ -36,9 +36,9 @@
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 63,
+   "count": 64,
    "prev": 576,
-   "delta": -513
+   "delta": -512
   },
   {
    "name": "일간지 · 연합뉴스",
@@ -48,21 +48,21 @@
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 43,
+   "count": 46,
    "prev": 391,
-   "delta": -348
+   "delta": -345
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 38,
+   "count": 40,
    "prev": 1271,
-   "delta": -1233
+   "delta": -1231
   },
   {
    "name": "일간지 · KBS",
-   "count": 35,
+   "count": 36,
    "prev": 326,
-   "delta": -291
+   "delta": -290
   },
   {
    "name": "국내 · 국내 의료기관",
@@ -95,16 +95,16 @@
    "delta": -249
   },
   {
+   "name": "해외 · 해외 의료기관 AI 도입·운영",
+   "count": 18,
+   "prev": 418,
+   "delta": -400
+  },
+  {
    "name": "국내 · 해외 의료기관·정책·규제",
    "count": 17,
    "prev": 384,
    "delta": -367
-  },
-  {
-   "name": "해외 · 해외 의료기관 AI 도입·운영",
-   "count": 17,
-   "prev": 418,
-   "delta": -401
   },
   {
    "name": "일간지 · MBC",
@@ -120,9 +120,9 @@
   },
   {
    "name": "일간지 · 한겨레",
-   "count": 12,
+   "count": 13,
    "prev": 222,
-   "delta": -210
+   "delta": -209
   },
   {
    "name": "해외 · 해외 정책·규제 (미국)",
@@ -211,6 +211,12 @@
    "status": ""
   },
   {
+   "word": "신의료기술",
+   "count": 5,
+   "prev": 61,
+   "status": ""
+  },
+  {
    "word": "오픈AI",
    "count": 5,
    "prev": 85,
@@ -241,9 +247,9 @@
    "status": ""
   },
   {
-   "word": "신의료기술",
-   "count": 4,
-   "prev": 61,
+   "word": "뷰노",
+   "count": 3,
+   "prev": 44,
    "status": ""
   },
   {
@@ -274,12 +280,6 @@
    "word": "AI 기본법",
    "count": 2,
    "prev": 37,
-   "status": ""
-  },
-  {
-   "word": "디지털의료제품",
-   "count": 2,
-   "prev": 22,
    "status": ""
   }
  ],
@@ -822,6 +822,17 @@
    "importance": 1
   },
   {
+   "title": "As medical leaders step up on digital health and AI, community engagement is critical",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHZfQ3FmbDBrTVVXVHgzNlVkM2UwRTM4cHFFWjl6NlpRQzI5cjRtU3pDMFNwcF91MGJubG5HV09hbEJFVU01aU5lZ0swcmtEai1QQjY2Tlh5ZllpdU9wY1YxN3lkS0hyWUlkNTZFMWk0c19HVFZCTzk3NHBLX0Q0dDdhbTRLU1BIUUVLRnFadFJEOFFQSkhVNVYyT0xCMmhnZEt4OEJQUDFfTGVSLThrbA?oc=5",
+   "date": "2027-01-01",
+   "category": "해외 의료기관 AI 도입·운영",
+   "region": "해외",
+   "score": 1,
+   "similar_count": 0,
+   "source": "Croakey Health Media",
+   "importance": 1
+  },
+  {
    "title": "What can hospitals teach artificial intelligence?",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JKZzE2OUZhU3J4WmpkNnlwLUFRRkVpT0gzZFJRSngxc3AwU0sxOGNJNTZMUVBMckwxRTVTbXRrU2czdy00anZsc0lSaFFCa2FOc3pKVkFQTl95OTBYRHVyQms2OGtMVjFNWTJ5RHItX1B6cWlGZmtKSlpfeFVNUDhJMUluNVIxVkc1MnpfdkpSaEY2UXQzYmx1ZXNwY3BMc2FqYWdETHBRZ1RNd0HSAbQBQVVfeXFMUF85RDM1RnZ1Nm9DcVFIb3d0dnRMQVd0T2xzUG1iOWJaY0hTUDZid2hYOW13R0VZMWVfNHdvRWlwbTVLakY4X2xkTkxqNjRhT0FIOF9rWk96Wl9GRmVXbkowZURiZHYxdDA3UUM1bmZ1M29ud3VOTEU4d0dFdHcxb1NxZE1aRWp1Vy1BMkZQSUV1RHNuN2xmMl80RmR2VzdtU0RPbkNtaEM4Y3dtS09DY1lwRDBC?oc=5",
    "date": "2027-01-01",
@@ -841,17 +852,6 @@
    "score": 1,
    "similar_count": 0,
    "source": "Tampa Bay Times",
-   "importance": 1
-  },
-  {
-   "title": "AI in Healthcare: Why Internet Governance Matters as Much as Medical Innovation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONi11d01CTF9pc1p1aWdKWS1WMS1OY0hSRE5IWFMyR2ZQLUM1cXpmRjlDSGlIRlNjay1HVmxaSHRHSFRoM25udHdHbHRSdVJ0ZW81S1RyUTBJMVNLRVRTeGdZOEZ1TjJLRG9MMFBBM1NTcXQwTjItUHE2WEpidVduYjdfMmVka3B3NXo4XzItNng5NXlmcF8yYlk1V2h3RXVpSWcxNmF3YmI?oc=5",
-   "date": "2027-01-01",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 1,
-   "similar_count": 0,
-   "source": "CircleID",
    "importance": 1
   }
  ],
@@ -1230,8 +1230,8 @@
     "importance": 8
    },
    {
-    "title": "AI가 일할수록 폰·노트북값 뛴다…현실이 된 ‘칩플레이션’ [트랜D]",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzaDBMN3NvaVVuajJFNHl1QTYwOUwzeWtPRjVnMVQzZUM4V3BMMUg1dGRnNTRuTXhQZkxPazB1eFNobG9qTFpLM0NvMzVxWXBlWDJIX0x3?oc=5",
+    "title": "미·중 AI 경쟁에 양다리 걸쳤다…젠슨 황도 “선구적인 AI국” 추켜세운 이 나라",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZzZkeWZHem5YSXV0Q2J4X3NhWVFZYWc2aG1mWmk1Q01oSWhISnhoMjFwSlUwVEdYeGlhUWY5Sm92eF9kYzBVeXhGRFFyU0R2VVR3TU1B?oc=5",
     "date": "2027-01-02",
     "category": "중앙일보",
     "region": "일간지",
@@ -1372,6 +1372,17 @@
   ],
   "일간지 · 한겨레": [
    {
+    "title": "AI 비서 춘추전국시대…2027 최후의 승자는 누구일까",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14QTc4U1BfaGZvSjd2WURNLThnLWpDeWk1T21SUDQtVmdfcUkzUnhOdEFxRWs1VzdJUE1NdG0tVExOdnJiRWNtSXhlMVZXT2lRWEFhTGlWT2tMNGVxLUh2dg?oc=5",
+    "date": "2027-01-02",
+    "category": "한겨레",
+    "region": "일간지",
+    "score": 4,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 7
+   },
+   {
     "title": "‘세무사 수석’ 연인이 ‘AI 커닝’ 도왔나…“부정행위 인식”",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDJpZWxJMEpDVE5sWDVTUjFMclJkT1VCcVByVXZZTXJVc2JGOTJzUjFoU3lVQzAySnhXOEIwR0VFYktONW9FUVRqbUkzMl9XYmhSalhfVGhveklNMnFEeVhVeWE0RzdTc3FrUmpxNkRsQQ?oc=5",
     "date": "2027-01-01",
@@ -1385,17 +1396,6 @@
    {
     "title": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
-    "date": "2027-01-01",
-    "category": "한겨레",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   },
-   {
-    "title": "학생 건강검진, 3월부터 원하는 병원서 받는다",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3SjRVaFlHcHE2TEpBYU13YjlibHQ0bzZORVk3M0ZNa2FRSVlIaDdyaTN1WFAzTExuQy1GTUwyLUluLTQ5QnhraXBob3J1R2FuZjdaeU9VSzlIUkIzU2JMUEtWWExyMkxCdXc?oc=5",
     "date": "2027-01-01",
     "category": "한겨레",
     "region": "일간지",

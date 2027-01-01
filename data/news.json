@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T07:43:00.170370+09:00",
+  "generated_at": "2027-01-02T08:33:41.546221+09:00",
   "window_hours": 26,
-  "count": 104,
-  "filtered_out": 1227,
-  "filtered_off_topic": 70,
-  "merged_similar": 34,
+  "count": 92,
+  "filtered_out": 1133,
+  "filtered_off_topic": 43,
+  "merged_similar": 27,
   "category_order": [
     "국내 정책·규제",
     "국내 의료기관",
@@ -31,13 +31,13 @@
       "score": 14,
       "query": "디지털의료제품",
       "source_type": "major",
-      "similar_count": 6,
+      "similar_count": 5,
       "similar_sources": [
         "gokorea.kr",
-        "kpanews.co.kr",
         "medicaltimes.com",
         "mydaily.co.kr",
-        "pinpointnews.co.kr"
+        "pinpointnews.co.kr",
+        "ziksir.com"
       ]
     },
     {
@@ -105,6 +105,26 @@
       ]
     },
     {
+      "title": "뷰노, '제한된 심전도' AI 분석 美 특허 잇따라 확보…딥카스 의존도 낮...",
+      "summary": "뷰노가 제한된 심전도 신호를 인공지능(AI)으로 분석하는 기술의 미국 특허권을 잇달아 확보했다. 휴대용... 딥카스는 신의료기술평가에서 안전성과 유효성을 인정받지 못하면 국내 의료기관 사용과 관련 매출이...",
+      "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71157",
+      "originallink": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71157",
+      "pubDate": "2027-01-02T08:00:00+09:00",
+      "queries": [
+        "신의료기술평가 AI",
+        "의료 AI 수가",
+        "뷰노",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 10,
+      "query": "신의료기술평가 AI",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "가속노화 원인 찾는 ‘명의’, 혈관·AI 심전도·콩팥 장기 나이 검사 소...",
       "summary": "분당서울대병원 노인병내과 김광일 교수와 함께 장기별 사례와 검사법을 짚어보는 구성이다.김광일 교수는... 돌아왔다.AI 심전도 받은 50대 또래 여성 둘두 번째 파트의 제목은 ‘이제는 심전도로 심장 나이를 알 수 있다?...",
       "link": "https://www.wikitree.co.kr/articles/1187962",
@@ -167,77 +187,6 @@
       "score": 10,
       "query": "의료 AI 지원사업",
       "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "10분 걸리던 분석도 5초 만에…AI가 바꾸는 한국의료 지형도",
-      "summary": "복지부와 한국보건의료정보원은 지난해 11월 '보건의료데이터 활용 가이드라인'을 전면 개정해 행정서류를... 상반기 의료 AI 윤리·보안 가이드라인을 마련하고 의료 AI 데이터 협의체를 구성하며, 하반기에는 가명...",
-      "link": "https://n.news.naver.com/mnews/article/421/0009375876?sid=105",
-      "originallink": "https://www.news1.kr/bio/general/6404773",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 데이터 가명정보",
-        "서울아산병원 AI",
-        "병원 생성형 AI",
-        "의료 AI 환자안전",
-        "의료 AI 보안",
-        "의료 AI 책임",
-        "의료 데이터 개인정보",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 10,
-      "query": "의료 데이터 가명정보",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[2027 신년특집] 진료는 AI와 함께하는데...법적 책임은 의사 몫?",
-      "summary": "의료사고 원인 밝혀야 하는데...영업비밀에 가로막힌 알고리즘 디지털의료제품법과 인공지능기본법 등 관련 법률이 마련됐지만 사고 발생 이후 책임을 가리는 과정에는 여전히 법적 사각지대가 존재한다. 대표적인...",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019876",
-      "originallink": "https://www.bosa.co.kr/news/articleView.html?idxno=3019876",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "디지털의료제품",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 책임",
-        "의료 데이터 개인정보",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 10,
-      "query": "디지털의료제품",
-      "source_type": "medical",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[2027 신년특집] AI로 입원 막은 병원, 그 성과는 누가 보상하나",
-      "summary": "의료 AI가 환자에게 어떤 도움을 주는지 인허가 단계에서 모두 확인하기 어려운 만큼 신의료기술평가와 건강보험 급여 등재 절차도 긴밀히 연계할 필요가 있다고 봤다. 안전성을 전제로 실제 진료 과정에서 근거를 쌓고...",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019858",
-      "originallink": "https://www.bosa.co.kr/news/articleView.html?idxno=3019858",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "신의료기술평가 AI",
-        "의료 AI 수가",
-        "의료 AI 지원사업",
-        "병원 생성형 AI",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 보안",
-        "의료 AI 책임",
-        "의료 데이터 개인정보",
-        "의료 AI 논문",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 10,
-      "query": "신의료기술평가 AI",
-      "source_type": "medical",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -401,6 +350,23 @@
       ]
     },
     {
+      "title": "셀트리온, 스테키마 'AI 제형' 국내 허가…라인업 다변화로 점유율↑",
+      "summary": "셀트리온은 식품의약품안전처로부터 스테키마의 오토인젝터(Auto Injector·자동주사제, 이하 AI) 제형에 대한... 90mg에 AI 90mg이 추가돼 총 4종으로 늘어났으며, 의료진이 환자의 특성과 치료 환경에 맞춰 선택할 수 있는...",
+      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
+      "originallink": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
+      "pubDate": "2027-01-01T13:28:00+09:00",
+      "queries": [
+        "의료 AI 환자안전",
+        "의료 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 8,
+      "query": "의료 AI 환자안전",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
       "summary": "올해 구조전환 지원사업의 전체 성과지원 규모는 약 9000억 원이다. 다만 2028년 이후 탈락 의료기관에 대한... 강릉은 천연물바이오 국가산업단지 조성과 연구·산업화 기반 구축을 추진하고 있으며 동해와 삼척은 AI...",
       "link": "https://n.news.naver.com/mnews/article/421/0009376342?sid=102",
@@ -496,22 +462,6 @@
       "similar_sources": []
     },
     {
-      "title": "셀트리온, 스테키마 'AI 제형' 국내 허가…라인업 다변화로 점유율↑",
-      "summary": "셀트리온은 식품의약품안전처로부터 스테키마의 오토인젝터(Auto Injector·자동주사제, 이하 AI) 제형에 대한... 90mg에 AI 90mg이 추가돼 총 4종으로 늘어났으며, 의료진이 환자의 특성과 치료 환경에 맞춰 선택할 수 있는...",
-      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
-      "originallink": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
-      "pubDate": "2027-01-01T13:28:00+09:00",
-      "queries": [
-        "의료 AI 환자안전"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "식약처 오유경 처장 \"빈틈없는 안심, 함께하는 안전, 막힘없는 성장\"",
       "summary": "식약처는 AI 에이전트 모니터링 센터를 구축해 모든 식의약 제품의 온라인 부당 광고를 실시간으로 감시하는 디지털 안전망을 만들 계획이다. AI 기반 오남용 통합감시체계를 본격 운영해 의료용 마약류의 이상징후를 즉각...",
       "link": "https://www.medigatenews.com/news/539734660",
@@ -574,115 +524,6 @@
       "source_type": "medical",
       "similar_count": 0,
       "similar_sources": []
-    },
-    {
-      "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업으로 살고 싶은 남원 만...",
-      "summary": "8년간의 지역 숙원이었던 국립의학전문대학원 설립과 남원의료원 국립병원 전환이 확정되며 공공의료... 피지컬 AI·그린바이오 등 미래산업 육성과 기업 유치, 스마트농업 혁신으로 양질의 일자리를 창출하겠습니다....",
-      "link": "https://n.news.naver.com/mnews/article/421/0009375953?sid=102",
-      "originallink": "https://www.news1.kr/local/jeonbuk/6404209",
-      "pubDate": "2027-01-01T06:01:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 4,
-      "similar_sources": [
-        "eroun.net",
-        "hansbiz.co.kr",
-        "newsfreezone.co.kr",
-        "newspim.com"
-      ]
-    },
-    {
-      "title": "\"붉은 양의 해 2027년 정미년(丁未年), 변화·결실 이뤄지길\"",
-      "summary": "완결적 의료체계 구축을 본격화하는 한편, 지역·필수·공공의료 특별회계 신설, 수가 보상을 통한 중증·응급... 또한 국립한의보건의료AI센터 건립을 위한 국가예산이 확정되는 등 첨단 과학기술을 접목한 한의약을 통해...",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=425226",
-      "originallink": "https://www.medipana.com/news/articleView.html?idxno=425226",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI 지원사업",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 수가",
-      "source_type": "medical",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[2027 신년특집] AI와 공존하는 의사, 의료 전문직의 미래",
-      "summary": "이때 촬영 범위에 함께 들어온 폐 아래쪽의 작은 결절을 AI가 표시해 주면 의사가 놓치기 쉬운 부위까지 다시 살필 수 있다. 흉부 엑스선 촬영 건수가 많은 의료기관에서 시급한 판독이 필요한 영상을 먼저 추려내거나...",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019888",
-      "originallink": "https://www.bosa.co.kr/news/articleView.html?idxno=3019888",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "병원 생성형 AI",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 보안",
-        "의료 AI 책임",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 수가",
-      "source_type": "medical",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "홍승권 심평원장 “환자 치료 성과 중심으로 심사ㆍ평가 혁신” [신년사...",
-      "summary": "필수ㆍ중증의료 보상 강화⋯건보 지속 가능성 확보 AIㆍ빅데이터 활용해 심사 정확도 제고... 의료서비스의 안전성과 효과성, 치료 성과를 충실히 반영하고 환자의 중증도와 의료현장 특성을 고려해 우수한 진료가...",
-      "link": "https://www.etoday.co.kr/news/view/2667370",
-      "originallink": "https://www.etoday.co.kr/news/view/2667370",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "의료 AI 책임",
-        "의료 데이터 개인정보",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "최경숙 병원약사회장 \"국민이 체감하는 환자 중심 전문약료 실현\"",
-      "summary": "(ASP) ▲의료기관 마약류 안전관리 체계 강화 ▲병원약사 인력 기준 개선 ▲약제수가 현실화 ▲국가전문약사제도의 안정적 정착 등을 제시했다. 특히 AI와 디지털 혁신을 병원약사의 역할을 발전시킬 새로운 기회로...",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=425229",
-      "originallink": "https://www.medipana.com/news/articleView.html?idxno=425229",
-      "pubDate": "2027-01-01T05:50:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI 환자안전",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 7,
-      "query": "의료 AI 수가",
-      "source_type": "medical",
-      "similar_count": 3,
-      "similar_sources": [
-        "kpanews.co.kr",
-        "pharmnews.com",
-        "yakup.com"
-      ]
     },
     {
       "title": "입법조사처, 수술ㆍ마취 시행 의원에 중대 환자안전사고 보고 의무화 제...",
@@ -858,6 +699,27 @@
       "similar_sources": []
     },
     {
+      "title": "남원시, 공공의료·미래산업 앞세워 미래 성장동력 키운다",
+      "summary": "국립유소년 스포츠 콤플렉스와 경찰수련원 건립에도 속도를 내 지역의 교육·의료·체육 인프라를 확충할 계획이다. 산업 분야에서는 피지컬 AI와 그린바이오를 중심으로 미래산업 생태계를 육성하고 기업 유치와...",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726943",
+      "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726943",
+      "pubDate": "2027-01-01T10:50:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 정책·규제",
+      "score": 6,
+      "query": "의료 AI 기업",
+      "source_type": "other",
+      "similar_count": 2,
+      "similar_sources": [
+        "eroun.net",
+        "hansbiz.co.kr"
+      ]
+    },
+    {
       "title": "[신년사] 김택우 의협 회장 \"입법폭주 멈춰라…7대 의료악법 저지 총력...",
       "summary": "이 밖에 의원급 의료기관의 수가 현실화, 군의관·공중보건의사 복무기간 단축, 노인외래정액제 현실화 등을... 지난해 7월 코로나19 이후 7년 만에 대면으로 개최된 제43차 종합학술대회에는 1300여 명이 참석해 인공지능(AI)...",
       "link": "https://n.news.naver.com/mnews/article/076/0004480139?sid=103",
@@ -893,24 +755,6 @@
       "similar_sources": [
         "econonews.co.kr"
       ]
-    },
-    {
-      "title": "2027년 건강보험심사평가원장 신년사",
-      "summary": "변화하는 환경에 한발 앞서 대응하고, 데이터와 인공지능(AI)을 적극 활용해 의료서비스의 질을... 치료를 통해 환자의 건강과 삶의 질이 얼마나 나아졌는지, 의료서비스가 얼마나 안전하고 효과적으로 제공되었는지를...",
-      "link": "https://www.pharmnews.com/news/articleView.html?idxno=309390",
-      "originallink": "https://www.pharmnews.com/news/articleView.html?idxno=309390",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "의료 AI 책임",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 6,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
     },
     {
       "title": "\"빨래 개 줘\" 시켰더니 내가 선생님?…로봇이 집안일 어려워하는 이유",
@@ -962,6 +806,25 @@
       "score": 5,
       "query": "서울대병원 AI",
       "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "첫째 맞이 1천만원, 청년저축 5년뒤 2배..강원 새해 정책 개선 54개",
+      "summary": "강원일자리정보망에는 AI 기반 채용공고 분석서비스를 도입해 구직자가 채용공고 요약, 필수·우대조건... 청년월세 지원사업을 추진한다. 원주세브란스기독병원 거점외상센터 운영과 강원대학교병원 권역응급의료...",
+      "link": "https://n.news.naver.com/mnews/article/016/0002744184?sid=102",
+      "originallink": "https://biz.heraldcorp.com/article/10985918?ref=naver",
+      "pubDate": "2027-01-01T10:26:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "세브란스 AI",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 5,
+      "query": "의료 AI 지원사업",
+      "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -1144,24 +1007,6 @@
       "similar_sources": []
     },
     {
-      "title": "첫째 맞이 1천만원, 청년저축 5년뒤 2배..강원 새해 정책 개선 54개",
-      "summary": "강원일자리정보망에는 AI 기반 채용공고 분석서비스를 도입해 구직자가 채용공고 요약, 필수·우대조건... 청년월세 지원사업을 추진한다. 원주세브란스기독병원 거점외상센터 운영과 강원대학교병원 권역응급의료...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002744184?sid=102",
-      "originallink": "https://biz.heraldcorp.com/article/10985918?ref=naver",
-      "pubDate": "2027-01-01T10:26:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "세브란스 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료기관",
-      "score": 4,
-      "query": "의료 AI 지원사업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "[민경중의 CES 역사와 미래](5) CES를 바꾼 초대받지 않은 손님",
       "summary": "대형 병원들이 수익성을 걱정해 꺼릴 때 방역의 최전선에 있던 명지병원이 내린 결정은 신의 한 수가... 작년 10월에는 서울 총회에서 AI를 산업 기술이 아니라 환자 안전·존엄과 의료 접근 형평성의 문제로...",
       "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83576",
@@ -1266,66 +1111,6 @@
       "score": 4,
       "query": "의료 AI 기업",
       "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[신년사] “현장의 목소리로 세우는 의료기기산업의 정당한 가치”",
-      "summary": "이를 바탕으로 올해와 내년까지 이어지는 수가 조정에서 합리적이고 적정한 결과를 이끌어 내겠습니다.의료 인공지능(AI)은 중요한 갈림길에 섰습니다. 정부는 올해 1분기를 목표로 건강보험 정식등재 방안을 추진하고...",
-      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337232",
-      "originallink": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337232",
-      "pubDate": "2027-01-01T06:20:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 보안",
-        "의료 AI 책임",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 수가",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "정은경 “2027년 153조원 투입…아동기본수당·간병 급여화 시범사업 본...",
-      "summary": "정 장관은 “올해부터 18세가 된 청년에게 국가가 국민연금 첫 보험료를 지원하는 사업을 도입하고, 군 복무... 적극 지원하며, 복지·돌봄·응급의료 현장 전반에 AI 기술을 접목하는 ‘보건복지 AX 대전환’을 가속화해...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002744119?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10985834?ref=naver",
-      "pubDate": "2027-01-01T06:10:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "의료 AI 책임",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 지원사업",
-      "source_type": "major",
-      "similar_count": 1,
-      "similar_sources": [
-        "etoday.co.kr"
-      ]
-    },
-    {
-      "title": "2027년 보건의약계 화두 '제도 개선'…약가·필수의료·직역 갈등 분수령",
-      "summary": "방문진료와 재택의료, 지역사회 통합돌봄사업에서 한의사의 참여를 확대하고 국립한의보건의료AI센터... 유 회장은 필수의료를 살리기 위해서는 의료현장의 현실을 반영한 적정 보상과 합리적인 수가체계가 반드시...",
-      "link": "https://www.pharmstoday.com/news/articleView.html?idxno=541521",
-      "originallink": "https://www.pharmstoday.com/news/articleView.html?idxno=541521",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 수가",
-      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -1756,52 +1541,18 @@
       "similar_sources": []
     },
     {
-      "title": "[2027 신년사] 전진선 양평군수, 군립병원 설립·그린테크 밸리 조성 추...",
-      "summary": "공공의료 기반 확충을 위해 응급의료체계를 갖춘 양평군립병원 설립 준비를 전담팀 중심으로 본격화한다. 양평 추모문화공원 조성은 주민지원 방안을 구체화해 추진한다. 어르신 AI돌봄시스템 24 구축과 목욕·미용 바우처...",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3462494",
-      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3462494",
-      "pubDate": "2027-01-01T07:02:00+09:00",
+      "title": "[기자수첩] 김주영 의원, 노동정치의 한계",
+      "summary": "그린벨트 해제와 도시첨단산업단지 조성, AI·바이오 기업 유치가 주요 공약에 담겨 있었고 걸포북변역... 기업 유치를 위한 그린벨트 해제 문제를 정부와 얼마나 협의했으며 풍무역세권 대학병원을 활용한 의료·바이오...",
+      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=671105",
+      "originallink": "https://www.kfenews.co.kr/news/articleView.html?idxno=671105",
+      "pubDate": "2027-01-02T07:54:00+09:00",
       "queries": [
-        "의료 AI 책임",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 2,
-      "query": "의료 AI 책임",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[2027 글로벌 캘린더] 美 새 의회 출범부터…시진핑 4연임 도전까지",
-      "summary": "민주당은 건강보험개혁법(ACA·오바마케어) 보조금 복원, 의료 보전 삭감 철회 등을 집권 초기에 밀어붙일... 중국 등 미국의 경쟁국에 대한 첨단 인공지능(AI) 반도체 수출을 금지하는 '수출통제 현대화법(ECMA)'은 오는 2일...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014418683?sid=104",
-      "originallink": "https://www.newsis.com/view/NISX20261229_0003927465",
-      "pubDate": "2027-01-01T06:30:00+09:00",
-      "queries": [
+        "의료 AI 기업",
         "의료 AI"
       ],
-      "category": "해외 의료기관·정책·규제",
-      "score": 2,
-      "query": "의료 AI",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[신년사] \"9만 약사회원이 함께 만든 변화, 체감하는 성과로 완성\"",
-      "summary": "기반 수가 개발과 전문약사제도 정착, AI를 통한 다제약물관리 실용화 등을 통해 약사의 새로운 미래를... 정미년(丁未年) 새해, 대한약사회는 약사의 전문성과 국민 건강을 지키는 필수 보건의료인으로서의 자긍심을...",
-      "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337153",
-      "originallink": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337153",
-      "pubDate": "2027-01-01T06:00:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 2,
-      "query": "의료 AI 수가",
+      "category": "국내 의료 AI 기업",
+      "score": 1,
+      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
@@ -1909,6 +1660,23 @@
       "similar_sources": []
     },
     {
+      "title": "[2027 신년사] 전진선 양평군수, 군립병원 설립·그린테크 밸리 조성 추...",
+      "summary": "공공의료 기반 확충을 위해 응급의료체계를 갖춘 양평군립병원 설립 준비를 전담팀 중심으로 본격화한다. 양평 추모문화공원 조성은 주민지원 방안을 구체화해 추진한다. 어르신 AI돌봄시스템 24 구축과 목욕·미용 바우처...",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3462494",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3462494",
+      "pubDate": "2027-01-01T07:02:00+09:00",
+      "queries": [
+        "의료 AI 책임",
+        "병원 AI"
+      ],
+      "category": "AI 거버넌스·보안",
+      "score": 1,
+      "query": "의료 AI 책임",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "[달라지는 금융정책] ② 실손보험료 9.2% 인상…놓친 보험금 한 눈에 조...",
       "summary": "[AI 인포그래픽 = 이윤애 기자] 세대별로는 1세대 실손보험이 평균 8%대, 2~4세대 실손보험은 각각 평균 9%대... 오는 5월 27일부터는 대통령령으로 정하는 보건의료기관 개설자의 의료사고 배상책임보험 또는 공제 가입이...",
       "link": "https://www.newspim.com/news/view/20261231000649",
@@ -1936,22 +1704,6 @@
       "category": "AI 거버넌스·보안",
       "score": 0,
       "query": "의료 AI 책임",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "이재용 신년 사장단 만찬 2일… 삼성 CES 2027서 휴머노이드 첫 공개",
-      "summary": "로봇과 AI 데이터센터 냉난방공조(HVAC), 메드텍(의료기술) 등 미래 성장 사업이 거론될 것으로 보고... 메드텍은 삼성메디슨의 프랑스 초음파 AI 기업 소니오(2024년), 미국 디지털 헬스케어 플랫폼 젤스(2025년) 인수에...",
-      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089597",
-      "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089597",
-      "pubDate": "2027-01-01T10:10:00+09:00",
-      "queries": [
-        "의료 AI 기업"
-      ],
-      "category": "국내 의료 AI 기업",
-      "score": 0,
-      "query": "의료 AI 기업",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
