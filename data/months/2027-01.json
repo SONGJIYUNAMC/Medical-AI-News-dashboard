@@ -1,56 +1,74 @@
 {
  "month": "2027-01",
- "generated_at": "2027-01-01T09:25:26.802312+09:00",
+ "generated_at": "2027-01-01T10:58:22.896829+09:00",
  "prev_month": "2026-12",
  "collected_days": 1,
  "first_day": "2027-01-01",
  "last_day": "2027-01-01",
- "total": 375,
+ "total": 424,
  "prev_total": 10169,
  "by_region": {
-  "국내": 152,
-  "일간지": 195,
-  "해외": 22,
+  "국내": 166,
+  "일간지": 229,
+  "해외": 23,
   "정부": 6
  },
  "weekly": {
   "2026-W53": {
-   "국내": 152,
-   "일간지": 195,
-   "해외": 22,
+   "국내": 166,
+   "일간지": 229,
+   "해외": 23,
    "정부": 6
   }
  },
  "categories": [
   {
    "name": "국내 · 국내 정책·규제",
-   "count": 71,
+   "count": 77,
    "prev": 1644,
-   "delta": -1573
-  },
-  {
-   "name": "일간지 · 동아일보",
-   "count": 36,
-   "prev": 525,
-   "delta": -489
+   "delta": -1567
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 36,
+   "count": 42,
    "prev": 729,
-   "delta": -693
+   "delta": -687
+  },
+  {
+   "name": "일간지 · 동아일보",
+   "count": 40,
+   "prev": 525,
+   "delta": -485
   },
   {
    "name": "일간지 · 조선일보",
-   "count": 32,
+   "count": 39,
    "prev": 576,
-   "delta": -544
+   "delta": -537
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 26,
+   "count": 27,
    "prev": 1271,
-   "delta": -1245
+   "delta": -1244
+  },
+  {
+   "name": "국내 · 국내 의료기관",
+   "count": 25,
+   "prev": 761,
+   "delta": -736
+  },
+  {
+   "name": "일간지 · 중앙일보",
+   "count": 24,
+   "prev": 391,
+   "delta": -367
+  },
+  {
+   "name": "일간지 · KBS",
+   "count": 23,
+   "prev": 326,
+   "delta": -303
   },
   {
    "name": "국내 · AI 거버넌스·보안",
@@ -59,28 +77,16 @@
    "delta": -633
   },
   {
-   "name": "일간지 · KBS",
-   "count": 21,
-   "prev": 326,
-   "delta": -305
-  },
-  {
-   "name": "국내 · 국내 의료기관",
-   "count": 20,
-   "prev": 761,
-   "delta": -741
-  },
-  {
-   "name": "일간지 · 중앙일보",
-   "count": 20,
-   "prev": 391,
-   "delta": -371
-  },
-  {
    "name": "일간지 · 한국일보",
-   "count": 17,
+   "count": 20,
    "prev": 256,
-   "delta": -239
+   "delta": -236
+  },
+  {
+   "name": "일간지 · 경향신문",
+   "count": 14,
+   "prev": 259,
+   "delta": -245
   },
   {
    "name": "해외 · 해외 의료기관 AI 도입·운영",
@@ -90,21 +96,21 @@
   },
   {
    "name": "국내 · 해외 의료기관·정책·규제",
-   "count": 10,
+   "count": 12,
    "prev": 384,
-   "delta": -374
-  },
-  {
-   "name": "일간지 · 경향신문",
-   "count": 10,
-   "prev": 259,
-   "delta": -249
+   "delta": -372
   },
   {
    "name": "일간지 · SBS",
-   "count": 8,
+   "count": 9,
    "prev": 271,
-   "delta": -263
+   "delta": -262
+  },
+  {
+   "name": "일간지 · 한겨레",
+   "count": 7,
+   "prev": 222,
+   "delta": -215
   },
   {
    "name": "일간지 · JTBC",
@@ -113,10 +119,10 @@
    "delta": -188
   },
   {
-   "name": "일간지 · 한겨레",
+   "name": "일간지 · MBC",
    "count": 5,
-   "prev": 222,
-   "delta": -217
+   "prev": 149,
+   "delta": -144
   },
   {
    "name": "정부 · 보건복지부",
@@ -125,28 +131,22 @@
    "delta": -132
   },
   {
-   "name": "일간지 · MBC",
-   "count": 4,
-   "prev": 149,
-   "delta": -145
-  },
-  {
    "name": "해외 · 해외 정책·규제 (미국)",
    "count": 4,
    "prev": 305,
    "delta": -301
   },
   {
+   "name": "해외 · 해외 연구·학술",
+   "count": 4,
+   "prev": 121,
+   "delta": -117
+  },
+  {
    "name": "국내 · 학술·연구·행사",
    "count": 3,
    "prev": 348,
    "delta": -345
-  },
-  {
-   "name": "해외 · 해외 연구·학술",
-   "count": 3,
-   "prev": 121,
-   "delta": -118
   },
   {
    "name": "해외 · 해외 정책·규제 (유럽·영국)",
@@ -163,27 +163,39 @@
  ],
  "keywords": [
   {
+   "word": "식약처",
+   "count": 18,
+   "prev": 316,
+   "status": ""
+  },
+  {
    "word": "보건복지부",
    "count": 18,
    "prev": 408,
    "status": ""
   },
   {
-   "word": "식약처",
-   "count": 17,
-   "prev": 316,
-   "status": ""
-  },
-  {
    "word": "서울대병원",
-   "count": 10,
+   "count": 12,
    "prev": 256,
    "status": ""
   },
   {
+   "word": "아산병원",
+   "count": 8,
+   "prev": 137,
+   "status": ""
+  },
+  {
    "word": "상급종합병원",
-   "count": 6,
+   "count": 7,
    "prev": 156,
+   "status": ""
+  },
+  {
+   "word": "구글",
+   "count": 6,
+   "prev": 102,
    "status": ""
   },
   {
@@ -193,33 +205,27 @@
    "status": ""
   },
   {
-   "word": "구글",
+   "word": "오픈AI",
    "count": 5,
-   "prev": 102,
+   "prev": 85,
+   "status": ""
+  },
+  {
+   "word": "과기정통부",
+   "count": 5,
+   "prev": 137,
+   "status": ""
+  },
+  {
+   "word": "삼성서울병원",
+   "count": 4,
+   "prev": 72,
    "status": ""
   },
   {
    "word": "신의료기술",
    "count": 4,
    "prev": 61,
-   "status": ""
-  },
-  {
-   "word": "오픈AI",
-   "count": 4,
-   "prev": 85,
-   "status": ""
-  },
-  {
-   "word": "과기정통부",
-   "count": 4,
-   "prev": 137,
-   "status": ""
-  },
-  {
-   "word": "아산병원",
-   "count": 3,
-   "prev": 137,
    "status": ""
   },
   {
@@ -232,6 +238,12 @@
    "word": "분당서울대",
    "count": 2,
    "prev": 80,
+   "status": ""
+  },
+  {
+   "word": "세브란스",
+   "count": 2,
+   "prev": 124,
    "status": ""
   },
   {
@@ -269,18 +281,6 @@
    "count": 2,
    "prev": 129,
    "status": ""
-  },
-  {
-   "word": "국정감사",
-   "count": 2,
-   "prev": 7,
-   "status": ""
-  },
-  {
-   "word": "생명윤리",
-   "count": 2,
-   "prev": 15,
-   "status": ""
   }
  ],
  "issues_domestic": [
@@ -302,9 +302,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 14,
-   "similar_count": 12,
+   "similar_count": 13,
    "source": "yna.co.kr",
-   "importance": 41
+   "importance": 43
   },
   {
    "title": "[신년사] 정은경 장관 “복지급여 자동 지급 추진…지역·필수의료 강화...",
@@ -357,9 +357,31 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 6,
-   "similar_count": 2,
+   "similar_count": 3,
    "source": "news1.kr",
-   "importance": 13
+   "importance": 15
+  },
+  {
+   "title": "[신년사] 오중기 민주당 경북도당위원장, \"도민과 함께 경북 대도약 이...",
+   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892653",
+   "date": "2026-12-31",
+   "category": "국내 의료 AI 기업",
+   "region": "국내",
+   "score": 5,
+   "similar_count": 3,
+   "source": "getnews.co.kr",
+   "importance": 11
+  },
+  {
+   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+   "date": "2027-01-01",
+   "category": "국내 의료기관",
+   "region": "국내",
+   "score": 10,
+   "similar_count": 2,
+   "source": "mt.co.kr",
+   "importance": 17
   },
   {
    "title": "정은경 \"위기가구에 '자동 복지'…돌봄 국가 책임 확대\"[신년사]",
@@ -371,28 +393,6 @@
    "similar_count": 2,
    "source": "newsis.com",
    "importance": 13
-  },
-  {
-   "title": "정은경 \"돌봄 국가책임 확대…요양병원 간병 건보 적용 추진\"",
-   "link": "https://www.news1.kr/bio/welfare-medical/6404590",
-   "date": "2026-12-31",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 5,
-   "similar_count": 2,
-   "source": "news1.kr",
-   "importance": 12
-  },
-  {
-   "title": "[신년사] 오중기 민주당 경북도당위원장, \"도민과 함께 경북 대도약 이...",
-   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892653",
-   "date": "2026-12-31",
-   "category": "국내 의료 AI 기업",
-   "region": "국내",
-   "score": 4,
-   "similar_count": 2,
-   "source": "getnews.co.kr",
-   "importance": 8
   }
  ],
  "issues_global": [],
@@ -474,9 +474,9 @@
    "category": "국내 정책·규제",
    "region": "국내",
    "score": 14,
-   "similar_count": 12,
+   "similar_count": 13,
    "source": "yna.co.kr",
-   "importance": 41
+   "importance": 43
   },
   {
    "title": "셀트리온 '스테키마' 자동주사제 국내 품목허가 획득",
@@ -534,6 +534,17 @@
    "importance": 22
   },
   {
+   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+   "date": "2027-01-01",
+   "category": "국내 의료기관",
+   "region": "국내",
+   "score": 10,
+   "similar_count": 2,
+   "source": "mt.co.kr",
+   "importance": 17
+  },
+  {
    "title": "의료AI는 수가, 로봇은 가격전쟁…새해 의료기기 10대 이슈",
    "link": "https://www.dailypharm.com/user/news/346305?REFERER=NP",
    "date": "2026-12-31",
@@ -576,6 +587,28 @@
    "similar_count": 4,
    "source": "busan.com",
    "importance": 15
+  },
+  {
+   "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업으로 살고 싶은 남원 만...",
+   "link": "https://www.news1.kr/local/jeonbuk/6404209",
+   "date": "2027-01-01",
+   "category": "국내 정책·규제",
+   "region": "국내",
+   "score": 6,
+   "similar_count": 3,
+   "source": "news1.kr",
+   "importance": 15
+  },
+  {
+   "title": "백남종 서울대병원장 “중증·희귀·난치질환 최종치료기관 위상 강화\"",
+   "link": "https://www.medigatenews.com/news/1088182501",
+   "date": "2027-01-01",
+   "category": "국내 의료기관",
+   "region": "국내",
+   "score": 9,
+   "similar_count": 1,
+   "source": "medigatenews.com",
+   "importance": 14
   },
   {
    "title": "10분 걸리던 분석도 5초 만에…AI가 바꾸는 한국의료 지형도",
@@ -622,17 +655,6 @@
    "importance": 13
   },
   {
-   "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업으로 살고 싶은 남원 만...",
-   "link": "https://www.news1.kr/local/jeonbuk/6404209",
-   "date": "2027-01-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 6,
-   "similar_count": 2,
-   "source": "news1.kr",
-   "importance": 13
-  },
-  {
    "title": "정은경 \"위기가구에 '자동 복지'…돌봄 국가 책임 확대\"[신년사]",
    "link": "https://www.newsis.com/view/NISX20261231_0003931286",
    "date": "2026-12-31",
@@ -663,28 +685,6 @@
    "score": 9,
    "similar_count": 0,
    "source": "seoul.co.kr",
-   "importance": 12
-  },
-  {
-   "title": "‘규제 대전환’ 메스를 들자 [2027 신년기획: 규제를 넘어, AI 미래를 열...",
-   "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101001005?wlog_tag3=naver",
-   "date": "2027-01-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 7,
-   "similar_count": 1,
-   "source": "seoul.co.kr",
-   "importance": 12
-  },
-  {
-   "title": "2027년에도 ‘지필공’ 강조한 정은경 장관…“의료사고 법적 부담 완화...",
-   "link": "https://www.medigatenews.com/news/102540191",
-   "date": "2027-01-01",
-   "category": "국내 정책·규제",
-   "region": "국내",
-   "score": 7,
-   "similar_count": 1,
-   "source": "medigatenews.com",
    "importance": 12
   }
  ],
@@ -732,6 +732,17 @@
    "similar_count": 0,
    "source": "Brief IA",
    "importance": 2
+  },
+  {
+   "title": "What can hospitals teach artificial intelligence?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JKZzE2OUZhU3J4WmpkNnlwLUFRRkVpT0gzZFJRSngxc3AwU0sxOGNJNTZMUVBMckwxRTVTbXRrU2czdy00anZsc0lSaFFCa2FOc3pKVkFQTl95OTBYRHVyQms2OGtMVjFNWTJ5RHItX1B6cWlGZmtKSlpfeFVNUDhJMUluNVIxVkc1MnpfdkpSaEY2UXQzYmx1ZXNwY3BMc2FqYWdETHBRZ1RNd0HSAbQBQVVfeXFMUF85RDM1RnZ1Nm9DcVFIb3d0dnRMQVd0T2xzUG1iOWJaY0hTUDZid2hYOW13R0VZMWVfNHdvRWlwbTVLakY4X2xkTkxqNjRhT0FIOF9rWk96Wl9GRmVXbkowZURiZHYxdDA3UUM1bmZ1M29ud3VOTEU4d0dFdHcxb1NxZE1aRWp1Vy1BMkZQSUV1RHNuN2xmMl80RmR2VzdtU0RPbkNtaEM4Y3dtS09DY1lwRDBC?oc=5",
+   "date": "2027-01-01",
+   "category": "해외 연구·학술",
+   "region": "해외",
+   "score": 1,
+   "similar_count": 0,
+   "source": "The Hindu",
+   "importance": 1
   },
   {
    "title": "Orlando Health is fending off an AI cyberattack. What does that mean?",
@@ -842,17 +853,6 @@
    "similar_count": 0,
    "source": "Gulf News",
    "importance": 1
-  },
-  {
-   "title": "Exclusive: WHO official urges safe, people-centered AI development in health care",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0JiWE9GLUQ5X1hkcXluQUJRQ1EwcXh3ZmRRYmw1S3hPQjdMVS1wWkJ3S1k1UnVodnM2MDlORFV3NzZ2S001RVQzVHZBOUdadFRWbDZOdl9TN19zcnRoQ0dsM3pkMXZhWGpsYjRSSm44WnllTmt3ZGdxQ2JEemxraXVyaUljYkVwb0cyQ1FPcmdlLWdVN3ZqVzA1TjFiNWNUU3M2R0s2VFVwSEhXRnZpNXh2bzIzTlplaTJ5Q3d1bjZ6d1Ji?oc=5",
-   "date": "2026-12-31",
-   "category": "해외 의료기관 AI 도입·운영",
-   "region": "해외",
-   "score": 1,
-   "similar_count": 0,
-   "source": "CGTN",
-   "importance": 1
   }
  ],
  "top_by_category": {
@@ -864,9 +864,9 @@
     "category": "국내 정책·규제",
     "region": "국내",
     "score": 14,
-    "similar_count": 12,
+    "similar_count": 13,
     "source": "yna.co.kr",
-    "importance": 41
+    "importance": 43
    },
    {
     "title": "셀트리온 '스테키마' 자동주사제 국내 품목허가 획득",
@@ -915,15 +915,15 @@
     "importance": 13
    },
    {
-    "title": "라셀릭, ‘대한민국사회공헌대상’ 수상… AI·재생의학 연구 추진",
-    "link": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500181?wlog_tag3=naver",
+    "title": "[신년사] 오중기 민주당 경북도당위원장, \"도민과 함께 경북 대도약 이...",
+    "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892653",
     "date": "2026-12-31",
     "category": "국내 의료 AI 기업",
     "region": "국내",
     "score": 5,
-    "similar_count": 1,
-    "source": "seoul.co.kr",
-    "importance": 10
+    "similar_count": 3,
+    "source": "getnews.co.kr",
+    "importance": 11
    }
   ],
   "국내 · 국내 의료기관": [
@@ -939,6 +939,17 @@
     "importance": 23
    },
    {
+    "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+    "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+    "date": "2027-01-01",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 10,
+    "similar_count": 2,
+    "source": "mt.co.kr",
+    "importance": 17
+   },
+   {
     "title": "고신대복음병원, 에코델타시티 병원 부지 계약",
     "link": "https://www.busan.com/view/busan/view.php?code=2026123113473785611",
     "date": "2026-12-31",
@@ -948,17 +959,6 @@
     "similar_count": 4,
     "source": "busan.com",
     "importance": 15
-   },
-   {
-    "title": "서울대병원, 중증·응급 심뇌혈관질환 진료협력 심포지엄 개최",
-    "link": "https://www.medipana.com/news/articleView.html?idxno=425616",
-    "date": "2026-12-31",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 9,
-    "similar_count": 0,
-    "source": "medipana.com",
-    "importance": 12
    }
   ],
   "국내 · AI 거버넌스·보안": [
@@ -1009,25 +1009,25 @@
     "importance": 11
    },
    {
-    "title": "2세대 포미버즈 선보인 디비비츠 “수면 관리 기술, 소리에서 공간으로 확장할 것”",
-    "link": "https://www.donga.com/news/It/article/all/20261231/135300409/1",
-    "date": "2026-12-31",
+    "title": "에스파 윈터, 새해 첫날 2억 원 기부",
+    "link": "https://www.donga.com/news/Society/article/all/20270101/135301843/1",
+    "date": "2027-01-01",
+    "category": "동아일보",
+    "region": "일간지",
+    "score": 7,
+    "similar_count": 0,
+    "source": "donga.com",
+    "importance": 10
+   },
+   {
+    "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
+    "link": "https://www.donga.com/news/Entertainment/article/all/20270101/135301744/1",
+    "date": "2027-01-01",
     "category": "동아일보",
     "region": "일간지",
     "score": 6,
     "similar_count": 0,
     "source": "donga.com",
-    "importance": 9
-   },
-   {
-    "title": "인천세종병원, 경인지역 의료법인 종합병원 최초 ‘단일공 로봇 신장부분절제술’ 성공",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5RUJzSHhwWFVBNGF2bHlnZWJBQmRuSThfV2M3VzZzZ1FnYjFlTkMxNkFqLW5Rc0oycDhUOEdpVzhLR3YtYU1fZHViOWNES21MQzMxdXdCa2ZrWjNHT0tyOEhEeUpKcVZCRENjcGxIcVBFQQ?oc=5",
-    "date": "2026-12-31",
-    "category": "동아일보",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
     "importance": 9
    }
   ],
@@ -1055,8 +1055,8 @@
     "importance": 11
    },
    {
-    "title": "김우빈, 서울아산병원에 1억 쾌척..6년 연속 기부로 새해 열었다 [공식]",
-    "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MNRTQYZUHEYWINTFMM3DENBSGI/",
+    "title": "[공식] 김우빈, 2027년 새해 첫날부터 전한 온기…서울아산병원에 1억 기부",
+    "link": "https://www.chosun.com/entertainments/enter_general/2027/01/01/GQ3TQMRZGRSDQM3BGVQTSNTBHA/",
     "date": "2027-01-01",
     "category": "조선일보",
     "region": "일간지",
@@ -1101,6 +1101,41 @@
     "importance": 8
    }
   ],
+  "일간지 · SBS": [
+   {
+    "title": "오유경 식약처장 \"AI 활용, 식의약 온라인 부당광고 감시\"",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919357&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+    "date": "2027-01-01",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 7,
+    "similar_count": 0,
+    "source": "news.sbs.co.kr",
+    "importance": 10
+   },
+   {
+    "title": "얼마나 급했으면…미군 '의료진에게 환자 버리고 대피하라'",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnRmpDUVoyYndaVU52UFpsTFJwaHIybXBKMjdOenB3QmozV3lRSWV0UUNwY2t1TC1pckpJTW8xUUpfTnh2ckNBV0NFQjBpQ0FHZWZfcWhLY0PSAVhBVV95cUxQZ0ZqQ1FaMmJ3WlVOdlBabExScGhyMm1wSjI3Tnpwd0JqM1d5UUlldFFDcGNrdUwtaXJKSU1vMVFKX054dnJDQVdDRUIwaUNBR2VmX3FoS2ND?oc=5",
+    "date": "2026-12-31",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "서울 서부공소청, 연대 편입시험 'AI 부정행위자' 영장 불청구",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918645&amp;plink=RSSLINK&amp;cooper=RSSREADER",
+    "date": "2026-12-31",
+    "category": "SBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.sbs.co.kr",
+    "importance": 8
+   }
+  ],
   "일간지 · 연합뉴스": [
    {
     "title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
@@ -1125,8 +1160,8 @@
     "importance": 10
    },
    {
-    "title": "맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격",
-    "link": "https://www.yna.co.kr/view/AKR20270101017800030",
+    "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
+    "link": "https://www.yna.co.kr/view/AKR20270101027800005",
     "date": "2027-01-01",
     "category": "연합뉴스",
     "region": "일간지",
@@ -1149,8 +1184,8 @@
     "importance": 10
    },
    {
-    "title": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-    "link": "https://www.khan.co.kr/article/202701010600065/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "title": "노동장관 “5인 미만 근로기준법 적용 추진”…노동계 화두는 ‘AI와 양극화 해소’",
+    "link": "https://www.khan.co.kr/article/202701011034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
     "date": "2027-01-01",
     "category": "경향신문",
     "region": "일간지",
@@ -1160,14 +1195,84 @@
     "importance": 8
    },
    {
-    "title": "‘함정 문항’ 출제, 전용 감독 프로그램 개발···AI 부정행위 방지에 부주한 대학들",
-    "link": "https://www.khan.co.kr/article/202701010600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+    "title": "박정원 두산 회장 신년사 “적기 투자로 AI 시대 성장 기반 공고히”",
+    "link": "https://www.khan.co.kr/article/202701010948001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
     "date": "2027-01-01",
     "category": "경향신문",
     "region": "일간지",
     "score": 5,
     "similar_count": 0,
     "source": "khan.co.kr",
+    "importance": 8
+   }
+  ],
+  "일간지 · 중앙일보": [
+   {
+    "title": "6년째 매년 새해 1억씩…김우빈, 올해도 서울아산병원에 기부",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01MEtaYmI3YTNpVTZTVDZvRlhRRWtnam5FS1RKcXhIU1g1NE5NVHhRbWs4MG43azZqM3FyWUZNWEE5cWVfLV9hVlZvdWdlcHFFMk52RlZn?oc=5",
+    "date": "2027-01-01",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "[단독] “의사 자존심 문제”…‘수유의 신’도 등돌린 15분 아동진료",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFbmpRdlE0QXJCSFJsSjEtejNEdG11c2NmQm9ieFEyc0F3aUhMajRyaE9MdmRTYnMySVF6eXdWdTFlZldBTkQ5dDYxU2ZLT2FTVUdCVzlB?oc=5",
+    "date": "2027-01-01",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   },
+   {
+    "title": "“혈관 잘못 찌르면 죽이겠다”…간호사 위협한 ‘만취’ 40대 정체",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DN1NTVXpRUU15RUUxM05Ob3F5NDNaWUlOZDhERzZsajVGR01vX0VBd19XekZlSk5wREFfbkFMaWp1R1JCWTNYZ1ZZMGFjMk44eF9KNU1R?oc=5",
+    "date": "2027-01-01",
+    "category": "중앙일보",
+    "region": "일간지",
+    "score": 4,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 7
+   }
+  ],
+  "일간지 · KBS": [
+   {
+    "title": "배우 김우빈, 새해 맞아 서울아산병원에 1억 원 기부",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GNmMxZTBxY0N4UVplb25xMVpYa3RQN0RHRkdPT2dTT0Z4VFZQQlZ4Vl9VYjh2Y29ZZnpnRDAtY25TcXFtbnl6cXppWFNGbVM4bnNLeXBtMi1KM280VjF3bk56bmdiZw?oc=5",
+    "date": "2027-01-01",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 6,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 9
+   },
+   {
+    "title": "인공지능의 그림자...금융권 연쇄 해킹과 AI 부정행위",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGRoaldQQ2pNVklDUUJhQTlMS19PNFQ1QzdUZ0R6THNIaUhVOE5FekFncktkY0dKTzJUamFLQlAwQWtwcHVJVHMzQXhFSzZOSDdsUjFsaDVCVFRtMFpWTVlTVldfWVBxcG1YNFlVMkl6VG9LYkZ3SWRQYndRLUtHeFI2dFFBMmlfZTdWRQ?oc=5",
+    "date": "2026-12-31",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 8
+   },
+   {
+    "title": "철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나? [월드 이슈]",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSTJiN0NmYWZIQnBHU0VxOHB4UVNQSWZMS1ZoX3BLcy1FVGRyd1FVMDVNVGFDSEpZcXg3VjhaOVQ1ZHhXZzYyTDNzMW1ZQnhERVlXbl9kNzBHZFR1NWYwbWs5OENQdw?oc=5",
+    "date": "2026-12-31",
+    "category": "KBS",
+    "region": "일간지",
+    "score": 5,
+    "similar_count": 0,
+    "source": "news.google.com",
     "importance": 8
    }
   ],
@@ -1195,47 +1300,12 @@
     "importance": 2
    }
   ],
-  "일간지 · SBS": [
+  "일간지 · 한국일보": [
    {
-    "title": "얼마나 급했으면…미군 '의료진에게 환자 버리고 대피하라'",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnRmpDUVoyYndaVU52UFpsTFJwaHIybXBKMjdOenB3QmozV3lRSWV0UUNwY2t1TC1pckpJTW8xUUpfTnh2ckNBV0NFQjBpQ0FHZWZfcWhLY0PSAVhBVV95cUxQZ0ZqQ1FaMmJ3WlVOdlBabExScGhyMm1wSjI3Tnpwd0JqM1d5UUlldFFDcGNrdUwtaXJKSU1vMVFKX054dnJDQVdDRUIwaUNBR2VmX3FoS2ND?oc=5",
-    "date": "2026-12-31",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 6,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 9
-   },
-   {
-    "title": "서울 서부공소청, 연대 편입시험 'AI 부정행위자' 영장 불청구",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918645&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-    "date": "2026-12-31",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.sbs.co.kr",
-    "importance": 8
-   },
-   {
-    "title": "[에디터픽] \"대피하세요!\" 요양병원 날벼락..환자들 누운 침대 통째로",
-    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918537&amp;plink=RSSLINK&amp;cooper=RSSREADER",
-    "date": "2026-12-31",
-    "category": "SBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.sbs.co.kr",
-    "importance": 8
-   }
-  ],
-  "일간지 · 중앙일보": [
-   {
-    "title": "[단독] “의사 자존심 문제”…‘수유의 신’도 등돌린 15분 아동진료",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFbmpRdlE0QXJCSFJsSjEtejNEdG11c2NmQm9ieFEyc0F3aUhMajRyaE9MdmRTYnMySVF6eXdWdTFlZldBTkQ5dDYxU2ZLT2FTVUdCVzlB?oc=5",
+    "title": "에스파 윈터, 생일 맞아 삼성서울병원에 1억 원 기부",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haWFlZ2JEMlRWWkZDT0hacHNkUlZHRVdDcTdOV2k2T0VaclBCaWU1RlFsa194d1JEZTBVUG11UFBTYzZvX3NJUnhfY1M2UTFIOEItQUlNU1Q0a2lsOUVvLWdhZFV0T1UtSlhaTGlR0gFzQVVfeXFMUEl6ZXNmbC1aZGQ0dVNVaDAzN3ZxenFOcVREOTQ2LXM0ZEh4dS1MeDNXSDdFYVY2UmxWZmZpM2xQZmNYcko5R2p0Q3lkbGVUMnVaYm52eTM3N0xCLWtmZEs4dVRqV0dkYmNrdTd6RV9wdUw1OA?oc=5",
     "date": "2027-01-01",
-    "category": "중앙일보",
+    "category": "한국일보",
     "region": "일간지",
     "score": 5,
     "similar_count": 0,
@@ -1243,10 +1313,10 @@
     "importance": 8
    },
    {
-    "title": "새해 맞아 거실서 고기 구워 먹은 일가족 돌연 병원행…무슨 일",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSWhveFZZNDJGUW03WXJaNzJTakZjVzlpSDFrNGJNUURheUxDaXdRdXJfRlhfRVBoVnVnMl8wQkdxLThZNnhieV9IaFVLU0tNV09xV1pR?oc=5",
+    "title": "정재헌 SKT CEO \"따뜻한 패기로 원팀…통신 혁신·AI 사업화 결실 맺자\"",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BVmg5V3FwOG9QR0lFQzZYQVI2UDVmUWdvZFNOWmlfYVNkUVg0UWtvUXRrTkt1NUJxd1BNZlg1WnF5djhVM3ZxUG0tVFJSeUNpUENrRlNjeUxhRXJoem9HNTJxbFl0dU0yTzQ4bWR30gFzQVVfeXFMTlRlUU84UjJWY21vRXJ2SlpaNFJMbExubjI4dVJOUjY0UGJnNWt3eGFWUFF1WmdiRmtNenRYQldVODJmYkJjTzQ1S3NmeGxDVlJlSDQwY2NsZl9LZmlMbnZiR012NTAtZ0FEVHJIS01KYklYcw?oc=5",
     "date": "2027-01-01",
-    "category": "중앙일보",
+    "category": "한국일보",
     "region": "일간지",
     "score": 4,
     "similar_count": 0,
@@ -1254,10 +1324,10 @@
     "importance": 7
    },
    {
-    "title": "사람의 눈 붙잡던 쇼핑몰, 이제는 AI에게도 팔아야 한다 [트랜D]",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lajkyUlhPcXBUd1pWa1M3Q2FscXFscW5pczVINFJlNVlLQUZVYmRqbUYzc1kwTnNzak5nXzBPOEVaTUFMOUhVYmN1REx6SGZXRXhjTmRWSVNzd3ZqbGc?oc=5",
+    "title": "최태원 \"AI 선순환 본격 가동…기업 작동 원리 근본부터 바꿀 것\"",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lelVQOTduclV0M0pLS2liaUd0RGoya0tzVm4xVVFrZy0yTWNEaElXdGZlR1ZoUGdVX3VNNFJSQ2VnSXlkOGdseGNPa1N1TkRuRlVzcnl5OERYTHNRNS1Kb2dNRTJBMGpZT1R1MTFB0gFzQVVfeXFMUEU2LTFxR2NyRENNX1RuSGd2d0hlUTRLdjNhYXZGOS1lVC1jUkNibENBbUpQWHZYeGU2WHVCTjZwSGJjMmtVcTNOTGdNejdPdUtxdU9FdUQxaUdtQk5ac3JPbVJpS3FBR2cwdllvekY2MHk1cw?oc=5",
     "date": "2027-01-01",
-    "category": "중앙일보",
+    "category": "한국일보",
     "region": "일간지",
     "score": 4,
     "similar_count": 0,
@@ -1300,42 +1370,29 @@
     "importance": 8
    }
   ],
-  "일간지 · KBS": [
+  "일간지 · 한겨레": [
    {
-    "title": "인공지능의 그림자...금융권 연쇄 해킹과 AI 부정행위",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGRoaldQQ2pNVklDUUJhQTlMS19PNFQ1QzdUZ0R6THNIaUhVOE5FekFncktkY0dKTzJUamFLQlAwQWtwcHVJVHMzQXhFSzZOSDdsUjFsaDVCVFRtMFpWTVlTVldfWVBxcG1YNFlVMkl6VG9LYkZ3SWRQYndRLUtHeFI2dFFBMmlfZTdWRQ?oc=5",
-    "date": "2026-12-31",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "철통 요새 짓는 AI 억만장자들…‘인공지능 재앙’ 대비하나? [월드 이슈]",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSTJiN0NmYWZIQnBHU0VxOHB4UVNQSWZMS1ZoX3BLcy1FVGRyd1FVMDVNVGFDSEpZcXg3VjhaOVQ1ZHhXZzYyTDNzMW1ZQnhERVlXbl9kNzBHZFR1NWYwbWs5OENQdw?oc=5",
-    "date": "2026-12-31",
-    "category": "KBS",
-    "region": "일간지",
-    "score": 5,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 8
-   },
-   {
-    "title": "강원 삼척서 일가족 3명 일산화탄소 중독 추정…병원 이송",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVHVHMExUQl9NYVRjSVFObk1yRzBqWE0tX1pKNXN0R09DUXlJUnBpV3lCdmI1ckp3bjM1bFp6eTNUTWhwRXc0MG9ad0p0ajRmTU5OOGJBS0wta0E?oc=5",
+    "title": "인간은 왜 인공지능에 자신의 운명을 묻는가",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13enRBdGxKZTlYb2lVNTdNX3ltWmFiWmUtYW9uVGpYSmppcUd0VVNBTEpxOVZzVm1CT1FFRnk1Z2NEY2ozSWFkdGo0YVNGY1lzSzdmczVZMEoybkVjMUJNaWxiLXJwZw?oc=5",
     "date": "2027-01-01",
-    "category": "KBS",
+    "category": "한겨레",
     "region": "일간지",
     "score": 4,
     "similar_count": 0,
     "source": "news.google.com",
     "importance": 7
-   }
-  ],
-  "일간지 · 한겨레": [
+   },
+   {
+    "title": "‘상급종합병원 탈락’ 병원들은 정말 체면을 구겼을까?",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9za1BxZjRoOHZMc01vaHJ4TUNkWUVVRGtma3F0Rks3WkJ2ai1MY0Z1RktsOVhNWExuWnpnTzhpUGpzTUNmX1ZNbjFPUm04TnhSb1NZZ0JBTEwzbXc5T2NORGFMUE5BUQ?oc=5",
+    "date": "2027-01-01",
+    "category": "한겨레",
+    "region": "일간지",
+    "score": 4,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 7
+   },
    {
     "title": "AI 해킹에 뚫린 유럽…공공망·은행 등 공격에 줄줄이 마비",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0hmQWdUcnhQd21HWlZRd053am1CVGtYLUNPRW54aHJHeUtkUDFYMUlYU2djT0NTYnhxU2ZqQzQxcmwwZHdsSlF5WS1jNTc2eHF2MzVuRVFzam5TeGtrazZpZ3RPWnZhdUhEcUp3eVMwRWl4QTdNYnp3MzBQWFl0Vk9R?oc=5",
@@ -1346,31 +1403,20 @@
     "similar_count": 0,
     "source": "news.google.com",
     "importance": 7
-   },
-   {
-    "title": "세밑 달러화 가치 연중 최고…새해에도 AI발 상승 압력 지속",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4bVBNZ215SFdiaWVqUWZieE9qUjBXYzZHamlNSGtkQUU4UWNKVEpQZmwxRzhBbm50VzVBbmpQd3FUZW9pQ2NSLTdIVXhLVUM1d0wtWlJ0ZVhCd2xFQ21nOXc4UkJNUQ?oc=5",
-    "date": "2026-12-31",
-    "category": "한겨레",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   },
-   {
-    "title": "구글 이어 앤트로픽에도 해킹 시도…AI 기술 탈취 ‘비상’",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1cFJ3bnNfeENRMnZSc2pxUUc4MnNidVJEcndkTnhid1hLOXNzVk4wcTBUTHJxMDdoeTJiLVVGdm1ZcVpIa2ZXMzhDZFZKYXNaSXZTSFNQRmRyWUdmZWZ5OA?oc=5",
-    "date": "2026-12-31",
-    "category": "한겨레",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
    }
   ],
   "일간지 · MBC": [
+   {
+    "title": "'AI 재앙론' 새해 '공포' 확산에 \"2027 가장 큰 위험은‥\" [모닝콜]",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92MUR0VENDdF82Nzg2dFlqMVNad3dzV2lkYTlfWTItbDh2anZPdFk0OWRQWkJkRWRlUUNBX3J3VWpfVjRhNWpBdXNTTWdGeGdTbVUzU2d1Y3U5eVpDcUlYeV85LWlnb1NIR2tYb2hVM0hWM1VEWHp3LXBXY9IBe0FVX3lxTFBuUW95UUV6eG9DZktubkZtWFZFbU53c0xHZDBocEdicDU2cHBBM0ZISzFQeFVTanpkSTlWMzZvc2dlZlZPbUhxZ1RqME12MU5ud1cwNlFOS2NVaFhYOFlFWGo2eFZxU1pzQmZJbjRDZDdhSkFIYUltLWttWQ?oc=5",
+    "date": "2027-01-01",
+    "category": "MBC",
+    "region": "일간지",
+    "score": 4,
+    "similar_count": 0,
+    "source": "news.google.com",
+    "importance": 7
+   },
    {
     "title": "AI에 흔들린 '공정' 신화‥이제 어떻게 평가하나",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RTdnYnVFRE9JQ09iZ3hvWFo5cmpzd0F5OV81b1JiUTk5ZWlZYXlQc2hOUlZJWVZmc1VXWWMtOERkV1dRNXVOaGd2OUxvUEhxTk1RSDFmenJqLWJkSWdjRFFlTTlReHVRd2RvYS1ycG9uTGpVcXA2U01hONIBe0FVX3lxTFBIWnJXU0NMeW1ySExoNHZDVXJwcVBnQVViYTQ0dGlBeFVLN1R0d0ZCSmc0dEo0ZkdtR2E0VWpkT29DNlVETUpsY3RmVkhpWVgyYzRwZlptZ3Jpd3FGVHg5SmV5cFhiam1saWdOTEVGQmEwdnlrNkR4QlNMSQ?oc=5",
@@ -1387,52 +1433,6 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vU0tJcFRGTm02eDMyZUYtbldTTmFJVThDZWVKUVNHWVBmdGlxaGU1dXN3NDkxZ3VIVWpUODNxRS10UlNkVXVabWZneGhCbzV5UHBiSnJkTDE3N2FpbHhaVENiMnlEbF9iZ0c1MHkwdWVQVnE2S040cC1B0gF6QVVfeXFMT0JEZ0kwLVNCWGIzNWtVa1NZNkNQV0VpMlhPMjBrUmdmR29uUFpBb0lOUEZfZ1dnbWtQRUwwYldSYUlGUWMtNVU3OXdUNUF5RVVEY3lScDEzT21Yd09STFhUVm9DV0Vqd3ZhdjZGczd1M1RFYnpnTkdBdXc?oc=5",
     "date": "2026-12-31",
     "category": "MBC",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   },
-   {
-    "title": "효성 조현준 \"자유자재 활용하되 주도권 갖는 AI 에이스 돼야\"",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iVFFFQWNBeTdmTnRUV3dSLU1lRnZjenRVajFpTFNZeENKU1JVWTl1azNHR2Z3WmhBelBmb0JHdndPc0lDU2pKT1JIRGpZQnVycEFYWVNneHJTYmRtS0hha05JaUFpUzR5T1BqZEJqR3hQX1VyTFHSAXZBVV95cUxOZjNPeE9HWGFTYVk3Z3k3dmh0blZ2UHlKNlhNaXpUdzNnZk0tY1ZtLVBEVGtVVlpwQ2xLbWI1cUtyTEhRN04xMkdLVzVLQkJDMDRES1A4bTFhUTlWWG03Y09jS21qakZEYWVBbDBlX3dnRDd5ZWhn?oc=5",
-    "date": "2026-12-31",
-    "category": "MBC",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   }
-  ],
-  "일간지 · 한국일보": [
-   {
-    "title": "\"카운트다운요? 내년에 해도 돼요\"... 6년째 지킨 중환자실 환자들의 옆자리",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03WHluakp2NHpDWXZ1eURaSzBvWTZKRUtQNFdLbDFEeXN1WFBFeGVILTliWHI5azJKMmw1UnNwY1k2eHZVMHNxRHVSckUyWTFyc2xKeFJhaHZ5cEFvVldPZzN6dlpnUmRob1M3NUFR0gFzQVVfeXFMT3dWSGpQdWZ6clZUQkdTNWdfb1RlTXlKdlhwdDNMaGQwZFpiZkxVRVU3clNKVGE4cThWZmh2WkVKZHZQWWx1U0tzYnQ0aVNYNmItZWJwZDkwNzFXSy1Ub1l4Z1dDcEpJcm11ZU1JU0FnRHhnVQ?oc=5",
-    "date": "2027-01-01",
-    "category": "한국일보",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   },
-   {
-    "title": "30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상]",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44UHlMeUtFQmhEQldBZWFyaWt5Y1BJcHVMOGFWaUVEc09kSnRiY2N1YzhtS2JOUHdZWTZLdjdzU2R0RTZYNHNhVzFtQWVUSFJQWC1GZ0ZZOVBrSGVaMlJBaVB5WW5HR2s0R1p5MEJ30gFzQVVfeXFMT0JqRGQ2azZnR1FYYjVGVDMtdzZVZXRQazFjcERtRWR3b2NzWDdlUTd6Sllrc2VOMUZ3dXUtNENEYXBjNHJOQ0o5MDZuQzl4ZWR6RlEzNFVLX1l0VDg2V0VDSEpQUlhGVTJSeU9kMEtXOTU2SQ?oc=5",
-    "date": "2027-01-01",
-    "category": "한국일보",
-    "region": "일간지",
-    "score": 4,
-    "similar_count": 0,
-    "source": "news.google.com",
-    "importance": 7
-   },
-   {
-    "title": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\"",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
-    "date": "2027-01-01",
-    "category": "한국일보",
     "region": "일간지",
     "score": 4,
     "similar_count": 0,
@@ -1547,6 +1547,17 @@
   ],
   "해외 · 해외 연구·학술": [
    {
+    "title": "What can hospitals teach artificial intelligence?",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1JKZzE2OUZhU3J4WmpkNnlwLUFRRkVpT0gzZFJRSngxc3AwU0sxOGNJNTZMUVBMckwxRTVTbXRrU2czdy00anZsc0lSaFFCa2FOc3pKVkFQTl95OTBYRHVyQms2OGtMVjFNWTJ5RHItX1B6cWlGZmtKSlpfeFVNUDhJMUluNVIxVkc1MnpfdkpSaEY2UXQzYmx1ZXNwY3BMc2FqYWdETHBRZ1RNd0HSAbQBQVVfeXFMUF85RDM1RnZ1Nm9DcVFIb3d0dnRMQVd0T2xzUG1iOWJaY0hTUDZid2hYOW13R0VZMWVfNHdvRWlwbTVLakY4X2xkTkxqNjRhT0FIOF9rWk96Wl9GRmVXbkowZURiZHYxdDA3UUM1bmZ1M29ud3VOTEU4d0dFdHcxb1NxZE1aRWp1Vy1BMkZQSUV1RHNuN2xmMl80RmR2VzdtU0RPbkNtaEM4Y3dtS09DY1lwRDBC?oc=5",
+    "date": "2027-01-01",
+    "category": "해외 연구·학술",
+    "region": "해외",
+    "score": 1,
+    "similar_count": 0,
+    "source": "The Hindu",
+    "importance": 1
+   },
+   {
     "title": "Could AI-generated fake news put your health at risk? Experts warn of dangers lurking in medical records",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRmRDbHQyT18wbkpQdjhhemYxUVB0Yi1US3Q0cmRFTjctOGg4MVdoMEhZWFEwZTU0M1UzVDA3ZFp0cW8xTmo4RW5SdXB6cDNGSko3d2I0aUFXTzJfZk02a0J1QXhJQUN6VHA2LU1wN3loRkF3Y0ZIV0NXN2R2b2NFTDdjWVZUdUdRaGQ0VE93c3FvUVo5TFUtWHdGbGtZVUJQSUp2cGpHdDhuMHhhWG5sUGZNb1RCaFZYMVVwTUhoSlB0ZWxxV0NjeUln?oc=5",
     "date": "2026-12-31",
@@ -1566,17 +1577,6 @@
     "score": 1,
     "similar_count": 0,
     "source": "Gulf News",
-    "importance": 1
-   },
-   {
-    "title": "NEJM AI: Systematic AI Controls Starting in 2027",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV0ZxaDk1SXV0bC1fbHRvTkNNOFZuTWhta0xaTVdLNjF4RXZfbnl6U1pNcTI5MzkxdDNRRmtrWVVoY01hVXZFUUQ3RTdCLUMtVnczbHhxZjhWazkydDM3T3huM3dTWTE1T1RqQUJCYjE4MWVlbC1IRmlJR2t2WkZTc0E3LWUxSnY5?oc=5",
-    "date": "2026-12-31",
-    "category": "해외 연구·학술",
-    "region": "해외",
-    "score": 1,
-    "similar_count": 0,
-    "source": "Brief IA",
     "importance": 1
    }
   ]
