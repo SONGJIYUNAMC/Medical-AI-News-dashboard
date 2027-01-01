@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T07:24:22.171435+09:00",
+  "generated_at": "2027-01-02T07:43:00.170370+09:00",
   "window_hours": 26,
-  "count": 103,
-  "filtered_out": 1235,
-  "filtered_off_topic": 69,
+  "count": 104,
+  "filtered_out": 1227,
+  "filtered_off_topic": 70,
   "merged_similar": 34,
   "category_order": [
     "국내 정책·규제",
@@ -229,10 +229,10 @@
         "의료 AI 기업",
         "의료 AI 환자안전",
         "의료 AI 보안",
+        "의료 AI 책임",
         "의료 데이터 개인정보",
         "의료 AI 논문",
-        "의료 AI",
-        "병원 AI"
+        "의료 AI"
       ],
       "category": "국내 정책·규제",
       "score": 10,
@@ -401,23 +401,6 @@
       ]
     },
     {
-      "title": "셀트리온, 스테키마 'AI 제형' 국내 허가…라인업 다변화로 점유율↑",
-      "summary": "셀트리온은 식품의약품안전처로부터 스테키마의 오토인젝터(Auto Injector·자동주사제, 이하 AI) 제형에 대한... 90mg에 AI 90mg이 추가돼 총 4종으로 늘어났으며, 의료진이 환자의 특성과 치료 환경에 맞춰 선택할 수 있는...",
-      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
-      "originallink": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
-      "pubDate": "2027-01-01T13:28:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 8,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
       "summary": "올해 구조전환 지원사업의 전체 성과지원 규모는 약 9000억 원이다. 다만 2028년 이후 탈락 의료기관에 대한... 강릉은 천연물바이오 국가산업단지 조성과 연구·산업화 기반 구축을 추진하고 있으며 동해와 삼척은 AI...",
       "link": "https://n.news.naver.com/mnews/article/421/0009376342?sid=102",
@@ -478,6 +461,24 @@
       ]
     },
     {
+      "title": "\"올해는 시험관 한번에\"…AI활용하는 '이 의사'[새해엔 부모로②]",
+      "summary": "이 원장이 활용하는 AI는 국내 의료 AI 기업 카이헬스가 개발한 배아 분석 소프트웨어 '비타 엠브리오(Vita Embryo)'다. AI가 배아 이미지를 분석해 이식 이후 태아의 심장 박동을 확인할 수 있는 단계까지 발달할 가능성을...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014419886?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261231_0003931580",
+      "pubDate": "2027-01-02T07:30:00+09:00",
+      "queries": [
+        "의료 AI 기업",
+        "의료 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료 AI 기업",
+      "score": 7,
+      "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "AI가 진료기록 읽고 유방암 전이 부위 찾아낸다",
       "summary": "인공지능(AI)이 방대한 의료기록을 분석해 유방암이 신체 어느 부위로 전이됐는지를 파악할 수 있다는 연구... 미국 메이요클리닉 마두 바부 시카 연구팀은 의료진이 작성한 진료기록과 영상의학검사 및 병리검사 보고서...",
       "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634601",
@@ -491,6 +492,22 @@
       "score": 7,
       "query": "메이요클리닉 AI",
       "source_type": "medical",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "셀트리온, 스테키마 'AI 제형' 국내 허가…라인업 다변화로 점유율↑",
+      "summary": "셀트리온은 식품의약품안전처로부터 스테키마의 오토인젝터(Auto Injector·자동주사제, 이하 AI) 제형에 대한... 90mg에 AI 90mg이 추가돼 총 4종으로 늘어났으며, 의료진이 환자의 특성과 치료 환경에 맞춰 선택할 수 있는...",
+      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
+      "originallink": "https://www.apnews.kr/news/articleView.html?idxno=3054821",
+      "pubDate": "2027-01-01T13:28:00+09:00",
+      "queries": [
+        "의료 AI 환자안전"
+      ],
+      "category": "국내 정책·규제",
+      "score": 7,
+      "query": "의료 AI 환자안전",
+      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -949,25 +966,6 @@
       "similar_sources": []
     },
     {
-      "title": "첫째 맞이 1천만원, 청년저축 5년뒤 2배..강원 새해 정책 개선 54개",
-      "summary": "강원일자리정보망에는 AI 기반 채용공고 분석서비스를 도입해 구직자가 채용공고 요약, 필수·우대조건... 청년월세 지원사업을 추진한다. 원주세브란스기독병원 거점외상센터 운영과 강원대학교병원 권역응급의료...",
-      "link": "https://n.news.naver.com/mnews/article/016/0002744184?sid=102",
-      "originallink": "https://biz.heraldcorp.com/article/10985918?ref=naver",
-      "pubDate": "2027-01-01T10:26:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "세브란스 AI",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료기관",
-      "score": 5,
-      "query": "의료 AI 지원사업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
       "title": "유경하 대한병원협회장 \"직능과 지역, 병원 규모 차이를 넘어 협력하자...",
       "summary": "이어 \"필수의료를 살리려면 의료현장의 현실을 반영한 적정 보상과 합리적인 수가체계가 뒷받침돼야 한다... 유 회장은 \"병협은 AI전략사업국을 중심으로 병원계의 디지털 전환을 지원하고, 기술과 제도가 조화를 이루는...",
       "link": "https://www.medigatenews.com/news/3028251403",
@@ -1141,6 +1139,24 @@
       "category": "국내 의료 AI 기업",
       "score": 4,
       "query": "의료 AI 기업",
+      "source_type": "major",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "첫째 맞이 1천만원, 청년저축 5년뒤 2배..강원 새해 정책 개선 54개",
+      "summary": "강원일자리정보망에는 AI 기반 채용공고 분석서비스를 도입해 구직자가 채용공고 요약, 필수·우대조건... 청년월세 지원사업을 추진한다. 원주세브란스기독병원 거점외상센터 운영과 강원대학교병원 권역응급의료...",
+      "link": "https://n.news.naver.com/mnews/article/016/0002744184?sid=102",
+      "originallink": "https://biz.heraldcorp.com/article/10985918?ref=naver",
+      "pubDate": "2027-01-01T10:26:00+09:00",
+      "queries": [
+        "의료 AI 지원사업",
+        "세브란스 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 4,
+      "query": "의료 AI 지원사업",
       "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
