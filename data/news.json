@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T09:38:50.264360+09:00",
+  "generated_at": "2027-01-02T11:00:02.445817+09:00",
   "window_hours": 26,
-  "count": 92,
-  "filtered_out": 1010,
-  "filtered_off_topic": 40,
-  "merged_similar": 26,
+  "count": 87,
+  "filtered_out": 890,
+  "filtered_off_topic": 37,
+  "merged_similar": 25,
   "category_order": [
     "국내 정책·규제",
     "국내 의료기관",
@@ -31,10 +31,9 @@
       "score": 14,
       "query": "디지털의료제품",
       "source_type": "major",
-      "similar_count": 5,
+      "similar_count": 4,
       "similar_sources": [
         "gokorea.kr",
-        "medicaltimes.com",
         "mydaily.co.kr",
         "pinpointnews.co.kr",
         "ziksir.com"
@@ -52,13 +51,12 @@
         "의료 AI"
       ],
       "category": "국내 정책·규제",
-      "score": 13,
+      "score": 12,
       "query": "식약처 AI 의료기기",
       "source_type": "major",
-      "similar_count": 2,
+      "similar_count": 1,
       "similar_sources": [
-        "dailian.co.kr",
-        "docdocdoc.co.kr"
+        "dailian.co.kr"
       ]
     },
     {
@@ -96,12 +94,13 @@
       "score": 11,
       "query": "서울대병원 AI",
       "source_type": "major",
-      "similar_count": 4,
+      "similar_count": 5,
       "similar_sources": [
         "dailian.co.kr",
         "etnews.com",
         "getnews.co.kr",
-        "kormedi.com"
+        "kormedi.com",
+        "sportsworldi.com"
       ]
     },
     {
@@ -185,29 +184,6 @@
         "news.tvchosun.com",
         "sportschosun.com"
       ]
-    },
-    {
-      "title": "[시큐리티핫이슈] 오펜시브 보안 확산 속 AI 모의해킹 격전지로",
-      "summary": "공동사업 추진을 위한 전략적 업무협약(MOU)을 체결했다. AI 기반 오펜시브 사이버 보안 기업 티오리는 병원정보보안협회와 '의료 분야 정보보호 발전을 위한 업무협약(MOU)'을 체결했다. 포티넷은 에이전틱 AI...",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726828",
-      "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726828",
-      "pubDate": "2027-01-01T08:00:00+09:00",
-      "queries": [
-        "의료 AI 지원사업",
-        "의료 AI 기업",
-        "의료 AI 보안",
-        "의료 AI 책임",
-        "의료 데이터 개인정보",
-        "구글 의료 AI",
-        "의료 AI",
-        "병원 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 10,
-      "query": "의료 AI 지원사업",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
     },
     {
       "title": "국내 의료AI 산업 '지속가능 성장' 시험대",
@@ -423,22 +399,6 @@
       "score": 8,
       "query": "의료 AI 지원사업",
       "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
-      "summary": "4000명의 개인정보가 유출됐다고 밝혔다. 이달 초에는 해커들이 창이공항그룹의 승객 약 170만명의 여권 정보를 탈취했다. 싱가포르 최대 민간 의료 운영사인 IHH 헬스케어는 사이버 침해 사고 이후 일부 웹사이트와 특정...",
-      "link": "https://n.news.naver.com/mnews/article/092/0002451554?sid=105",
-      "originallink": "https://zdnet.co.kr/view/?no=20261231144924",
-      "pubDate": "2027-01-01T07:41:00+09:00",
-      "queries": [
-        "의료 데이터 개인정보"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 8,
-      "query": "의료 데이터 개인정보",
-      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -813,6 +773,42 @@
       ]
     },
     {
+      "title": "[신년사] 국민건강보험공단 강청희 이사장",
+      "summary": "▴중증·희귀질환에 대한 보장을 확대하고 의료비 지원 제도를 개선해 국민의 의료비 부담을 덜었습니다.... 지능화되는 사이버 위협에 대응하여 보안 체계를 고도화하고 AI 윤리 기준을 정립하여 안전한 활용 체계를...",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172839&ref=naverpc",
+      "originallink": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172839&ref=naverpc",
+      "pubDate": "2027-01-02T10:50:00+09:00",
+      "queries": [
+        "의료 AI 보안",
+        "의료 AI 책임",
+        "의료 데이터 개인정보",
+        "의료 AI"
+      ],
+      "category": "AI 거버넌스·보안",
+      "score": 5,
+      "query": "의료 AI 보안",
+      "source_type": "medical",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
+      "title": "[AI, 전남광주에 묻다]사무공간 벗어나 주민 곁으로…AI가 여는 행정혁...",
+      "summary": "설명하면 생성형 AI가 프로그램을 만들어주는 방식이다. 예산 담당자가 부서별로 제출한 엑셀 파일을 모아... 가령 신안에 사는 주민이 목포에 있는 병원에 진료를 받으러 가야 한다면 여객선 운항시간과 선착장에서...",
+      "link": "http://www.kwangju.co.kr/article.php?aid=1798851600806822004",
+      "originallink": "http://www.kwangju.co.kr/article.php?aid=1798851600806822004",
+      "pubDate": "2027-01-02T10:06:00+09:00",
+      "queries": [
+        "병원 생성형 AI",
+        "병원 AI"
+      ],
+      "category": "국내 의료기관",
+      "score": 5,
+      "query": "병원 생성형 AI",
+      "source_type": "other",
+      "similar_count": 0,
+      "similar_sources": []
+    },
+    {
       "title": "[신년사] 민창기 가톨릭중앙의료원장 \"혁신 통한 전환·미래 향한 도약...",
       "summary": "그는 중증·응급의료 보상 강화와 수가체계 개편, 환자기본법 제정 및 의료분쟁조정법 개정 등 정부의 보건의료 정책 변화와 AI 확산, 원격 로봇수술 등 첨단기술의 발전을 주요 변화 요인으로 꼽았다. 이러한 흐름에...",
       "link": "https://n.news.naver.com/mnews/article/076/0004480290?sid=103",
@@ -1049,72 +1045,18 @@
       "similar_sources": []
     },
     {
-      "title": "신년사로 들여다본 의약 4단체 2027년 회무 지향점",
-      "summary": "있다\"며 \"필수의료를 살리기 위해서는 의료현장의 현실을 반영한 적정 보상과 합리적인 수가체계가 반드시... 병원협회는 \"인공지능과 디지털 혁신을 통해 미래 의료를 선도하겠다\"며 \"AI와 디지털 기술은 의료서비스의...",
-      "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7188",
-      "originallink": "http://www.ggmedinews.com/news/articleView.html?idxno=7188",
-      "pubDate": "2027-01-01T08:42:00+09:00",
+      "title": "[건강 100세를 위하여] 소량의 음주는 간 건강에 좋은가?",
+      "summary": "AI 생성 이미지 그 동안 '술 한두 잔은 몸에 좋다'라고 알려진 사실과 달리 세계보건기구 산하 국제암연구소는... 가톨릭대학교 서울성모병원 소화기내과 탁권용 전임의의 도움말로 알아본다. 탁권용 전임의 동물실험에서는...",
+      "link": "http://www.ggmedinews.com/news/articleView.html?idxno=7189",
+      "originallink": "http://www.ggmedinews.com/news/articleView.html?idxno=7189",
+      "pubDate": "2027-01-02T10:18:00+09:00",
       "queries": [
-        "의료 AI 수가",
-        "의료 AI 기업",
-        "의료 AI 환자안전",
-        "의료 AI 책임",
-        "의료 AI",
+        "서울성모병원 AI",
         "병원 AI"
       ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 수가",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "\"K-바이오 의약품 키운다\"…CDMO 특별법 시행[새해 달라지는 것]",
-      "summary": "식약처는 이재명 정부 국정과제 중 하나인 '의료AI·제약·바이오헬스 강국 실현'에 따른 바이오의약품 CDMO 산업 육성을 위한 국가 차원의 전략적 지원이라고 설명했다. 이번 시행으로 바이오의약품 CDMO 기업들은...",
-      "link": "https://n.news.naver.com/mnews/article/003/0014418771?sid=102",
-      "originallink": "https://www.newsis.com/view/NISX20261230_0003929884",
-      "pubDate": "2027-01-01T08:01:00+09:00",
-      "queries": [
-        "의료 AI 기업",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 기업",
-      "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[일문일답] 2027년 달라지는 요양원···이용료부터 인력 배치 기준까지",
-      "summary": "기사에 포함된 이미지 중 AI로 생성한 이미지는 사진 캡션에 밝혀두었습니다. 보건복지부,2027년 요양원 비용,장기요양급여비용 수가,요양원 본인부담금 1등급,요양보호사 배치 기준 2.1명,전문요양실 시범사업...",
-      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262928",
-      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262928",
-      "pubDate": "2027-01-01T08:00:00+09:00",
-      "queries": [
-        "의료 AI 수가",
-        "의료 AI"
-      ],
-      "category": "국내 정책·규제",
-      "score": 4,
-      "query": "의료 AI 수가",
-      "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "[김공필 칼럼] 워런 버핏과 콜라 다섯 캔",
-      "summary": "2013년 국제 의학학술지 <뉴잉글랜드 저널 오브 메디슨(NEJM)>에 발표된 미국 성인 20만여 명의 연구 결과를... 여성경제신문 김공필 의학저널리스트 kpkim62@gmail.com *여성경제신문 기사는 기자 또는 외부 필자가 작성 후 AI를...",
-      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262909",
-      "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262909",
-      "pubDate": "2027-01-01T08:00:00+09:00",
-      "queries": [
-        "NEJM AI"
-      ],
-      "category": "학술·연구·행사",
-      "score": 4,
-      "query": "NEJM AI",
+      "category": "국내 의료기관",
+      "score": 3,
+      "query": "서울성모병원 AI",
       "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
@@ -1261,7 +1203,7 @@
       "similar_sources": []
     },
     {
-      "title": "트럼프 새해 첫날 이란 공습 재개…2027년 세계는 어디로 가나[구정은의...",
+      "title": "트럼프 이란 16개 도시 공습 …2027년 세계 어디로 가나[구정은의 수상...",
       "summary": "민주당 의회는 맨 먼저 저소득층 의료보장인 메디케이드 예산을 복구하고, 도널드 트럼프 행정부의... AI와 중국, 버팀목이자 불안 요인 경제협력개발기구(OECD)는 2026년 세계 성장률을 3.2%로 추산했고 2027년은 3.3%로...",
       "link": "https://n.news.naver.com/mnews/article/033/0000054504?sid=104",
       "originallink": "https://weekly.khan.co.kr/article/202701011352001",
@@ -1522,37 +1464,19 @@
       "similar_sources": []
     },
     {
-      "title": "장관 취임 100일 이소영 \"새해엔 소상공인 위해 불태울 것\"[한판승부]",
-      "summary": "오픈 AI도 전부 정말 작은 창업 기업에서 시작해서. ◇ 박재홍> 그럼요. ◆ 이소영> 새로운 것들로 기존 기업에... 없고 의료기관 선택 범위도 넓고 비대면 진료로 진료를 봤을 때 약 처방하는 것도 조금 이렇게 편의성이...",
-      "link": "https://n.news.naver.com/mnews/article/079/0004225868?sid=100",
-      "originallink": "https://www.nocutnews.co.kr/news/6629929?utm_source=naver&utm_medium=article&utm_campaign=20270101080049",
-      "pubDate": "2027-01-01T08:01:00+09:00",
+      "title": "세노바메이트 앞세운 SK바이오팜… JP모건서 성장성 입증할까",
+      "summary": "오리지널 의약품보다 가격 경쟁력을 확보할 수 있어 각국 의료비 부담을 낮추는 대안으로 활용된다. 다만... AI 신약 개발 분야에서는 국내 기업들의 사업 기회도 거론된다. 온코크로스와 신테카바이오 등은 인공지능을...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519935",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519935",
+      "pubDate": "2027-01-02T10:30:00+09:00",
       "queries": [
         "의료 AI 기업",
-        "구글 의료 AI",
         "의료 AI"
       ],
       "category": "국내 의료 AI 기업",
-      "score": 2,
+      "score": 1,
       "query": "의료 AI 기업",
       "source_type": "other",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "\"나보다 나를 더 잘 아는 동반자\"…日 믹시가 꿈꾸는 반려로봇",
-      "summary": "데 생성형 AI 기술의 도움을 받았다\"며 \"여기에 그동안 다듬어 온 표정과 움직임을 더해 이용자가 로미와 추억을 쌓을 수 있도록 했다\"고 설명했다. 나가오카 매니저는 병원에 간다며 외출했더니 그날 밤 로미가 진료...",
-      "link": "https://n.news.naver.com/mnews/article/008/0005462754?sid=105",
-      "originallink": "https://www.mt.co.kr/tech/2027/01/01/2026122716372185093",
-      "pubDate": "2027-01-01T07:50:00+09:00",
-      "queries": [
-        "병원 생성형 AI",
-        "병원 AI"
-      ],
-      "category": "국내 의료기관",
-      "score": 2,
-      "query": "병원 생성형 AI",
-      "source_type": "major",
       "similar_count": 0,
       "similar_sources": []
     },
@@ -1638,23 +1562,6 @@
       "score": 1,
       "query": "의료 AI 기업",
       "source_type": "major",
-      "similar_count": 0,
-      "similar_sources": []
-    },
-    {
-      "title": "새해 발효된 일리노이주 새 법",
-      "summary": "전기자전거와 인공지능(AI) 규제부터 주거비 부담 완화, 근로자 및 소비자 권익 보호, 학교 안전과 의료제... 의료비 추심 제한(HB 4461) 병원이 미납 의료비를 이유로 환자 주택에 유치권을 설정할 수 없다. 학교 CPR...",
-      "link": "https://www.koreadaily.com/article/20261231150938861",
-      "originallink": "https://www.koreadaily.com/article/20261231150938861",
-      "pubDate": "2027-01-01T08:10:00+09:00",
-      "queries": [
-        "의료 AI 환자안전",
-        "병원 AI"
-      ],
-      "category": "AI 거버넌스·보안",
-      "score": 1,
-      "query": "의료 AI 환자안전",
-      "source_type": "other",
       "similar_count": 0,
       "similar_sources": []
     },

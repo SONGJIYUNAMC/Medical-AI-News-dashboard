@@ -1,24 +1,24 @@
 {
  "month": "2027-01",
- "generated_at": "2027-01-02T09:41:59.001740+09:00",
+ "generated_at": "2027-01-02T11:03:41.772892+09:00",
  "prev_month": "2026-12",
  "collected_days": 2,
  "first_day": "2027-01-01",
  "last_day": "2027-01-02",
- "total": 648,
+ "total": 665,
  "prev_total": 10169,
  "by_region": {
-  "국내": 218,
-  "일간지": 390,
+  "국내": 222,
+  "일간지": 402,
   "해외": 34,
-  "정부": 6
+  "정부": 7
  },
  "weekly": {
   "2026-W53": {
-   "국내": 218,
-   "일간지": 390,
+   "국내": 222,
+   "일간지": 402,
    "해외": 34,
-   "정부": 6
+   "정부": 7
   }
  },
  "categories": [
@@ -29,34 +29,34 @@
    "delta": -1551
   },
   {
-   "name": "일간지 · 동아일보",
-   "count": 67,
-   "prev": 525,
-   "delta": -458
+   "name": "일간지 · 조선일보",
+   "count": 70,
+   "prev": 576,
+   "delta": -506
   },
   {
-   "name": "일간지 · 조선일보",
-   "count": 65,
-   "prev": 576,
-   "delta": -511
+   "name": "일간지 · 동아일보",
+   "count": 68,
+   "prev": 525,
+   "delta": -457
   },
   {
    "name": "일간지 · 연합뉴스",
-   "count": 56,
+   "count": 58,
    "prev": 729,
-   "delta": -673
+   "delta": -671
   },
   {
    "name": "일간지 · 중앙일보",
-   "count": 46,
+   "count": 47,
    "prev": 391,
-   "delta": -345
+   "delta": -344
   },
   {
    "name": "국내 · 국내 의료 AI 기업",
-   "count": 41,
+   "count": 42,
    "prev": 1271,
-   "delta": -1230
+   "delta": -1229
   },
   {
    "name": "일간지 · KBS",
@@ -66,15 +66,15 @@
   },
   {
    "name": "국내 · 국내 의료기관",
-   "count": 32,
+   "count": 34,
    "prev": 761,
-   "delta": -729
+   "delta": -727
   },
   {
    "name": "국내 · AI 거버넌스·보안",
-   "count": 30,
+   "count": 31,
    "prev": 655,
-   "delta": -625
+   "delta": -624
   },
   {
    "name": "일간지 · 경향신문",
@@ -107,6 +107,12 @@
    "delta": -365
   },
   {
+   "name": "일간지 · 한겨레",
+   "count": 16,
+   "prev": 222,
+   "delta": -206
+  },
+  {
    "name": "일간지 · MBC",
    "count": 16,
    "prev": 149,
@@ -119,28 +125,22 @@
    "delta": -180
   },
   {
-   "name": "일간지 · 한겨레",
-   "count": 13,
-   "prev": 222,
-   "delta": -209
-  },
-  {
    "name": "해외 · 해외 정책·규제 (미국)",
    "count": 7,
    "prev": 305,
    "delta": -298
   },
   {
+   "name": "정부 · 보건복지부",
+   "count": 6,
+   "prev": 137,
+   "delta": -131
+  },
+  {
    "name": "해외 · 해외 연구·학술",
    "count": 5,
    "prev": 121,
    "delta": -116
-  },
-  {
-   "name": "정부 · 보건복지부",
-   "count": 5,
-   "prev": 137,
-   "delta": -132
   },
   {
    "name": "국내 · 학술·연구·행사",
@@ -163,15 +163,15 @@
  ],
  "keywords": [
   {
-   "word": "식약처",
-   "count": 20,
-   "prev": 316,
+   "word": "보건복지부",
+   "count": 21,
+   "prev": 408,
    "status": ""
   },
   {
-   "word": "보건복지부",
-   "count": 19,
-   "prev": 408,
+   "word": "식약처",
+   "count": 20,
+   "prev": 316,
    "status": ""
   },
   {
@@ -265,6 +265,12 @@
    "status": ""
   },
   {
+   "word": "건보공단",
+   "count": 3,
+   "prev": 91,
+   "status": ""
+  },
+  {
    "word": "질병관리청",
    "count": 3,
    "prev": 87,
@@ -274,12 +280,6 @@
    "word": "차병원",
    "count": 3,
    "prev": 27,
-   "status": ""
-  },
-  {
-   "word": "한국보건의료정보원",
-   "count": 2,
-   "prev": 9,
    "status": ""
   }
  ],
@@ -329,6 +329,17 @@
    "importance": 22
   },
   {
+   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+   "date": "2027-01-01",
+   "category": "국내 의료기관",
+   "region": "국내",
+   "score": 11,
+   "similar_count": 5,
+   "source": "mt.co.kr",
+   "importance": 24
+  },
+  {
    "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출...",
    "link": "https://view.asiae.co.kr/article/2026123121095399708",
    "date": "2027-01-01",
@@ -338,17 +349,6 @@
    "similar_count": 4,
    "source": "view.asiae.co.kr",
    "importance": 25
-  },
-  {
-   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
-   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
-   "date": "2027-01-01",
-   "category": "국내 의료기관",
-   "region": "국내",
-   "score": 11,
-   "similar_count": 4,
-   "source": "mt.co.kr",
-   "importance": 22
   },
   {
    "title": "[신년사] 양충모 남원시장 \"공공의료·미래산업으로 살고 싶은 남원 만...",
@@ -464,6 +464,17 @@
    "similar_count": 0,
    "source": "보건복지부",
    "importance": 0
+  },
+  {
+   "title": "[오송첨단의료산업진흥재단] 2027년 붉은 양의 해, 소원을 말해 바이오!",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjNKcXNvVUExUzVUc2R5YTRuYzZjdnR0TXNmb1V6dlF5VElsdGpoeEpLejF3RFZJN29CdC1TQzhaUlN0bDkxWkRZR0drYjRHVGJfT3JlM1pVVUdXaXItWXVBSHlNRWlZaWdKTXllQ196ZVNra21tWHdzWlJNNUxfRFVMeFVvXzJkbzBULUZ2RUpBZlBlRFZKbmU1V3NHQXlkcC1DQXdiR05PSnhoNjBKTHNnOGV6cG1wMEsta2F4eG84OGcta0JBbGNya3k4ZkpCNF9BbmN5a3RjWnd2VXJv?oc=5",
+   "date": "2026-12-27",
+   "category": "보건복지부",
+   "region": "정부",
+   "score": 0,
+   "similar_count": 0,
+   "source": "보건복지부",
+   "importance": 0
   }
  ],
  "important_domestic": [
@@ -512,6 +523,17 @@
    "importance": 25
   },
   {
+   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+   "date": "2027-01-01",
+   "category": "국내 의료기관",
+   "region": "국내",
+   "score": 11,
+   "similar_count": 5,
+   "source": "mt.co.kr",
+   "importance": 24
+  },
+  {
    "title": "메디스비, 상급종합병원 5곳에 재활로봇 공급",
    "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/ZQS2AIAQKVHH7OJUBFS7CYC4ZE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "date": "2026-12-31",
@@ -521,17 +543,6 @@
    "similar_count": 1,
    "source": "biz.chosun.com",
    "importance": 23
-  },
-  {
-   "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
-   "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
-   "date": "2027-01-01",
-   "category": "국내 의료기관",
-   "region": "국내",
-   "score": 11,
-   "similar_count": 4,
-   "source": "mt.co.kr",
-   "importance": 22
   },
   {
    "title": "최경숙 병원약사회장 \"국민이 체감하는 환자 중심 전문약료 실현\"",
@@ -928,6 +939,17 @@
   ],
   "국내 · 국내 의료기관": [
    {
+    "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
+    "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
+    "date": "2027-01-01",
+    "category": "국내 의료기관",
+    "region": "국내",
+    "score": 11,
+    "similar_count": 5,
+    "source": "mt.co.kr",
+    "importance": 24
+   },
+   {
     "title": "메디스비, 상급종합병원 5곳에 재활로봇 공급",
     "link": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/ZQS2AIAQKVHH7OJUBFS7CYC4ZE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "date": "2026-12-31",
@@ -937,17 +959,6 @@
     "similar_count": 1,
     "source": "biz.chosun.com",
     "importance": 23
-   },
-   {
-    "title": "백남종 서울대병원장 \"지역완결형 필수의료 주도…난치암 치료역량 집중...",
-    "link": "https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226",
-    "date": "2027-01-01",
-    "category": "국내 의료기관",
-    "region": "국내",
-    "score": 11,
-    "similar_count": 4,
-    "source": "mt.co.kr",
-    "importance": 22
    },
    {
     "title": "백남종 서울대병원장 “중증·희귀·난치질환 최종치료기관 위상 강화\"",
@@ -1230,8 +1241,8 @@
     "importance": 8
    },
    {
-    "title": "미·중 AI 경쟁에 양다리 걸쳤다…젠슨 황도 “선구적인 AI국” 추켜세운 이 나라",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZzZkeWZHem5YSXV0Q2J4X3NhWVFZYWc2aG1mWmk1Q01oSWhISnhoMjFwSlUwVEdYeGlhUWY5Sm92eF9kYzBVeXhGRFFyU0R2VVR3TU1B?oc=5",
+    "title": "반도체 수퍼사이클에도 ‘거안사위’ 꺼낸 곽노정 “AI보다 빠르게 변해야”",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSN3JsUUctVmROLWlGR1RHOWM0SV9TQ1g1VW5IU0o0RC03WTB1VUVsVFcxLWRiT1ppVFVyQUNRdW1Yc2RmVmF1R0xObFd3TFgxV2Q0bHlB?oc=5",
     "date": "2027-01-02",
     "category": "중앙일보",
     "region": "일간지",
@@ -1372,8 +1383,8 @@
   ],
   "일간지 · 한겨레": [
    {
-    "title": "AI 비서 춘추전국시대…2027 최후의 승자는 누구일까",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14QTc4U1BfaGZvSjd2WURNLThnLWpDeWk1T21SUDQtVmdfcUkzUnhOdEFxRWs1VzdJUE1NdG0tVExOdnJiRWNtSXhlMVZXT2lRWEFhTGlWT2tMNGVxLUh2dg?oc=5",
+    "title": "AI 시대에 더 빛나는 ‘아날로그’…새해 극장가 여는 애니메이션 걸작 3편",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xY1kxUTktS2NXYU9UM1MwS0p2Z2V2VnJ3enpsbFN5cmo1WGJrWGpTdW4tellCOTlYaFlTM0doZG5FM1l4M3pBTkN1UDdwdWlmSHpxM1Z4Vk12NnByRUYtRlJKTllTN0pRYzRPOFhfX20xQQ?oc=5",
     "date": "2027-01-02",
     "category": "한겨레",
     "region": "일간지",
@@ -1383,9 +1394,9 @@
     "importance": 7
    },
    {
-    "title": "‘세무사 수석’ 연인이 ‘AI 커닝’ 도왔나…“부정행위 인식”",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZDJpZWxJMEpDVE5sWDVTUjFMclJkT1VCcVByVXZZTXJVc2JGOTJzUjFoU3lVQzAySnhXOEIwR0VFYktONW9FUVRqbUkzMl9XYmhSalhfVGhveklNMnFEeVhVeWE0RzdTc3FrUmpxNkRsQQ?oc=5",
-    "date": "2027-01-01",
+    "title": "항상 내 편인 AI에 속지 않는 기술 [.txt]",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42OEhHd2ZjU0NPUFNlSXVvcTNZd0hEMWdyaDlPVUtvOFFyWHcyX3VlZUNpRUJqejd2bDBLVTZSSm50bDJHUnBHNUwyZDA1RDZzRnJzMl9SZDY4YVJ1UjNObXpUdw?oc=5",
+    "date": "2027-01-02",
     "category": "한겨레",
     "region": "일간지",
     "score": 4,
@@ -1394,9 +1405,9 @@
     "importance": 7
    },
    {
-    "title": "중국, AI 통제법 초안 내놔…중대 사고 땐 정부가 ‘가동 중단’",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWl1UGxEZ2pPczdHazYwNU5qdGtrWGJJd05KU09taEdOSmRnTzZmZTFXLTFhSzQwcnZiRmR1VGdHaUxkc2xmZXZERFdCQmF2RWl2SUx4THE5M0xNSE1hQ2haRVh2aENTZkFfYQ?oc=5",
-    "date": "2027-01-01",
+    "title": "인륜에 매인 ‘붕우’를 넘어…동식물·AI와 벗하는 ‘21세기 교우론’ [.txt]",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10UWh6cjQyNGFKODNja0FyX2c4eEVmaVF3Y29iNXNjY1Fnd0JScGNROWVZdldsR3BnMW9odUFsU2dQTHVUX2Z5T0g3Wnhjd1lSeXZkTXV5TkVoTWlxS0dPUUFvNA?oc=5",
+    "date": "2027-01-02",
     "category": "한겨레",
     "region": "일간지",
     "score": 4,
